@@ -1,0 +1,140 @@
+"""Shared configuration for the multi-company jobs notifier."""
+
+import os
+import re
+from dataclasses import dataclass
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+from companies import get_company, list_companies
+from companies.base import CompanyDefinition
+
+load_dotenv()
+
+# Telegram
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
+TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
+# Timezone for message times and the digest hours.
+ALERT_TIMEZONE = os.getenv("ALERT_TIMEZONE", "America/Phoenix")
+
+
+def parse_digest_hours(value: str) -> tuple[int, ...]:
+    """"9,15,18,21" -> (9, 15, 18, 21)."""
+    hours = sorted({int(part) for part in value.split(",") if part.strip()})
+    if not hours or hours[0] < 0 or hours[-1] > 23:
+        raise ValueError(f"DIGEST_HOURS must list hours from 0 to 23, e.g. 9,15,18,21 (got {value!r})")
+    return tuple(hours)
+
+
+# New jobs are queued and sent as a digest by the first run that finishes at or after
+# each of these hours (ALERT_TIMEZONE).
+DIGEST_HOURS = parse_digest_hours(os.getenv("DIGEST_HOURS") or "9,15,18,21")
+
+# Scraping
+PAGE_LOAD_TIMEOUT = int(os.getenv("PAGE_LOAD_TIMEOUT", "30000"))
+JOB_CARD_TIMEOUT = int(os.getenv("JOB_CARD_TIMEOUT", "8000"))
+
+# State
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+SEEN_JOBS_DIR = os.path.join(BASE_DIR, "seen_jobs")
+# Saved jobs per company. Above this, the oldest jobs the site no longer lists are dropped.
+# Jobs still listed are always kept (even over the limit), or they would be alerted again.
+MAX_SEEN_JOBS = int(os.getenv("MAX_SEEN_JOBS", "5000"))
+
+# Diagnostics
+SCRAPE_ARTIFACTS_DIR = Path(
+    os.getenv("SCRAPE_ARTIFACTS_DIR", os.path.join(BASE_DIR, "artifacts"))
+)
+
+DEFAULT_COMPANIES = ("apple",)
+
+
+@dataclass(frozen=True)
+class CompanyRuntimeConfig:
+    definition: CompanyDefinition
+    search_url: str
+    max_pages: int
+    full_scrape_max_pages: int
+
+    @property
+    def slug(self) -> str:
+        return self.definition.slug
+
+    @property
+    def display_name(self) -> str:
+        return self.definition.display_name
+
+    @property
+    def excluded_role_keywords(self) -> tuple[str, ...]:
+        return self.definition.excluded_role_keywords
+
+    @property
+    def excluded_title_phrases(self) -> tuple[str, ...]:
+        return self.definition.excluded_title_phrases
+
+
+def _company_env_prefix(slug: str) -> str:
+    return re.sub(r"[^A-Z0-9]", "_", slug.upper())
+
+
+def _company_env_name(slug: str, setting: str) -> str:
+    return f"{_company_env_prefix(slug)}_{setting}"
+
+
+def _parse_company_list(raw_value: str) -> list[str]:
+    items = [item.strip().lower() for item in raw_value.split(",") if item.strip()]
+    unique_items = []
+    seen_items = set()
+    for item in items:
+        if item not in seen_items:
+            seen_items.add(item)
+            unique_items.append(item)
+    return unique_items
+
+
+def get_selected_company_slugs(cli_companies: list[str] | None = None) -> list[str]:
+    if cli_companies:
+        requested = []
+        for value in cli_companies:
+            requested.extend(_parse_company_list(value))
+    else:
+        requested = _parse_company_list(os.getenv("COMPANIES", ",".join(DEFAULT_COMPANIES)))
+
+    if not requested:
+        requested = list(DEFAULT_COMPANIES)
+
+    supported = set(list_companies())
+    invalid = [slug for slug in requested if slug not in supported]
+    if invalid:
+        supported_list = ", ".join(sorted(supported))
+        invalid_list = ", ".join(invalid)
+        raise ValueError(f"Unsupported companies: {invalid_list}. Supported companies: {supported_list}")
+
+    return requested
+
+
+def get_company_runtime(slug: str) -> CompanyRuntimeConfig:
+    definition = get_company(slug)
+    search_url = os.getenv(
+        _company_env_name(definition.slug, "SEARCH_URL"),
+        definition.default_search_url,
+    )
+    max_pages = int(
+        os.getenv(
+            _company_env_name(definition.slug, "MAX_PAGES"),
+            str(definition.default_max_pages),
+        )
+    )
+    full_scrape_max_pages = int(
+        os.getenv(
+            _company_env_name(definition.slug, "FULL_SCRAPE_MAX_PAGES"),
+            str(definition.default_full_scrape_max_pages),
+        )
+    )
+    return CompanyRuntimeConfig(
+        definition=definition,
+        search_url=search_url,
+        max_pages=max_pages,
+        full_scrape_max_pages=full_scrape_max_pages,
+    )

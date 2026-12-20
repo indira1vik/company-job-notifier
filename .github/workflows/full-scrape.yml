@@ -1,0 +1,86 @@
+name: Multi-Company Jobs Full Scrape
+
+on:
+  workflow_dispatch:
+    inputs:
+      companies:
+        description: Comma-separated company slugs to seed into seen_jobs/
+        required: false
+        default: apple,amazon,cvs,cvs_wd,goldman-sachs,google,lyft,meta,salesforce,uber,nvidia,hp,samsung,cisco,jpmc,dell,doordash,ibm,disney,paramount,ford,paypal,intel,amd,yahoo,reddit,redhat,capitalone,amex,stripe,netflix,microsoft,databricks,zscaler,snowflake,godaddy,spotify,pinterest,paloalto,adobe,oracle,cerebras,atlassian,intuit
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seen-jobs-state
+  cancel-in-progress: false
+
+jobs:
+  full-scrape:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          # Check out the branch tip, not the commit from when this run was queued:
+          # a queued run must see seen_jobs/ saved by the run it waited for.
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Cache Playwright browsers
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+
+      - name: Install Playwright Chromium
+        run: python -m playwright install chromium --with-deps
+
+      - name: Run full scraper
+        id: run_full_scraper
+        continue-on-error: true
+        env:
+          COMPANIES: ${{ inputs.companies || 'apple,amazon,cvs,cvs_wd,goldman-sachs,google,lyft,meta,salesforce,uber,nvidia,hp,samsung,cisco,jpmc,dell,doordash,ibm,disney,paramount,ford,paypal,intel,amd,yahoo,reddit,redhat,capitalone,amex,stripe,netflix,microsoft,databricks,zscaler,snowflake,godaddy,spotify,pinterest,paloalto,adobe,oracle,cerebras,atlassian,intuit' }}
+        run: python full_scrape.py
+
+      - name: Upload full-scrape diagnostics
+        if: steps.run_full_scraper.outcome == 'failure' && hashFiles('artifacts/**') != ''
+        uses: actions/upload-artifact@v5
+        with:
+          name: full-scrape-diagnostics
+          path: artifacts/
+          if-no-files-found: ignore
+
+      - name: Commit updated seen-job files
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f seen_jobs
+          if git diff --cached --quiet; then
+            echo "No seen_jobs changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: full scrape - update seen jobs [skip ci]"
+          # Retry: if this push is lost, the next run re-sends this run's alerts.
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push failed (attempt ${attempt}); retrying"
+            sleep $((attempt * 10))
+          done
+          echo "::error::Could not save seen_jobs; the next run may repeat this run's alerts"
+          exit 1
