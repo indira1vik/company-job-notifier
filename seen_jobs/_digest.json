@@ -1,5 +1,24 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role Uber is launching AV Labs to accelerate the autonomous technology ecosystem. We are building a high velocity team of multi disciplinary experts to turn real world operations into high quality data for our autonomous partners, focused on unlocking real world, long t",
+        "job_id": "305144",
+        "key": "305144",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-20",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Engineer",
+        "title": "Sr Security Engineer - AV Labs",
+        "url": "https://jobs.uber.com/en/jobs/305144/",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "uber"
+    }
+  ],
   "last_sent": "2026-12-20T09"
 }
