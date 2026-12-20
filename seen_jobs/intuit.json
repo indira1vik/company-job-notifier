@@ -1,0 +1,3921 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "intuit"
+  },
+  "jobs": {
+    "104729650304": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Account Management Senior Associate (Hunter)",
+      "job_id": "104729650304",
+      "url": "https://jobs.intuit.com/job/austin/account-management-senior-associate-hunter/27595/104729650304"
+    },
+    "104772140544": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Data Scientist, AI Agents and Infrastructure for Analytics",
+      "job_id": "104772140544",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-data-scientist-ai-agents-and-infrastructure-for-analytics/27595/104772140544"
+    },
+    "104784874016": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Strategic Staff Program Manager, Customer Success Platform",
+      "job_id": "104784874016",
+      "url": "https://jobs.intuit.com/job/san-diego/strategic-staff-program-manager-customer-success-platform/27595/104784874016"
+    },
+    "104784874000": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Assistant Business Partner, Finance",
+      "job_id": "104784874000",
+      "url": "https://jobs.intuit.com/job/san-diego/executive-assistant-business-partner-finance/27595/104784874000"
+    },
+    "104604239200": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technical Onboarding Manager / CSM",
+      "job_id": "104604239200",
+      "url": "https://jobs.intuit.com/job/london/technical-onboarding-manager-csm/27595/104604239200"
+    },
+    "104772140528": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Designer - Consumer Group, Credit Karma",
+      "job_id": "104772140528",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-designer-consumer-group-credit-karma/27595/104772140528"
+    },
+    "103695139824": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Customer Experience \u2013 Partner Manager, Payroll Tax Operations",
+      "job_id": "103695139824",
+      "url": "https://jobs.intuit.com/job/atlanta/staff-customer-experience-partner-manager-payroll-tax-operations/27595/103695139824"
+    },
+    "100500193808": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Product Marketing - Mid Market AI",
+      "job_id": "100500193808",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-marketing-mid-market-ai/27595/100500193808"
+    },
+    "104391564720": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Servicing Operations Specialist",
+      "job_id": "104391564720",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-servicing-operations-specialist/27595/104391564720"
+    },
+    "104742352432": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Assistant General Counsel, Legal Transactions AI Enablement",
+      "job_id": "104742352432",
+      "url": "https://jobs.intuit.com/job/mountain-view/assistant-general-counsel-legal-transactions-ai-enablement/27595/104742352432"
+    },
+    "104742352400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "CG Principal Business Operations Manager",
+      "job_id": "104742352400",
+      "url": "https://jobs.intuit.com/job/san-diego/cg-principal-business-operations-manager/27595/104742352400"
+    },
+    "104486411776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Technical Program Manager",
+      "job_id": "104486411776",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-technical-program-manager/27595/104486411776"
+    },
+    "104037332880": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Technical Program Manager",
+      "job_id": "104037332880",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-technical-program-manager/27595/104037332880"
+    },
+    "104639623200": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff , TurboTax Assisted Sales Enablement",
+      "job_id": "104639623200",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-turbotax-assisted-sales-enablement/27595/104639623200"
+    },
+    "104312136800": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Assistant Business Partner 2 (EABP2) - People & Places",
+      "job_id": "104312136800",
+      "url": "https://jobs.intuit.com/job/san-diego/executive-assistant-business-partner-2-eabp2-people-and-places/27595/104312136800"
+    },
+    "103567228288": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "VP, Technology - AI",
+      "job_id": "103567228288",
+      "url": "https://jobs.intuit.com/job/mountain-view/vp-technology-ai/27595/103567228288"
+    },
+    "103567228304": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Designer (AI-Native)",
+      "job_id": "103567228304",
+      "url": "https://jobs.intuit.com/job/new-york/senior-staff-product-designer-ai-native/27595/103567228304"
+    },
+    "103572065920": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Product Management - Engagement & Retention",
+      "job_id": "103572065920",
+      "url": "https://jobs.intuit.com/job/mountain-view/director-product-management-engagement-and-retention/27595/103572065920"
+    },
+    "103752129792": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager - CK Insurance",
+      "job_id": "103752129792",
+      "url": "https://jobs.intuit.com/job/oakland/staff-product-manager-ck-insurance/27595/103752129792"
+    },
+    "103432262064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Assistant Business Partner 2 (EABP 2) \u2013 Lighthouse",
+      "job_id": "103432262064",
+      "url": "https://jobs.intuit.com/job/mountain-view/executive-assistant-business-partner-2-eabp-2-lighthouse/27595/103432262064"
+    },
+    "103137412448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 2, Software Engineering - Virtual Expert Platform",
+      "job_id": "103137412448",
+      "url": "https://jobs.intuit.com/job/san-diego/manager-2-software-engineering-virtual-expert-platform/27595/103137412448"
+    },
+    "103432262016": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager - Credit Karma Money",
+      "job_id": "103432262016",
+      "url": "https://jobs.intuit.com/job/oakland/staff-product-manager-credit-karma-money/27595/103432262016"
+    },
+    "103491858880": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal HRBP",
+      "job_id": "103491858880",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-hrbp/27595/103491858880"
+    },
+    "102941609696": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Growth and Activation",
+      "job_id": "102941609696",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-growth-and-activation/27595/102941609696"
+    },
+    "102860296640": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Marketing Manager, Lifecycle Marketing",
+      "job_id": "102860296640",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-marketing-manager-lifecycle-marketing/27595/102860296640"
+    },
+    "102778301360": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Consumer Group, Senior Business Operations Manager",
+      "job_id": "102778301360",
+      "url": "https://jobs.intuit.com/job/san-diego/consumer-group-senior-business-operations-manager/27595/102778301360"
+    },
+    "102353534048": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal PM, CK Verticals",
+      "job_id": "102353534048",
+      "url": "https://jobs.intuit.com/job/charlotte/principal-pm-ck-verticals/27595/102353534048"
+    },
+    "103086040736": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Accountant, Money Movement",
+      "job_id": "103086040736",
+      "url": "https://jobs.intuit.com/job/san-diego/lead-accountant-money-movement/27595/103086040736"
+    },
+    "102345437776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Business Development Manager - Growth Partnerships",
+      "job_id": "102345437776",
+      "url": "https://jobs.intuit.com/job/charlotte/staff-business-development-manager-growth-partnerships/27595/102345437776"
+    },
+    "102162337248": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Administrative Business Partner 2, People & Places",
+      "job_id": "102162337248",
+      "url": "https://jobs.intuit.com/job/oakland/executive-administrative-business-partner-2-people-and-places/27595/102162337248"
+    },
+    "102860296656": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "CG Staff Business Operations Manager",
+      "job_id": "102860296656",
+      "url": "https://jobs.intuit.com/job/san-diego/cg-staff-business-operations-manager/27595/102860296656"
+    },
+    "102572077360": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Visual Designer - Marketing Experiences",
+      "job_id": "102572077360",
+      "url": "https://jobs.intuit.com/job/san-francisco/staff-visual-designer-marketing-experiences/27595/102572077360"
+    },
+    "101575725696": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Designer, QuickBooks Capital",
+      "job_id": "101575725696",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-designer-quickbooks-capital/27595/101575725696"
+    },
+    "101575714832": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Assistant General Counsel - Privacy, Data Innovation & Protection",
+      "job_id": "101575714832",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-assistant-general-counsel-privacy-data-innovation-and-protection/27595/101575714832"
+    },
+    "102309320336": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Strategy & Business Operations - Mid-Market",
+      "job_id": "102309320336",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-strategy-and-business-operations-mid-market/27595/102309320336"
+    },
+    "101405889248": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Staff Data Scientist, Lending",
+      "job_id": "101405889248",
+      "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-data-scientist-lending/27595/101405889248"
+    },
+    "101115235200": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Data Scientist | CK Intelligence",
+      "job_id": "101115235200",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-data-scientist-ck-intelligence/27595/101115235200"
+    },
+    "101575696896": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: MBA Strategic Finance Intern, Corporate FP&A",
+      "job_id": "101575696896",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-corporate-fp-and-a/27595/101575696896"
+    },
+    "101580723712": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Data Scientist",
+      "job_id": "101580723712",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-data-scientist/27595/101580723712"
+    },
+    "101325000960": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Design Manager, QuickBooks Live & ProPartner",
+      "job_id": "101325000960",
+      "url": "https://jobs.intuit.com/job/san-francisco/group-design-manager-quickbooks-live-and-propartner/27595/101325000960"
+    },
+    "101575696944": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Data Scientist, Workforce Solutions (GBSG)",
+      "job_id": "101575696944",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-data-scientist-workforce-solutions-gbsg/27595/101575696944"
+    },
+    "101130613712": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, People M&A Lead & HR Business Partner",
+      "job_id": "101130613712",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-people-m-and-a-lead-and-hr-business-partner/27595/101130613712"
+    },
+    "100509027760": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, HRBP - Expert Network",
+      "job_id": "100509027760",
+      "url": "https://jobs.intuit.com/job/san-diego/director-hrbp-expert-network/27595/100509027760"
+    },
+    "101152234928": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Portfolio Strategy and Growth - Services",
+      "job_id": "101152234928",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-portfolio-strategy-and-growth-services/27595/101152234928"
+    },
+    "103117897440": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Staff / Staff Product Manager, Agentic AI",
+      "job_id": "103117897440",
+      "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-staff-product-manager-agentic-ai/27595/103117897440"
+    },
+    "100358965200": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Customer Success - Accounting Firms & Partnerships",
+      "job_id": "100358965200",
+      "url": "https://jobs.intuit.com/job/san-diego/director-customer-success-accounting-firms-and-partnerships/27595/100358965200"
+    },
+    "102909173216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Technical Program Manager (Enterprise Finance)",
+      "job_id": "102909173216",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-technical-program-manager-enterprise-finance/27595/102909173216"
+    },
+    "100775882672": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Designer, Mid-Market Design Studio",
+      "job_id": "100775882672",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-designer-mid-market-design-studio/27595/100775882672"
+    },
+    "101405896880": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Designer - Payments",
+      "job_id": "101405896880",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-designer-payments/27595/101405896880"
+    },
+    "100730647680": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Software Engineer (IKS service&agent platform)",
+      "job_id": "100730647680",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-software-engineer-iks-service-and-agent-platform/27595/100730647680"
+    },
+    "100493798432": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Business Operations & Planning - Services",
+      "job_id": "100493798432",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-business-operations-and-planning-services/27595/100493798432"
+    },
+    "100039945424": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Accountant, Money Movement",
+      "job_id": "100039945424",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-accountant-money-movement/27595/100039945424"
+    },
+    "99677351552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Growth",
+      "job_id": "99677351552",
+      "url": "https://jobs.intuit.com/job/san-francisco/principal-product-manager-growth/27595/99677351552"
+    },
+    "100183029472": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, BI Platform",
+      "job_id": "100183029472",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-bi-platform/27595/100183029472"
+    },
+    "101313096128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: MBA Business Operations Intern, Consumer Group",
+      "job_id": "101313096128",
+      "url": "https://jobs.intuit.com/job/san-diego/summer-2027-mba-business-operations-intern-consumer-group/27595/101313096128"
+    },
+    "98769216256": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Banking, Payments & Wallet - Credit Karma",
+      "job_id": "98769216256",
+      "url": "https://jobs.intuit.com/job/mountain-view/director-banking-payments-and-wallet-credit-karma/27595/98769216256"
+    },
+    "98472064672": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Strategic Sourcing - Marketing & Corporate Services",
+      "job_id": "98472064672",
+      "url": "https://jobs.intuit.com/job/mountain-view/director-strategic-sourcing-marketing-and-corporate-services/27595/98472064672"
+    },
+    "98886629520": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Manager -Payments Business Development & Partnerships - QB Payments",
+      "job_id": "98886629520",
+      "url": "https://jobs.intuit.com/job/sacramento/group-manager-payments-business-development-and-partnerships-qb-payments/27595/98886629520"
+    },
+    "100807241040": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager, QuickBooks Accounting Agent",
+      "job_id": "100807241040",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-quickbooks-accounting-agent/27595/100807241040"
+    },
+    "99174450848": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Service Experience Strategy Manager - Mid Market",
+      "job_id": "99174450848",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-service-experience-strategy-manager-mid-market/27595/99174450848"
+    },
+    "95852079168": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Mid-Market Growth",
+      "job_id": "95852079168",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-mid-market-growth/27595/95852079168"
+    },
+    "97850406528": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager, AI-Native Developer Platform",
+      "job_id": "97850406528",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-ai-native-developer-platform/27595/97850406528"
+    },
+    "94780396512": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, HRBP - Consumer Group",
+      "job_id": "94780396512",
+      "url": "https://jobs.intuit.com/job/san-diego/director-hrbp-consumer-group/27595/94780396512"
+    },
+    "93475632256": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Business Lending Operations & Strategy",
+      "job_id": "93475632256",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-business-lending-operations-and-strategy/27595/93475632256"
+    },
+    "87520644400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "VP of Technology - Head Architect, TurboTax",
+      "job_id": "87520644400",
+      "url": "https://jobs.intuit.com/job/mountain-view/vp-of-technology-head-architect-turbotax/27595/87520644400"
+    },
+    "104645833296": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Marketing Manager, Team Lead: Partner Programs",
+      "job_id": "104645833296",
+      "url": "https://jobs.intuit.com/job/new-york/principal-marketing-manager-team-lead-partner-programs/27595/104645833296"
+    },
+    "103339974416": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Software Engineer, Agentic Workflows",
+      "job_id": "103339974416",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-software-engineer-agentic-workflows/27595/103339974416"
+    },
+    "104701305328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Business Development Manager,  Private Equity",
+      "job_id": "104701305328",
+      "url": "https://jobs.intuit.com/job/new-york/principal-business-development-manager-private-equity/27595/104701305328"
+    },
+    "101319962512": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Commercial Strategy & Operations Manager - Services",
+      "job_id": "101319962512",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-commercial-strategy-and-operations-manager-services/27595/101319962512"
+    },
+    "104194108960": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Accountant, Turbo Tax Fast Money",
+      "job_id": "104194108960",
+      "url": "https://jobs.intuit.com/job/san-diego/lead-accountant-turbo-tax-fast-money/27595/104194108960"
+    },
+    "104693143376": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 2, Software Engineer - AI Native Super App and Pluggable Architecture - (Workforce Payroll)",
+      "job_id": "104693143376",
+      "url": "https://jobs.intuit.com/job/mountain-view/manager-2-software-engineer-ai-native-super-app-and-pluggable-architecture-workforce-payroll/27595/104693143376"
+    },
+    "104705543872": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Mid-Market Account Executive",
+      "job_id": "104705543872",
+      "url": "https://jobs.intuit.com/job/atlanta/mid-market-account-executive/27595/104705543872"
+    },
+    "104701311792": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Staff Data Engineer -AI Commercial Solutions",
+      "job_id": "104701311792",
+      "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-data-engineer-ai-commercial-solutions/27595/104701311792"
+    },
+    "103437308992": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Growth Technology Manager",
+      "job_id": "103437308992",
+      "url": "https://jobs.intuit.com/job/oakland/staff-growth-technology-manager/27595/103437308992"
+    },
+    "104701305312": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Strategy & Business Operations - Intuit Intelligence",
+      "job_id": "104701305312",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-strategy-and-business-operations-intuit-intelligence/27595/104701305312"
+    },
+    "101375877520": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Compliance Manager - Fintech/Money Transmission",
+      "job_id": "101375877520",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-compliance-manager-fintech-money-transmission/27595/101375877520"
+    },
+    "104148847392": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Lifecycle Marketing Manager",
+      "job_id": "104148847392",
+      "url": "https://jobs.intuit.com/job/charlotte/staff-lifecycle-marketing-manager/27595/104148847392"
+    },
+    "103339974400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "103339974400",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/103339974400"
+    },
+    "103208841152": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer, Agentic Workflows",
+      "job_id": "103208841152",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer-agentic-workflows/27595/103208841152"
+    },
+    "103030316064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer, Agentic Workflows",
+      "job_id": "103030316064",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer-agentic-workflows/27595/103030316064"
+    },
+    "102309320272": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Post Charge-Off Recovery & Transformation",
+      "job_id": "102309320272",
+      "url": "https://jobs.intuit.com/job/atlanta/manager-post-charge-off-recovery-and-transformation/27595/102309320272"
+    },
+    "101362216624": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr Staff Software Engineer, agentic workflows",
+      "job_id": "101362216624",
+      "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-software-engineer-agentic-workflows/27595/101362216624"
+    },
+    "104699109360": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Payroll Tax Operations and Services Lead - SelectTime",
+      "job_id": "104699109360",
+      "url": "https://jobs.intuit.com/job/texas-city/payroll-tax-operations-and-services-lead-selecttime/27595/104699109360"
+    },
+    "102189634112": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Financial Analyst - Customer Success FP&A",
+      "job_id": "102189634112",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-financial-analyst-customer-success-fp-and-a/27595/102189634112"
+    },
+    "104693143360": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 2, Software Engineering (Virtual Expert Platform - AI/ML Systems)",
+      "job_id": "104693143360",
+      "url": "https://jobs.intuit.com/job/san-diego/manager-2-software-engineering-virtual-expert-platform-ai-ml-systems/27595/104693143360"
+    },
+    "103481542048": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "GBSG Accountant Expert Services, Senior Manager",
+      "job_id": "103481542048",
+      "url": "https://jobs.intuit.com/job/sacramento/gbsg-accountant-expert-services-senior-manager/27595/103481542048"
+    },
+    "104688456688": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Learning Experience & Platform Partner",
+      "job_id": "104688456688",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-learning-experience-and-platform-partner/27595/104688456688"
+    },
+    "104688456624": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff AI Scientist for Intuit Cyber Security",
+      "job_id": "104688456624",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-ai-scientist-for-intuit-cyber-security/27595/104688456624"
+    },
+    "101632992496": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: Technical Compliance Manager Intern",
+      "job_id": "101632992496",
+      "url": "https://jobs.intuit.com/job/san-diego/summer-2027-technical-compliance-manager-intern/27595/101632992496"
+    },
+    "102516302704": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Workforce Solutions Service Delivery",
+      "job_id": "102516302704",
+      "url": "https://jobs.intuit.com/job/san-diego/head-of-workforce-solutions-service-delivery/27595/102516302704"
+    },
+    "104043734400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Employee Relations Partner",
+      "job_id": "104043734400",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-employee-relations-partner/27595/104043734400"
+    },
+    "104682279472": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Program Manager People and Places",
+      "job_id": "104682279472",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-program-manager-people-and-places/27595/104682279472"
+    },
+    "103481541936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "103481541936",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/103481541936"
+    },
+    "104682279456": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Payroll Analyst",
+      "job_id": "104682279456",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-payroll-analyst/27595/104682279456"
+    },
+    "102922577168": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Fintech Revenue Lead Accountant",
+      "job_id": "102922577168",
+      "url": "https://jobs.intuit.com/job/san-diego/fintech-revenue-lead-accountant/27595/102922577168"
+    },
+    "104650554544": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Agentic Product Experience",
+      "job_id": "104650554544",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-agentic-product-experience/27595/104650554544"
+    },
+    "104608919024": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Business Operations Manager",
+      "job_id": "104608919024",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-business-operations-manager/27595/104608919024"
+    },
+    "104659150032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Creative Director, Art/Design \u2014 Retail Marketing, Field and Programming Spring \u2014 Retail Brand, Experience & Marketing | TurboTax",
+      "job_id": "104659150032",
+      "url": "https://jobs.intuit.com/job/oakland/group-creative-director-art-design-retail-marketing-field-and-programming-spring-retail-brand-exper/27595/104659150032"
+    },
+    "104056837856": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Operations Business Data Analyst - Strategy & Operations (Real Time Operations)",
+      "job_id": "104056837856",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-operations-business-data-analyst-strategy-and-operations-real-time-operations/27595/104056837856"
+    },
+    "102601975008": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff CX Delivery Designer",
+      "job_id": "102601975008",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-cx-delivery-designer/27595/102601975008"
+    },
+    "104650554672": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Business Development, Platform & AI Partners",
+      "job_id": "104650554672",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-business-development-platform-and-ai-partners/27595/104650554672"
+    },
+    "104650554608": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Staff Technical Program Manager (Finance, Legal, and Privacy)",
+      "job_id": "104650554608",
+      "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-technical-program-manager-finance-legal-and-privacy/27595/104650554608"
+    },
+    "104650541728": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Technical SEO /GEO Manager, Consumer Group",
+      "job_id": "104650541728",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-technical-seo-geo-manager-consumer-group/27595/104650541728"
+    },
+    "104650541584": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "SEO Strategist, Credit Karma Tax & Credit Scores",
+      "job_id": "104650541584",
+      "url": "https://jobs.intuit.com/job/san-diego/seo-strategist-credit-karma-tax-and-credit-scores/27595/104650541584"
+    },
+    "104650541552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Performance Manager, Assisted Tax Growth",
+      "job_id": "104650541552",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-performance-manager-assisted-tax-growth/27595/104650541552"
+    },
+    "104645836800": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager, Intuit Data Exchange",
+      "job_id": "104645836800",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-intuit-data-exchange/27595/104645836800"
+    },
+    "104645836752": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Machine Learning Engineer - Fintech Risk AI/ML",
+      "job_id": "104645836752",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-machine-learning-engineer-fintech-risk-ai-ml/27595/104645836752"
+    },
+    "104645833328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Staff Software Engineer",
+      "job_id": "104645833328",
+      "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-software-engineer/27595/104645833328"
+    },
+    "104639623152": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Marketing Manager, Platform Brand",
+      "job_id": "104639623152",
+      "url": "https://jobs.intuit.com/job/atlanta/principal-marketing-manager-platform-brand/27595/104639623152"
+    },
+    "101149899520": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - Expert Center",
+      "job_id": "101149899520",
+      "url": "https://jobs.intuit.com/job/minneapolis-st-paul-bloomington/tax-expert-expert-center/27595/101149899520"
+    },
+    "104617023104": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Coverage Model & Customer Contact Strategy",
+      "job_id": "104617023104",
+      "url": "https://jobs.intuit.com/job/san-diego/coverage-model-and-customer-contact-strategy/27595/104617023104"
+    },
+    "104450684176": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Credit Risk Analyst",
+      "job_id": "104450684176",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-credit-risk-analyst/27595/104450684176"
+    },
+    "104617023040": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "104617023040",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104617023040"
+    },
+    "104617023024": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Credit Risk Analyst",
+      "job_id": "104617023024",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-credit-risk-analyst/27595/104617023024"
+    },
+    "104617022928": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr Staff Software Engineer -- AI Solutions",
+      "job_id": "104617022928",
+      "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-software-engineer-ai-solutions/27595/104617022928"
+    },
+    "101589385168": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global BPO Strategy & Performance Lead \u2014 Sales",
+      "job_id": "101589385168",
+      "url": "https://jobs.intuit.com/job/mountain-view/global-bpo-strategy-and-performance-lead-sales/27595/101589385168"
+    },
+    "104617022784": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Operations Engineer",
+      "job_id": "104617022784",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-operations-engineer/27595/104617022784"
+    },
+    "104194108608": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Designer, Fintech Risk",
+      "job_id": "104194108608",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-designer-fintech-risk/27595/104194108608"
+    },
+    "104608918912": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: Design Technologist Intern",
+      "job_id": "104608918912",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912"
+    },
+    "104608918880": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff SEO Marketing Manager",
+      "job_id": "104608918880",
+      "url": "https://jobs.intuit.com/job/tallahassee/staff-seo-marketing-manager/27595/104608918880"
+    },
+    "104481381664": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Marketing Manager",
+      "job_id": "104481381664",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-marketing-manager/27595/104481381664"
+    },
+    "104604239216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Litigation Paralegal",
+      "job_id": "104604239216",
+      "url": "https://jobs.intuit.com/job/mountain-view/litigation-paralegal/27595/104604239216"
+    },
+    "104440833904": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Technical Program Manager",
+      "job_id": "104440833904",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-staff-technical-program-manager/27595/104440833904"
+    },
+    "104503080016": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Marketing Manager - Services",
+      "job_id": "104503080016",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-marketing-manager-services/27595/104503080016"
+    },
+    "104503079952": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Marketing Manager",
+      "job_id": "104503079952",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-marketing-manager/27595/104503079952"
+    },
+    "104391564912": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Product Designer - Consumer Group, Insurance",
+      "job_id": "104391564912",
+      "url": "https://jobs.intuit.com/job/charlotte/senior-product-designer-consumer-group-insurance/27595/104391564912"
+    },
+    "104494496224": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Consumer Group, Principal Business Operations Manager",
+      "job_id": "104494496224",
+      "url": "https://jobs.intuit.com/job/san-diego/consumer-group-principal-business-operations-manager/27595/104494496224"
+    },
+    "104494492912": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Business Stategy & Operations  Manager",
+      "job_id": "104494492912",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-business-stategy-and-operations-manager/27595/104494492912"
+    },
+    "98431843296": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - TurboTax Store (New York)",
+      "job_id": "98431843296",
+      "url": "https://jobs.intuit.com/job/brooklyn/tax-expert-turbotax-store-new-york/27595/98431843296"
+    },
+    "98431843232": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - TurboTax Store (Chicago)",
+      "job_id": "98431843232",
+      "url": "https://jobs.intuit.com/job/chicago/tax-expert-turbotax-store-chicago/27595/98431843232"
+    },
+    "98431843136": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - TurboTax Store (Dallas)",
+      "job_id": "98431843136",
+      "url": "https://jobs.intuit.com/job/dallas/tax-expert-turbotax-store-dallas/27595/98431843136"
+    },
+    "98431843040": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - TurboTax Store (Seattle)",
+      "job_id": "98431843040",
+      "url": "https://jobs.intuit.com/job/bellevue/tax-expert-turbotax-store-seattle/27595/98431843040"
+    },
+    "98431842816": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - TurboTax Store (Los Angeles)",
+      "job_id": "98431842816",
+      "url": "https://jobs.intuit.com/job/los-angeles/tax-expert-turbotax-store-los-angeles/27595/98431842816"
+    },
+    "98431842704": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - TurboTax Store (Phoenix)",
+      "job_id": "98431842704",
+      "url": "https://jobs.intuit.com/job/scottsdale/tax-expert-turbotax-store-phoenix/27595/98431842704"
+    },
+    "99368305600": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - Expert Center (West)",
+      "job_id": "99368305600",
+      "url": "https://jobs.intuit.com/job/los-angeles/tax-expert-expert-center-west/27595/99368305600"
+    },
+    "99368305584": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - Expert Center (Midwest)",
+      "job_id": "99368305584",
+      "url": "https://jobs.intuit.com/job/chicago/tax-expert-expert-center-midwest/27595/99368305584"
+    },
+    "99368305552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - Expert Center (Northeast)",
+      "job_id": "99368305552",
+      "url": "https://jobs.intuit.com/job/new-york/tax-expert-expert-center-northeast/27595/99368305552"
+    },
+    "99368305536": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - Expert Center (Southeast)",
+      "job_id": "99368305536",
+      "url": "https://jobs.intuit.com/job/port-saint-lucie/tax-expert-expert-center-southeast/27595/99368305536"
+    },
+    "99368305520": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Expert - Expert Center (Southcentral)",
+      "job_id": "99368305520",
+      "url": "https://jobs.intuit.com/job/dallas/tax-expert-expert-center-southcentral/27595/99368305520"
+    },
+    "100040217728": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Business Tax Expert \u2013 TurboTax Store (New York)",
+      "job_id": "100040217728",
+      "url": "https://jobs.intuit.com/job/brooklyn/business-tax-expert-turbotax-store-new-york/27595/100040217728"
+    },
+    "100040217552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Business Tax Expert \u2013 TurboTax Store (Chicago)",
+      "job_id": "100040217552",
+      "url": "https://jobs.intuit.com/job/chicago/business-tax-expert-turbotax-store-chicago/27595/100040217552"
+    },
+    "100040217360": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Business Tax Expert \u2013 TurboTax Store (Dallas)",
+      "job_id": "100040217360",
+      "url": "https://jobs.intuit.com/job/dallas/business-tax-expert-turbotax-store-dallas/27595/100040217360"
+    },
+    "100040217168": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Business Tax Expert \u2013 TurboTax Store (Seattle)",
+      "job_id": "100040217168",
+      "url": "https://jobs.intuit.com/job/bellevue/business-tax-expert-turbotax-store-seattle/27595/100040217168"
+    },
+    "100040217072": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Business Tax Expert \u2013 TurboTax Store (Los Angeles)",
+      "job_id": "100040217072",
+      "url": "https://jobs.intuit.com/job/los-angeles/business-tax-expert-turbotax-store-los-angeles/27595/100040217072"
+    },
+    "100040216992": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Business Tax Expert \u2013 TurboTax Store (Phoenix)",
+      "job_id": "100040216992",
+      "url": "https://jobs.intuit.com/job/scottsdale/business-tax-expert-turbotax-store-phoenix/27595/100040216992"
+    },
+    "100730886480": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax Associate",
+      "job_id": "100730886480",
+      "url": "https://jobs.intuit.com/job/new-york/tax-associate/27595/100730886480"
+    },
+    "100730886400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Credentialed Tax Expert",
+      "job_id": "100730886400",
+      "url": "https://jobs.intuit.com/job/new-york/credentialed-tax-expert/27595/100730886400"
+    },
+    "100776282880": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Seasonal TurboTax Community Tax Expert - Online Writing Role",
+      "job_id": "100776282880",
+      "url": "https://jobs.intuit.com/job/arizona-city/seasonal-turbotax-community-tax-expert-online-writing-role/27595/100776282880"
+    },
+    "100776282848": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Bilingual Seasonal TurboTax Community Tax Expert - Online Writing Role",
+      "job_id": "100776282848",
+      "url": "https://jobs.intuit.com/job/arizona-city/bilingual-seasonal-turbotax-community-tax-expert-online-writing-role/27595/100776282848"
+    },
+    "100776282816": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Seasonal Business Tax Associate",
+      "job_id": "100776282816",
+      "url": "https://jobs.intuit.com/job/new-york/seasonal-business-tax-associate/27595/100776282816"
+    },
+    "100776282784": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Seasonal Business Tax Expert",
+      "job_id": "100776282784",
+      "url": "https://jobs.intuit.com/job/new-york/seasonal-business-tax-expert/27595/100776282784"
+    },
+    "102035729344": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Retail Customer Advisor - TurboTax Store (New York)",
+      "job_id": "102035729344",
+      "url": "https://jobs.intuit.com/job/brooklyn/retail-customer-advisor-turbotax-store-new-york/27595/102035729344"
+    },
+    "102035729312": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Retail Customer Advisor - TurboTax Store (Phoenix)",
+      "job_id": "102035729312",
+      "url": "https://jobs.intuit.com/job/scottsdale/retail-customer-advisor-turbotax-store-phoenix/27595/102035729312"
+    },
+    "102035729280": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Retail Customer Advisor - TurboTax Store (Los Angeles)",
+      "job_id": "102035729280",
+      "url": "https://jobs.intuit.com/job/los-angeles/retail-customer-advisor-turbotax-store-los-angeles/27595/102035729280"
+    },
+    "102035728976": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Retail Customer Advisor - TurboTax Store (Dallas)",
+      "job_id": "102035728976",
+      "url": "https://jobs.intuit.com/job/dallas/retail-customer-advisor-turbotax-store-dallas/27595/102035728976"
+    },
+    "102039521680": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Retail Customer Advisor - TurboTax Store (Chicago)",
+      "job_id": "102039521680",
+      "url": "https://jobs.intuit.com/job/chicago/retail-customer-advisor-turbotax-store-chicago/27595/102039521680"
+    },
+    "102039521648": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Retail Customer Advisor - TurboTax Store (Seattle)",
+      "job_id": "102039521648",
+      "url": "https://jobs.intuit.com/job/bellevue/retail-customer-advisor-turbotax-store-seattle/27595/102039521648"
+    },
+    "102301467936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Customer Advisor, Expert Center+ (Los Angeles)",
+      "job_id": "102301467936",
+      "url": "https://jobs.intuit.com/job/west-hollywood/customer-advisor-expert-center-los-angeles/27595/102301467936"
+    },
+    "102515772480": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Customer Advisor, Expert Center+ (New York)",
+      "job_id": "102515772480",
+      "url": "https://jobs.intuit.com/job/new-york/customer-advisor-expert-center-new-york/27595/102515772480"
+    },
+    "102301467872": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Customer Advisor, Expert Center+ (Chicago)",
+      "job_id": "102301467872",
+      "url": "https://jobs.intuit.com/job/chicago/customer-advisor-expert-center-chicago/27595/102301467872"
+    },
+    "102301467776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Customer Advisor, Expert Center+ (Dallas)",
+      "job_id": "102301467776",
+      "url": "https://jobs.intuit.com/job/dallas/customer-advisor-expert-center-dallas/27595/102301467776"
+    },
+    "102301467680": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Customer Advisor, Expert Center+ (Los Angeles)",
+      "job_id": "102301467680",
+      "url": "https://jobs.intuit.com/job/west-hollywood/senior-customer-advisor-expert-center-los-angeles/27595/102301467680"
+    },
+    "102515772384": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Customer Advisor, Expert Center+ (New York)",
+      "job_id": "102515772384",
+      "url": "https://jobs.intuit.com/job/new-york/senior-customer-advisor-expert-center-new-york/27595/102515772384"
+    },
+    "102301467360": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Customer Advisor, Expert Center+ (Chicago)",
+      "job_id": "102301467360",
+      "url": "https://jobs.intuit.com/job/chicago/senior-customer-advisor-expert-center-chicago/27595/102301467360"
+    },
+    "102301466992": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Customer Advisor, Expert Center+ (Dallas)",
+      "job_id": "102301466992",
+      "url": "https://jobs.intuit.com/job/dallas/senior-customer-advisor-expert-center-dallas/27595/102301466992"
+    },
+    "100730647744": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Marketing Operations - Growth Systems",
+      "job_id": "100730647744",
+      "url": "https://jobs.intuit.com/job/mountain-view/director-marketing-operations-growth-systems/27595/100730647744"
+    },
+    "104481381744": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Intuit Ventures",
+      "job_id": "104481381744",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-intuit-ventures/27595/104481381744"
+    },
+    "104481381728": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Campaign Operations & Execution Lead",
+      "job_id": "104481381728",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-campaign-operations-and-execution-lead/27595/104481381728"
+    },
+    "104481381680": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff, Lifecycle Marketing Operations Manager",
+      "job_id": "104481381680",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-lifecycle-marketing-operations-manager/27595/104481381680"
+    },
+    "104481381568": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff AI Scientist",
+      "job_id": "104481381568",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-ai-scientist/27595/104481381568"
+    },
+    "104475111840": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Account Executive-Sequence",
+      "job_id": "104475111840",
+      "url": "https://jobs.intuit.com/job/new-york/account-executive-sequence/27595/104475111840"
+    },
+    "104475111808": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Fintech Data Staff Software Engineer",
+      "job_id": "104475111808",
+      "url": "https://jobs.intuit.com/job/mountain-view/fintech-data-staff-software-engineer/27595/104475111808"
+    },
+    "102012325536": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 1",
+      "job_id": "102012325536",
+      "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-1/27595/102012325536"
+    },
+    "99560732928": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff AI Scientist - Consumer Group AI",
+      "job_id": "99560732928",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-ai-scientist-consumer-group-ai/27595/99560732928"
+    },
+    "104450694832": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Machine Learning Engineer (Fintech Risk AI/ML)",
+      "job_id": "104450694832",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-machine-learning-engineer-fintech-risk-ai-ml/27595/104450694832"
+    },
+    "104450687840": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior AI Scientist, Lending AI",
+      "job_id": "104450687840",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-ai-scientist-lending-ai/27595/104450687840"
+    },
+    "104450684128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Software Engineer, Full Stack (Frontend Focus) | Fintech Invoicing & Payments",
+      "job_id": "104450684128",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-software-engineer-full-stack-frontend-focus-fintech-invoicing-and-payments/27595/104450684128"
+    },
+    "104096210144": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Software Engineer, Fintech Invoicing & Payments",
+      "job_id": "104096210144",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-software-engineer-fintech-invoicing-and-payments/27595/104096210144"
+    },
+    "99174450896": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Manager, Research",
+      "job_id": "99174450896",
+      "url": "https://jobs.intuit.com/job/oakland/group-manager-research/27595/99174450896"
+    },
+    "104440834432": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Account Management Associate",
+      "job_id": "104440834432",
+      "url": "https://jobs.intuit.com/job/texas/account-management-associate/27595/104440834432"
+    },
+    "103406798688": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "VP, HR Business Partner",
+      "job_id": "103406798688",
+      "url": "https://jobs.intuit.com/job/mountain-view/vp-hr-business-partner/27595/103406798688"
+    },
+    "102266837936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Executive Compensation",
+      "job_id": "102266837936",
+      "url": "https://jobs.intuit.com/job/mountain-view/director-executive-compensation/27595/102266837936"
+    },
+    "100595831952": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "VP, Product Partnerships, BD & Partner Management",
+      "job_id": "100595831952",
+      "url": "https://jobs.intuit.com/job/mountain-view/vp-product-partnerships-bd-and-partner-management/27595/100595831952"
+    },
+    "101319962624": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: MBA Strategic Finance Intern, Tech Eco",
+      "job_id": "101319962624",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-tech-eco/27595/101319962624"
+    },
+    "101325001008": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Seasonal Service Desk Supervisor",
+      "job_id": "101325001008",
+      "url": "https://jobs.intuit.com/job/tucson/seasonal-service-desk-supervisor/27595/101325001008"
+    },
+    "104435993472": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Product Manager, Business Tax",
+      "job_id": "104435993472",
+      "url": "https://jobs.intuit.com/job/san-diego/group-product-manager-business-tax/27595/104435993472"
+    },
+    "104435986640": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, B2B GTM Automation",
+      "job_id": "104435986640",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-b2b-gtm-automation/27595/104435986640"
+    },
+    "104435986624": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff, B2B GTM Automation",
+      "job_id": "104435986624",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-b2b-gtm-automation/27595/104435986624"
+    },
+    "103688741280": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Strategy and Operations Manager - GBSG U.S. Marketing",
+      "job_id": "103688741280",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-strategy-and-operations-manager-gbsg-u-s-marketing/27595/103688741280"
+    },
+    "102181804640": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager - Lending Platform",
+      "job_id": "102181804640",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-lending-platform/27595/102181804640"
+    },
+    "104404421744": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Marketing Strategist, Quickbooks Support Site",
+      "job_id": "104404421744",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-product-marketing-strategist-quickbooks-support-site/27595/104404421744"
+    },
+    "104404421696": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Pricing Strategy & Operations",
+      "job_id": "104404421696",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-pricing-strategy-and-operations/27595/104404421696"
+    },
+    "104404415408": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Account Management Senior Associate",
+      "job_id": "104404415408",
+      "url": "https://jobs.intuit.com/job/frisco/account-management-senior-associate/27595/104404415408"
+    },
+    "104396291856": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Marketing Manager, QuickBooks Support Site",
+      "job_id": "104396291856",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-product-marketing-manager-quickbooks-support-site/27595/104396291856"
+    },
+    "104396291792": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Business Systems Analyst, Talent Solutions",
+      "job_id": "104396291792",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-business-systems-analyst-talent-solutions/27595/104396291792"
+    },
+    "102253967424": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Designer",
+      "job_id": "102253967424",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-designer/27595/102253967424"
+    },
+    "103469186160": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Manager, Channel Sales Professional Services (Solution Architecture & Partner Enablement)",
+      "job_id": "103469186160",
+      "url": "https://jobs.intuit.com/job/sacramento/group-manager-channel-sales-professional-services-solution-architecture-and-partner-enablement/27595/103469186160"
+    },
+    "104391565056": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Banking and Payments Operations Manager",
+      "job_id": "104391565056",
+      "url": "https://jobs.intuit.com/job/charlotte/staff-banking-and-payments-operations-manager/27595/104391565056"
+    },
+    "103523577824": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Engineer - Mid Market",
+      "job_id": "103523577824",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-engineer-mid-market/27595/103523577824"
+    },
+    "104373726976": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Fraud and Risk Analyst",
+      "job_id": "104373726976",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-fraud-and-risk-analyst/27595/104373726976"
+    },
+    "103124203376": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager - Enterprise Finance Systems",
+      "job_id": "103124203376",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-enterprise-finance-systems/27595/103124203376"
+    },
+    "104371108432": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Observability",
+      "job_id": "104371108432",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-software-engineer-observability/27595/104371108432"
+    },
+    "104363050448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Data Scientist, AI Search (GEO)",
+      "job_id": "104363050448",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-data-scientist-ai-search-geo/27595/104363050448"
+    },
+    "104363050432": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Agentic AI Engineer",
+      "job_id": "104363050432",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-agentic-ai-engineer/27595/104363050432"
+    },
+    "104307509632": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager \u2013 Agent-Ready Platform and Developer Self-Service",
+      "job_id": "104307509632",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-agent-ready-platform-and-developer-self-service/27595/104307509632"
+    },
+    "102918007824": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Solutions Designer \u2013 Lighthouse Team",
+      "job_id": "102918007824",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-staff-solutions-designer-lighthouse-team/27595/102918007824"
+    },
+    "104363044208": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Security Engineer - Product Security",
+      "job_id": "104363044208",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-security-engineer-product-security/27595/104363044208"
+    },
+    "104363044128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Fraud and Risk Analyst, Credit Karma & Tax (Trust & Safety)",
+      "job_id": "104363044128",
+      "url": "https://jobs.intuit.com/job/atlanta/staff-fraud-and-risk-analyst-credit-karma-and-tax-trust-and-safety/27595/104363044128"
+    },
+    "104363044064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Travel & Expense Group Manager",
+      "job_id": "104363044064",
+      "url": "https://jobs.intuit.com/job/san-diego/travel-and-expense-group-manager/27595/104363044064"
+    },
+    "103922276640": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager: Credit Risk, Consumer and SMB Lending",
+      "job_id": "103922276640",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-credit-risk-consumer-and-smb-lending/27595/103922276640"
+    },
+    "104354834688": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Partner Development Manager \u2013 Workforce Solutions",
+      "job_id": "104354834688",
+      "url": "https://jobs.intuit.com/job/mountain-view/partner-development-manager-workforce-solutions/27595/104354834688"
+    },
+    "104354834608": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Manager, SMB Brand Management",
+      "job_id": "104354834608",
+      "url": "https://jobs.intuit.com/job/mountain-view/group-manager-smb-brand-management/27595/104354834608"
+    },
+    "104349906160": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 3, AI Science, Virtual Expert Platform (VEP)",
+      "job_id": "104349906160",
+      "url": "https://jobs.intuit.com/job/mountain-view/manager-3-ai-science-virtual-expert-platform-vep/27595/104349906160"
+    },
+    "104349906144": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager, Organic & AI Discovery",
+      "job_id": "104349906144",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-product-manager-organic-and-ai-discovery/27595/104349906144"
+    },
+    "104349906128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Technical Program Manager",
+      "job_id": "104349906128",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-technical-program-manager/27595/104349906128"
+    },
+    "100688998832": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Data Scientist - Credit Karma Engagement",
+      "job_id": "100688998832",
+      "url": "https://jobs.intuit.com/job/oakland/senior-staff-data-scientist-credit-karma-engagement/27595/100688998832"
+    },
+    "102926585280": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager - TurboTax Finish and File",
+      "job_id": "102926585280",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-turbotax-finish-and-file/27595/102926585280"
+    },
+    "101456093760": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Credit Karma Tax",
+      "job_id": "101456093760",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-credit-karma-tax/27595/101456093760"
+    },
+    "104320412864": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer, Cloud Operations",
+      "job_id": "104320412864",
+      "url": "https://jobs.intuit.com/job/oakland/staff-software-engineer-cloud-operations/27595/104320412864"
+    },
+    "101580723616": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Data Scientist - Engagement",
+      "job_id": "101580723616",
+      "url": "https://jobs.intuit.com/job/oakland/staff-data-scientist-engagement/27595/101580723616"
+    },
+    "101115235264": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Data Scientist - Engagement",
+      "job_id": "101115235264",
+      "url": "https://jobs.intuit.com/job/charlotte/staff-data-scientist-engagement/27595/101115235264"
+    },
+    "104320412912": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager - QuickBooks Shared Experiences",
+      "job_id": "104320412912",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-quickbooks-shared-experiences/27595/104320412912"
+    },
+    "104320412816": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Product Marketing Manager",
+      "job_id": "104320412816",
+      "url": "https://jobs.intuit.com/job/oakland/senior-product-marketing-manager/27595/104320412816"
+    },
+    "104048618656": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Fraud and Risk Analyst",
+      "job_id": "104048618656",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-fraud-and-risk-analyst/27595/104048618656"
+    },
+    "100674391472": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager, Identity",
+      "job_id": "100674391472",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-identity/27595/100674391472"
+    },
+    "104312136912": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "104312136912",
+      "url": "https://jobs.intuit.com/job/oakland/staff-software-engineer/27595/104312136912"
+    },
+    "102340338960": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Data Scientist - Customer Success",
+      "job_id": "102340338960",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-data-scientist-customer-success/27595/102340338960"
+    },
+    "103074848960": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Software Engineer",
+      "job_id": "103074848960",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-software-engineer/27595/103074848960"
+    },
+    "97895221808": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Software Engineer",
+      "job_id": "97895221808",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-software-engineer/27595/97895221808"
+    },
+    "104301181936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "104301181936",
+      "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer/27595/104301181936"
+    },
+    "104301181920": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "104301181920",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104301181920"
+    },
+    "103142265968": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Technical Program Management",
+      "job_id": "103142265968",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-technical-program-management/27595/103142265968"
+    },
+    "104198582032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior AI Scientist - Fintech Risk AI/ML",
+      "job_id": "104198582032",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-ai-scientist-fintech-risk-ai-ml/27595/104198582032"
+    },
+    "104185657696": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "East Area Sales Director, Mid-Market Sales",
+      "job_id": "104185657696",
+      "url": "https://jobs.intuit.com/job/atlanta/east-area-sales-director-mid-market-sales/27595/104185657696"
+    },
+    "104194108720": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Marketing Manager \u2013 QuickBooks Capital",
+      "job_id": "104194108720",
+      "url": "https://jobs.intuit.com/job/san-francisco/principal-product-marketing-manager-quickbooks-capital/27595/104194108720"
+    },
+    "101575696912": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Designer, AI-Native Product Experiences",
+      "job_id": "101575696912",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-designer-ai-native-product-experiences/27595/101575696912"
+    },
+    "104185659840": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 2 - Data Platform",
+      "job_id": "104185659840",
+      "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-2-data-platform/27595/104185659840"
+    },
+    "104180951632": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Data Scientist, Expert Products & Experiences",
+      "job_id": "104180951632",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-data-scientist-expert-products-and-experiences/27595/104180951632"
+    },
+    "104180951584": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Data Scientist - Intuit Customer Success",
+      "job_id": "104180951584",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-data-scientist-intuit-customer-success/27595/104180951584"
+    },
+    "104139634016": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "104139634016",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104139634016"
+    },
+    "103567228272": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Software Engineering",
+      "job_id": "103567228272",
+      "url": "https://jobs.intuit.com/job/mountain-view/director-software-engineering/27595/103567228272"
+    },
+    "104148847520": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Backend",
+      "job_id": "104148847520",
+      "url": "https://jobs.intuit.com/job/oakland/staff-software-engineer-backend/27595/104148847520"
+    },
+    "104148847472": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director of Engineering, VEP Service Domains",
+      "job_id": "104148847472",
+      "url": "https://jobs.intuit.com/job/san-diego/director-of-engineering-vep-service-domains/27595/104148847472"
+    },
+    "104006454480": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 3, AI Science",
+      "job_id": "104006454480",
+      "url": "https://jobs.intuit.com/job/mountain-view/manager-3-ai-science/27595/104006454480"
+    },
+    "103523578112": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 2, AI Science",
+      "job_id": "103523578112",
+      "url": "https://jobs.intuit.com/job/mountain-view/manager-2-ai-science/27595/103523578112"
+    },
+    "104139634208": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff, Brand Marketing Manager, Mid Market",
+      "job_id": "104139634208",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-brand-marketing-manager-mid-market/27595/104139634208"
+    },
+    "104139634176": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "104139634176",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104139634176"
+    },
+    "100620927664": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: Technical Program Manager (TPM) Intern",
+      "job_id": "100620927664",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-technical-program-manager-tpm-intern/27595/100620927664"
+    },
+    "104139634096": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Software Engineer",
+      "job_id": "104139634096",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-software-engineer/27595/104139634096"
+    },
+    "104133868752": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Engineer - Fintech",
+      "job_id": "104133868752",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-engineer-fintech/27595/104133868752"
+    },
+    "104133868688": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, People and Places AI Driven Work Transformation",
+      "job_id": "104133868688",
+      "url": "https://jobs.intuit.com/job/mountain-view/manager-people-and-places-ai-driven-work-transformation/27595/104133868688"
+    },
+    "104133868640": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal FinTech Threat Lab Analyst",
+      "job_id": "104133868640",
+      "url": "https://jobs.intuit.com/job/new-york/principal-fintech-threat-lab-analyst/27595/104133868640"
+    },
+    "104133868624": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff FinTech Threat Lab Analyst, Threat Intelligence",
+      "job_id": "104133868624",
+      "url": "https://jobs.intuit.com/job/new-york/staff-fintech-threat-lab-analyst-threat-intelligence/27595/104133868624"
+    },
+    "104133868608": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff FinTech Threat Lab Analyst, Proactive Testing",
+      "job_id": "104133868608",
+      "url": "https://jobs.intuit.com/job/new-york/staff-fintech-threat-lab-analyst-proactive-testing/27595/104133868608"
+    },
+    "104104539280": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Performance Marketing Manager",
+      "job_id": "104104539280",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-performance-marketing-manager/27595/104104539280"
+    },
+    "104096209984": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Software Engineer",
+      "job_id": "104096209984",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-software-engineer/27595/104096209984"
+    },
+    "104096209872": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Full Stack",
+      "job_id": "104096209872",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-software-engineer-full-stack/27595/104096209872"
+    },
+    "104091550048": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "104091550048",
+      "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer/27595/104091550048"
+    },
+    "104091550016": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "104091550016",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104091550016"
+    },
+    "104091549952": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager - TurboTax Monetization & Embedded Tax Tools",
+      "job_id": "104091549952",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-turbotax-monetization-and-embedded-tax-tools/27595/104091549952"
+    },
+    "104085225600": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager - Business Tax",
+      "job_id": "104085225600",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-business-tax/27595/104085225600"
+    },
+    "104085225568": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager",
+      "job_id": "104085225568",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager/27595/104085225568"
+    },
+    "104061231360": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Risk Analyst",
+      "job_id": "104061231360",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-risk-analyst/27595/104061231360"
+    },
+    "101619852864": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Designer, Growth",
+      "job_id": "101619852864",
+      "url": "https://jobs.intuit.com/job/new-york/principal-product-designer-growth/27595/101619852864"
+    },
+    "104056837760": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Software Engineer \u2013 AI",
+      "job_id": "104056837760",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-software-engineer-ai/27595/104056837760"
+    },
+    "104056837728": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Corporate Counsel - Payments & Banking",
+      "job_id": "104056837728",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-corporate-counsel-payments-and-banking/27595/104056837728"
+    },
+    "104056837696": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Customer Experience Professional - Service Design, Assisted Tax",
+      "job_id": "104056837696",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-customer-experience-professional-service-design-assisted-tax/27595/104056837696"
+    },
+    "104014643232": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Product Manager - TurboTax Embedded Experiences & Monetization",
+      "job_id": "104014643232",
+      "url": "https://jobs.intuit.com/job/mountain-view/group-product-manager-turbotax-embedded-experiences-and-monetization/27595/104014643232"
+    },
+    "103688741408": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Marketing Manager, Mid-Market GTM Strategy",
+      "job_id": "103688741408",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-marketing-manager-mid-market-gtm-strategy/27595/103688741408"
+    },
+    "104014643152": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "104014643152",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104014643152"
+    },
+    "104014643088": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "104014643088",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104014643088"
+    },
+    "103523578064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "103523578064",
+      "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer/27595/103523578064"
+    },
+    "104006454416": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager - Intuit Foresight",
+      "job_id": "104006454416",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-intuit-foresight/27595/104006454416"
+    },
+    "100620927744": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: MS Fraud & Risk Intern",
+      "job_id": "100620927744",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-ms-fraud-and-risk-intern/27595/100620927744"
+    },
+    "104001700608": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager, AI-Native Developer Platform",
+      "job_id": "104001700608",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-ai-native-developer-platform/27595/104001700608"
+    },
+    "103995437328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Data Analyst (Full-Time)",
+      "job_id": "103995437328",
+      "url": "https://jobs.intuit.com/job/culver-city/senior-staff-data-analyst-full-time/27595/103995437328"
+    },
+    "102816434944": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Revenue Accountant",
+      "job_id": "102816434944",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-revenue-accountant/27595/102816434944"
+    },
+    "103743717072": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer \u2013 Data Protection",
+      "job_id": "103743717072",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer-data-protection/27595/103743717072"
+    },
+    "103752129584": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Financial Analyst - Capital & Lending Business",
+      "job_id": "103752129584",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-financial-analyst-capital-and-lending-business/27595/103752129584"
+    },
+    "101676653520": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Analyst - Risk Data Intelligence, Fintech",
+      "job_id": "101676653520",
+      "url": "https://jobs.intuit.com/job/new-york/senior-analyst-risk-data-intelligence-fintech/27595/101676653520"
+    },
+    "101762075056": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff, Technical Account Manager: IDX Customer Success",
+      "job_id": "101762075056",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-technical-account-manager-idx-customer-success/27595/101762075056"
+    },
+    "103738658096": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Partner Experience Lead (Principal)",
+      "job_id": "103738658096",
+      "url": "https://jobs.intuit.com/job/atlanta/partner-experience-lead-principal/27595/103738658096"
+    },
+    "102778301376": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager, Sales Data, Context & Intelligence, Rev Ops/GTM Systems",
+      "job_id": "102778301376",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-sales-data-context-and-intelligence-rev-ops-gtm-systems/27595/102778301376"
+    },
+    "103708233344": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer \u2014 BI Reporting Tools (Business Intelligence Platform Team)",
+      "job_id": "103708233344",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer-bi-reporting-tools-business-intelligence-platform-team/27595/103708233344"
+    },
+    "102773860944": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Forward Deployed Engineer",
+      "job_id": "102773860944",
+      "url": "https://jobs.intuit.com/job/mountain-view/forward-deployed-engineer/27595/102773860944"
+    },
+    "103695140032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Design Strategist, CEO Transformation Office",
+      "job_id": "103695140032",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-design-strategist-ceo-transformation-office/27595/103695140032"
+    },
+    "103695140000": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Design Strategist, CEO Transformation Office",
+      "job_id": "103695140000",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-design-strategist-ceo-transformation-office/27595/103695140000"
+    },
+    "102313711600": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Forward Deployed Engineer",
+      "job_id": "102313711600",
+      "url": "https://jobs.intuit.com/job/new-york/forward-deployed-engineer/27595/102313711600"
+    },
+    "102216579664": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Forward Deployed Engineer",
+      "job_id": "102216579664",
+      "url": "https://jobs.intuit.com/job/new-york/forward-deployed-engineer/27595/102216579664"
+    },
+    "102216583936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Forward Deployed Engineer (MTV)",
+      "job_id": "102216583936",
+      "url": "https://jobs.intuit.com/job/mountain-view/forward-deployed-engineer-mtv/27595/102216583936"
+    },
+    "103695139808": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Customer Experience Operations Professional, Payroll Tax Operations",
+      "job_id": "103695139808",
+      "url": "https://jobs.intuit.com/job/atlanta/staff-customer-experience-operations-professional-payroll-tax-operations/27595/103695139808"
+    },
+    "103695139760": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Customer Experience Strategist: Services (Money / Workforce Solutions)",
+      "job_id": "103695139760",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-customer-experience-strategist-services-money-workforce-solutions/27595/103695139760"
+    },
+    "103688741328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Strategy and Operations Manager - GBSG U.S. Marketing",
+      "job_id": "103688741328",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-strategy-and-operations-manager-gbsg-u-s-marketing/27595/103688741328"
+    },
+    "103580527312": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Distinguished Engineer - Growth Engineering",
+      "job_id": "103580527312",
+      "url": "https://jobs.intuit.com/job/mountain-view/distinguished-engineer-growth-engineering/27595/103580527312"
+    },
+    "103585000256": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Money Revenue Strategy & Operations",
+      "job_id": "103585000256",
+      "url": "https://jobs.intuit.com/job/mountain-view/money-revenue-strategy-and-operations/27595/103585000256"
+    },
+    "103580527568": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Event Experience Manager",
+      "job_id": "103580527568",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-event-experience-manager/27595/103580527568"
+    },
+    "103163271024": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Marketing Manager, Emerging Mid-Market",
+      "job_id": "103163271024",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-marketing-manager-emerging-mid-market/27595/103163271024"
+    },
+    "100436234176": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Marketing Manager, Emerging Mid-Market",
+      "job_id": "100436234176",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-marketing-manager-emerging-mid-market/27595/100436234176"
+    },
+    "103572066064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Customer Engagement Manager",
+      "job_id": "103572066064",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-customer-engagement-manager/27595/103572066064"
+    },
+    "101405896704": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Marketing & Communications Strategist",
+      "job_id": "101405896704",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-marketing-and-communications-strategist/27595/101405896704"
+    },
+    "97197172656": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Sales Strategy & Operations, Emerging Mid-Market",
+      "job_id": "97197172656",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-sales-strategy-and-operations-emerging-mid-market/27595/97197172656"
+    },
+    "103537127760": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior AI Scientist \u2014 Credit Karma (Partner Decision Science)",
+      "job_id": "103537127760",
+      "url": "https://jobs.intuit.com/job/charlotte/senior-ai-scientist-credit-karma-partner-decision-science/27595/103537127760"
+    },
+    "103537113776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Product Marketing AI Acceleration in QuickBooks",
+      "job_id": "103537113776",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-marketing-ai-acceleration-in-quickbooks/27595/103537113776"
+    },
+    "103537113696": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior AI Scientist, Consumer and Lending Fraud",
+      "job_id": "103537113696",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-ai-scientist-consumer-and-lending-fraud/27595/103537113696"
+    },
+    "103537113632": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager, VEP Sales Technology",
+      "job_id": "103537113632",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-vep-sales-technology/27595/103537113632"
+    },
+    "103475659872": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Capital Markets Manager \u2013 Business Lending",
+      "job_id": "103475659872",
+      "url": "https://jobs.intuit.com/job/new-york/principal-capital-markets-manager-business-lending/27595/103475659872"
+    },
+    "102773863616": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Seller Experience",
+      "job_id": "102773863616",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-seller-experience/27595/102773863616"
+    },
+    "103475659824": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst -Strategic Planning and Investments Finance",
+      "job_id": "103475659824",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-analyst-strategic-planning-and-investments-finance/27595/103475659824"
+    },
+    "103523578256": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Business Development Representative",
+      "job_id": "103523578256",
+      "url": "https://jobs.intuit.com/job/charlotte/staff-business-development-representative/27595/103523578256"
+    },
+    "103528683696": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Engineer \u2014 Money Agent (Money-In & Money-Out Connectivity)",
+      "job_id": "103528683696",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-engineer-money-agent-money-in-and-money-out-connectivity/27595/103528683696"
+    },
+    "103523578368": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Engineer \u2014 Money Out (Bill Pay & Credit Card)",
+      "job_id": "103523578368",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-engineer-money-out-bill-pay-and-credit-card/27595/103523578368"
+    },
+    "103523578304": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Engineer \u2014 Money In (Invoicing, Payments & Capital)",
+      "job_id": "103523578304",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-engineer-money-in-invoicing-payments-and-capital/27595/103523578304"
+    },
+    "103523578144": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff AI Scientist",
+      "job_id": "103523578144",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-ai-scientist/27595/103523578144"
+    },
+    "103523577936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff AI Scientist",
+      "job_id": "103523577936",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-ai-scientist/27595/103523577936"
+    },
+    "103523577904": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Scientist 2",
+      "job_id": "103523577904",
+      "url": "https://jobs.intuit.com/job/mountain-view/ai-scientist-2/27595/103523577904"
+    },
+    "103523577776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Engineer - Credit Karma",
+      "job_id": "103523577776",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-engineer-credit-karma/27595/103523577776"
+    },
+    "103274381152": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Category Manager, Corporate Services",
+      "job_id": "103274381152",
+      "url": "https://jobs.intuit.com/job/san-diego/category-manager-corporate-services/27595/103274381152"
+    },
+    "103491865232": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior People Support Partner",
+      "job_id": "103491865232",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-people-support-partner/27595/103491865232"
+    },
+    "103481542288": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Business Performance Strategy Manager, Assisted",
+      "job_id": "103481542288",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-business-performance-strategy-manager-assisted/27595/103481542288"
+    },
+    "103481542224": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Business Performance Strategy Manager, Assisted",
+      "job_id": "103481542224",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-business-performance-strategy-manager-assisted/27595/103481542224"
+    },
+    "102296004304": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "102296004304",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/102296004304"
+    },
+    "102224474112": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Software Engineer- Fintech Risk Platform",
+      "job_id": "102224474112",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-software-engineer-fintech-risk-platform/27595/102224474112"
+    },
+    "103445640608": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Money Sales Analytics & Performance",
+      "job_id": "103445640608",
+      "url": "https://jobs.intuit.com/job/new-york/money-sales-analytics-and-performance/27595/103445640608"
+    },
+    "103445640512": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Assistant Business Partner 2, Technology Programs & Operations",
+      "job_id": "103445640512",
+      "url": "https://jobs.intuit.com/job/mountain-view/executive-assistant-business-partner-2-technology-programs-and-operations/27595/103445640512"
+    },
+    "103445624544": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Customer Experience Strategist: Money",
+      "job_id": "103445624544",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-customer-experience-strategist-money/27595/103445624544"
+    },
+    "103389133840": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Data Scientist",
+      "job_id": "103389133840",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-data-scientist/27595/103389133840"
+    },
+    "103425998800": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Intuit For Franchise",
+      "job_id": "103425998800",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-intuit-for-franchise/27595/103425998800"
+    },
+    "103406798672": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Program Manager - Expert Network",
+      "job_id": "103406798672",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-program-manager-expert-network/27595/103406798672"
+    },
+    "103402178080": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 2, Intuit Accountant Suite (Core Platform)",
+      "job_id": "103402178080",
+      "url": "https://jobs.intuit.com/job/mountain-view/manager-2-intuit-accountant-suite-core-platform/27595/103402178080"
+    },
+    "103393976736": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 2, Agentic AI Platform (QuickBooks)",
+      "job_id": "103393976736",
+      "url": "https://jobs.intuit.com/job/san-diego/manager-2-agentic-ai-platform-quickbooks/27595/103393976736"
+    },
+    "103389133792": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Marketing Manager \u2013 AI & Automation Enablement",
+      "job_id": "103389133792",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-marketing-manager-ai-and-automation-enablement/27595/103389133792"
+    },
+    "103274381136": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 3, AI Science",
+      "job_id": "103274381136",
+      "url": "https://jobs.intuit.com/job/mountain-view/manager-3-ai-science/27595/103274381136"
+    },
+    "103266345456": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager, Services Growth & Monetization",
+      "job_id": "103266345456",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-services-growth-and-monetization/27595/103266345456"
+    },
+    "103266345328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "103266345328",
+      "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer/27595/103266345328"
+    },
+    "103266345264": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Design Researcher",
+      "job_id": "103266345264",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-design-researcher/27595/103266345264"
+    },
+    "103261389648": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Software Engineer, Data Engineering",
+      "job_id": "103261389648",
+      "url": "https://jobs.intuit.com/job/oakland/principal-software-engineer-data-engineering/27595/103261389648"
+    },
+    "103229453456": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Intuit Consumer Group Head of Content Strategy and Editorial",
+      "job_id": "103229453456",
+      "url": "https://jobs.intuit.com/job/san-diego/intuit-consumer-group-head-of-content-strategy-and-editorial/27595/103229453456"
+    },
+    "103094057584": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Manager, Consumer Ecosystem Growth",
+      "job_id": "103094057584",
+      "url": "https://jobs.intuit.com/job/san-diego/group-manager-consumer-ecosystem-growth/27595/103094057584"
+    },
+    "103221003216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager, Enterprise Data Platform",
+      "job_id": "103221003216",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-enterprise-data-platform/27595/103221003216"
+    },
+    "103086040704": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst - QuickBooks Online",
+      "job_id": "103086040704",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-analyst-quickbooks-online/27595/103086040704"
+    },
+    "103215826432": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Brand Design (Art/Design/Motion)  \u2014 Spring, In-House Agency for TurboTax",
+      "job_id": "103215826432",
+      "url": "https://jobs.intuit.com/job/oakland/staff-brand-design-art-design-motion-spring-in-house-agency-for-turbotax/27595/103215826432"
+    },
+    "101719405392": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Marketing Manager, Accountant GTM",
+      "job_id": "101719405392",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-marketing-manager-accountant-gtm/27595/101719405392"
+    },
+    "103170059808": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Intuit Credit Karma Senior Editor, Personal Loans",
+      "job_id": "103170059808",
+      "url": "https://jobs.intuit.com/job/san-diego/intuit-credit-karma-senior-editor-personal-loans/27595/103170059808"
+    },
+    "103170059792": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Intuit Credit Karma Senior Editor, Insurance",
+      "job_id": "103170059792",
+      "url": "https://jobs.intuit.com/job/san-diego/intuit-credit-karma-senior-editor-insurance/27595/103170059792"
+    },
+    "103170059776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Intuit Credit Karma SEO GEO Strategist, Credit Cards",
+      "job_id": "103170059776",
+      "url": "https://jobs.intuit.com/job/san-diego/intuit-credit-karma-seo-geo-strategist-credit-cards/27595/103170059776"
+    },
+    "101656359664": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Marketing Manager, Professional Services",
+      "job_id": "101656359664",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-product-marketing-manager-professional-services/27595/101656359664"
+    },
+    "103163270976": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Marketing Manager, Construction Vertical",
+      "job_id": "103163270976",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-marketing-manager-construction-vertical/27595/103163270976"
+    },
+    "103142265936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Technical Program Manager, International Programs",
+      "job_id": "103142265936",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-technical-program-manager-international-programs/27595/103142265936"
+    },
+    "103137412432": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Program Manager-Customer Success",
+      "job_id": "103137412432",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-program-manager-customer-success/27595/103137412432"
+    },
+    "102572077392": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Benefits Partner",
+      "job_id": "102572077392",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-benefits-partner/27595/102572077392"
+    },
+    "103137412368": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Manager, Capacity Planning and Execution",
+      "job_id": "103137412368",
+      "url": "https://jobs.intuit.com/job/san-diego/sr-manager-capacity-planning-and-execution/27595/103137412368"
+    },
+    "99726619696": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Fraud and Risk Analyst",
+      "job_id": "99726619696",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-fraud-and-risk-analyst/27595/99726619696"
+    },
+    "99726619616": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Fraud and Risk Analyst",
+      "job_id": "99726619616",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-fraud-and-risk-analyst/27595/99726619616"
+    },
+    "103137412224": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Product Marketing \u2014 Mega Firm Offering",
+      "job_id": "103137412224",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-marketing-mega-firm-offering/27595/103137412224"
+    },
+    "103137412128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Technical Recruiter",
+      "job_id": "103137412128",
+      "url": "https://jobs.intuit.com/job/new-york/staff-technical-recruiter/27595/103137412128"
+    },
+    "103137412080": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Technical Recruiter",
+      "job_id": "103137412080",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-technical-recruiter/27595/103137412080"
+    },
+    "94746781728": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Mid-Market Account Executive",
+      "job_id": "94746781728",
+      "url": "https://jobs.intuit.com/job/atlanta/mid-market-account-executive/27595/94746781728"
+    },
+    "103124203472": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager, Intuit Business Credit Card (Mid-Market)",
+      "job_id": "103124203472",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-intuit-business-credit-card-mid-market/27595/103124203472"
+    },
+    "103124203456": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager, Intuit Business Credit Card",
+      "job_id": "103124203456",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-intuit-business-credit-card/27595/103124203456"
+    },
+    "103117897344": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Software Engineer",
+      "job_id": "103117897344",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-software-engineer/27595/103117897344"
+    },
+    "103117897312": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 2, AI Science",
+      "job_id": "103117897312",
+      "url": "https://jobs.intuit.com/job/oakland/manager-2-ai-science/27595/103117897312"
+    },
+    "102922577200": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Program Manager - GBSG Commercial Operations, US GTM",
+      "job_id": "102922577200",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-program-manager-gbsg-commercial-operations-us-gtm/27595/102922577200"
+    },
+    "103086040752": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Staff Product Designer",
+      "job_id": "103086040752",
+      "url": "https://jobs.intuit.com/job/san-diego/sr-staff-product-designer/27595/103086040752"
+    },
+    "103086040640": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Program Manager: Customer Success",
+      "job_id": "103086040640",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-program-manager-customer-success/27595/103086040640"
+    },
+    "99985094448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Manager, People Analytics (Research & Data Science)",
+      "job_id": "99985094448",
+      "url": "https://jobs.intuit.com/job/mountain-view/sr-manager-people-analytics-research-and-data-science/27595/99985094448"
+    },
+    "100730647872": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Security Engineer - Digital Forensics and Incident Response (DFIR)",
+      "job_id": "100730647872",
+      "url": "https://jobs.intuit.com/job/frisco/senior-security-engineer-digital-forensics-and-incident-response-dfir/27595/100730647872"
+    },
+    "102961554160": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "102961554160",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/102961554160"
+    },
+    "102961554144": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "102961554144",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/102961554144"
+    },
+    "99417996512": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Credit Risk Analyst",
+      "job_id": "99417996512",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-credit-risk-analyst/27595/99417996512"
+    },
+    "102860296672": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Credit Risk Analyst",
+      "job_id": "102860296672",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-credit-risk-analyst/27595/102860296672"
+    },
+    "102952952256": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior software engineer - Data Platform",
+      "job_id": "102952952256",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-software-engineer-data-platform/27595/102952952256"
+    },
+    "102948086896": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager, Agentic Growth, TurboTax",
+      "job_id": "102948086896",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-agentic-growth-turbotax/27595/102948086896"
+    },
+    "102211454096": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager, Assisted Tax Growth",
+      "job_id": "102211454096",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-assisted-tax-growth/27595/102211454096"
+    },
+    "102918028736": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Service Designer",
+      "job_id": "102918028736",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-service-designer/27595/102918028736"
+    },
+    "102918028672": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Risk Platform: Data & Signals",
+      "job_id": "102918028672",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-risk-platform-data-and-signals/27595/102918028672"
+    },
+    "98848829568": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Marketing Manager, Display & Video",
+      "job_id": "98848829568",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-marketing-manager-display-and-video/27595/98848829568"
+    },
+    "101456093712": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "101456093712",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/101456093712"
+    },
+    "102595490944": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "102595490944",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/102595490944"
+    },
+    "98379422592": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Forward Deployed Engineer",
+      "job_id": "98379422592",
+      "url": "https://jobs.intuit.com/job/mountain-view/forward-deployed-engineer/27595/98379422592"
+    },
+    "102878347360": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Marketing Manager, Customer Growth Strategy",
+      "job_id": "102878347360",
+      "url": "https://jobs.intuit.com/job/san-francisco/principal-product-marketing-manager-customer-growth-strategy/27595/102878347360"
+    },
+    "99985094496": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Federal & State Tax Compliance",
+      "job_id": "99985094496",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-manager-federal-and-state-tax-compliance/27595/99985094496"
+    },
+    "101043377872": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Business Systems Analyst \u2013 Legal Technology",
+      "job_id": "101043377872",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-business-systems-analyst-legal-technology/27595/101043377872"
+    },
+    "102873747376": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Strategic Sourcing Manager - Technology",
+      "job_id": "102873747376",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-strategic-sourcing-manager-technology/27595/102873747376"
+    },
+    "102873747216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer, CK Money",
+      "job_id": "102873747216",
+      "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer-ck-money/27595/102873747216"
+    },
+    "102865488896": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Leadership and Manager Development",
+      "job_id": "102865488896",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-manager-leadership-and-manager-development/27595/102865488896"
+    },
+    "101619853056": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Assistant Business Partner 2, Internal Audit & SOX",
+      "job_id": "101619853056",
+      "url": "https://jobs.intuit.com/job/mountain-view/executive-assistant-business-partner-2-internal-audit-and-sox/27595/101619853056"
+    },
+    "102529579088": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Fintech Risk Engineering Manager (M3)",
+      "job_id": "102529579088",
+      "url": "https://jobs.intuit.com/job/mountain-view/fintech-risk-engineering-manager-m3/27595/102529579088"
+    },
+    "97881292128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Business Data Analyst \u2013 Network Headcount/Resource Planning (Consumer Group)",
+      "job_id": "97881292128",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-business-data-analyst-network-headcount-resource-planning-consumer-group/27595/97881292128"
+    },
+    "101723529136": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Regional Sales Advisory (RSA) Team Lead",
+      "job_id": "101723529136",
+      "url": "https://jobs.intuit.com/job/atlanta/regional-sales-advisory-rsa-team-lead/27595/101723529136"
+    },
+    "97158663056": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Engineering Product Manager, AI Workflow Enablement",
+      "job_id": "97158663056",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-engineering-product-manager-ai-workflow-enablement/27595/97158663056"
+    },
+    "102787147168": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Web Platform Lead",
+      "job_id": "102787147168",
+      "url": "https://jobs.intuit.com/job/mountain-view/ai-web-platform-lead/27595/102787147168"
+    },
+    "102778301392": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Recruiter",
+      "job_id": "102778301392",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-recruiter/27595/102778301392"
+    },
+    "100450676992": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Agent Studio",
+      "job_id": "100450676992",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-agent-studio/27595/100450676992"
+    },
+    "101418957328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff People Analytics Executive Insights Lead",
+      "job_id": "101418957328",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-people-analytics-executive-insights-lead/27595/101418957328"
+    },
+    "102615372480": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Compensation Partner",
+      "job_id": "102615372480",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-compensation-partner/27595/102615372480"
+    },
+    "102253948768": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 2",
+      "job_id": "102253948768",
+      "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-2/27595/102253948768"
+    },
+    "102649903104": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Manager, Learning Business Partner",
+      "job_id": "102649903104",
+      "url": "https://jobs.intuit.com/job/san-diego/group-manager-learning-business-partner/27595/102649903104"
+    },
+    "99398508256": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Manager, AML Operations",
+      "job_id": "99398508256",
+      "url": "https://jobs.intuit.com/job/atlanta/staff-manager-aml-operations/27595/99398508256"
+    },
+    "102595491072": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Marketing Manager 2 (Growth Marketing, Credit Karma)",
+      "job_id": "102595491072",
+      "url": "https://jobs.intuit.com/job/charlotte/marketing-manager-2-growth-marketing-credit-karma/27595/102595491072"
+    },
+    "102595490800": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "102595490800",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/102595490800"
+    },
+    "102529579056": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Customer Success Manager (Services)",
+      "job_id": "102529579056",
+      "url": "https://jobs.intuit.com/job/atlanta/customer-success-manager-services/27595/102529579056"
+    },
+    "102572085328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer",
+      "job_id": "102572085328",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/102572085328"
+    },
+    "100620927632": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027 Product Manager Intern",
+      "job_id": "100620927632",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632"
+    },
+    "102173965120": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Service Quality Analyst",
+      "job_id": "102173965120",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-staff-service-quality-analyst/27595/102173965120"
+    },
+    "102564020144": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Data Scientist, CRM & Lifecycle Marketing",
+      "job_id": "102564020144",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-data-scientist-crm-and-lifecycle-marketing/27595/102564020144"
+    },
+    "102564020128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Communications Manager",
+      "job_id": "102564020128",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-communications-manager/27595/102564020128"
+    },
+    "102537166672": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Payments Platform",
+      "job_id": "102537166672",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer-payments-platform/27595/102537166672"
+    },
+    "102529579184": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Data Scientist - Knowledge Engineering, Customer Success Data Platform",
+      "job_id": "102529579184",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-data-scientist-knowledge-engineering-customer-success-data-platform/27595/102529579184"
+    },
+    "102552281264": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Fintech Futures - Staff Software Engineer",
+      "job_id": "102552281264",
+      "url": "https://jobs.intuit.com/job/mountain-view/fintech-futures-staff-software-engineer/27595/102552281264"
+    },
+    "102529579072": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Software Engineer, Data Engineering",
+      "job_id": "102529579072",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-staff-software-engineer-data-engineering/27595/102529579072"
+    },
+    "101676663680": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Accountant, Lending",
+      "job_id": "101676663680",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-accountant-lending/27595/101676663680"
+    },
+    "102516305200": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager - AI Driven API Management Platform",
+      "job_id": "102516305200",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-ai-driven-api-management-platform/27595/102516305200"
+    },
+    "102516305184": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Quality Analyst \u2014 Service Quality",
+      "job_id": "102516305184",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-quality-analyst-service-quality/27595/102516305184"
+    },
+    "102509693824": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, GTM Planning & Operations",
+      "job_id": "102509693824",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-gtm-planning-and-operations/27595/102509693824"
+    },
+    "101960980944": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Procurement Operations Lead",
+      "job_id": "101960980944",
+      "url": "https://jobs.intuit.com/job/charlotte/digital-procurement-operations-lead/27595/101960980944"
+    },
+    "102478046032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Business Operations Manager",
+      "job_id": "102478046032",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-business-operations-manager/27595/102478046032"
+    },
+    "102478038112": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Fraud and Risk Analyst - Fintech",
+      "job_id": "102478038112",
+      "url": "https://jobs.intuit.com/job/new-york/staff-fraud-and-risk-analyst-fintech/27595/102478038112"
+    },
+    "102472774688": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Credit Risk Analyst",
+      "job_id": "102472774688",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-credit-risk-analyst/27595/102472774688"
+    },
+    "100138148208": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Forward Deployment",
+      "job_id": "100138148208",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-forward-deployment/27595/100138148208"
+    },
+    "102345437808": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 2",
+      "job_id": "102345437808",
+      "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-2/27595/102345437808"
+    },
+    "102340338880": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Principal Engineer",
+      "job_id": "102340338880",
+      "url": "https://jobs.intuit.com/job/mountain-view/ai-principal-engineer/27595/102340338880"
+    },
+    "102340338864": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Strategy Manager, Fast Money & Lending",
+      "job_id": "102340338864",
+      "url": "https://jobs.intuit.com/job/charlotte/principal-strategy-manager-fast-money-and-lending/27595/102340338864"
+    },
+    "102340338848": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Forward Deployed Engineer, AI-Powered Work",
+      "job_id": "102340338848",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-forward-deployed-engineer-ai-powered-work/27595/102340338848"
+    },
+    "102301223776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Talent Acquisition (Corporate Functions & International)",
+      "job_id": "102301223776",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-manager-talent-acquisition-corporate-functions-and-international/27595/102301223776"
+    },
+    "102296004464": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Machine Learning Engineer",
+      "job_id": "102296004464",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-machine-learning-engineer/27595/102296004464"
+    },
+    "102289596832": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Software Engineer, AI-Powered Work",
+      "job_id": "102289596832",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-software-engineer-ai-powered-work/27595/102289596832"
+    },
+    "102266837984": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Corporate Tax",
+      "job_id": "102266837984",
+      "url": "https://jobs.intuit.com/job/mountain-view/director-corporate-tax/27595/102266837984"
+    },
+    "102173969200": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Manager, Customer Experience, Assisted Services Growth",
+      "job_id": "102173969200",
+      "url": "https://jobs.intuit.com/job/san-diego/group-manager-customer-experience-assisted-services-growth/27595/102173969200"
+    },
+    "102258941968": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst: Product Engagement & Lifecycle Strategy",
+      "job_id": "102258941968",
+      "url": "https://jobs.intuit.com/job/oakland/staff-financial-analyst-product-engagement-and-lifecycle-strategy/27595/102258941968"
+    },
+    "99454010128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Solution Architect, Channel Sales Professional Services Team",
+      "job_id": "99454010128",
+      "url": "https://jobs.intuit.com/job/frisco/solution-architect-channel-sales-professional-services-team/27595/99454010128"
+    },
+    "102253948784": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Corporate Counsel \u2013 Platform/AI",
+      "job_id": "102253948784",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-corporate-counsel-platform-ai/27595/102253948784"
+    },
+    "102224474192": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Visual Communications & Presentation Designer",
+      "job_id": "102224474192",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-visual-communications-and-presentation-designer/27595/102224474192"
+    },
+    "102173965104": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Process Architect, FP&A",
+      "job_id": "102173965104",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-process-architect-fp-and-a/27595/102173965104"
+    },
+    "102168998448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Process Architect, Accounting",
+      "job_id": "102168998448",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-process-architect-accounting/27595/102168998448"
+    },
+    "102224474048": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Forecasting and Planning - AI Annotation Program",
+      "job_id": "102224474048",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-forecasting-and-planning-ai-annotation-program/27595/102224474048"
+    },
+    "102211454032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Executive Recruiter - Tech",
+      "job_id": "102211454032",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-executive-recruiter-tech/27595/102211454032"
+    },
+    "102181804480": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Staff Software Engineer",
+      "job_id": "102181804480",
+      "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-software-engineer/27595/102181804480"
+    },
+    "102153169296": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Fullstack Software Engineer",
+      "job_id": "102153169296",
+      "url": "https://jobs.intuit.com/job/new-york/staff-fullstack-software-engineer/27595/102153169296"
+    },
+    "101906816784": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 2",
+      "job_id": "101906816784",
+      "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-2/27595/101906816784"
+    },
+    "101906816688": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 2",
+      "job_id": "101906816688",
+      "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-2/27595/101906816688"
+    },
+    "102004380704": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Policy Manager, Public Policy",
+      "job_id": "102004380704",
+      "url": "https://jobs.intuit.com/job/washington-d-c/senior-policy-manager-public-policy/27595/102004380704"
+    },
+    "100995746864": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst, Technology Ecosystem",
+      "job_id": "100995746864",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-analyst-technology-ecosystem/27595/100995746864"
+    },
+    "101619853136": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - FE",
+      "job_id": "101619853136",
+      "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer-fe/27595/101619853136"
+    },
+    "102042222400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Distinguished Engineer - Intuit Intelligence, ML & AI",
+      "job_id": "102042222400",
+      "url": "https://jobs.intuit.com/job/mountain-view/distinguished-engineer-intuit-intelligence-ml-and-ai/27595/102042222400"
+    },
+    "101319962544": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: Strategic MBA Finance Intern, Consumer Group",
+      "job_id": "101319962544",
+      "url": "https://jobs.intuit.com/job/san-diego/summer-2027-strategic-mba-finance-intern-consumer-group/27595/101319962544"
+    },
+    "102035377472": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Software Engineer - Backend",
+      "job_id": "102035377472",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-software-engineer-backend/27595/102035377472"
+    },
+    "100468956848": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Credit Risk Analyst - Fintech",
+      "job_id": "100468956848",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-credit-risk-analyst-fintech/27595/100468956848"
+    },
+    "101969195232": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst - Payroll Product & HCM",
+      "job_id": "101969195232",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-analyst-payroll-product-and-hcm/27595/101969195232"
+    },
+    "102012305184": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal AI Scientist - DGX",
+      "job_id": "102012305184",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-ai-scientist-dgx/27595/102012305184"
+    },
+    "102012305136": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Engineer - Mid Market",
+      "job_id": "102012305136",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-engineer-mid-market/27595/102012305136"
+    },
+    "101992903216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Business Data Analyst - Quality Management System",
+      "job_id": "101992903216",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-business-data-analyst-quality-management-system/27595/101992903216"
+    },
+    "101960980816": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff AI Scientist",
+      "job_id": "101960980816",
+      "url": "https://jobs.intuit.com/job/oakland/senior-staff-ai-scientist/27595/101960980816"
+    },
+    "101955844192": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: Cybersecurity Compliance Intern",
+      "job_id": "101955844192",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-cybersecurity-compliance-intern/27595/101955844192"
+    },
+    "101748805808": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Corporate Development",
+      "job_id": "101748805808",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-corporate-development/27595/101748805808"
+    },
+    "101399635664": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Partner Technical Support Engineer - Financial Data Connectivity",
+      "job_id": "101399635664",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-partner-technical-support-engineer-financial-data-connectivity/27595/101399635664"
+    },
+    "101926934144": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Compliance Manager, Credit Card Compliance",
+      "job_id": "101926934144",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-compliance-manager-credit-card-compliance/27595/101926934144"
+    },
+    "99726619744": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Fraud and Risk Analyst",
+      "job_id": "99726619744",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-fraud-and-risk-analyst/27595/99726619744"
+    },
+    "101812305488": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior FullStack - Mid Market",
+      "job_id": "101812305488",
+      "url": "https://jobs.intuit.com/job/new-york/senior-fullstack-mid-market/27595/101812305488"
+    },
+    "101762082176": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Software Engineering",
+      "job_id": "101762082176",
+      "url": "https://jobs.intuit.com/job/mountain-view/director-software-engineering/27595/101762082176"
+    },
+    "101711266336": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff People Analyst - Applied AI",
+      "job_id": "101711266336",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-people-analyst-applied-ai/27595/101711266336"
+    },
+    "101762082080": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Retail Operations Manager, TurboTax - NYC Metro",
+      "job_id": "101762082080",
+      "url": "https://jobs.intuit.com/job/new-york/retail-operations-manager-turbotax-nyc-metro/27595/101762082080"
+    },
+    "101464184496": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Manager, Strategic Partnerships",
+      "job_id": "101464184496",
+      "url": "https://jobs.intuit.com/job/oakland/group-manager-strategic-partnerships/27595/101464184496"
+    },
+    "101753795984": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Software Engineer \u2013 SRE, Incident Response & Operational Excellence",
+      "job_id": "101753795984",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-software-engineer-sre-incident-response-and-operational-excellence/27595/101753795984"
+    },
+    "101748803264": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Platform Product Manager, UX Platform",
+      "job_id": "101748803264",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-platform-product-manager-ux-platform/27595/101748803264"
+    },
+    "101711266368": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Software Engineering - Dev Ops",
+      "job_id": "101711266368",
+      "url": "https://jobs.intuit.com/job/mountain-view/director-software-engineering-dev-ops/27595/101711266368"
+    },
+    "101711266304": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst - Sales, Money and Workforce Solutions",
+      "job_id": "101711266304",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-analyst-sales-money-and-workforce-solutions/27595/101711266304"
+    },
+    "101656359632": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Marketing Manager, Field Services",
+      "job_id": "101656359632",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-product-marketing-manager-field-services/27595/101656359632"
+    },
+    "100723857552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Strategic Workforce Planning",
+      "job_id": "100723857552",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-strategic-workforce-planning/27595/100723857552"
+    },
+    "101632992400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Machine Learning Engineer, Credit Risk",
+      "job_id": "101632992400",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-machine-learning-engineer-credit-risk/27595/101632992400"
+    },
+    "101632992352": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior AI Scientist - Fintech Risk AI",
+      "job_id": "101632992352",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-ai-scientist-fintech-risk-ai/27595/101632992352"
+    },
+    "101332969216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Machine Learning Engineer, Smart Money Services - Fraud & Financial Risk",
+      "job_id": "101332969216",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-machine-learning-engineer-smart-money-services-fraud-and-financial-risk/27595/101332969216"
+    },
+    "101625105840": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Assistant General Counsel, Privacy and Data Governance",
+      "job_id": "101625105840",
+      "url": "https://jobs.intuit.com/job/mountain-view/assistant-general-counsel-privacy-and-data-governance/27595/101625105840"
+    },
+    "101619853232": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Finance Strategy Lead",
+      "job_id": "101619853232",
+      "url": "https://jobs.intuit.com/job/mountain-view/finance-strategy-lead/27595/101619853232"
+    },
+    "101613653104": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Communications Manager",
+      "job_id": "101613653104",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-communications-manager/27595/101613653104"
+    },
+    "100995746736": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Partner Commercial Strategy & Scaled Growth (ISV)",
+      "job_id": "100995746736",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-partner-commercial-strategy-and-scaled-growth-isv/27595/100995746736"
+    },
+    "100770608000": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Data Scientist: Intelligent Process Automation Solutions",
+      "job_id": "100770608000",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-data-scientist-intelligent-process-automation-solutions/27595/100770608000"
+    },
+    "101410847392": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Intuit Academy",
+      "job_id": "101410847392",
+      "url": "https://jobs.intuit.com/job/mountain-view/director-intuit-academy/27595/101410847392"
+    },
+    "101444103680": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Recruiter - Expert Network",
+      "job_id": "101444103680",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-recruiter-expert-network/27595/101444103680"
+    },
+    "93513716144": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Retail Operations Manager, TurboTax - Los Angeles Metro",
+      "job_id": "93513716144",
+      "url": "https://jobs.intuit.com/job/los-angeles/retail-operations-manager-turbotax-los-angeles-metro/27595/93513716144"
+    },
+    "101313096000": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: MBA Product Marketing Intern, FinTech Lending",
+      "job_id": "101313096000",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-fintech-lending/27595/101313096000"
+    },
+    "100620927648": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: Product Design Intern",
+      "job_id": "100620927648",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-product-design-intern/27595/100620927648"
+    },
+    "100620927616": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: Software Engineering Intern - Cybersecurity",
+      "job_id": "100620927616",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616"
+    },
+    "100620927776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: PhD AI Research Intern",
+      "job_id": "100620927776",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776"
+    },
+    "100620927536": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: AI Science Intern",
+      "job_id": "100620927536",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536"
+    },
+    "101319962576": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: MBA Strategic Finance Intern, GBSG",
+      "job_id": "101319962576",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-gbsg/27595/101319962576"
+    },
+    "101319962560": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: MBA Strategic Finance Intern, Consumer Group",
+      "job_id": "101319962560",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategic-finance-intern-consumer-group/27595/101319962560"
+    },
+    "100620927520": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: Software Engineering Intern - Full Stack",
+      "job_id": "100620927520",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-full-stack/27595/100620927520"
+    },
+    "101313096032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: MBA Product Marketing Intern, Mid Market",
+      "job_id": "101313096032",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-mid-market/27595/101313096032"
+    },
+    "101313096064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: MBA Product Strategy & Business Operations Intern, SMB and Business Platform",
+      "job_id": "101313096064",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-strategy-and-business-operations-intern-smb-and-business-platform/27595/101313096064"
+    },
+    "101313094448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Summer 2027: MBA Product Marketing Intern, Payments",
+      "job_id": "101313094448",
+      "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-product-marketing-intern-payments/27595/101313094448"
+    },
+    "101107216080": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst - SBG Finance",
+      "job_id": "101107216080",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-analyst-sbg-finance/27595/101107216080"
+    },
+    "101332969248": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Machine Learning Engineer, Consumer Risk AI",
+      "job_id": "101332969248",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-machine-learning-engineer-consumer-risk-ai/27595/101332969248"
+    },
+    "93513712656": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Retail Operations Manager, TurboTax - Chicagoland Metro",
+      "job_id": "93513712656",
+      "url": "https://jobs.intuit.com/job/chicago/retail-operations-manager-turbotax-chicagoland-metro/27595/93513712656"
+    },
+    "99068508240": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Fintech Futures - Staff Software Engineer",
+      "job_id": "99068508240",
+      "url": "https://jobs.intuit.com/job/new-york/fintech-futures-staff-software-engineer/27595/99068508240"
+    },
+    "101325000768": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Expert Network Planning and Analytics",
+      "job_id": "101325000768",
+      "url": "https://jobs.intuit.com/job/san-diego/director-expert-network-planning-and-analytics/27595/101325000768"
+    },
+    "101265756768": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer, Workforce Solutions",
+      "job_id": "101265756768",
+      "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer-workforce-solutions/27595/101265756768"
+    },
+    "101152234768": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Engineer, App Foundations",
+      "job_id": "101152234768",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-engineer-app-foundations/27595/101152234768"
+    },
+    "101143613440": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager, Account Risk",
+      "job_id": "101143613440",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-account-risk/27595/101143613440"
+    },
+    "100702423008": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst - Sales, Global Business Solutions Group",
+      "job_id": "100702423008",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-analyst-sales-global-business-solutions-group/27595/100702423008"
+    },
+    "101058520800": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Designer - Consumer Group, Credit Karma",
+      "job_id": "101058520800",
+      "url": "https://jobs.intuit.com/job/oakland/senior-staff-product-designer-consumer-group-credit-karma/27595/101058520800"
+    },
+    "97850406544": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager - QuickBooks Workforce (Benefits & Insurance)",
+      "job_id": "97850406544",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-quickbooks-workforce-benefits-and-insurance/27595/97850406544"
+    },
+    "101018801920": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 3, AI Science (MLOps, AI, Data Science)",
+      "job_id": "101018801920",
+      "url": "https://jobs.intuit.com/job/mountain-view/manager-3-ai-science-mlops-ai-data-science/27595/101018801920"
+    },
+    "101010935728": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Software Engineer",
+      "job_id": "101010935728",
+      "url": "https://jobs.intuit.com/job/oakland/principal-software-engineer/27595/101010935728"
+    },
+    "99448990448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Administrative Business Partner 2, Finance",
+      "job_id": "99448990448",
+      "url": "https://jobs.intuit.com/job/mountain-view/executive-administrative-business-partner-2-finance/27595/99448990448"
+    },
+    "98866985664": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Corporate Strategy",
+      "job_id": "98866985664",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-corporate-strategy/27595/98866985664"
+    },
+    "97742846688": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Virtual Expert Services",
+      "job_id": "97742846688",
+      "url": "https://jobs.intuit.com/job/san-diego/director-virtual-expert-services/27595/97742846688"
+    },
+    "100963419344": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager, Buy Now Pay Later",
+      "job_id": "100963419344",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-buy-now-pay-later/27595/100963419344"
+    },
+    "100371537776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 2, Data Science - Intuit Customer Success",
+      "job_id": "100371537776",
+      "url": "https://jobs.intuit.com/job/san-diego/manager-2-data-science-intuit-customer-success/27595/100371537776"
+    },
+    "100948026992": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Software Engineer - Oracle Fusion and Oracle EPM",
+      "job_id": "100948026992",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-software-engineer-oracle-fusion-and-oracle-epm/27595/100948026992"
+    },
+    "100674391408": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager, Authentication",
+      "job_id": "100674391408",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-authentication/27595/100674391408"
+    },
+    "100832369632": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Product Marketing & Research \u2014 Personal Finance & Money",
+      "job_id": "100832369632",
+      "url": "https://jobs.intuit.com/job/oakland/director-product-marketing-and-research-personal-finance-and-money/27595/100832369632"
+    },
+    "100815464400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior AI Scientist",
+      "job_id": "100815464400",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-ai-scientist/27595/100815464400"
+    },
+    "100807240976": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Software Engineer, Fintech Futures",
+      "job_id": "100807240976",
+      "url": "https://jobs.intuit.com/job/new-york/principal-software-engineer-fintech-futures/27595/100807240976"
+    },
+    "100770607984": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Learning Experience Designer",
+      "job_id": "100770607984",
+      "url": "https://jobs.intuit.com/job/san-diego/principal-learning-experience-designer/27595/100770607984"
+    },
+    "100680231344": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead SOX Program Strategy & Audit Excellence - ITGC/ITAC",
+      "job_id": "100680231344",
+      "url": "https://jobs.intuit.com/job/san-diego/lead-sox-program-strategy-and-audit-excellence-itgc-itac/27595/100680231344"
+    },
+    "100674391600": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, U.S. Federal Government Relations Advocacy",
+      "job_id": "100674391600",
+      "url": "https://jobs.intuit.com/job/washington-d-c/senior-manager-u-s-federal-government-relations-advocacy/27595/100674391600"
+    },
+    "100674391568": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal, Finance Data Governance & Strategy",
+      "job_id": "100674391568",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-finance-data-governance-and-strategy/27595/100674391568"
+    },
+    "100674391328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager - Agent Runtime",
+      "job_id": "100674391328",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-agent-runtime/27595/100674391328"
+    },
+    "99691123024": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst - Payments",
+      "job_id": "99691123024",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-analyst-payments/27595/99691123024"
+    },
+    "99677351680": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Manager, TurboTax Assisted Customer Experience",
+      "job_id": "99677351680",
+      "url": "https://jobs.intuit.com/job/san-diego/group-manager-turbotax-assisted-customer-experience/27595/99677351680"
+    },
+    "94071174560": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principle Financial Analyst - Marketing & Communications",
+      "job_id": "94071174560",
+      "url": "https://jobs.intuit.com/job/mountain-view/principle-financial-analyst-marketing-and-communications/27595/94071174560"
+    },
+    "100416751920": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst, Corporate FP&A",
+      "job_id": "100416751920",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-analyst-corporate-fp-and-a/27595/100416751920"
+    },
+    "99356372384": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Vendor Partner Manager",
+      "job_id": "99356372384",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-vendor-partner-manager/27595/99356372384"
+    },
+    "100412450320": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Product Manager, Partner Platform",
+      "job_id": "100412450320",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-product-manager-partner-platform/27595/100412450320"
+    },
+    "96922204080": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Software Engineer, Trust & Safety",
+      "job_id": "96922204080",
+      "url": "https://jobs.intuit.com/job/new-york/principal-software-engineer-trust-and-safety/27595/96922204080"
+    },
+    "99212943600": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Employee Relations Partner",
+      "job_id": "99212943600",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-employee-relations-partner/27595/99212943600"
+    },
+    "100089160352": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Mid-Market Data Intelligence",
+      "job_id": "100089160352",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-mid-market-data-intelligence/27595/100089160352"
+    },
+    "96188359792": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Business Systems Analyst \u2013 Contact Center Routing",
+      "job_id": "96188359792",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-business-systems-analyst-contact-center-routing/27595/96188359792"
+    },
+    "100005772528": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Back End",
+      "job_id": "100005772528",
+      "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer-back-end/27595/100005772528"
+    },
+    "100000059216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff AI Scientist -- Credit Karma",
+      "job_id": "100000059216",
+      "url": "https://jobs.intuit.com/job/oakland/staff-ai-scientist-credit-karma/27595/100000059216"
+    },
+    "99544281088": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff  Product Manager, Workforce Planning",
+      "job_id": "99544281088",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-workforce-planning/27595/99544281088"
+    },
+    "99991077072": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Data Scientist - Talent Acquisition Analytics Lead",
+      "job_id": "99991077072",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-data-scientist-talent-acquisition-analytics-lead/27595/99991077072"
+    },
+    "99856180880": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior SOX Risk Advisor",
+      "job_id": "99856180880",
+      "url": "https://jobs.intuit.com/job/atlanta/senior-sox-risk-advisor/27595/99856180880"
+    },
+    "99691119152": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager, Enterprise Finance (EPM)",
+      "job_id": "99691119152",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-enterprise-finance-epm/27595/99691119152"
+    },
+    "99777873136": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst, GBSG Ecosystem Lifecycle Marketing",
+      "job_id": "99777873136",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-analyst-gbsg-ecosystem-lifecycle-marketing/27595/99777873136"
+    },
+    "99742134096": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "99742134096",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-machine-learning-engineer/27595/99742134096"
+    },
+    "99691123008": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Financial Analyst, Technology Ecosystem",
+      "job_id": "99691123008",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-financial-analyst-technology-ecosystem/27595/99691123008"
+    },
+    "99505129760": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Full Stack",
+      "job_id": "99505129760",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer-full-stack/27595/99505129760"
+    },
+    "97149722032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead, IT SOX Risk Advisory",
+      "job_id": "97149722032",
+      "url": "https://jobs.intuit.com/job/mountain-view/lead-it-sox-risk-advisory/27595/97149722032"
+    },
+    "99493492384": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Agent Development Platform",
+      "job_id": "99493492384",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-product-manager-agent-development-platform/27595/99493492384"
+    },
+    "99442469776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Back End",
+      "job_id": "99442469776",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer-back-end/27595/99442469776"
+    },
+    "99410270512": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Full Stack",
+      "job_id": "99410270512",
+      "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer-full-stack/27595/99410270512"
+    },
+    "99410270432": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer -  Back End",
+      "job_id": "99410270432",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-software-engineer-back-end/27595/99410270432"
+    },
+    "99410264272": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Full Stack",
+      "job_id": "99410264272",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-software-engineer-full-stack/27595/99410264272"
+    },
+    "99410258992": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Front End",
+      "job_id": "99410258992",
+      "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer-front-end/27595/99410258992"
+    },
+    "99410258960": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Front End",
+      "job_id": "99410258960",
+      "url": "https://jobs.intuit.com/job/san-diego/staff-software-engineer-front-end/27595/99410258960"
+    },
+    "99410258832": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Software Engineer - Front End",
+      "job_id": "99410258832",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer-front-end/27595/99410258832"
+    },
+    "99370244656": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager 2, Corporate Strategy",
+      "job_id": "99370244656",
+      "url": "https://jobs.intuit.com/job/mountain-view/manager-2-corporate-strategy/27595/99370244656"
+    },
+    "99304118416": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Mid-Market Senior Digital Sales Consultant",
+      "job_id": "99304118416",
+      "url": "https://jobs.intuit.com/job/atlanta/mid-market-senior-digital-sales-consultant/27595/99304118416"
+    },
+    "97811580592": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Manager, Social & Influencer Marketing",
+      "job_id": "97811580592",
+      "url": "https://jobs.intuit.com/job/oakland/group-manager-social-and-influencer-marketing/27595/97811580592"
+    },
+    "99048102816": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Product Manager, Emerging Products Risk",
+      "job_id": "99048102816",
+      "url": "https://jobs.intuit.com/job/mountain-view/group-product-manager-emerging-products-risk/27595/99048102816"
+    },
+    "90652594032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Revenue Accounting",
+      "job_id": "90652594032",
+      "url": "https://jobs.intuit.com/job/san-diego/director-revenue-accounting/27595/90652594032"
+    },
+    "98530080448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Data Engineer - Dev360",
+      "job_id": "98530080448",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-data-engineer-dev360/27595/98530080448"
+    },
+    "94774645552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff Product Manager - QuickBooks Capital",
+      "job_id": "94774645552",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-product-manager-quickbooks-capital/27595/94774645552"
+    },
+    "94315374320": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Executive Recruiter",
+      "job_id": "94315374320",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-executive-recruiter/27595/94315374320"
+    },
+    "98440066752": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Product Management - Expert Management Platform",
+      "job_id": "98440066752",
+      "url": "https://jobs.intuit.com/job/mountain-view/director-product-management-expert-management-platform/27595/98440066752"
+    },
+    "93438425040": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Staff AI Research Scientist",
+      "job_id": "93438425040",
+      "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-ai-research-scientist/27595/93438425040"
+    },
+    "97097980064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Money Sales Lending, Specialist",
+      "job_id": "97097980064",
+      "url": "https://jobs.intuit.com/job/atlanta/money-sales-lending-specialist/27595/97097980064"
+    },
+    "96609810480": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal AI Scientist - AI Foundation",
+      "job_id": "96609810480",
+      "url": "https://jobs.intuit.com/job/mountain-view/principal-ai-scientist-ai-foundation/27595/96609810480"
+    }
+  }
+}

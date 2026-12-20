@@ -1,0 +1,673 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "atlassian"
+  },
+  "jobs": {
+    "32554": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Strategic Sales FP&A Business Partner, Partner & Alliances",
+      "job_id": "32554",
+      "url": "https://www.atlassian.com/company/careers/details/32554"
+    },
+    "32487": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Presales Engineering, Americas East",
+      "job_id": "32487",
+      "url": "https://www.atlassian.com/company/careers/details/32487"
+    },
+    "32223": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Customer Success Manager - DX",
+      "job_id": "32223",
+      "url": "https://www.atlassian.com/company/careers/details/32223"
+    },
+    "31926": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Solutions Engineer, Strategic - East",
+      "job_id": "31926",
+      "url": "https://www.atlassian.com/company/careers/details/31926"
+    },
+    "31398": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Atlassian Guard",
+      "job_id": "31398",
+      "url": "https://www.atlassian.com/company/careers/details/31398"
+    },
+    "29121": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Revenue Onboarding Operations Specialist",
+      "job_id": "29121",
+      "url": "https://www.atlassian.com/company/careers/details/29121"
+    },
+    "27306": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Customer Success Architect (AI - Service Management)",
+      "job_id": "27306",
+      "url": "https://www.atlassian.com/company/careers/details/27306"
+    },
+    "26844": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Demand Marketing Intern (GDC AI Lab), 2027 Summer U.S.",
+      "job_id": "26844",
+      "url": "https://www.atlassian.com/company/careers/details/26844"
+    },
+    "25550": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sales Development Representative, Mid Market",
+      "job_id": "25550",
+      "url": "https://www.atlassian.com/company/careers/details/25550"
+    },
+    "26245": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Strategic Customer Success - West",
+      "job_id": "26245",
+      "url": "https://www.atlassian.com/company/careers/details/26245"
+    },
+    "28650": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Creative Lead - Copy",
+      "job_id": "28650",
+      "url": "https://www.atlassian.com/company/careers/details/28650"
+    },
+    "27178": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Forward Deployed Engineer",
+      "job_id": "27178",
+      "url": "https://www.atlassian.com/company/careers/details/27178"
+    },
+    "26313": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Strategic Customer Success",
+      "job_id": "26313",
+      "url": "https://www.atlassian.com/company/careers/details/26313"
+    },
+    "25090": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Strategic Account Executive - Northeast",
+      "job_id": "25090",
+      "url": "https://www.atlassian.com/company/careers/details/25090"
+    },
+    "30342": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Finance Manager - AI Transformations Business Partner",
+      "job_id": "30342",
+      "url": "https://www.atlassian.com/company/careers/details/30342"
+    },
+    "30210": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Solution Sales Executive, Service Collection \u2014 Enterprise Accounts",
+      "job_id": "30210",
+      "url": "https://www.atlassian.com/company/careers/details/30210"
+    },
+    "26002": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Analyst Relations Associate, 2027 Graduate U.S.",
+      "job_id": "26002",
+      "url": "https://www.atlassian.com/company/careers/details/26002"
+    },
+    "31299": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Strategist, AMER GTM",
+      "job_id": "31299",
+      "url": "https://www.atlassian.com/company/careers/details/31299"
+    },
+    "29221": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Solution Consultant, Cloud Platform Development and Integration",
+      "job_id": "29221",
+      "url": "https://www.atlassian.com/company/careers/details/29221"
+    },
+    "28403": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Product Manager, Atlassian Guard",
+      "job_id": "28403",
+      "url": "https://www.atlassian.com/company/careers/details/28403"
+    },
+    "27550": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Solution Consultant, Cloud Platform",
+      "job_id": "27550",
+      "url": "https://www.atlassian.com/company/careers/details/27550"
+    },
+    "27278": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Partner Solutions Architect - Cloud Platform",
+      "job_id": "27278",
+      "url": "https://www.atlassian.com/company/careers/details/27278"
+    },
+    "26989": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Solutions Engineer | DX",
+      "job_id": "26989",
+      "url": "https://www.atlassian.com/company/careers/details/26989"
+    },
+    "27360": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Solutions Engineering Manager | DX",
+      "job_id": "27360",
+      "url": "https://www.atlassian.com/company/careers/details/27360"
+    },
+    "31233": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Lead, Sales Portfolio Strategy",
+      "job_id": "31233",
+      "url": "https://www.atlassian.com/company/careers/details/31233"
+    },
+    "26052": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Agentic Success Portfolio Lead",
+      "job_id": "26052",
+      "url": "https://www.atlassian.com/company/careers/details/26052"
+    },
+    "31102": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Partner Engagement Manager",
+      "job_id": "31102",
+      "url": "https://www.atlassian.com/company/careers/details/31102"
+    },
+    "30804": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Partner Solutions Business Lead - Strategy Collection (Global)",
+      "job_id": "30804",
+      "url": "https://www.atlassian.com/company/careers/details/30804"
+    },
+    "27322": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Designer, Jira",
+      "job_id": "27322",
+      "url": "https://www.atlassian.com/company/careers/details/27322"
+    },
+    "27179": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Principal Forward Deployed Engineer",
+      "job_id": "27179",
+      "url": "https://www.atlassian.com/company/careers/details/27179"
+    },
+    "29385": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Marketing Manager, CSM",
+      "job_id": "29385",
+      "url": "https://www.atlassian.com/company/careers/details/29385"
+    },
+    "26288": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Enterprise Security Engineer",
+      "job_id": "26288",
+      "url": "https://www.atlassian.com/company/careers/details/26288"
+    },
+    "31266": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead, Executive Compensation Strategy",
+      "job_id": "31266",
+      "url": "https://www.atlassian.com/company/careers/details/31266"
+    },
+    "27474": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Asset Management (DAM) Operations Intern, 2027 Summer U.S.",
+      "job_id": "27474",
+      "url": "https://www.atlassian.com/company/careers/details/27474"
+    },
+    "28583": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Principal, Engineering Strategy & Execution",
+      "job_id": "28583",
+      "url": "https://www.atlassian.com/company/careers/details/28583"
+    },
+    "27205": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Director - (IC) Product Manager, AI",
+      "job_id": "27205",
+      "url": "https://www.atlassian.com/company/careers/details/27205"
+    },
+    "26001": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lifecycle Marketing Associate, 2027 Graduate U.S.",
+      "job_id": "26001",
+      "url": "https://www.atlassian.com/company/careers/details/26001"
+    },
+    "25701": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Account Executive, Mid Market (LATAM)",
+      "job_id": "25701",
+      "url": "https://www.atlassian.com/company/careers/details/25701"
+    },
+    "26004": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Product Marketing Manager- MBA, 2027 Graduate U.S.",
+      "job_id": "26004",
+      "url": "https://www.atlassian.com/company/careers/details/26004"
+    },
+    "25615": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Presales Engineering, Strategic Segment - AMER West",
+      "job_id": "25615",
+      "url": "https://www.atlassian.com/company/careers/details/25615"
+    },
+    "25560": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sales Development Representative, Strategic/Enterprise",
+      "job_id": "25560",
+      "url": "https://www.atlassian.com/company/careers/details/25560"
+    },
+    "30310": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Revenue Enablement Readiness Manager - AMER West",
+      "job_id": "30310",
+      "url": "https://www.atlassian.com/company/careers/details/30310"
+    },
+    "29319": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Americas and EMEA Payroll",
+      "job_id": "29319",
+      "url": "https://www.atlassian.com/company/careers/details/29319"
+    },
+    "27536": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Infrastructure Engineer, DX",
+      "job_id": "27536",
+      "url": "https://www.atlassian.com/company/careers/details/27536"
+    },
+    "27367": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Sales Infrastructure Analyst, Analytics Engineering",
+      "job_id": "27367",
+      "url": "https://www.atlassian.com/company/careers/details/27367"
+    },
+    "27292": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Commercial Counsel - Enterprise Sales",
+      "job_id": "27292",
+      "url": "https://www.atlassian.com/company/careers/details/27292"
+    },
+    "30078": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Finance Manager, R&D Finance, Enterprise & Public Sector",
+      "job_id": "30078",
+      "url": "https://www.atlassian.com/company/careers/details/30078"
+    },
+    "29055": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Engineering Manager, Public Sector",
+      "job_id": "29055",
+      "url": "https://www.atlassian.com/company/careers/details/29055"
+    },
+    "27403": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Financial Data Analyst Intern, 2027 Summer U.S.",
+      "job_id": "27403",
+      "url": "https://www.atlassian.com/company/careers/details/27403"
+    },
+    "25759": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Account Executive, Enterprise - West",
+      "job_id": "25759",
+      "url": "https://www.atlassian.com/company/careers/details/25759"
+    },
+    "27227": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Data Governance & Enterprise Context Eng",
+      "job_id": "27227",
+      "url": "https://www.atlassian.com/company/careers/details/27227"
+    },
+    "30474": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Global Solutions Engineering - Service Collection",
+      "job_id": "30474",
+      "url": "https://www.atlassian.com/company/careers/details/30474"
+    },
+    "28103": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Partner Services Lead",
+      "job_id": "28103",
+      "url": "https://www.atlassian.com/company/careers/details/28103"
+    },
+    "28069": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Partner Services Lead",
+      "job_id": "28069",
+      "url": "https://www.atlassian.com/company/careers/details/28069"
+    },
+    "28890": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Finance Director - Geo Strategic Sales",
+      "job_id": "28890",
+      "url": "https://www.atlassian.com/company/careers/details/28890"
+    },
+    "27413": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Solution Consultant, Cloud Platform and AI",
+      "job_id": "27413",
+      "url": "https://www.atlassian.com/company/careers/details/27413"
+    },
+    "25673": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sales Development Representative, Public Sector",
+      "job_id": "25673",
+      "url": "https://www.atlassian.com/company/careers/details/25673"
+    },
+    "27789": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Forward Deployed Product Manager",
+      "job_id": "27789",
+      "url": "https://www.atlassian.com/company/careers/details/27789"
+    },
+    "27473": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Enterprise Marketing Operations Intern, 2027 Summer U.S.",
+      "job_id": "27473",
+      "url": "https://www.atlassian.com/company/careers/details/27473"
+    },
+    "27223": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Social Media Intern, 2027 Summer U.S.",
+      "job_id": "27223",
+      "url": "https://www.atlassian.com/company/careers/details/27223"
+    },
+    "26664": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Fullstack Software Engineer, DX",
+      "job_id": "26664",
+      "url": "https://www.atlassian.com/company/careers/details/26664"
+    },
+    "25549": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sales Development Representative | DX",
+      "job_id": "25549",
+      "url": "https://www.atlassian.com/company/careers/details/25549"
+    },
+    "27216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Engineering Manager - Atlassian Government Cloud",
+      "job_id": "27216",
+      "url": "https://www.atlassian.com/company/careers/details/27216"
+    },
+    "26269": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Research Intern (PhD), 2027 Summer U.S.",
+      "job_id": "26269",
+      "url": "https://www.atlassian.com/company/careers/details/26269"
+    },
+    "26246": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Researcher (PhD), 2027 Graduate U.S.",
+      "job_id": "26246",
+      "url": "https://www.atlassian.com/company/careers/details/26246"
+    },
+    "28550": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Sourcing - Cloud and AI",
+      "job_id": "28550",
+      "url": "https://www.atlassian.com/company/careers/details/28550"
+    },
+    "27714": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Revenue Enablement Readiness Manager - Solution Sales",
+      "job_id": "27714",
+      "url": "https://www.atlassian.com/company/careers/details/27714"
+    },
+    "27642": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Product Security (US) (M70)",
+      "job_id": "27642",
+      "url": "https://www.atlassian.com/company/careers/details/27642"
+    },
+    "27563": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Solution Consultant, Data Center & Cloud Platform",
+      "job_id": "27563",
+      "url": "https://www.atlassian.com/company/careers/details/27563"
+    },
+    "27514": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Customer Success Architect (AI SDLC)",
+      "job_id": "27514",
+      "url": "https://www.atlassian.com/company/careers/details/27514"
+    },
+    "27486": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Strategy and Business Operations Principal - Rovo and AI",
+      "job_id": "27486",
+      "url": "https://www.atlassian.com/company/careers/details/27486"
+    },
+    "27435": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Buyer Journey Marketing Intern (GDC AI Lab), 2027 Summer U.S.",
+      "job_id": "27435",
+      "url": "https://www.atlassian.com/company/careers/details/27435"
+    },
+    "27434": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "MBA Product Marketing Manager Intern- Marketplace, 2027 Summer U.S.",
+      "job_id": "27434",
+      "url": "https://www.atlassian.com/company/careers/details/27434"
+    },
+    "27417": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Strategic Account Executive - Chicago",
+      "job_id": "27417",
+      "url": "https://www.atlassian.com/company/careers/details/27417"
+    },
+    "27415": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior  Partner Marketing Manager, AMER GSI",
+      "job_id": "27415",
+      "url": "https://www.atlassian.com/company/careers/details/27415"
+    },
+    "27341": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Business Process Partner, Sales Process & Productivity",
+      "job_id": "27341",
+      "url": "https://www.atlassian.com/company/careers/details/27341"
+    },
+    "27304": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Customer Success Architect (AI Service Management)",
+      "job_id": "27304",
+      "url": "https://www.atlassian.com/company/careers/details/27304"
+    },
+    "27203": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Marketing Manager, Developer Platform & GTM",
+      "job_id": "27203",
+      "url": "https://www.atlassian.com/company/careers/details/27203"
+    },
+    "26966": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Value Advisor, DX",
+      "job_id": "26966",
+      "url": "https://www.atlassian.com/company/careers/details/26966"
+    },
+    "26959": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Brand Strategist",
+      "job_id": "26959",
+      "url": "https://www.atlassian.com/company/careers/details/26959"
+    },
+    "26846": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Marketing Business Operations Intern, 2027 Summer U.S.",
+      "job_id": "26846",
+      "url": "https://www.atlassian.com/company/careers/details/26846"
+    },
+    "26845": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "MBA Product Marketing Manager Intern- Enterprise, 2027 Summer U.S.",
+      "job_id": "26845",
+      "url": "https://www.atlassian.com/company/careers/details/26845"
+    },
+    "26843": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Demand Intelligence Intern, 2027 Summer U.S.",
+      "job_id": "26843",
+      "url": "https://www.atlassian.com/company/careers/details/26843"
+    },
+    "26830": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Account Executive, Strategic | DX",
+      "job_id": "26830",
+      "url": "https://www.atlassian.com/company/careers/details/26830"
+    },
+    "25559": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Account Executive, Enterprise - East & Central",
+      "job_id": "25559",
+      "url": "https://www.atlassian.com/company/careers/details/25559"
+    },
+    "26272": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Engineer Intern, 2027 Summer U.S.",
+      "job_id": "26272",
+      "url": "https://www.atlassian.com/company/careers/details/26272"
+    },
+    "26271": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Scientist Intern, 2027 Summer U.S.",
+      "job_id": "26271",
+      "url": "https://www.atlassian.com/company/careers/details/26271"
+    },
+    "26270": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Intern, 2027 Summer U.S.",
+      "job_id": "26270",
+      "url": "https://www.atlassian.com/company/careers/details/26270"
+    },
+    "26268": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Intern, 2027 Summer U.S.",
+      "job_id": "26268",
+      "url": "https://www.atlassian.com/company/careers/details/26268"
+    },
+    "26267": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Security Engineer Intern, 2027 Summer U.S.",
+      "job_id": "26267",
+      "url": "https://www.atlassian.com/company/careers/details/26267"
+    },
+    "26000": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Scientist, 2027 Graduate U.S.",
+      "job_id": "26000",
+      "url": "https://www.atlassian.com/company/careers/details/26000"
+    },
+    "25999": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer, 2027 Graduate U.S.",
+      "job_id": "25999",
+      "url": "https://www.atlassian.com/company/careers/details/25999"
+    },
+    "25998": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Engineer, 2027 Graduate U.S",
+      "job_id": "25998",
+      "url": "https://www.atlassian.com/company/careers/details/25998"
+    },
+    "25997": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Security Engineer, 2027 Graduate U.S.",
+      "job_id": "25997",
+      "url": "https://www.atlassian.com/company/careers/details/25997"
+    },
+    "25813": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer, 2027 Graduate U.S.",
+      "job_id": "25813",
+      "url": "https://www.atlassian.com/company/careers/details/25813"
+    }
+  }
+}

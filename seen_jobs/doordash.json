@@ -1,0 +1,2717 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "doordash"
+  },
+  "jobs": {
+    "8502147": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "3D Printing Technician",
+      "job_id": "8502147",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502147"
+    },
+    "7467955": {
+      "first_seen": 0,
+      "posted": "2025-12-12",
+      "title": "Account Executive",
+      "job_id": "7467955",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7467955"
+    },
+    "8498637": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Account Executive Ad Sales, New Verticals",
+      "job_id": "8498637",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498637"
+    },
+    "8493290": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Executive, CPG",
+      "job_id": "8493290",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8493290"
+    },
+    "8068432": {
+      "first_seen": 0,
+      "posted": "2026-07-15",
+      "title": "Account Executive, Emerging Markets",
+      "job_id": "8068432",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8068432"
+    },
+    "8498038": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Account Executive Enterprise - Ad Sales",
+      "job_id": "8498038",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498038"
+    },
+    "7514895": {
+      "first_seen": 0,
+      "posted": "2026-01-07",
+      "title": "Account Executive, New Verticals",
+      "job_id": "7514895",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7514895"
+    },
+    "8494203": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Manager, CPG",
+      "job_id": "8494203",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494203"
+    },
+    "8494426": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Manager, CPG",
+      "job_id": "8494426",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494426"
+    },
+    "7612643": {
+      "first_seen": 0,
+      "posted": "2026-02-13",
+      "title": "Account Manager, CPG",
+      "job_id": "7612643",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7612643"
+    },
+    "8498507": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Account Manager, Enterprise Ad Sales",
+      "job_id": "8498507",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498507"
+    },
+    "7958917": {
+      "first_seen": 0,
+      "posted": "2026-05-27",
+      "title": "Account Manager, Platform Innovation",
+      "job_id": "7958917",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7958917"
+    },
+    "8493494": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Manager, Retail - Enterprise Ad Sales",
+      "job_id": "8493494",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8493494"
+    },
+    "8403631": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Account Manager, Retailer Success, Symbiosys",
+      "job_id": "8403631",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8403631"
+    },
+    "7848317": {
+      "first_seen": 0,
+      "posted": "2026-04-29",
+      "title": "AI Research Fellowship, (Summer and Fall 2026)",
+      "job_id": "7848317",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7848317"
+    },
+    "8294468": {
+      "first_seen": 0,
+      "posted": "2026-10-17",
+      "title": "Applied Scientist, Experimentation \u2014 New Graduate PhD",
+      "job_id": "8294468",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468"
+    },
+    "8474647": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Area Manager, DashMart - Atlanta",
+      "job_id": "8474647",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8474647"
+    },
+    "8473322": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Area Manager, DashMart - Southwest",
+      "job_id": "8473322",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8473322"
+    },
+    "8500259": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Assistant Site Manager, Atlanta",
+      "job_id": "8500259",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500259"
+    },
+    "8360390": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Assistant Site Manager, DashMart - Charlotte, NC",
+      "job_id": "8360390",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8360390"
+    },
+    "8394370": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Assistant Site Manager, DashMart - Towson, MD",
+      "job_id": "8394370",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8394370"
+    },
+    "8498183": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Assistant Site Manager - [NAS-1]",
+      "job_id": "8498183",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498183"
+    },
+    "8356727": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Associate, Dasher & Logistics \u2014 Rotational Leadership Program",
+      "job_id": "8356727",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8356727"
+    },
+    "8263362": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Associate, Enterprise Partnerships",
+      "job_id": "8263362",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263362"
+    },
+    "8353733": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Associate, Enterprise Strategy & Planning",
+      "job_id": "8353733",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8353733"
+    },
+    "8278668": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Associate, Finance & Strategy - DashPass",
+      "job_id": "8278668",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8278668"
+    },
+    "8273992": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Associate, Finance & Strategy - Marketplace",
+      "job_id": "8273992",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8273992"
+    },
+    "8443530": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Associate, Growth Marketing, Affiliates",
+      "job_id": "8443530",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8443530"
+    },
+    "7658934": {
+      "first_seen": 0,
+      "posted": "2026-07-14",
+      "title": "Associate Manager, AI Research Lab Strategy & Operations",
+      "job_id": "7658934",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7658934"
+    },
+    "8443544": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Associate Manager, Customer Experience S&O",
+      "job_id": "8443544",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8443544"
+    },
+    "8487043": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Associate Manager, Customer Success",
+      "job_id": "8487043",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487043"
+    },
+    "8247291": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Associate Manager, Dasher & Logistics",
+      "job_id": "8247291",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8247291"
+    },
+    "8496942": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Associate Manager, DashPass Strategy & Operations",
+      "job_id": "8496942",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8496942"
+    },
+    "8259455": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Associate Manager, Digital Ordering - Strategy & Operations",
+      "job_id": "8259455",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8259455"
+    },
+    "8131068": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Associate Manager, Foundational Products -  Strategy & Operations",
+      "job_id": "8131068",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8131068"
+    },
+    "8496954": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Associate Manager, Integrations Strategy & Operations",
+      "job_id": "8496954",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8496954"
+    },
+    "8500223": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Associate Manager, Marketing Data Strategy, Data Platforms & Measurement",
+      "job_id": "8500223",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500223"
+    },
+    "8333827": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Associate Manager, Marketing Product Operations, CRM Automation",
+      "job_id": "8333827",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8333827"
+    },
+    "8501052": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Associate Manager, Marketing Science, Organic Search & AI Discovery",
+      "job_id": "8501052",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8501052"
+    },
+    "8368010": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Associate Manager, Marketplace - Restaurant Growth Strategy & Operations",
+      "job_id": "8368010",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8368010"
+    },
+    "8173994": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Associate Manager, New Business",
+      "job_id": "8173994",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8173994"
+    },
+    "8240747": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Associate Manager, New Verticals - Grocery Merchant Strategy & Operations",
+      "job_id": "8240747",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8240747"
+    },
+    "8303176": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Associate Manager, Paid Marketing, DDfB",
+      "job_id": "8303176",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8303176"
+    },
+    "8225639": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Associate Manager, Sales Strategy & Planning",
+      "job_id": "8225639",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8225639"
+    },
+    "8162204": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Associate Manager, Strategy & Operations",
+      "job_id": "8162204",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8162204"
+    },
+    "8500183": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Associate Manager, Strategy & Operations - Catering Growth & Customer Experience (DoorDash for Business)",
+      "job_id": "8500183",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500183"
+    },
+    "8439113": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Associate Manager, Strategy & Operations, DoorDash for Business",
+      "job_id": "8439113",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8439113"
+    },
+    "8257415": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Associate Manager, Tax Technology \u2014 DoorDash Tax Platform & Business Projects (US East Coast)",
+      "job_id": "8257415",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8257415"
+    },
+    "8096911": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Associate, Marketplace, DashPass S&O",
+      "job_id": "8096911",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8096911"
+    },
+    "8072970": {
+      "first_seen": 0,
+      "posted": "2026-07-20",
+      "title": "Associate Ops Manager, Robot - DoorDash Dot",
+      "job_id": "8072970",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8072970"
+    },
+    "8494600": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Associate, Retail Partnerships",
+      "job_id": "8494600",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494600"
+    },
+    "8502135": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Associate, Strategy and Operations Fraud",
+      "job_id": "8502135",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502135"
+    },
+    "8225722": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Autonomy Platform Engineer",
+      "job_id": "8225722",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8225722"
+    },
+    "8381364": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Autonomy Simulation Engineer",
+      "job_id": "8381364",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8381364"
+    },
+    "8267987": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Business Systems Analyst, Procure-to-Pay",
+      "job_id": "8267987",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8267987"
+    },
+    "8494049": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Corporate Infrastructure Engineer lll",
+      "job_id": "8494049",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494049"
+    },
+    "8441817": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "DashMart Shift Lead",
+      "job_id": "8441817",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8441817"
+    },
+    "6103225": {
+      "first_seen": 0,
+      "posted": "2024-07-10",
+      "title": "Data Scientist / Senior Data Scientist",
+      "job_id": "6103225",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6103225"
+    },
+    "8157450": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Design Lead",
+      "job_id": "8157450",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8157450"
+    },
+    "8209943": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Design Program Manager, Logistics",
+      "job_id": "8209943",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8209943"
+    },
+    "8430699": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Digital & Embedded Electrical Engineer - Dot",
+      "job_id": "8430699",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8430699"
+    },
+    "8392790": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Director, Analytics - Consumer Growth",
+      "job_id": "8392790",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8392790"
+    },
+    "8331068": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Director, Analytics, DashOS",
+      "job_id": "8331068",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8331068"
+    },
+    "8265499": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Director, Finance & Strategy - Ads & Promos",
+      "job_id": "8265499",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8265499"
+    },
+    "8402907": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Director, Marketplace Pricing & Affordability Strategy & Operations",
+      "job_id": "8402907",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8402907"
+    },
+    "8372879": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Director, Network Strategy & Planning",
+      "job_id": "8372879",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8372879"
+    },
+    "8209572": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Director, New Growth Bets - Strategy & Operations",
+      "job_id": "8209572",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8209572"
+    },
+    "8393356": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Director, Product Design (IC), Merchant",
+      "job_id": "8393356",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8393356"
+    },
+    "8440778": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "District Manager, DashMart",
+      "job_id": "8440778",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8440778"
+    },
+    "8438082": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "District Manager - DashMart",
+      "job_id": "8438082",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8438082"
+    },
+    "8487105": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "District Manager, DashMart",
+      "job_id": "8487105",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487105"
+    },
+    "8440774": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "District Manager, DashMart",
+      "job_id": "8440774",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8440774"
+    },
+    "7768489": {
+      "first_seen": 0,
+      "posted": "2026-03-31",
+      "title": "DoorDash for Business Support Representative",
+      "job_id": "7768489",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7768489"
+    },
+    "8312381": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Drone Operations, Intern - Labs (Summer 2027)",
+      "job_id": "8312381",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8312381"
+    },
+    "8288972": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Electrical Engineer - Consumer Electronics",
+      "job_id": "8288972",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8288972"
+    },
+    "8288985": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Electrical Engineer - DoorDash Air",
+      "job_id": "8288985",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8288985"
+    },
+    "7729872": {
+      "first_seen": 0,
+      "posted": "2026-03-17",
+      "title": "Electrical Engineer - DoorDash Dot",
+      "job_id": "7729872",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7729872"
+    },
+    "8274095": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Electrical Engineer, Intern - Labs (Summer 2027)",
+      "job_id": "8274095",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8274095"
+    },
+    "8122134": {
+      "first_seen": 0,
+      "posted": "2026-08-11",
+      "title": "Embedded Software Engineer (Firmware) - DoorDash Air",
+      "job_id": "8122134",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8122134"
+    },
+    "7580712": {
+      "first_seen": 0,
+      "posted": "2026-02-04",
+      "title": "Engineering Manager, Data",
+      "job_id": "7580712",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7580712"
+    },
+    "8312492": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Engineering Manager, Discovery Intelligence",
+      "job_id": "8312492",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8312492"
+    },
+    "8498613": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Enterprise Account Executive - Ad Sales",
+      "job_id": "8498613",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498613"
+    },
+    "8493506": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Enterprise Account Executive, Ad Sales",
+      "job_id": "8493506",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8493506"
+    },
+    "8494189": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Enterprise Account Executive, DoorDash for Business",
+      "job_id": "8494189",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494189"
+    },
+    "8499099": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Enterprise Account Manager II, DDfB",
+      "job_id": "8499099",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8499099"
+    },
+    "7983583": {
+      "first_seen": 0,
+      "posted": "2026-06-08",
+      "title": "Enterprise Security Engineer",
+      "job_id": "7983583",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7983583"
+    },
+    "8484396": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Executive Assistant",
+      "job_id": "8484396",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8484396"
+    },
+    "8457382": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Firmware Engineer",
+      "job_id": "8457382",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8457382"
+    },
+    "8010514": {
+      "first_seen": 0,
+      "posted": "2026-06-17",
+      "title": "Firmware Validation & Integration Engineer",
+      "job_id": "8010514",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8010514"
+    },
+    "8088618": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Fleet Coordinator",
+      "job_id": "8088618",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8088618"
+    },
+    "8068444": {
+      "first_seen": 0,
+      "posted": "2026-07-16",
+      "title": "FPV Pilot \u2013 Acro Line-of-Sight Specialist, DoorDash Air",
+      "job_id": "8068444",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8068444"
+    },
+    "8497896": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Franchise Account Executive, Ad Sales",
+      "job_id": "8497896",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497896"
+    },
+    "8498625": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Franchise Account Executive, Ad Sales",
+      "job_id": "8498625",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498625"
+    },
+    "8497884": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Franchise Account Manager, Enterprise Ad Sales",
+      "job_id": "8497884",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497884"
+    },
+    "8500901": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Fraud Insights Operations Analyst",
+      "job_id": "8500901",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500901"
+    },
+    "7947260": {
+      "first_seen": 0,
+      "posted": "2026-05-21",
+      "title": "Hardware Integration Engineer, DoorDash Air",
+      "job_id": "7947260",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7947260"
+    },
+    "7272947": {
+      "first_seen": 0,
+      "posted": "2025-09-23",
+      "title": "Hardware Prototype Engineering Technician - DoorDash Air",
+      "job_id": "7272947",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7272947"
+    },
+    "8396696": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Hardware Systems Engineer",
+      "job_id": "8396696",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8396696"
+    },
+    "8433824": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Harness / Interconnect Design Engineer (Flex)",
+      "job_id": "8433824",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8433824"
+    },
+    "8096956": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Head of Safety, Robot Operations",
+      "job_id": "8096956",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8096956"
+    },
+    "8393450": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Industry Manager, Mid Market Ad Sales",
+      "job_id": "8393450",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8393450"
+    },
+    "8332327": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Industry Manager, New Verticals",
+      "job_id": "8332327",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8332327"
+    },
+    "8238312": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Insurance Claims Supervisor",
+      "job_id": "8238312",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8238312"
+    },
+    "8359271": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Kitchen Manager, DashMart",
+      "job_id": "8359271",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8359271"
+    },
+    "8397292": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Kitchen Manager, DashMart",
+      "job_id": "8397292",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8397292"
+    },
+    "8090184": {
+      "first_seen": 0,
+      "posted": "2026-07-28",
+      "title": "Kitchen Shift Lead, DashMart",
+      "job_id": "8090184",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8090184"
+    },
+    "8383988": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Kitchen Shift Lead, DashMart",
+      "job_id": "8383988",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8383988"
+    },
+    "8070780": {
+      "first_seen": 0,
+      "posted": "2026-07-22",
+      "title": "Kitchen Shift Lead, DashMart",
+      "job_id": "8070780",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8070780"
+    },
+    "8073148": {
+      "first_seen": 0,
+      "posted": "2026-07-28",
+      "title": "Kitchen Shift Lead, DashMart",
+      "job_id": "8073148",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8073148"
+    },
+    "8075091": {
+      "first_seen": 0,
+      "posted": "2026-07-22",
+      "title": "Kitchen Shift Lead, DashMart",
+      "job_id": "8075091",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8075091"
+    },
+    "8079488": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Kitchen Shift Lead, DashMart",
+      "job_id": "8079488",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8079488"
+    },
+    "8090114": {
+      "first_seen": 0,
+      "posted": "2026-07-28",
+      "title": "Kitchen Shift Lead, DashMart",
+      "job_id": "8090114",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8090114"
+    },
+    "8090117": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Kitchen Shift Lead, DashMart",
+      "job_id": "8090117",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8090117"
+    },
+    "8090130": {
+      "first_seen": 0,
+      "posted": "2026-08-26",
+      "title": "Kitchen Shift Lead, DashMart",
+      "job_id": "8090130",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8090130"
+    },
+    "6722323": {
+      "first_seen": 0,
+      "posted": "2025-03-20",
+      "title": "Lead Line Cook",
+      "job_id": "6722323",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6722323"
+    },
+    "8155233": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Legal Counsel, Corporate Securities",
+      "job_id": "8155233",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155233"
+    },
+    "6249056": {
+      "first_seen": 0,
+      "posted": "2024-09-11",
+      "title": "Line Cook, Kitchens",
+      "job_id": "6249056",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6249056"
+    },
+    "8204111": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Machine Learning Intern (Masters) - Summer 2027",
+      "job_id": "8204111",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111"
+    },
+    "8233953": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Machine Learning Intern (PhD) - Summer 2027",
+      "job_id": "8233953",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953"
+    },
+    "8485131": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Manager, Consumer Integrated Marketing, Strategic Bets",
+      "job_id": "8485131",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8485131"
+    },
+    "8433209": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Manager, Consumer Integrated Marketing, Strategic Bets",
+      "job_id": "8433209",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8433209"
+    },
+    "8334997": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Manager, Consumer Performance, Affiliates",
+      "job_id": "8334997",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8334997"
+    },
+    "8324659": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Manager, Dasher & Logistics - Capacity Planning",
+      "job_id": "8324659",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8324659"
+    },
+    "8346800": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Manager, Federal Affairs",
+      "job_id": "8346800",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8346800"
+    },
+    "8210935": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Manager, Finance & Strategy - Merchant Finance",
+      "job_id": "8210935",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8210935"
+    },
+    "8121933": {
+      "first_seen": 0,
+      "posted": "2026-08-12",
+      "title": "Manager, Global Sourcing PMO and Transformation",
+      "job_id": "8121933",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8121933"
+    },
+    "8489430": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Manager, Global Strategic Sourcing & Category Management, Corporate Services (BPO)",
+      "job_id": "8489430",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8489430"
+    },
+    "8476738": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Manager, Local Markets Growth",
+      "job_id": "8476738",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8476738"
+    },
+    "8359599": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Manager, New Verticals - In-Store Data Platform Strategy & Operations",
+      "job_id": "8359599",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8359599"
+    },
+    "8353930": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Manager, New Verticals - Pharmacy Strategy & Operations",
+      "job_id": "8353930",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8353930"
+    },
+    "8469143": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Manager, Outside Account Development",
+      "job_id": "8469143",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8469143"
+    },
+    "8310740": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Manager, Product Partnerships & Business Development",
+      "job_id": "8310740",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8310740"
+    },
+    "8500201": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Manager, Retail Partnerships",
+      "job_id": "8500201",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500201"
+    },
+    "8227346": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Manager, Sales Strategy & Operations",
+      "job_id": "8227346",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8227346"
+    },
+    "8384214": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Manager, Sales Strategy & Operations",
+      "job_id": "8384214",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8384214"
+    },
+    "8484637": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Manager, SMB Business Development - New Bets",
+      "job_id": "8484637",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8484637"
+    },
+    "8463800": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Manager, S&O  Payment Fraud",
+      "job_id": "8463800",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8463800"
+    },
+    "8485604": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Manager, Strategic Account Development - Platform",
+      "job_id": "8485604",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8485604"
+    },
+    "8400022": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Manager, Strategic Sourcing - Corporate & Professional Services",
+      "job_id": "8400022",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8400022"
+    },
+    "8447752": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Manager, Strategic Sourcing - Marketing",
+      "job_id": "8447752",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8447752"
+    },
+    "8500316": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Manager, Strategy & Operations - Drive",
+      "job_id": "8500316",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500316"
+    },
+    "8265033": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Manager, Third-Party Risk Management (TPRM)",
+      "job_id": "8265033",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8265033"
+    },
+    "7490108": {
+      "first_seen": 0,
+      "posted": "2025-12-22",
+      "title": "Manufacturing Quality Engineer - DoorDash Dot",
+      "job_id": "7490108",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7490108"
+    },
+    "8485149": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Manufacturing Test Engineer - Dot",
+      "job_id": "8485149",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8485149"
+    },
+    "8041387": {
+      "first_seen": 0,
+      "posted": "2026-07-02",
+      "title": "Marketing Manager - Dasher Pillar - Rewards",
+      "job_id": "8041387",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8041387"
+    },
+    "8500235": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
+      "job_id": "8500235",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235"
+    },
+    "8269219": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Mechanical Engineer, Consumer Electronics",
+      "job_id": "8269219",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8269219"
+    },
+    "8313401": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Mechanical Engineering, Intern - Labs (Summer 2027)",
+      "job_id": "8313401",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8313401"
+    },
+    "8105894": {
+      "first_seen": 0,
+      "posted": "2026-08-04",
+      "title": "Member of Technical Staff - Applied AI",
+      "job_id": "8105894",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8105894"
+    },
+    "8105902": {
+      "first_seen": 0,
+      "posted": "2026-08-04",
+      "title": "Member of Technical Staff, Lead Researcher",
+      "job_id": "8105902",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8105902"
+    },
+    "7597425": {
+      "first_seen": 0,
+      "posted": "2026-02-08",
+      "title": "Merchant Sentiment Specialist",
+      "job_id": "7597425",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7597425"
+    },
+    "8347812": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Operations Manager, Autonomous Safety",
+      "job_id": "8347812",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8347812"
+    },
+    "8502251": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Operations Manager, Inventory",
+      "job_id": "8502251",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502251"
+    },
+    "8273965": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Operations Research Intern (PhD), Summer 2027",
+      "job_id": "8273965",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8273965"
+    },
+    "8430275": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Operations Research Scientist",
+      "job_id": "8430275",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8430275"
+    },
+    "7749114": {
+      "first_seen": 0,
+      "posted": "2026-03-25",
+      "title": "Operations Research Scientist",
+      "job_id": "7749114",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7749114"
+    },
+    "8443206": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Operations Specialist, Labs",
+      "job_id": "8443206",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8443206"
+    },
+    "7732483": {
+      "first_seen": 0,
+      "posted": "2026-03-19",
+      "title": "Operations Specialist, Logistics Driver",
+      "job_id": "7732483",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7732483"
+    },
+    "8156392": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Outside Account Manager",
+      "job_id": "8156392",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8156392"
+    },
+    "8125396": {
+      "first_seen": 0,
+      "posted": "2026-08-12",
+      "title": "PCB Layout Engineer - DoorDash Dot",
+      "job_id": "8125396",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8125396"
+    },
+    "8348870": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Perception & State Estimation Engineer - DoorDash Air",
+      "job_id": "8348870",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8348870"
+    },
+    "8417670": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Principal Engineer AI/ML Platform",
+      "job_id": "8417670",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8417670"
+    },
+    "8205488": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Principal Machine Learning Engineer, Causal Decisioning",
+      "job_id": "8205488",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8205488"
+    },
+    "7967848": {
+      "first_seen": 0,
+      "posted": "2026-06-01",
+      "title": "Principal Machine Learning Engineer, Consumer",
+      "job_id": "7967848",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7967848"
+    },
+    "8188161": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Product Design, Entry-Level (2027 start)",
+      "job_id": "8188161",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8188161"
+    },
+    "8176863": {
+      "first_seen": 0,
+      "posted": "2026-09-03",
+      "title": "Product Design, Intern (Summer 2027)",
+      "job_id": "8176863",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8176863"
+    },
+    "5523275": {
+      "first_seen": 0,
+      "posted": "2023-12-15",
+      "title": "Product Manager (Multiple Levels)",
+      "job_id": "5523275",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/5523275"
+    },
+    "8448696": {
+      "first_seen": 0,
+      "posted": "2026-12-05",
+      "title": "Product Manager, Regulatory Readiness, Privacy & Compliance",
+      "job_id": "8448696",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8448696"
+    },
+    "8160255": {
+      "first_seen": 0,
+      "posted": "2026-08-26",
+      "title": "Protective Services Agent",
+      "job_id": "8160255",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8160255"
+    },
+    "8161300": {
+      "first_seen": 0,
+      "posted": "2026-08-28",
+      "title": "Protective Services Associate",
+      "job_id": "8161300",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8161300"
+    },
+    "7657430": {
+      "first_seen": 0,
+      "posted": "2026-02-27",
+      "title": "Prototype Machinist & Fabrication Specialist",
+      "job_id": "7657430",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7657430"
+    },
+    "8122138": {
+      "first_seen": 0,
+      "posted": "2026-08-11",
+      "title": "Regional Merchant Lead",
+      "job_id": "8122138",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8122138"
+    },
+    "8143072": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Regional Merchant Lead - Baton Rouge",
+      "job_id": "8143072",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8143072"
+    },
+    "7473132": {
+      "first_seen": 0,
+      "posted": "2025-12-18",
+      "title": "Regional Merchant Lead - Dallas",
+      "job_id": "7473132",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7473132"
+    },
+    "7676133": {
+      "first_seen": 0,
+      "posted": "2026-03-03",
+      "title": "Reliability Test Technician",
+      "job_id": "7676133",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7676133"
+    },
+    "8497491": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Representative, Marketplace Quality",
+      "job_id": "8497491",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497491"
+    },
+    "8484388": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Representative, Voice Ordering Accessibility - Tempe, AZ",
+      "job_id": "8484388",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8484388"
+    },
+    "8356499": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Research Operations Manager",
+      "job_id": "8356499",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8356499"
+    },
+    "6682078": {
+      "first_seen": 0,
+      "posted": "2025-03-05",
+      "title": "Robotics Software Engineer - Labs, DoorDash Air",
+      "job_id": "6682078",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6682078"
+    },
+    "6813973": {
+      "first_seen": 0,
+      "posted": "2025-04-17",
+      "title": "Robot Operations Specialist",
+      "job_id": "6813973",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6813973"
+    },
+    "7015062": {
+      "first_seen": 0,
+      "posted": "2025-06-26",
+      "title": "Robot Operations Specialist - DoorDash Dot",
+      "job_id": "7015062",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7015062"
+    },
+    "8493625": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sales Development Representative",
+      "job_id": "8493625",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8493625"
+    },
+    "8465402": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sales Engineer, SMB Ads Sales",
+      "job_id": "8465402",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8465402"
+    },
+    "8356616": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "SDR, CPG Ad Sales",
+      "job_id": "8356616",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8356616"
+    },
+    "8226916": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Senior Associate, AI Solutions Architect, Marketing Technology",
+      "job_id": "8226916",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8226916"
+    },
+    "8498369": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Associate, B2B Integrated Marketing, Marketplace",
+      "job_id": "8498369",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498369"
+    },
+    "8396300": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Senior Associate, Commercial Operations",
+      "job_id": "8396300",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8396300"
+    },
+    "8314149": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Senior Associate, Consumer Integrated Marketing, Strategic Bets",
+      "job_id": "8314149",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8314149"
+    },
+    "8400132": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Senior Associate, Corporate Development",
+      "job_id": "8400132",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8400132"
+    },
+    "8457033": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Senior Associate, Enterprise New Verticals Operations",
+      "job_id": "8457033",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8457033"
+    },
+    "8265444": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Senior Associate, Finance & Strategy - Deal Desk",
+      "job_id": "8265444",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8265444"
+    },
+    "8434486": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Associate, Finance & Strategy - New Verticals, Retail",
+      "job_id": "8434486",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8434486"
+    },
+    "8497577": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Associate, GTM Growth - Strategy and Operations",
+      "job_id": "8497577",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497577"
+    },
+    "8367968": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Associate, Marketplace - Restaurant Growth Strategy & Operations",
+      "job_id": "8367968",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8367968"
+    },
+    "8259297": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Senior Associate, Merchant Strategy & Operations",
+      "job_id": "8259297",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8259297"
+    },
+    "8227663": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Senior Associate, Network Strategy & Launch",
+      "job_id": "8227663",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8227663"
+    },
+    "7859504": {
+      "first_seen": 0,
+      "posted": "2026-04-28",
+      "title": "Senior Associate, New Verticals - Grocery Strategy & Operations",
+      "job_id": "7859504",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7859504"
+    },
+    "8161490": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Senior Associate, New Verticals - Retail Shopping Experience Strategy & Operations",
+      "job_id": "8161490",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8161490"
+    },
+    "8375008": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Senior Associate, Operations Safety",
+      "job_id": "8375008",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8375008"
+    },
+    "8487792": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Associate, Retail Partnerships",
+      "job_id": "8487792",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487792"
+    },
+    "8484885": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Associate, Sales Analytics - Strategy & Operations",
+      "job_id": "8484885",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8484885"
+    },
+    "8491494": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Associate, Sales Strategy & Operations",
+      "job_id": "8491494",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8491494"
+    },
+    "8286890": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Senior Associate - Strategy & Operations - Insurance",
+      "job_id": "8286890",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8286890"
+    },
+    "8496930": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Corporate Counsel, Cybersecurity",
+      "job_id": "8496930",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8496930"
+    },
+    "8227331": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Senior Counsel, Competition & Litigation",
+      "job_id": "8227331",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8227331"
+    },
+    "8443194": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Counsel, Employment",
+      "job_id": "8443194",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8443194"
+    },
+    "8487052": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Customer Success Manager",
+      "job_id": "8487052",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487052"
+    },
+    "8386082": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Senior Data Scientist, Brand Analytics",
+      "job_id": "8386082",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8386082"
+    },
+    "8155281": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Senior Director, Global Cyber Defense",
+      "job_id": "8155281",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155281"
+    },
+    "8020898": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Senior Director, Hardware & Vehicle Development",
+      "job_id": "8020898",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8020898"
+    },
+    "7406475": {
+      "first_seen": 0,
+      "posted": "2025-12-04",
+      "title": "Senior Director, Internal Audit",
+      "job_id": "7406475",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7406475"
+    },
+    "8498974": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Enterprise Account Executive, DoorDash for Business",
+      "job_id": "8498974",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498974"
+    },
+    "8261627": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Senior Enterprise Account Executive, Grocery Partnerships",
+      "job_id": "8261627",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8261627"
+    },
+    "8499229": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Implementation Associate",
+      "job_id": "8499229",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8499229"
+    },
+    "8279145": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Senior Machine Learning Engineer, New Verticals Agentic Foundations",
+      "job_id": "8279145",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8279145"
+    },
+    "8399363": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Senior Machine Learning Scientist, Applied Causal Inference",
+      "job_id": "8399363",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8399363"
+    },
+    "8464216": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Manager, Account Management",
+      "job_id": "8464216",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8464216"
+    },
+    "8392708": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Senior Manager, Audience Insights",
+      "job_id": "8392708",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8392708"
+    },
+    "8402171": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Manager, Dasher & Logistics Strategy & Operations",
+      "job_id": "8402171",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8402171"
+    },
+    "8476061": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Manager, Enterprise Business Development - Restaurants",
+      "job_id": "8476061",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8476061"
+    },
+    "8201605": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Senior Manager - New Verticals Affordability",
+      "job_id": "8201605",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8201605"
+    },
+    "8374039": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Senior Manager, New Verticals - Fulfillment Strategy & Operations",
+      "job_id": "8374039",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8374039"
+    },
+    "8434445": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Manager, New Verticals - Logistics Strategy & Operations",
+      "job_id": "8434445",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8434445"
+    },
+    "8314289": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Senior Manager, Protective Services",
+      "job_id": "8314289",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8314289"
+    },
+    "8403286": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Manager, Robot Operations",
+      "job_id": "8403286",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8403286"
+    },
+    "8232958": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Senior Manager, Sales Content Strategy, Ads Marketing",
+      "job_id": "8232958",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8232958"
+    },
+    "8273925": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Senior Manager, Strategy & Operations - Dasher Financial",
+      "job_id": "8273925",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8273925"
+    },
+    "8262815": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Senior Manager, Strategy & Operations, DoorDash for Business",
+      "job_id": "8262815",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8262815"
+    },
+    "8122296": {
+      "first_seen": 0,
+      "posted": "2026-08-11",
+      "title": "Senior Mechanical Design Engineer \u2014 Electric Motors, DoorDash Air",
+      "job_id": "8122296",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8122296"
+    },
+    "8125398": {
+      "first_seen": 0,
+      "posted": "2026-08-12",
+      "title": "Senior Mixed-Signal / Analog Hardware Engineer - DoorDash Dot",
+      "job_id": "8125398",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8125398"
+    },
+    "8374237": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Senior Operations Associate, Labs",
+      "job_id": "8374237",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8374237"
+    },
+    "8484873": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Operations Associate, Robot",
+      "job_id": "8484873",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8484873"
+    },
+    "8073181": {
+      "first_seen": 0,
+      "posted": "2026-07-17",
+      "title": "Senior Operations Associate, Robot - DoorDash Dot",
+      "job_id": "8073181",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8073181"
+    },
+    "8143360": {
+      "first_seen": 0,
+      "posted": "2026-08-20",
+      "title": "Senior Operations Specialist, Commercial Operations",
+      "job_id": "8143360",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8143360"
+    },
+    "8171815": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Senior Operations Specialist, Engineering Testing",
+      "job_id": "8171815",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171815"
+    },
+    "8472859": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Product Counsel, Dasher & Logistics",
+      "job_id": "8472859",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8472859"
+    },
+    "8237757": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Senior Product Manager, People Product",
+      "job_id": "8237757",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8237757"
+    },
+    "7071290": {
+      "first_seen": 0,
+      "posted": "2025-07-14",
+      "title": "Senior Product Manager, Trust & Safety, Integrity and Fraud",
+      "job_id": "7071290",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7071290"
+    },
+    "8502159": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Security Engineer, Proactive Security - Platform",
+      "job_id": "8502159",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502159"
+    },
+    "8208005": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Senior Software Engineer, Build Systems & CI",
+      "job_id": "8208005",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8208005"
+    },
+    "8193584": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Senior Software Engineer, Data Engineering",
+      "job_id": "8193584",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8193584"
+    },
+    "8139094": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Senior Software Engineer, iOS",
+      "job_id": "8139094",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8139094"
+    },
+    "8143205": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Senior Software Engineer, Machine Learning",
+      "job_id": "8143205",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8143205"
+    },
+    "8384127": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Software Engineer, ML Serving Platform",
+      "job_id": "8384127",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8384127"
+    },
+    "7763162": {
+      "first_seen": 0,
+      "posted": "2026-03-30",
+      "title": "Senior Software Engineer, Motion Planning \u2013 DOT",
+      "job_id": "7763162",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7763162"
+    },
+    "8193574": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Senior Software Engineer, Spark Platform",
+      "job_id": "8193574",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8193574"
+    },
+    "7750664": {
+      "first_seen": 0,
+      "posted": "2026-03-25",
+      "title": "Senior/Staff Deep Reinforcement Learning Engineer - DoorDash Dot",
+      "job_id": "7750664",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7750664"
+    },
+    "7980080": {
+      "first_seen": 0,
+      "posted": "2026-06-03",
+      "title": "Senior Staff Machine Learning Engineer, Ads",
+      "job_id": "7980080",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7980080"
+    },
+    "7983534": {
+      "first_seen": 0,
+      "posted": "2026-06-04",
+      "title": "Senior Systems Engineer - DoorDash Air",
+      "job_id": "7983534",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7983534"
+    },
+    "8220213": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Senior Technical Program Manager, Platform Services",
+      "job_id": "8220213",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8220213"
+    },
+    "8237913": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Senior Technical Recruiter - Labs Robotics",
+      "job_id": "8237913",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8237913"
+    },
+    "7859661": {
+      "first_seen": 0,
+      "posted": "2026-04-28",
+      "title": "Senior Territory Account Executive",
+      "job_id": "7859661",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7859661"
+    },
+    "7230365": {
+      "first_seen": 0,
+      "posted": "2025-09-05",
+      "title": "Shift Lead",
+      "job_id": "7230365",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7230365"
+    },
+    "7905619": {
+      "first_seen": 0,
+      "posted": "2026-05-12",
+      "title": "Shift Lead",
+      "job_id": "7905619",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7905619"
+    },
+    "7336853": {
+      "first_seen": 0,
+      "posted": "2025-11-05",
+      "title": "Shift Lead",
+      "job_id": "7336853",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7336853"
+    },
+    "6169266": {
+      "first_seen": 0,
+      "posted": "2024-08-09",
+      "title": "Shift Lead",
+      "job_id": "6169266",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6169266"
+    },
+    "7306668": {
+      "first_seen": 0,
+      "posted": "2025-10-08",
+      "title": "Shift Lead",
+      "job_id": "7306668",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7306668"
+    },
+    "6631675": {
+      "first_seen": 0,
+      "posted": "2025-02-13",
+      "title": "Shift Lead",
+      "job_id": "6631675",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6631675"
+    },
+    "4441674": {
+      "first_seen": 0,
+      "posted": "2022-07-28",
+      "title": "Shift Lead - Ardmore",
+      "job_id": "4441674",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4441674"
+    },
+    "6819210": {
+      "first_seen": 0,
+      "posted": "2025-04-18",
+      "title": "Shift Lead - Aurora",
+      "job_id": "6819210",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6819210"
+    },
+    "6338457": {
+      "first_seen": 0,
+      "posted": "2024-10-17",
+      "title": "Shift Lead - Bayview",
+      "job_id": "6338457",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6338457"
+    },
+    "4441678": {
+      "first_seen": 0,
+      "posted": "2022-07-28",
+      "title": "Shift Lead - Congaree Vista",
+      "job_id": "4441678",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4441678"
+    },
+    "7517631": {
+      "first_seen": 0,
+      "posted": "2026-01-08",
+      "title": "Shift Lead, Dashmart",
+      "job_id": "7517631",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7517631"
+    },
+    "7144702": {
+      "first_seen": 0,
+      "posted": "2025-08-07",
+      "title": "Shift Lead, Dashmart",
+      "job_id": "7144702",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7144702"
+    },
+    "8471575": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Shift Lead, DashMart",
+      "job_id": "8471575",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8471575"
+    },
+    "7283360": {
+      "first_seen": 0,
+      "posted": "2025-09-29",
+      "title": "Shift Lead, DashMart - Albany Park",
+      "job_id": "7283360",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7283360"
+    },
+    "7520707": {
+      "first_seen": 0,
+      "posted": "2026-01-07",
+      "title": "Shift Lead, DashMart - Lenexa",
+      "job_id": "7520707",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7520707"
+    },
+    "8359503": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Shift Lead, DashMart - Wick Field",
+      "job_id": "8359503",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8359503"
+    },
+    "6821409": {
+      "first_seen": 0,
+      "posted": "2025-04-21",
+      "title": "Shift Lead - Decatur",
+      "job_id": "6821409",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6821409"
+    },
+    "4940865": {
+      "first_seen": 0,
+      "posted": "2023-03-20",
+      "title": "Shift Lead - Deer Park",
+      "job_id": "4940865",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4940865"
+    },
+    "8502176": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Shift Lead - Delano",
+      "job_id": "8502176",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502176"
+    },
+    "5834559": {
+      "first_seen": 0,
+      "posted": "2024-03-20",
+      "title": "Shift Lead - Draper",
+      "job_id": "5834559",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/5834559"
+    },
+    "6973900": {
+      "first_seen": 0,
+      "posted": "2025-06-11",
+      "title": "Shift Lead - East Chattanooga",
+      "job_id": "6973900",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6973900"
+    },
+    "4441684": {
+      "first_seen": 0,
+      "posted": "2022-07-28",
+      "title": "Shift Lead - East Cobb",
+      "job_id": "4441684",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4441684"
+    },
+    "7190936": {
+      "first_seen": 0,
+      "posted": "2025-08-25",
+      "title": "Shift Lead - Edison",
+      "job_id": "7190936",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7190936"
+    },
+    "6842604": {
+      "first_seen": 0,
+      "posted": "2025-04-28",
+      "title": "Shift Lead - Ellendale",
+      "job_id": "6842604",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6842604"
+    },
+    "6282920": {
+      "first_seen": 0,
+      "posted": "2024-09-26",
+      "title": "Shift Lead - Gravesend",
+      "job_id": "6282920",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6282920"
+    },
+    "5327650": {
+      "first_seen": 0,
+      "posted": "2023-08-29",
+      "title": "Shift Lead - Halethorpe",
+      "job_id": "5327650",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/5327650"
+    },
+    "3547547": {
+      "first_seen": 0,
+      "posted": "2021-10-06",
+      "title": "Shift Lead - Harbor Gateway South",
+      "job_id": "3547547",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/3547547"
+    },
+    "6956796": {
+      "first_seen": 0,
+      "posted": "2025-06-05",
+      "title": "Shift Lead - Huntsville",
+      "job_id": "6956796",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6956796"
+    },
+    "3623888": {
+      "first_seen": 0,
+      "posted": "2021-11-02",
+      "title": "Shift Lead - Landmark",
+      "job_id": "3623888",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/3623888"
+    },
+    "4441693": {
+      "first_seen": 0,
+      "posted": "2022-07-28",
+      "title": "Shift Lead - Lansing",
+      "job_id": "4441693",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4441693"
+    },
+    "8441766": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Shift Lead - Las Vegas",
+      "job_id": "8441766",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8441766"
+    },
+    "7701395": {
+      "first_seen": 0,
+      "posted": "2026-03-10",
+      "title": "Shift Lead - Laurel",
+      "job_id": "7701395",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7701395"
+    },
+    "4441698": {
+      "first_seen": 0,
+      "posted": "2022-07-28",
+      "title": "Shift Lead - Lynnhaven",
+      "job_id": "4441698",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4441698"
+    },
+    "4441700": {
+      "first_seen": 0,
+      "posted": "2022-07-28",
+      "title": "Shift Lead - Madison Park",
+      "job_id": "4441700",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4441700"
+    },
+    "6900751": {
+      "first_seen": 0,
+      "posted": "2025-05-20",
+      "title": "Shift Lead - Mesa",
+      "job_id": "6900751",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6900751"
+    },
+    "6385866": {
+      "first_seen": 0,
+      "posted": "2024-11-08",
+      "title": "Shift Lead - Midtown",
+      "job_id": "6385866",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6385866"
+    },
+    "7216540": {
+      "first_seen": 0,
+      "posted": "2025-09-02",
+      "title": "Shift Lead - Nashville",
+      "job_id": "7216540",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7216540"
+    },
+    "5683390": {
+      "first_seen": 0,
+      "posted": "2024-02-07",
+      "title": "Shift Lead - Newark",
+      "job_id": "5683390",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/5683390"
+    },
+    "6881562": {
+      "first_seen": 0,
+      "posted": "2025-05-12",
+      "title": "Shift Lead - North Buffalo",
+      "job_id": "6881562",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6881562"
+    },
+    "8441869": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Shift Lead - North Valley",
+      "job_id": "8441869",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8441869"
+    },
+    "7344739": {
+      "first_seen": 0,
+      "posted": "2025-10-20",
+      "title": "Shift Lead - Pembroke Park",
+      "job_id": "7344739",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7344739"
+    },
+    "7825549": {
+      "first_seen": 0,
+      "posted": "2026-04-17",
+      "title": "Shift Lead - Providence",
+      "job_id": "7825549",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7825549"
+    },
+    "6956069": {
+      "first_seen": 0,
+      "posted": "2025-06-05",
+      "title": "Shift Lead - Roswell",
+      "job_id": "6956069",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6956069"
+    },
+    "6166924": {
+      "first_seen": 0,
+      "posted": "2024-08-08",
+      "title": "Shift Lead - Sharon Hill",
+      "job_id": "6166924",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6166924"
+    },
+    "4283145": {
+      "first_seen": 0,
+      "posted": "2022-05-27",
+      "title": "Shift Lead - Southgate",
+      "job_id": "4283145",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4283145"
+    },
+    "5941044": {
+      "first_seen": 0,
+      "posted": "2024-05-01",
+      "title": "Shift Lead - South Marketview Heights",
+      "job_id": "5941044",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/5941044"
+    },
+    "6706184": {
+      "first_seen": 0,
+      "posted": "2025-03-12",
+      "title": "Shift Lead - Spring",
+      "job_id": "6706184",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6706184"
+    },
+    "5892092": {
+      "first_seen": 0,
+      "posted": "2024-04-09",
+      "title": "Shift Lead - Tallmadge",
+      "job_id": "5892092",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/5892092"
+    },
+    "7003629": {
+      "first_seen": 0,
+      "posted": "2025-06-23",
+      "title": "Shift Lead - Tucker",
+      "job_id": "7003629",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7003629"
+    },
+    "4091703": {
+      "first_seen": 0,
+      "posted": "2022-03-30",
+      "title": "Shift Lead - University",
+      "job_id": "4091703",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4091703"
+    },
+    "6517257": {
+      "first_seen": 0,
+      "posted": "2025-01-07",
+      "title": "Shift Lead - Wellswood",
+      "job_id": "6517257",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6517257"
+    },
+    "4959958": {
+      "first_seen": 0,
+      "posted": "2023-03-29",
+      "title": "Shift Lead - West Babylon",
+      "job_id": "4959958",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/4959958"
+    },
+    "5767461": {
+      "first_seen": 0,
+      "posted": "2024-02-28",
+      "title": "Shift Lead - Wildwood",
+      "job_id": "5767461",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/5767461"
+    },
+    "5349772": {
+      "first_seen": 0,
+      "posted": "2023-09-06",
+      "title": "Shift Lead - Woodbridge",
+      "job_id": "5349772",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/5349772"
+    },
+    "6746075": {
+      "first_seen": 0,
+      "posted": "2025-03-25",
+      "title": "Shift Lead - Wynwood",
+      "job_id": "6746075",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6746075"
+    },
+    "8262183": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Site Manager, DashMart",
+      "job_id": "8262183",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8262183"
+    },
+    "8437165": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Site Manager, DashMart - St. Paul",
+      "job_id": "8437165",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8437165"
+    },
+    "8491506": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "SMB Business Development Executive I",
+      "job_id": "8491506",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8491506"
+    },
+    "8447177": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "SMB Business Development Executive II - New Bets",
+      "job_id": "8447177",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8447177"
+    },
+    "8447195": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "SMB Business Development Executive II, Retention",
+      "job_id": "8447195",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8447195"
+    },
+    "6599474": {
+      "first_seen": 0,
+      "posted": "2025-02-03",
+      "title": "Software Engineer, Backend - DoorDash Air",
+      "job_id": "6599474",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6599474"
+    },
+    "8180903": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Software Engineer, Cloud Infrastructure",
+      "job_id": "8180903",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8180903"
+    },
+    "8202736": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Software Engineer, Code Quality",
+      "job_id": "8202736",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8202736"
+    },
+    "8448683": {
+      "first_seen": 0,
+      "posted": "2026-12-05",
+      "title": "Software Engineer, Compute",
+      "job_id": "8448683",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8448683"
+    },
+    "8192187": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Software Engineer, Data and AI Platform",
+      "job_id": "8192187",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192187"
+    },
+    "8192116": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Software Engineer, Data Engineering",
+      "job_id": "8192116",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192116"
+    },
+    "8191886": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Software Engineer, Data Platform",
+      "job_id": "8191886",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8191886"
+    },
+    "8163709": {
+      "first_seen": 0,
+      "posted": "2026-09-04",
+      "title": "Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US",
+      "job_id": "8163709",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8163709"
+    },
+    "8161616": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Software Engineering, Android (All Teams)",
+      "job_id": "8161616",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8161616"
+    },
+    "8263774": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Software Engineer, Intern - Labs (Summer 2027)",
+      "job_id": "8263774",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774"
+    },
+    "8171041": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Software Engineer, Intern (Summer 2027) - US",
+      "job_id": "8171041",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041"
+    },
+    "8141072": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Software Engineer, iOS",
+      "job_id": "8141072",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8141072"
+    },
+    "8283735": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Software Engineer, ML Infrastructure (MDX)",
+      "job_id": "8283735",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8283735"
+    },
+    "8046982": {
+      "first_seen": 0,
+      "posted": "2026-07-07",
+      "title": "Software Engineer, Planning & Controls - Autonomy & Robotics, DoorDash Air",
+      "job_id": "8046982",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8046982"
+    },
+    "8304878": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Software Engineer, Reliability Platform",
+      "job_id": "8304878",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8304878"
+    },
+    "8046909": {
+      "first_seen": 0,
+      "posted": "2026-07-07",
+      "title": "Software Engineer, Robotics Infrastructure - Autonomy & Robotics, DoorDash Air",
+      "job_id": "8046909",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8046909"
+    },
+    "8192190": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Software Engineer, Spark Platform",
+      "job_id": "8192190",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192190"
+    },
+    "8024644": {
+      "first_seen": 0,
+      "posted": "2026-06-24",
+      "title": "Software Engineer, Storage",
+      "job_id": "8024644",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8024644"
+    },
+    "8191134": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Software Engineer, Storage - Distributed Caching",
+      "job_id": "8191134",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8191134"
+    },
+    "8212984": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Software Engineer, Visualization Tools | DoorDash Labs",
+      "job_id": "8212984",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8212984"
+    },
+    "8386180": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Solutions Architect, Business Technology Security",
+      "job_id": "8386180",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8386180"
+    },
+    "8204387": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "SPRINT Specialist",
+      "job_id": "8204387",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204387"
+    },
+    "8353649": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Sr. Associate, Dasher Retention Marketing",
+      "job_id": "8353649",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8353649"
+    },
+    "8268088": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Sr. Counsel, Insurance Litigation",
+      "job_id": "8268088",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8268088"
+    },
+    "8500247": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr. Enterprise Account Manager, DDfB",
+      "job_id": "8500247",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500247"
+    },
+    "8264397": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Sr. Manager, B2B, Marketing Technology",
+      "job_id": "8264397",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8264397"
+    },
+    "8147201": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Sr. Manager, Sortation Cost & Strategy",
+      "job_id": "8147201",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8147201"
+    },
+    "8139942": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Staff Machine Learning Engineer, Causal Inference",
+      "job_id": "8139942",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8139942"
+    },
+    "8224336": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Staff Machine Learning Engineer, Fulfillment Planning",
+      "job_id": "8224336",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8224336"
+    },
+    "8225006": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Staff Machine Learning Engineer, Personalization",
+      "job_id": "8225006",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8225006"
+    },
+    "8140067": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Staff Machine Learning Scientist, Applied Causal Inference",
+      "job_id": "8140067",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8140067"
+    },
+    "8155049": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Staff Product Designer, Dasher Growth",
+      "job_id": "8155049",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155049"
+    },
+    "8371205": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Staff Product Designer, DashPass \u2014 Affordability & New Benefits",
+      "job_id": "8371205",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8371205"
+    },
+    "8155046": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Staff Product Designer, Integrity",
+      "job_id": "8155046",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155046"
+    },
+    "8155051": {
+      "first_seen": 0,
+      "posted": "2026-08-26",
+      "title": "Staff Product Designer, Merchant Marketing",
+      "job_id": "8155051",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155051"
+    },
+    "8230773": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Staff Product Designer, New Bets",
+      "job_id": "8230773",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8230773"
+    },
+    "8155050": {
+      "first_seen": 0,
+      "posted": "2026-08-24",
+      "title": "Staff Product Designer, Support",
+      "job_id": "8155050",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8155050"
+    },
+    "8247159": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Staff Security Engineer, DoorDash Labs - Air",
+      "job_id": "8247159",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8247159"
+    },
+    "8154315": {
+      "first_seen": 0,
+      "posted": "2026-08-24",
+      "title": "Staff Security Engineer, Proactive Security - AI",
+      "job_id": "8154315",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8154315"
+    },
+    "8152861": {
+      "first_seen": 0,
+      "posted": "2026-08-24",
+      "title": "Staff Security Engineer, Proactive Security - Dasher",
+      "job_id": "8152861",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8152861"
+    },
+    "8281762": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Staff Security Engineer, Security Enablement",
+      "job_id": "8281762",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8281762"
+    },
+    "8046994": {
+      "first_seen": 0,
+      "posted": "2026-07-07",
+      "title": "Staff Simulation Engineer - Foundry, DoorDash Air",
+      "job_id": "8046994",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8046994"
+    },
+    "8049133": {
+      "first_seen": 0,
+      "posted": "2026-07-15",
+      "title": "Staff Software Engineer, Event Streaming Systems",
+      "job_id": "8049133",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8049133"
+    },
+    "8084453": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Staff Software Engineering, Backend (All Teams)",
+      "job_id": "8084453",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8084453"
+    },
+    "8092262": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Staff Software Engineer, Machine Learning",
+      "job_id": "8092262",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8092262"
+    },
+    "8207891": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Staff Software Engineer, Storage - Taulu",
+      "job_id": "8207891",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8207891"
+    },
+    "8333742": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Staff Software Engineer, Traffic",
+      "job_id": "8333742",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8333742"
+    },
+    "8008523": {
+      "first_seen": 0,
+      "posted": "2026-06-15",
+      "title": "Staff Software Technical Program Manager - Autonomy & Robotics",
+      "job_id": "8008523",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8008523"
+    },
+    "7983537": {
+      "first_seen": 0,
+      "posted": "2026-06-04",
+      "title": "Staff Systems Engineer, DoorDash Air",
+      "job_id": "7983537",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7983537"
+    },
+    "7611520": {
+      "first_seen": 0,
+      "posted": "2026-02-12",
+      "title": "Staff Technical Program Manager (Hardware) - Dot",
+      "job_id": "7611520",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7611520"
+    },
+    "8358145": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Staff Visual Designer- Studio Central",
+      "job_id": "8358145",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8358145"
+    },
+    "8465245": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Strategic Account Development Executive - Platform Innovation",
+      "job_id": "8465245",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8465245"
+    },
+    "8475888": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Strategic Account Development Executive, SMB Ads Sales",
+      "job_id": "8475888",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8475888"
+    },
+    "7485779": {
+      "first_seen": 0,
+      "posted": "2026-04-28",
+      "title": "Strategic Merchant Lead",
+      "job_id": "7485779",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7485779"
+    },
+    "7481871": {
+      "first_seen": 0,
+      "posted": "2025-12-31",
+      "title": "Strategic Merchant Lead",
+      "job_id": "7481871",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7481871"
+    },
+    "8502481": {
+      "first_seen": 0,
+      "posted": "2026-12-19",
+      "title": "Strategic Partner Manager II",
+      "job_id": "8502481",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502481"
+    },
+    "7812245": {
+      "first_seen": 0,
+      "posted": "2026-04-13",
+      "title": "Strategic Sales Development Representative",
+      "job_id": "7812245",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7812245"
+    },
+    "8092065": {
+      "first_seen": 0,
+      "posted": "2026-07-29",
+      "title": "Strategy & Operations Lead - New Verticals Affordability",
+      "job_id": "8092065",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8092065"
+    },
+    "8160170": {
+      "first_seen": 0,
+      "posted": "2026-08-26",
+      "title": "Strategy & Operations Lead - New Verticals Fulfillment",
+      "job_id": "8160170",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8160170"
+    },
+    "8350225": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Strategy & Operations Lead - New Verticals - In-Store AI Platform",
+      "job_id": "8350225",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8350225"
+    },
+    "8303234": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Strategy & Operations Lead - Retail Selection Intelligence",
+      "job_id": "8303234",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8303234"
+    },
+    "8500304": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Supervisor, MXO Catering Support (AM Shift)",
+      "job_id": "8500304",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500304"
+    },
+    "8476585": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Supervisor, MXO  Drive Support (Mid Shift)",
+      "job_id": "8476585",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8476585"
+    },
+    "8448731": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Support Specialist",
+      "job_id": "8448731",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8448731"
+    },
+    "8238172": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Team Lead, Critical Investigations",
+      "job_id": "8238172",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8238172"
+    },
+    "8305939": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Technical Account Manager - Grocery & Retail Services",
+      "job_id": "8305939",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8305939"
+    },
+    "8441440": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Technical Operations Program Manager - Dot",
+      "job_id": "8441440",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8441440"
+    },
+    "8359671": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Technical Revenue Accounting Manager",
+      "job_id": "8359671",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8359671"
+    },
+    "7085669": {
+      "first_seen": 0,
+      "posted": "2025-07-18",
+      "title": "Technical Support Engineer",
+      "job_id": "7085669",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7085669"
+    },
+    "8145928": {
+      "first_seen": 0,
+      "posted": "2026-08-20",
+      "title": "Technician Lead, Labs - Bay Area",
+      "job_id": "8145928",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8145928"
+    },
+    "8263786": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "UAS Operations Specialist - Ground Support",
+      "job_id": "8263786",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263786"
+    },
+    "8243739": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "UAS Operations Specialist, Labs",
+      "job_id": "8243739",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8243739"
+    },
+    "8244483": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "UAS Operations Specialist - Pilot",
+      "job_id": "8244483",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8244483"
+    },
+    "8330693": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "UTM Engineer - DoorDash Air",
+      "job_id": "8330693",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8330693"
+    },
+    "6338249": {
+      "first_seen": 0,
+      "posted": "2024-10-17",
+      "title": "Warehouse Shift Lead - Downtown",
+      "job_id": "6338249",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6338249"
+    }
+  }
+}

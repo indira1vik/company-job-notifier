@@ -1,0 +1,988 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "paramount"
+  },
+  "jobs": {
+    "1443242700": {
+      "first_seen": 0,
+      "posted": "Dec 20, 2026",
+      "title": "Senior Social Media Producer",
+      "job_id": "1443242700",
+      "url": "https://careers.paramount.com/job/New-York-Senior-Social-Media-Producer-NY-10019/1443242700/"
+    },
+    "1433499400": {
+      "first_seen": 0,
+      "posted": "Dec 20, 2026",
+      "title": "Software Engineer",
+      "job_id": "1433499400",
+      "url": "https://careers.paramount.com/job/New-York-Software-Engineer-NY-10036/1433499400/"
+    },
+    "1433673300": {
+      "first_seen": 0,
+      "posted": "Dec 20, 2026",
+      "title": "Director Oracle Analytics",
+      "job_id": "1433673300",
+      "url": "https://careers.paramount.com/job/New-York-Director-Oracle-Analytics-NY-10036/1433673300/"
+    },
+    "1387540400": {
+      "first_seen": 0,
+      "posted": "Dec 19, 2026",
+      "title": "Senior Machine Learning Operations Engineer",
+      "job_id": "1387540400",
+      "url": "https://careers.paramount.com/job/New-York-Senior-Machine-Learning-Operations-Engineer-NY-10036/1387540400/"
+    },
+    "1387506100": {
+      "first_seen": 0,
+      "posted": "Dec 19, 2026",
+      "title": "Lead Software Engineer (Java) in Test",
+      "job_id": "1387506100",
+      "url": "https://careers.paramount.com/job/New-York-Lead-Software-Engineer-%28Java%29-in-Test-NY-10036/1387506100/"
+    },
+    "1442971700": {
+      "first_seen": 0,
+      "posted": "Dec 19, 2026",
+      "title": "Technical Automation Engineer",
+      "job_id": "1442971700",
+      "url": "https://careers.paramount.com/job/Hauppauge-Technical-Automation-Engineer-NY-11788/1442971700/"
+    },
+    "1405016900": {
+      "first_seen": 0,
+      "posted": "Dec 19, 2026",
+      "title": "Photographer - PT",
+      "job_id": "1405016900",
+      "url": "https://careers.paramount.com/job/Denver-Photographer-PT-CO-80203/1405016900/"
+    },
+    "1432784600": {
+      "first_seen": 0,
+      "posted": "Dec 18, 2026",
+      "title": "Principal Engineer, Production Systems",
+      "job_id": "1432784600",
+      "url": "https://careers.paramount.com/job/New-York-Principal-Engineer%2C-Production-Systems-NY-10019/1432784600/"
+    },
+    "1452302500": {
+      "first_seen": 0,
+      "posted": "Dec 18, 2026",
+      "title": "WGA Assignment Editor",
+      "job_id": "1452302500",
+      "url": "https://careers.paramount.com/job/New-York-WGA-Assignment-Editor-NY-10019/1452302500/"
+    },
+    "1422550900": {
+      "first_seen": 0,
+      "posted": "Dec 18, 2026",
+      "title": "Manager, Corporate Development",
+      "job_id": "1422550900",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Manager%2C-Corporate-Development-CA-90038/1422550900/"
+    },
+    "1386816600": {
+      "first_seen": 0,
+      "posted": "Dec 17, 2026",
+      "title": "Senior Machine Learning Engineer, Content Engineering",
+      "job_id": "1386816600",
+      "url": "https://careers.paramount.com/job/New-York-Senior-Machine-Learning-Engineer%2C-Content-Engineering-NY-10036/1386816600/"
+    },
+    "1451959100": {
+      "first_seen": 0,
+      "posted": "Dec 17, 2026",
+      "title": "Lead Machine Learning Engineer",
+      "job_id": "1451959100",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Lead-Machine-Learning-Engineer-CA-90038/1451959100/"
+    },
+    "1452027600": {
+      "first_seen": 0,
+      "posted": "Dec 17, 2026",
+      "title": "Lead Data Engineer",
+      "job_id": "1452027600",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Lead-Data-Engineer-CA-90038/1452027600/"
+    },
+    "1459732300": {
+      "first_seen": 0,
+      "posted": "Dec 17, 2026",
+      "title": "Production Accountant, 60 Minutes",
+      "job_id": "1459732300",
+      "url": "https://careers.paramount.com/job/New-York-Production-Accountant%2C-60-Minutes-NY-10019/1459732300/"
+    },
+    "1459733700": {
+      "first_seen": 0,
+      "posted": "Dec 17, 2026",
+      "title": "Senior Story Editor, 60 Minutes",
+      "job_id": "1459733700",
+      "url": "https://careers.paramount.com/job/New-York-Senior-Story-Editor%2C-60-Minutes-NY-10019/1459733700/"
+    },
+    "1451590600": {
+      "first_seen": 0,
+      "posted": "Dec 16, 2026",
+      "title": "Photographer",
+      "job_id": "1451590600",
+      "url": "https://careers.paramount.com/job/Boston-Photographer-MA-02134/1451590600/"
+    },
+    "1451382100": {
+      "first_seen": 0,
+      "posted": "Dec 16, 2026",
+      "title": "Executive Producer, Face the Nation",
+      "job_id": "1451382100",
+      "url": "https://careers.paramount.com/job/Washington-Executive-Producer%2C-Face-the-Nation-DC-20036/1451382100/"
+    },
+    "1386247100": {
+      "first_seen": 0,
+      "posted": "Dec 16, 2026",
+      "title": "Digital Producer, WJZ",
+      "job_id": "1386247100",
+      "url": "https://careers.paramount.com/job/Baltimore-Digital-Producer%2C-WJZ-MD-21211/1386247100/"
+    },
+    "1402075400": {
+      "first_seen": 0,
+      "posted": "Dec 16, 2026",
+      "title": "SAMMA Digitizer",
+      "job_id": "1402075400",
+      "url": "https://careers.paramount.com/job/Iselin-SAMMA-Digitizer-NJ-8830/1402075400/"
+    },
+    "1412500700": {
+      "first_seen": 0,
+      "posted": "Dec 16, 2026",
+      "title": "SVP, Corporate Strategy",
+      "job_id": "1412500700",
+      "url": "https://careers.paramount.com/job/Los-Angeles-SVP%2C-Corporate-Strategy-CA-90038/1412500700/"
+    },
+    "1451598700": {
+      "first_seen": 0,
+      "posted": "Dec 16, 2026",
+      "title": "Manager, IT",
+      "job_id": "1451598700",
+      "url": "https://careers.paramount.com/job/San-Francisco-Manager%2C-IT-CA-94111/1451598700/"
+    },
+    "1459185800": {
+      "first_seen": 0,
+      "posted": "Dec 16, 2026",
+      "title": "WGA Associate Producer",
+      "job_id": "1459185800",
+      "url": "https://careers.paramount.com/job/New-York-WGA-Associate-Producer-NY-10019/1459185800/"
+    },
+    "1459384600": {
+      "first_seen": 0,
+      "posted": "Dec 16, 2026",
+      "title": "Strategist, Bleacher Report",
+      "job_id": "1459384600",
+      "url": "https://careers.paramount.com/job/New-York-Strategist%2C-Bleacher-Report-NY-10036/1459384600/"
+    },
+    "1459274600": {
+      "first_seen": 0,
+      "posted": "Dec 16, 2026",
+      "title": "Strategist, Sports Properties",
+      "job_id": "1459274600",
+      "url": "https://careers.paramount.com/job/New-York-Strategist%2C-Sports-Properties-NY-10036/1459274600/"
+    },
+    "1459369500": {
+      "first_seen": 0,
+      "posted": "Dec 16, 2026",
+      "title": "Associate Producer, CBS Sports Podcasts (Temp)",
+      "job_id": "1459369500",
+      "url": "https://careers.paramount.com/job/Fort-Lauderdale-Associate-Producer%2C-CBS-Sports-Podcasts-%28Temp%29-FL-33309/1459369500/"
+    },
+    "1451146300": {
+      "first_seen": 0,
+      "posted": "Dec 15, 2026",
+      "title": "Morning Executive Producer",
+      "job_id": "1451146300",
+      "url": "https://careers.paramount.com/job/Philadelphia-Morning-Executive-Producer-PA-19130/1451146300/"
+    },
+    "1451052500": {
+      "first_seen": 0,
+      "posted": "Dec 15, 2026",
+      "title": "Technical Director",
+      "job_id": "1451052500",
+      "url": "https://careers.paramount.com/job/Stamford-Technical-Director-CT-06902/1451052500/"
+    },
+    "1421962900": {
+      "first_seen": 0,
+      "posted": "Dec 15, 2026",
+      "title": "Technical Product Manager, Content Systems Automation",
+      "job_id": "1421962900",
+      "url": "https://careers.paramount.com/job/Burbank-Technical-Product-Manager%2C-Content-Systems-Automation-CA-91505/1421962900/"
+    },
+    "1451048000": {
+      "first_seen": 0,
+      "posted": "Dec 15, 2026",
+      "title": "Technical Director",
+      "job_id": "1451048000",
+      "url": "https://careers.paramount.com/job/Fort-Lauderdale-Technical-Director-FL-33309/1451048000/"
+    },
+    "1340232200": {
+      "first_seen": 0,
+      "posted": "Dec 15, 2026",
+      "title": "Meteorologist",
+      "job_id": "1340232200",
+      "url": "https://careers.paramount.com/job/West-Sacramento-Meteorologist-CA-95605/1340232200/"
+    },
+    "1385937500": {
+      "first_seen": 0,
+      "posted": "Dec 15, 2026",
+      "title": "Lead Software Engineer - Apple",
+      "job_id": "1385937500",
+      "url": "https://careers.paramount.com/job/San-Francisco-Lead-Software-Engineer-Apple-CA-94107/1385937500/"
+    },
+    "1458985300": {
+      "first_seen": 0,
+      "posted": "Dec 15, 2026",
+      "title": "Director of Strategy, Bleacher Report",
+      "job_id": "1458985300",
+      "url": "https://careers.paramount.com/job/New-York-Director-of-Strategy%2C-Bleacher-Report-NY-10036/1458985300/"
+    },
+    "1458988600": {
+      "first_seen": 0,
+      "posted": "Dec 15, 2026",
+      "title": "VP, Ad Sales Tooling & AI Enablement",
+      "job_id": "1458988600",
+      "url": "https://careers.paramount.com/job/New-York-VP%2C-Ad-Sales-Tooling-&-AI-Enablement-NY-10036/1458988600/"
+    },
+    "1411671300": {
+      "first_seen": 0,
+      "posted": "Dec 14, 2026",
+      "title": "Meteorologist",
+      "job_id": "1411671300",
+      "url": "https://careers.paramount.com/job/Boston-Meteorologist-MA-02134/1411671300/"
+    },
+    "1431564400": {
+      "first_seen": 0,
+      "posted": "Dec 14, 2026",
+      "title": "Writer, Personal Finance",
+      "job_id": "1431564400",
+      "url": "https://careers.paramount.com/job/New-York-Writer%2C-Personal-Finance-NY-10036/1431564400/"
+    },
+    "1431681900": {
+      "first_seen": 0,
+      "posted": "Dec 14, 2026",
+      "title": "Sr Manager, Retail Analytics",
+      "job_id": "1431681900",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Sr-Manager%2C-Retail-Analytics-CA-90038/1431681900/"
+    },
+    "1402462000": {
+      "first_seen": 0,
+      "posted": "Dec 14, 2026",
+      "title": "403g Broadcast Maintenance Technician",
+      "job_id": "1402462000",
+      "url": "https://careers.paramount.com/job/Studio-City-403g-Broadcast-Maintenance-Technician-CA-91604/1402462000/"
+    },
+    "1411241400": {
+      "first_seen": 0,
+      "posted": "Dec 13, 2026",
+      "title": "Director, Product Management",
+      "job_id": "1411241400",
+      "url": "https://careers.paramount.com/job/New-York-Director%2C-Product-Management-NY-10019/1411241400/"
+    },
+    "1421107300": {
+      "first_seen": 0,
+      "posted": "Dec 13, 2026",
+      "title": "Director, Content Operations",
+      "job_id": "1421107300",
+      "url": "https://careers.paramount.com/job/Burbank-Director%2C-Content-Operations-CA-91505/1421107300/"
+    },
+    "1389579300": {
+      "first_seen": 0,
+      "posted": "Dec 13, 2026",
+      "title": "Assignment Desk Editor - PT",
+      "job_id": "1389579300",
+      "url": "https://careers.paramount.com/job/Denver-Assignment-Desk-Editor-PT-CO-80203/1389579300/"
+    },
+    "1421341200": {
+      "first_seen": 0,
+      "posted": "Dec 13, 2026",
+      "title": "SVP, Finance Innovation",
+      "job_id": "1421341200",
+      "url": "https://careers.paramount.com/job/Los-Angeles-SVP%2C-Finance-Innovation-CA-90038/1421341200/"
+    },
+    "1184154600": {
+      "first_seen": 0,
+      "posted": "Dec 13, 2026",
+      "title": "FREELANCE EDITOR",
+      "job_id": "1184154600",
+      "url": "https://careers.paramount.com/job/San-Francisco-FREELANCE-EDITOR-CA-94111/1184154600/"
+    },
+    "1450581500": {
+      "first_seen": 0,
+      "posted": "Dec 12, 2026",
+      "title": "WGA Producer",
+      "job_id": "1450581500",
+      "url": "https://careers.paramount.com/job/New-York-WGA-Producer-NY-10019/1450581500/"
+    },
+    "1430772300": {
+      "first_seen": 0,
+      "posted": "Dec 12, 2026",
+      "title": "Growth Marketer, The Free Press",
+      "job_id": "1430772300",
+      "url": "https://careers.paramount.com/job/New-York-Growth-Marketer%2C-The-Free-Press-NY-10036/1430772300/"
+    },
+    "1420739100": {
+      "first_seen": 0,
+      "posted": "Dec 12, 2026",
+      "title": "Account Executive",
+      "job_id": "1420739100",
+      "url": "https://careers.paramount.com/job/Pittsburgh-Account-Executive-PA-15222/1420739100/"
+    },
+    "1385076300": {
+      "first_seen": 0,
+      "posted": "Dec 11, 2026",
+      "title": "Software Engineer",
+      "job_id": "1385076300",
+      "url": "https://careers.paramount.com/job/New-York-Software-Engineer-NY-10036/1385076300/"
+    },
+    "1450294100": {
+      "first_seen": 0,
+      "posted": "Dec 11, 2026",
+      "title": "Lead AI Engineer",
+      "job_id": "1450294100",
+      "url": "https://careers.paramount.com/job/New-York-Lead-AI-Engineer-NY-10036/1450294100/"
+    },
+    "1401817400": {
+      "first_seen": 0,
+      "posted": "Dec 11, 2026",
+      "title": "Data Engineer Data Pipelines and ETL",
+      "job_id": "1401817400",
+      "url": "https://careers.paramount.com/job/Burbank-Data-Engineer-Data-Pipelines-and-ETL-CA-91505/1401817400/"
+    },
+    "1393215100": {
+      "first_seen": 0,
+      "posted": "Dec 11, 2026",
+      "title": "Senior Software Engineer - CTV",
+      "job_id": "1393215100",
+      "url": "https://careers.paramount.com/job/Burbank-Senior-Software-Engineer-CTV-CA-91505/1393215100/"
+    },
+    "1384914800": {
+      "first_seen": 0,
+      "posted": "Dec 11, 2026",
+      "title": "Senior Software Engineer - Roku",
+      "job_id": "1384914800",
+      "url": "https://careers.paramount.com/job/Burbank-Senior-Software-Engineer-Roku-CA-91505/1384914800/"
+    },
+    "1430063100": {
+      "first_seen": 0,
+      "posted": "Dec 11, 2026",
+      "title": "Executive Producer",
+      "job_id": "1430063100",
+      "url": "https://careers.paramount.com/job/Atlanta-Executive-Producer-GA-30345/1430063100/"
+    },
+    "1457932200": {
+      "first_seen": 0,
+      "posted": "Dec 11, 2026",
+      "title": "Freelance WGA News Writer",
+      "job_id": "1457932200",
+      "url": "https://careers.paramount.com/job/New-York-Freelance-WGA-News-Writer-NY-10019/1457932200/"
+    },
+    "1393214400": {
+      "first_seen": 0,
+      "posted": "Dec 10, 2026",
+      "title": "Lead Software Engineer - Roku",
+      "job_id": "1393214400",
+      "url": "https://careers.paramount.com/job/Burbank-Lead-Software-Engineer-Roku-CA-91505/1393214400/"
+    },
+    "1393214800": {
+      "first_seen": 0,
+      "posted": "Dec 10, 2026",
+      "title": "Lead Software Engineer - Web",
+      "job_id": "1393214800",
+      "url": "https://careers.paramount.com/job/Burbank-Lead-Software-Engineer-Web-CA-91505/1393214800/"
+    },
+    "1393214100": {
+      "first_seen": 0,
+      "posted": "Dec 10, 2026",
+      "title": "Lead Software Engineer - Roku",
+      "job_id": "1393214100",
+      "url": "https://careers.paramount.com/job/Burbank-Lead-Software-Engineer-Roku-CA-91505/1393214100/"
+    },
+    "1384667300": {
+      "first_seen": 0,
+      "posted": "Dec 10, 2026",
+      "title": "Lead Software Engineer - CTV",
+      "job_id": "1384667300",
+      "url": "https://careers.paramount.com/job/Burbank-Lead-Software-Engineer-CTV-CA-91505/1384667300/"
+    },
+    "1384671000": {
+      "first_seen": 0,
+      "posted": "Dec 10, 2026",
+      "title": "Lead Software Engineer - Web",
+      "job_id": "1384671000",
+      "url": "https://careers.paramount.com/job/Burbank-Lead-Software-Engineer-Web-CA-91505/1384671000/"
+    },
+    "1384676800": {
+      "first_seen": 0,
+      "posted": "Dec 10, 2026",
+      "title": "Lead Software Engineer - Roku",
+      "job_id": "1384676800",
+      "url": "https://careers.paramount.com/job/Burbank-Lead-Software-Engineer-Roku-CA-91505/1384676800/"
+    },
+    "1457794500": {
+      "first_seen": 0,
+      "posted": "Dec 10, 2026",
+      "title": "Manager, Creator Marketing, Paramount Pictures",
+      "job_id": "1457794500",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Manager%2C-Creator-Marketing%2C-Paramount-Pictures-CA-90038/1457794500/"
+    },
+    "1449565000": {
+      "first_seen": 0,
+      "posted": "Dec 9, 2026",
+      "title": "WGA Line Producer",
+      "job_id": "1449565000",
+      "url": "https://careers.paramount.com/job/New-York-WGA-Line-Producer-NY-10019/1449565000/"
+    },
+    "1449565600": {
+      "first_seen": 0,
+      "posted": "Dec 9, 2026",
+      "title": "WGA Segment Producer",
+      "job_id": "1449565600",
+      "url": "https://careers.paramount.com/job/New-York-WGA-Segment-Producer-NY-10019/1449565600/"
+    },
+    "1387432700": {
+      "first_seen": 0,
+      "posted": "Dec 9, 2026",
+      "title": "Senior Software Engineer",
+      "job_id": "1387432700",
+      "url": "https://careers.paramount.com/job/New-York-Senior-Software-Engineer-NY-10036/1387432700/"
+    },
+    "1401215900": {
+      "first_seen": 0,
+      "posted": "Dec 9, 2026",
+      "title": "Designer, Publishing",
+      "job_id": "1401215900",
+      "url": "https://careers.paramount.com/job/New-York-Designer%2C-Publishing-NY-10036/1401215900/"
+    },
+    "1449471700": {
+      "first_seen": 0,
+      "posted": "Dec 9, 2026",
+      "title": "Content Editor - CBS Sports (Freelance)",
+      "job_id": "1449471700",
+      "url": "https://careers.paramount.com/job/New-York-Content-Editor-CBS-Sports-%28Freelance%29-NY-10036/1449471700/"
+    },
+    "1410201700": {
+      "first_seen": 0,
+      "posted": "Dec 9, 2026",
+      "title": "AI Engineering Technical Lead",
+      "job_id": "1410201700",
+      "url": "https://careers.paramount.com/job/Burbank-AI-Engineering-Technical-Lead-CA-91505/1410201700/"
+    },
+    "1384341800": {
+      "first_seen": 0,
+      "posted": "Dec 9, 2026",
+      "title": "Lead Software Engineer",
+      "job_id": "1384341800",
+      "url": "https://careers.paramount.com/job/San-Francisco-Lead-Software-Engineer-CA-94107/1384341800/"
+    },
+    "1449150200": {
+      "first_seen": 0,
+      "posted": "Dec 8, 2026",
+      "title": "Lead Engineer, Discovery",
+      "job_id": "1449150200",
+      "url": "https://careers.paramount.com/job/New-York-Lead-Engineer%2C-Discovery-NY-10036/1449150200/"
+    },
+    "1449155600": {
+      "first_seen": 0,
+      "posted": "Dec 8, 2026",
+      "title": "Senior Software Engineer",
+      "job_id": "1449155600",
+      "url": "https://careers.paramount.com/job/New-York-Senior-Software-Engineer-NY-10036/1449155600/"
+    },
+    "1449142500": {
+      "first_seen": 0,
+      "posted": "Dec 8, 2026",
+      "title": "Editor, Homepage and Alerts - CBS Sports (Freelance)",
+      "job_id": "1449142500",
+      "url": "https://careers.paramount.com/job/New-York-Editor%2C-Homepage-and-Alerts-CBS-Sports-%28Freelance%29-NY-10036/1449142500/"
+    },
+    "1383757900": {
+      "first_seen": 0,
+      "posted": "Dec 8, 2026",
+      "title": "Senior ML Platform Engineer",
+      "job_id": "1383757900",
+      "url": "https://careers.paramount.com/job/Burbank-Senior-ML-Platform-Engineer-CA-91505/1383757900/"
+    },
+    "1400904700": {
+      "first_seen": 0,
+      "posted": "Dec 8, 2026",
+      "title": "TOC/Editor",
+      "job_id": "1400904700",
+      "url": "https://careers.paramount.com/job/San-Francisco-TOCEditor-CA-94111/1400904700/"
+    },
+    "1456849900": {
+      "first_seen": 0,
+      "posted": "Dec 8, 2026",
+      "title": "403(g) Technician",
+      "job_id": "1456849900",
+      "url": "https://careers.paramount.com/job/New-York-403%28g%29-Technician-NY-10019/1456849900/"
+    },
+    "1429138400": {
+      "first_seen": 0,
+      "posted": "Dec 7, 2026",
+      "title": "Sr Manager, Software Engineering",
+      "job_id": "1429138400",
+      "url": "https://careers.paramount.com/job/New-York-Sr-Manager%2C-Software-Engineering-NY-10019/1429138400/"
+    },
+    "1418967100": {
+      "first_seen": 0,
+      "posted": "Dec 7, 2026",
+      "title": "Senior Software Engineer, AI Products & Agents",
+      "job_id": "1418967100",
+      "url": "https://careers.paramount.com/job/New-York-Senior-Software-Engineer%2C-AI-Products-&-Agents-NY-10036/1418967100/"
+    },
+    "1429089800": {
+      "first_seen": 0,
+      "posted": "Dec 7, 2026",
+      "title": "Director, Internal Audit, IT",
+      "job_id": "1429089800",
+      "url": "https://careers.paramount.com/job/Nashville-Director%2C-Internal-Audit%2C-IT-TN-37201/1429089800/"
+    },
+    "1409283800": {
+      "first_seen": 0,
+      "posted": "Dec 7, 2026",
+      "title": "Multi Media Journalist",
+      "job_id": "1409283800",
+      "url": "https://careers.paramount.com/job/Denver-Multi-Media-Journalist-CO-80203/1409283800/"
+    },
+    "1437464700": {
+      "first_seen": 0,
+      "posted": "Dec 6, 2026",
+      "title": "Writer",
+      "job_id": "1437464700",
+      "url": "https://careers.paramount.com/job/New-York-Writer-NY-10019/1437464700/"
+    },
+    "1418818000": {
+      "first_seen": 0,
+      "posted": "Dec 6, 2026",
+      "title": "Art Director, Broadcast CBS Sports",
+      "job_id": "1418818000",
+      "url": "https://careers.paramount.com/job/New-York-Art-Director%2C-Broadcast-CBS-Sports-NY-10019/1418818000/"
+    },
+    "1428644500": {
+      "first_seen": 0,
+      "posted": "Dec 6, 2026",
+      "title": "Sr Counsel",
+      "job_id": "1428644500",
+      "url": "https://careers.paramount.com/job/New-York-Sr-Counsel-NY-10036/1428644500/"
+    },
+    "1428696700": {
+      "first_seen": 0,
+      "posted": "Dec 6, 2026",
+      "title": "Operations Technician - PT",
+      "job_id": "1428696700",
+      "url": "https://careers.paramount.com/job/Denver-Operations-Technician-PT-CO-80203/1428696700/"
+    },
+    "1428794600": {
+      "first_seen": 0,
+      "posted": "Dec 6, 2026",
+      "title": "Financial Analyst - Films",
+      "job_id": "1428794600",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Financial-Analyst-Films-CA-90038/1428794600/"
+    },
+    "1438719700": {
+      "first_seen": 0,
+      "posted": "Dec 6, 2026",
+      "title": "Executive Producer",
+      "job_id": "1438719700",
+      "url": "https://careers.paramount.com/job/San-Francisco-Executive-Producer-CA-94111/1438719700/"
+    },
+    "960493800": {
+      "first_seen": 0,
+      "posted": "Dec 6, 2026",
+      "title": "Freelance Production Assistant",
+      "job_id": "960493800",
+      "url": "https://careers.paramount.com/job/San-Francisco-Freelance-Production-Assistant-CA-94111/960493800/"
+    },
+    "1456256100": {
+      "first_seen": 0,
+      "posted": "Dec 6, 2026",
+      "title": "Multi-Skilled Journalist (Per Diem)",
+      "job_id": "1456256100",
+      "url": "https://careers.paramount.com/job/Chicago-Multi-Skilled-Journalist-%28Per-Diem%29-IL-60602/1456256100/"
+    },
+    "1428289500": {
+      "first_seen": 0,
+      "posted": "Dec 5, 2026",
+      "title": "Executive Assistant",
+      "job_id": "1428289500",
+      "url": "https://careers.paramount.com/job/New-York-Executive-Assistant-NY-10036/1428289500/"
+    },
+    "1438488500": {
+      "first_seen": 0,
+      "posted": "Dec 5, 2026",
+      "title": "Executive Assistant",
+      "job_id": "1438488500",
+      "url": "https://careers.paramount.com/job/Burbank-Executive-Assistant-CA-91502/1438488500/"
+    },
+    "1355021000": {
+      "first_seen": 0,
+      "posted": "Dec 5, 2026",
+      "title": "Anchor/MMJ Traffic",
+      "job_id": "1355021000",
+      "url": "https://careers.paramount.com/job/Denver-AnchorMMJ-Traffic-CO-80203/1355021000/"
+    },
+    "1427611800": {
+      "first_seen": 0,
+      "posted": "Dec 5, 2026",
+      "title": "Director, Internal Audit, IT",
+      "job_id": "1427611800",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Director%2C-Internal-Audit%2C-IT-CA-90038/1427611800/"
+    },
+    "1437423100": {
+      "first_seen": 0,
+      "posted": "Dec 5, 2026",
+      "title": "Executive Assistant, Design - Mountain View, California",
+      "job_id": "1437423100",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Executive-Assistant%2C-Design-Mountain-View%2C-California-CA-90038/1437423100/"
+    },
+    "1448627100": {
+      "first_seen": 0,
+      "posted": "Dec 5, 2026",
+      "title": "Senior Director, Accounting, CBS Studios",
+      "job_id": "1448627100",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Senior-Director%2C-Accounting%2C-CBS-Studios-CA-90038/1448627100/"
+    },
+    "1456199800": {
+      "first_seen": 0,
+      "posted": "Dec 5, 2026",
+      "title": "Meteorologist (per diem)",
+      "job_id": "1456199800",
+      "url": "https://careers.paramount.com/job/Southfield-Meteorologist-%28per-diem%29-MI-48033/1456199800/"
+    },
+    "1396171900": {
+      "first_seen": 0,
+      "posted": "Dec 4, 2026",
+      "title": "Director, Oracle Fusion Project and Portfolio Management",
+      "job_id": "1396171900",
+      "url": "https://careers.paramount.com/job/New-York-Director%2C-Oracle-Fusion-Project-and-Portfolio-Management-NY-10036/1396171900/"
+    },
+    "1455966100": {
+      "first_seen": 0,
+      "posted": "Dec 4, 2026",
+      "title": "Producer, DC Special Events & White House Unit",
+      "job_id": "1455966100",
+      "url": "https://careers.paramount.com/job/Washington-Producer%2C-DC-Special-Events-&-White-House-Unit-DC-20036/1455966100/"
+    },
+    "1374027700": {
+      "first_seen": 0,
+      "posted": "Dec 3, 2026",
+      "title": "Sr Live Event Technology Engineer",
+      "job_id": "1374027700",
+      "url": "https://careers.paramount.com/job/New-York-Sr-Live-Event-Technology-Engineer-NY-10036/1374027700/"
+    },
+    "1399253400": {
+      "first_seen": 0,
+      "posted": "Dec 3, 2026",
+      "title": "Account Executive",
+      "job_id": "1399253400",
+      "url": "https://careers.paramount.com/job/West-Sacramento-Account-Executive-CA-95605/1399253400/"
+    },
+    "1390820700": {
+      "first_seen": 0,
+      "posted": "Dec 2, 2026",
+      "title": "Lead Software Engineer",
+      "job_id": "1390820700",
+      "url": "https://careers.paramount.com/job/Burbank-Lead-Software-Engineer-CA-91505/1390820700/"
+    },
+    "1455261300": {
+      "first_seen": 0,
+      "posted": "Dec 2, 2026",
+      "title": "Director/Technical Director (per diem)",
+      "job_id": "1455261300",
+      "url": "https://careers.paramount.com/job/Chicago-DirectorTechnical-Director-%28per-diem%29-IL-60602/1455261300/"
+    },
+    "1407144800": {
+      "first_seen": 0,
+      "posted": "Dec 1, 2026",
+      "title": "Sr Data Engineer",
+      "job_id": "1407144800",
+      "url": "https://careers.paramount.com/job/New-York-Sr-Data-Engineer-NY-10036/1407144800/"
+    },
+    "1398622500": {
+      "first_seen": 0,
+      "posted": "Dec 1, 2026",
+      "title": "Sr. Software Engineer, Data Streaming Systems",
+      "job_id": "1398622500",
+      "url": "https://careers.paramount.com/job/Burbank-Sr_-Software-Engineer%2C-Data-Streaming-Systems-CA-91505/1398622500/"
+    },
+    "1398769100": {
+      "first_seen": 0,
+      "posted": "Dec 1, 2026",
+      "title": "Sr. Software Engineer Cloud infrastructure",
+      "job_id": "1398769100",
+      "url": "https://careers.paramount.com/job/Burbank-Sr_-Software-Engineer-Cloud-infrastructure-CA-91505/1398769100/"
+    },
+    "1398340500": {
+      "first_seen": 0,
+      "posted": "Dec 1, 2026",
+      "title": "Lead Software Engineer - Android",
+      "job_id": "1398340500",
+      "url": "https://careers.paramount.com/job/Burbank-Lead-Software-Engineer-Android-CA-91505/1398340500/"
+    },
+    "1390410500": {
+      "first_seen": 0,
+      "posted": "Dec 1, 2026",
+      "title": "Senior Data Engineer",
+      "job_id": "1390410500",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Senior-Data-Engineer-CA-90038/1390410500/"
+    },
+    "1446945700": {
+      "first_seen": 0,
+      "posted": "Dec 1, 2026",
+      "title": "Senior Manager, Global Marketing & Social Analytics",
+      "job_id": "1446945700",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Senior-Manager%2C-Global-Marketing-&-Social-Analytics-CA-90038/1446945700/"
+    },
+    "1398341800": {
+      "first_seen": 0,
+      "posted": "Dec 1, 2026",
+      "title": "Lead Software Engineer - Apple",
+      "job_id": "1398341800",
+      "url": "https://careers.paramount.com/job/San-Francisco-Lead-Software-Engineer-Apple-CA-94107/1398341800/"
+    },
+    "1454998100": {
+      "first_seen": 0,
+      "posted": "Dec 1, 2026",
+      "title": "Director, Business Operations and Strategy",
+      "job_id": "1454998100",
+      "url": "https://careers.paramount.com/job/New-York-Director%2C-Business-Operations-and-Strategy-NY-10036/1454998100/"
+    },
+    "1406780400": {
+      "first_seen": 0,
+      "posted": "Nov 30, 2026",
+      "title": "Lead DevOps Engineer",
+      "job_id": "1406780400",
+      "url": "https://careers.paramount.com/job/New-York-Lead-DevOps-Engineer-NY-10036/1406780400/"
+    },
+    "1389662800": {
+      "first_seen": 0,
+      "posted": "Nov 30, 2026",
+      "title": "Lead Software Engineer - Apple",
+      "job_id": "1389662800",
+      "url": "https://careers.paramount.com/job/San-Francisco-Lead-Software-Engineer-Apple-CA-94107/1389662800/"
+    },
+    "1454413500": {
+      "first_seen": 0,
+      "posted": "Nov 30, 2026",
+      "title": "Lead Software Engineer - CMS Platform",
+      "job_id": "1454413500",
+      "url": "https://careers.paramount.com/job/San-Francisco-Lead-Software-Engineer-CMS-Platform-CA-94107/1454413500/"
+    },
+    "1426633000": {
+      "first_seen": 0,
+      "posted": "Nov 29, 2026",
+      "title": "Account Executive, Sports",
+      "job_id": "1426633000",
+      "url": "https://careers.paramount.com/job/New-York-Account-Executive%2C-Sports-NY-10036/1426633000/"
+    },
+    "1349796700": {
+      "first_seen": 0,
+      "posted": "Nov 28, 2026",
+      "title": "Lead Engineer, Production Platforms",
+      "job_id": "1349796700",
+      "url": "https://careers.paramount.com/job/New-York-Lead-Engineer%2C-Production-Platforms-NY-10019/1349796700/"
+    },
+    "1446490000": {
+      "first_seen": 0,
+      "posted": "Nov 28, 2026",
+      "title": "Senior Software Engineer",
+      "job_id": "1446490000",
+      "url": "https://careers.paramount.com/job/New-York-Senior-Software-Engineer-NY-10036/1446490000/"
+    },
+    "1415935200": {
+      "first_seen": 0,
+      "posted": "Nov 28, 2026",
+      "title": "Anchor/Reporter Sports",
+      "job_id": "1415935200",
+      "url": "https://careers.paramount.com/job/Chicago-AnchorReporter-Sports-IL-60602/1415935200/"
+    },
+    "1363949300": {
+      "first_seen": 0,
+      "posted": "Nov 28, 2026",
+      "title": "Lead Enterprise Solution Analyst",
+      "job_id": "1363949300",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Lead-Enterprise-Solution-Analyst-CA-90038/1363949300/"
+    },
+    "1356036400": {
+      "first_seen": 0,
+      "posted": "Nov 28, 2026",
+      "title": "Sr Manager, Corporate Strategy",
+      "job_id": "1356036400",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Sr-Manager%2C-Corporate-Strategy-CA-90038/1356036400/"
+    },
+    "1435890800": {
+      "first_seen": 0,
+      "posted": "Nov 28, 2026",
+      "title": "VP, Compensation",
+      "job_id": "1435890800",
+      "url": "https://careers.paramount.com/job/Los-Angeles-VP%2C-Compensation-CA-90038/1435890800/"
+    },
+    "1435605800": {
+      "first_seen": 0,
+      "posted": "Nov 27, 2026",
+      "title": "Manager, Application Security and SOX IT (Oracle Fusion)",
+      "job_id": "1435605800",
+      "url": "https://careers.paramount.com/job/New-York-Manager%2C-Application-Security-and-SOX-IT-%28Oracle-Fusion%29-NY-10036/1435605800/"
+    },
+    "1425452300": {
+      "first_seen": 0,
+      "posted": "Nov 27, 2026",
+      "title": "Lead Data Scientist",
+      "job_id": "1425452300",
+      "url": "https://careers.paramount.com/job/New-York-Lead-Data-Scientist-NY-10036/1425452300/"
+    },
+    "1445014000": {
+      "first_seen": 0,
+      "posted": "Nov 27, 2026",
+      "title": "Account Executive",
+      "job_id": "1445014000",
+      "url": "https://careers.paramount.com/job/Atlanta-Account-Executive-GA-30345/1445014000/"
+    },
+    "1415367800": {
+      "first_seen": 0,
+      "posted": "Nov 27, 2026",
+      "title": "Assistant News Director",
+      "job_id": "1415367800",
+      "url": "https://careers.paramount.com/job/Atlanta-Assistant-News-Director-GA-30345/1415367800/"
+    },
+    "1435609300": {
+      "first_seen": 0,
+      "posted": "Nov 27, 2026",
+      "title": "Director, Finance Leadership Development Program",
+      "job_id": "1435609300",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Director%2C-Finance-Leadership-Development-Program-CA-90038/1435609300/"
+    },
+    "1425104500": {
+      "first_seen": 0,
+      "posted": "Nov 26, 2026",
+      "title": "Video Producer, The Free Press",
+      "job_id": "1425104500",
+      "url": "https://careers.paramount.com/job/New-York-Video-Producer%2C-The-Free-Press-NY-10036/1425104500/"
+    },
+    "1342930600": {
+      "first_seen": 0,
+      "posted": "Nov 26, 2026",
+      "title": "Manager, Pension Administration",
+      "job_id": "1342930600",
+      "url": "https://careers.paramount.com/job/New-York-Manager%2C-Pension-Administration-NY-10036/1342930600/"
+    },
+    "1424895700": {
+      "first_seen": 0,
+      "posted": "Nov 26, 2026",
+      "title": "Producer",
+      "job_id": "1424895700",
+      "url": "https://careers.paramount.com/job/Pittsburgh-Producer-PA-15222/1424895700/"
+    },
+    "1434982600": {
+      "first_seen": 0,
+      "posted": "Nov 26, 2026",
+      "title": "Technical Product Manager,  Live Services Automation",
+      "job_id": "1434982600",
+      "url": "https://careers.paramount.com/job/Burbank-Technical-Product-Manager%2C-Live-Services-Automation-CA-91505/1434982600/"
+    },
+    "1444707200": {
+      "first_seen": 0,
+      "posted": "Nov 26, 2026",
+      "title": "Entertainment Tonight - Social Media Producer, Instagram",
+      "job_id": "1444707200",
+      "url": "https://careers.paramount.com/job/Studio-City-Entertainment-Tonight-Social-Media-Producer%2C-Instagram-CA-91604/1444707200/"
+    },
+    "1424941500": {
+      "first_seen": 0,
+      "posted": "Nov 26, 2026",
+      "title": "Manager, Account Management",
+      "job_id": "1424941500",
+      "url": "https://careers.paramount.com/job/Studio-City-Manager%2C-Account-Management-CA-91604/1424941500/"
+    },
+    "1389058700": {
+      "first_seen": 0,
+      "posted": "Nov 26, 2026",
+      "title": "Director",
+      "job_id": "1389058700",
+      "url": "https://careers.paramount.com/job/San-Francisco-Director-CA-94111/1389058700/"
+    },
+    "1412871500": {
+      "first_seen": 0,
+      "posted": "Nov 25, 2026",
+      "title": "403(g) Maintenance Technician",
+      "job_id": "1412871500",
+      "url": "https://careers.paramount.com/job/New-York-403%28g%29-Maintenance-Technician-NY-10019/1412871500/"
+    },
+    "1434447900": {
+      "first_seen": 0,
+      "posted": "Nov 25, 2026",
+      "title": "Director, Marketing, Global Publishing",
+      "job_id": "1434447900",
+      "url": "https://careers.paramount.com/job/New-York-Director%2C-Marketing%2C-Global-Publishing-NY-10036/1434447900/"
+    },
+    "1434319700": {
+      "first_seen": 0,
+      "posted": "Nov 25, 2026",
+      "title": "Sr Manager, Special Sales, Publishing",
+      "job_id": "1434319700",
+      "url": "https://careers.paramount.com/job/New-York-Sr-Manager%2C-Special-Sales%2C-Publishing-NY-10036/1434319700/"
+    },
+    "1397036200": {
+      "first_seen": 0,
+      "posted": "Nov 25, 2026",
+      "title": "Lead Machine Learning Operations Engineer",
+      "job_id": "1397036200",
+      "url": "https://careers.paramount.com/job/Burbank-Lead-Machine-Learning-Operations-Engineer-CA-91505/1397036200/"
+    },
+    "1388434000": {
+      "first_seen": 0,
+      "posted": "Nov 25, 2026",
+      "title": "Lead Software Engineer, AI",
+      "job_id": "1388434000",
+      "url": "https://careers.paramount.com/job/Burbank-Lead-Software-Engineer%2C-AI-CA-91505/1388434000/"
+    },
+    "1388774900": {
+      "first_seen": 0,
+      "posted": "Nov 25, 2026",
+      "title": "Lead Software Engineer",
+      "job_id": "1388774900",
+      "url": "https://careers.paramount.com/job/Burbank-Lead-Software-Engineer-CA-91505/1388774900/"
+    },
+    "1453779600": {
+      "first_seen": 0,
+      "posted": "Nov 25, 2026",
+      "title": "Senior Director, Oracle EPM Cloud",
+      "job_id": "1453779600",
+      "url": "https://careers.paramount.com/job/New-York-Senior-Director%2C-Oracle-EPM-Cloud-NY-10036/1453779600/"
+    },
+    "1414418100": {
+      "first_seen": 0,
+      "posted": "Nov 24, 2026",
+      "title": "Data Engineering Manager",
+      "job_id": "1414418100",
+      "url": "https://careers.paramount.com/job/New-York-Data-Engineering-Manager-NY-10036/1414418100/"
+    },
+    "1443773500": {
+      "first_seen": 0,
+      "posted": "Nov 24, 2026",
+      "title": "Counsel, Global Experiences",
+      "job_id": "1443773500",
+      "url": "https://careers.paramount.com/job/Los-Angeles-Counsel%2C-Global-Experiences-CA-90038/1443773500/"
+    },
+    "1453267600": {
+      "first_seen": 0,
+      "posted": "Nov 24, 2026",
+      "title": "Reporter - PT",
+      "job_id": "1453267600",
+      "url": "https://careers.paramount.com/job/Studio-City-Reporter-PT-CA-91604/1453267600/"
+    },
+    "1387818000": {
+      "first_seen": 0,
+      "posted": "Nov 23, 2026",
+      "title": "Senior Machine Learning Operations Engineer, Agentic Systems Platform Engineering",
+      "job_id": "1387818000",
+      "url": "https://careers.paramount.com/job/Burbank-Senior-Machine-Learning-Operations-Engineer%2C-Agentic-Systems-Platform-Engineering-CA-91505/1387818000/"
+    },
+    "1395783700": {
+      "first_seen": 0,
+      "posted": "Nov 23, 2026",
+      "title": "Lead Software Engineer - Android",
+      "job_id": "1395783700",
+      "url": "https://careers.paramount.com/job/San-Francisco-Lead-Software-Engineer-Android-CA-94107/1395783700/"
+    },
+    "1453029200": {
+      "first_seen": 0,
+      "posted": "Nov 23, 2026",
+      "title": "Creative Services Content Manager",
+      "job_id": "1453029200",
+      "url": "https://careers.paramount.com/job/Baltimore-Creative-Services-Content-Manager-MD-21211/1453029200/"
+    }
+  }
+}

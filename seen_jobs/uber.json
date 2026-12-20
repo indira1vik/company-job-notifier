@@ -1,0 +1,1324 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "uber"
+  },
+  "jobs": {
+    "306827": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Software Engineer - Eats for Business",
+      "job_id": "306827",
+      "url": "https://jobs.uber.com/en/jobs/306827/"
+    },
+    "306831": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Staff Software Engineer",
+      "job_id": "306831",
+      "url": "https://jobs.uber.com/en/jobs/306831/"
+    },
+    "303601": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Software Engineer II, iOS- Maps Mobile Platform",
+      "job_id": "303601",
+      "url": "https://jobs.uber.com/en/jobs/303601/"
+    },
+    "305036": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Software Engineer",
+      "job_id": "305036",
+      "url": "https://jobs.uber.com/en/jobs/305036/"
+    },
+    "305740": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Software Engineer II",
+      "job_id": "305740",
+      "url": "https://jobs.uber.com/en/jobs/305740/"
+    },
+    "305444": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Software Engineer - Engineer",
+      "job_id": "305444",
+      "url": "https://jobs.uber.com/en/jobs/305444/"
+    },
+    "305644": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Partner Engineer",
+      "job_id": "305644",
+      "url": "https://jobs.uber.com/en/jobs/305644/"
+    },
+    "306231": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Sr Software Engineer - AI Agent Platform",
+      "job_id": "306231",
+      "url": "https://jobs.uber.com/en/jobs/306231/"
+    },
+    "305880": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Sr Software Engineer - Host Networking",
+      "job_id": "305880",
+      "url": "https://jobs.uber.com/en/jobs/305880/"
+    },
+    "305660": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Software Engineer II \u2014 Streaming Platform",
+      "job_id": "305660",
+      "url": "https://jobs.uber.com/en/jobs/305660/"
+    },
+    "304082": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr Software Engineer - FullStack  Engineer",
+      "job_id": "304082",
+      "url": "https://jobs.uber.com/en/jobs/304082/"
+    },
+    "305791": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Staff Software Engineer - Engineer",
+      "job_id": "305791",
+      "url": "https://jobs.uber.com/en/jobs/305791/"
+    },
+    "306174": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr Applied Scientist",
+      "job_id": "306174",
+      "url": "https://jobs.uber.com/en/jobs/306174/"
+    },
+    "304866": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr Software Engineer - Compute",
+      "job_id": "304866",
+      "url": "https://jobs.uber.com/en/jobs/304866/"
+    },
+    "302448": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr Software Engineer - Android",
+      "job_id": "302448",
+      "url": "https://jobs.uber.com/en/jobs/302448/"
+    },
+    "304305": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Staff Software Engineer - Code Hosting & Merge",
+      "job_id": "304305",
+      "url": "https://jobs.uber.com/en/jobs/304305/"
+    },
+    "305846": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Staff Software Engineer - Search Platform",
+      "job_id": "305846",
+      "url": "https://jobs.uber.com/en/jobs/305846/"
+    },
+    "302677": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr Staff Scientist - Mobility Marketplace",
+      "job_id": "302677",
+      "url": "https://jobs.uber.com/en/jobs/302677/"
+    },
+    "303886": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Staff Software Engineer, Core Services ProdEng",
+      "job_id": "303886",
+      "url": "https://jobs.uber.com/en/jobs/303886/"
+    },
+    "301984": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Sr Scientist, Tech - Science",
+      "job_id": "301984",
+      "url": "https://jobs.uber.com/en/jobs/301984/"
+    },
+    "303114": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Staff Machine Learning Engineer - Risk and Trust",
+      "job_id": "303114",
+      "url": "https://jobs.uber.com/en/jobs/303114/"
+    },
+    "302533": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Software Engineer II",
+      "job_id": "302533",
+      "url": "https://jobs.uber.com/en/jobs/302533/"
+    },
+    "305516": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Engineering Manager II, Systems Engineering",
+      "job_id": "305516",
+      "url": "https://jobs.uber.com/en/jobs/305516/"
+    },
+    "305676": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Embedded Engineer - Build, CI/CD and Release",
+      "job_id": "305676",
+      "url": "https://jobs.uber.com/en/jobs/305676/"
+    },
+    "301475": {
+      "first_seen": 0,
+      "posted": "2026-08-05",
+      "title": "Machine Learning Engineer II - Semantics, AV Labs",
+      "job_id": "301475",
+      "url": "https://jobs.uber.com/en/jobs/301475/"
+    },
+    "301948": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Staff Embedded Engineer",
+      "job_id": "301948",
+      "url": "https://jobs.uber.com/en/jobs/301948/"
+    },
+    "304505": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Security Technologist I - Technical Security",
+      "job_id": "304505",
+      "url": "https://jobs.uber.com/en/jobs/304505/"
+    },
+    "305662": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Staff Machine Learning Engineer- Delivery Search",
+      "job_id": "305662",
+      "url": "https://jobs.uber.com/en/jobs/305662/"
+    },
+    "304964": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr Software Engineer - Presto Team",
+      "job_id": "304964",
+      "url": "https://jobs.uber.com/en/jobs/304964/"
+    },
+    "303492": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Sr Software Engineer - Developer Platform",
+      "job_id": "303492",
+      "url": "https://jobs.uber.com/en/jobs/303492/"
+    },
+    "302456": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Sr Staff Engineer - Uber One",
+      "job_id": "302456",
+      "url": "https://jobs.uber.com/en/jobs/302456/"
+    },
+    "304922": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Software Engineer II - Backend",
+      "job_id": "304922",
+      "url": "https://jobs.uber.com/en/jobs/304922/"
+    },
+    "154538": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Senior Staff Software Engineer - Financial Products (Backend)",
+      "job_id": "154538",
+      "url": "https://jobs.uber.com/en/jobs/154538/"
+    },
+    "305152": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Sr Software Engineer - AV Labs",
+      "job_id": "305152",
+      "url": "https://jobs.uber.com/en/jobs/305152/"
+    },
+    "304088": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Sr Embedded Engineer, Vehicle Diagnostics and Monitoring",
+      "job_id": "304088",
+      "url": "https://jobs.uber.com/en/jobs/304088/"
+    },
+    "301149": {
+      "first_seen": 0,
+      "posted": "2026-07-28",
+      "title": "Staff System Engineer - AV Labs",
+      "job_id": "301149",
+      "url": "https://jobs.uber.com/en/jobs/301149/"
+    },
+    "302686": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Sr Software Engineer - Location & Sensors",
+      "job_id": "302686",
+      "url": "https://jobs.uber.com/en/jobs/302686/"
+    },
+    "303171": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Staff Software Engineer - Engineer",
+      "job_id": "303171",
+      "url": "https://jobs.uber.com/en/jobs/303171/"
+    },
+    "303177": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Software Engineer II - Engineer",
+      "job_id": "303177",
+      "url": "https://jobs.uber.com/en/jobs/303177/"
+    },
+    "305659": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Sr Software Engineer - Computer Vision",
+      "job_id": "305659",
+      "url": "https://jobs.uber.com/en/jobs/305659/"
+    },
+    "160305": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Staff Machine Learning Engineer - Freight Mobility Marketplace",
+      "job_id": "160305",
+      "url": "https://jobs.uber.com/en/jobs/160305/"
+    },
+    "301705": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Sr Scientist, Tech - Science",
+      "job_id": "301705",
+      "url": "https://jobs.uber.com/en/jobs/301705/"
+    },
+    "301985": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Staff ML Engineer (Optimization)",
+      "job_id": "301985",
+      "url": "https://jobs.uber.com/en/jobs/301985/"
+    },
+    "305229": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Machine Learning Engineer II",
+      "job_id": "305229",
+      "url": "https://jobs.uber.com/en/jobs/305229/"
+    },
+    "154758": {
+      "first_seen": 0,
+      "posted": "2026-06-19",
+      "title": "Applications Developer II - ServiceNow",
+      "job_id": "154758",
+      "url": "https://jobs.uber.com/en/jobs/154758/"
+    },
+    "302445": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Sr Software Engineer - Backend, Consumer Structural Pricing",
+      "job_id": "302445",
+      "url": "https://jobs.uber.com/en/jobs/302445/"
+    },
+    "156955": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Engineering Manager II, Ranking and Recommendations, Grocery and Retail",
+      "job_id": "156955",
+      "url": "https://jobs.uber.com/en/jobs/156955/"
+    },
+    "157796": {
+      "first_seen": 0,
+      "posted": "2026-06-19",
+      "title": "Sr Machine Learning Engineer \u2013 Semantics - AV Labs",
+      "job_id": "157796",
+      "url": "https://jobs.uber.com/en/jobs/157796/"
+    },
+    "301906": {
+      "first_seen": 0,
+      "posted": "2026-09-12",
+      "title": "Senior Electrical Engineer",
+      "job_id": "301906",
+      "url": "https://jobs.uber.com/en/jobs/301906/"
+    },
+    "301090": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Staff Software Engineer - ML AV Labs",
+      "job_id": "301090",
+      "url": "https://jobs.uber.com/en/jobs/301090/"
+    },
+    "146988": {
+      "first_seen": 0,
+      "posted": "2026-06-19",
+      "title": "Sr Staff ML Engineer - Applied AI",
+      "job_id": "146988",
+      "url": "https://jobs.uber.com/en/jobs/146988/"
+    },
+    "302250": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Sr Staff Security Engineer - Engineer",
+      "job_id": "302250",
+      "url": "https://jobs.uber.com/en/jobs/302250/"
+    },
+    "304061": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Sr Staff Security Engineer - Enterprise Security",
+      "job_id": "304061",
+      "url": "https://jobs.uber.com/en/jobs/304061/"
+    },
+    "303297": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Staff Machine Learning Engineer - Rider Intelligence",
+      "job_id": "303297",
+      "url": "https://jobs.uber.com/en/jobs/303297/"
+    },
+    "160163": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Sr Applications Developer - Oracle Recruiting",
+      "job_id": "160163",
+      "url": "https://jobs.uber.com/en/jobs/160163/"
+    },
+    "302866": {
+      "first_seen": 0,
+      "posted": "2026-10-31",
+      "title": "Senior Scientist - Mobility Marketplace (Multiple Teams)",
+      "job_id": "302866",
+      "url": "https://jobs.uber.com/en/jobs/302866/"
+    },
+    "300940": {
+      "first_seen": 0,
+      "posted": "2026-08-13",
+      "title": "Senior Software Engineer \u2013 ML Infra",
+      "job_id": "300940",
+      "url": "https://jobs.uber.com/en/jobs/300940/"
+    },
+    "303600": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Sr Machine Learning Engineer- Maps Optimization",
+      "job_id": "303600",
+      "url": "https://jobs.uber.com/en/jobs/303600/"
+    },
+    "302534": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Software Engineer II",
+      "job_id": "302534",
+      "url": "https://jobs.uber.com/en/jobs/302534/"
+    },
+    "303633": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Manager II, Engineering - Engineer",
+      "job_id": "303633",
+      "url": "https://jobs.uber.com/en/jobs/303633/"
+    },
+    "303369": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Sr Software Engineer - Engineer",
+      "job_id": "303369",
+      "url": "https://jobs.uber.com/en/jobs/303369/"
+    },
+    "156038": {
+      "first_seen": 0,
+      "posted": "2026-10-10",
+      "title": "Sr Software Engineer, Merchant Intel 2",
+      "job_id": "156038",
+      "url": "https://jobs.uber.com/en/jobs/156038/"
+    },
+    "302747": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Sr Software Engineer - Engineer",
+      "job_id": "302747",
+      "url": "https://jobs.uber.com/en/jobs/302747/"
+    },
+    "302537": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Manager II, Science - Delivery Logistics",
+      "job_id": "302537",
+      "url": "https://jobs.uber.com/en/jobs/302537/"
+    },
+    "158833": {
+      "first_seen": 0,
+      "posted": "2026-06-19",
+      "title": "Senior Hardware R&D Technician - AV Labs",
+      "job_id": "158833",
+      "url": "https://jobs.uber.com/en/jobs/158833/"
+    },
+    "301949": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Senior Embedded Engineer",
+      "job_id": "301949",
+      "url": "https://jobs.uber.com/en/jobs/301949/"
+    },
+    "304981": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Staff MLE",
+      "job_id": "304981",
+      "url": "https://jobs.uber.com/en/jobs/304981/"
+    },
+    "302536": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Sr Software Engineer - Experimentation",
+      "job_id": "302536",
+      "url": "https://jobs.uber.com/en/jobs/302536/"
+    },
+    "300578": {
+      "first_seen": 0,
+      "posted": "2026-08-12",
+      "title": "Staff Software Engineer - Marketplace Segmentation",
+      "job_id": "300578",
+      "url": "https://jobs.uber.com/en/jobs/300578/"
+    },
+    "302082": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Sr Security Technologist - Incident Commander",
+      "job_id": "302082",
+      "url": "https://jobs.uber.com/en/jobs/302082/"
+    },
+    "305035": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Staff Software Engineer - Engineer",
+      "job_id": "305035",
+      "url": "https://jobs.uber.com/en/jobs/305035/"
+    },
+    "306008": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Software Engineer II - AV Labs - Platform",
+      "job_id": "306008",
+      "url": "https://jobs.uber.com/en/jobs/306008/"
+    },
+    "305926": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Staff Software Engineer - Merchant Leads Engagement",
+      "job_id": "305926",
+      "url": "https://jobs.uber.com/en/jobs/305926/"
+    },
+    "305984": {
+      "first_seen": 0,
+      "posted": "2026-12-13",
+      "title": "Staff Software Engineer, Applied AI (Uber Mobility)",
+      "job_id": "305984",
+      "url": "https://jobs.uber.com/en/jobs/305984/"
+    },
+    "305856": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Sr Software Engineer - Streaming Network",
+      "job_id": "305856",
+      "url": "https://jobs.uber.com/en/jobs/305856/"
+    },
+    "305295": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Scientist II, Tech",
+      "job_id": "305295",
+      "url": "https://jobs.uber.com/en/jobs/305295/"
+    },
+    "304958": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Sr Software Engineer - ML Engineer",
+      "job_id": "304958",
+      "url": "https://jobs.uber.com/en/jobs/304958/"
+    },
+    "303487": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Staff Software Engineer \u2013 Android Build Infrastructure",
+      "job_id": "303487",
+      "url": "https://jobs.uber.com/en/jobs/303487/"
+    },
+    "304777": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Senior Software Engineer, Distributed Storage (Docstore & TiDB)",
+      "job_id": "304777",
+      "url": "https://jobs.uber.com/en/jobs/304777/"
+    },
+    "304856": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Sr Software Engineer",
+      "job_id": "304856",
+      "url": "https://jobs.uber.com/en/jobs/304856/"
+    },
+    "305364": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Senior Engineering Manager, Agentic AI Security",
+      "job_id": "305364",
+      "url": "https://jobs.uber.com/en/jobs/305364/"
+    },
+    "303402": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Software Engineer II (Backend) - Fulfillment Shopping",
+      "job_id": "303402",
+      "url": "https://jobs.uber.com/en/jobs/303402/"
+    },
+    "302501": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Staff Security Engineer - Engineer",
+      "job_id": "302501",
+      "url": "https://jobs.uber.com/en/jobs/302501/"
+    },
+    "303000": {
+      "first_seen": 0,
+      "posted": "2026-11-14",
+      "title": "Staff Technical Program Manager - Program Management (Tech)",
+      "job_id": "303000",
+      "url": "https://jobs.uber.com/en/jobs/303000/"
+    },
+    "305047": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr Security Engineer - Engineer",
+      "job_id": "305047",
+      "url": "https://jobs.uber.com/en/jobs/305047/"
+    },
+    "304221": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Staff Engineer - Machine Learning",
+      "job_id": "304221",
+      "url": "https://jobs.uber.com/en/jobs/304221/"
+    },
+    "302495": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Staff Security Engineer",
+      "job_id": "302495",
+      "url": "https://jobs.uber.com/en/jobs/302495/"
+    },
+    "149797": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Senior Staff Machine Learning Engineer - Core Services Engineering",
+      "job_id": "149797",
+      "url": "https://jobs.uber.com/en/jobs/149797/"
+    },
+    "302443": {
+      "first_seen": 0,
+      "posted": "2026-10-17",
+      "title": "Sr Software Engineer - Eater Real Time Pricing",
+      "job_id": "302443",
+      "url": "https://jobs.uber.com/en/jobs/302443/"
+    },
+    "303604": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Sr Staff Security Engineer",
+      "job_id": "303604",
+      "url": "https://jobs.uber.com/en/jobs/303604/"
+    },
+    "305211": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Principal Engineer - Ads",
+      "job_id": "305211",
+      "url": "https://jobs.uber.com/en/jobs/305211/"
+    },
+    "301347": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Sr Software Engineer - ML Infra/Backend AV Labs",
+      "job_id": "301347",
+      "url": "https://jobs.uber.com/en/jobs/301347/"
+    },
+    "304060": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Sr Software Engineer - Web Platform",
+      "job_id": "304060",
+      "url": "https://jobs.uber.com/en/jobs/304060/"
+    },
+    "302457": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Sr Staff Software Engineer",
+      "job_id": "302457",
+      "url": "https://jobs.uber.com/en/jobs/302457/"
+    },
+    "303599": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Sr Software Engineer -Geocore",
+      "job_id": "303599",
+      "url": "https://jobs.uber.com/en/jobs/303599/"
+    },
+    "304720": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Staff Software Engineer - Uber Health",
+      "job_id": "304720",
+      "url": "https://jobs.uber.com/en/jobs/304720/"
+    },
+    "304217": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Sr Software Engineer - ML Infrastructure",
+      "job_id": "304217",
+      "url": "https://jobs.uber.com/en/jobs/304217/"
+    },
+    "303999": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Sr Machine Learning Engineer- Delivery Marketplace",
+      "job_id": "303999",
+      "url": "https://jobs.uber.com/en/jobs/303999/"
+    },
+    "304801": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "304801",
+      "url": "https://jobs.uber.com/en/jobs/304801/"
+    },
+    "302446": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Sr Machine Learning Engineer - Consumer Incentives",
+      "job_id": "302446",
+      "url": "https://jobs.uber.com/en/jobs/302446/"
+    },
+    "154689": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Application Developer \u2013 Atlassian",
+      "job_id": "154689",
+      "url": "https://jobs.uber.com/en/jobs/154689/"
+    },
+    "303431": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Staff Software Engineer - Autonomous Verification Platform",
+      "job_id": "303431",
+      "url": "https://jobs.uber.com/en/jobs/303431/"
+    },
+    "155034": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Sr Staff Engineer - Communications Platform (Conversational AI)",
+      "job_id": "155034",
+      "url": "https://jobs.uber.com/en/jobs/155034/"
+    },
+    "304972": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Software Engineer II - Data Engineering",
+      "job_id": "304972",
+      "url": "https://jobs.uber.com/en/jobs/304972/"
+    },
+    "304930": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Sr Machine Learning Engineer",
+      "job_id": "304930",
+      "url": "https://jobs.uber.com/en/jobs/304930/"
+    },
+    "303542": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Sr Staff Engineer - Backend",
+      "job_id": "303542",
+      "url": "https://jobs.uber.com/en/jobs/303542/"
+    },
+    "302997": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Staff Software Engineer - AV labs",
+      "job_id": "302997",
+      "url": "https://jobs.uber.com/en/jobs/302997/"
+    },
+    "300516": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Sr Software Engineer - AV Labs",
+      "job_id": "300516",
+      "url": "https://jobs.uber.com/en/jobs/300516/"
+    },
+    "300766": {
+      "first_seen": 0,
+      "posted": "2026-08-11",
+      "title": "Staff Software Engineer - AV Labs",
+      "job_id": "300766",
+      "url": "https://jobs.uber.com/en/jobs/300766/"
+    },
+    "150193": {
+      "first_seen": 0,
+      "posted": "2026-07-07",
+      "title": "Senior Staff Software Engineer - Financial Products (Backend)",
+      "job_id": "150193",
+      "url": "https://jobs.uber.com/en/jobs/150193/"
+    },
+    "300777": {
+      "first_seen": 0,
+      "posted": "2026-09-04",
+      "title": "Sr Software Engineer (C++) - AV Labs",
+      "job_id": "300777",
+      "url": "https://jobs.uber.com/en/jobs/300777/"
+    },
+    "304375": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Sr Applied Scientist",
+      "job_id": "304375",
+      "url": "https://jobs.uber.com/en/jobs/304375/"
+    },
+    "306015": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Staff Scientist, Marketplace (Multiple Teams)",
+      "job_id": "306015",
+      "url": "https://jobs.uber.com/en/jobs/306015/"
+    },
+    "304047": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Staff Software Engineer - Engineer",
+      "job_id": "304047",
+      "url": "https://jobs.uber.com/en/jobs/304047/"
+    },
+    "305657": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Sr Manager, Engineering (Backend and ML/AI)",
+      "job_id": "305657",
+      "url": "https://jobs.uber.com/en/jobs/305657/"
+    },
+    "303474": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Machine Learning Engineer II, Pricing",
+      "job_id": "303474",
+      "url": "https://jobs.uber.com/en/jobs/303474/"
+    },
+    "149191": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Sr. Staff Engineer (GenAI)",
+      "job_id": "149191",
+      "url": "https://jobs.uber.com/en/jobs/149191/"
+    },
+    "302541": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Software Engineer II",
+      "job_id": "302541",
+      "url": "https://jobs.uber.com/en/jobs/302541/"
+    },
+    "304864": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Sr. Staff Machine Learning Engineer - AV Labs",
+      "job_id": "304864",
+      "url": "https://jobs.uber.com/en/jobs/304864/"
+    },
+    "305794": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Staff Technical Program Manager",
+      "job_id": "305794",
+      "url": "https://jobs.uber.com/en/jobs/305794/"
+    },
+    "305858": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Software Engineer II, Data Infrastructure - AV Labs",
+      "job_id": "305858",
+      "url": "https://jobs.uber.com/en/jobs/305858/"
+    },
+    "303960": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Staff Electrical Engineer",
+      "job_id": "303960",
+      "url": "https://jobs.uber.com/en/jobs/303960/"
+    },
+    "301346": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Staff Software Engineer - ML Infra",
+      "job_id": "301346",
+      "url": "https://jobs.uber.com/en/jobs/301346/"
+    },
+    "304979": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Sr Staff MLE",
+      "job_id": "304979",
+      "url": "https://jobs.uber.com/en/jobs/304979/"
+    },
+    "304002": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Manager II, Engineering - AV Marketplace",
+      "job_id": "304002",
+      "url": "https://jobs.uber.com/en/jobs/304002/"
+    },
+    "302684": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Sr Software Engineer - Engineer",
+      "job_id": "302684",
+      "url": "https://jobs.uber.com/en/jobs/302684/"
+    },
+    "302459": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Sr Software Engineer - Delivery Matching",
+      "job_id": "302459",
+      "url": "https://jobs.uber.com/en/jobs/302459/"
+    },
+    "304740": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Staff Machine Learning Engineer",
+      "job_id": "304740",
+      "url": "https://jobs.uber.com/en/jobs/304740/"
+    },
+    "302821": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Scientist II - Mobility Marketplace (Multiple Teams)",
+      "job_id": "302821",
+      "url": "https://jobs.uber.com/en/jobs/302821/"
+    },
+    "303364": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Staff Machine Learning Engineer - Pricing",
+      "job_id": "303364",
+      "url": "https://jobs.uber.com/en/jobs/303364/"
+    },
+    "301980": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Staff Machine Learning Engineer",
+      "job_id": "301980",
+      "url": "https://jobs.uber.com/en/jobs/301980/"
+    },
+    "300939": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Sr Software Engineer - Engineer",
+      "job_id": "300939",
+      "url": "https://jobs.uber.com/en/jobs/300939/"
+    },
+    "157628": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Enterprise Applications Developer",
+      "job_id": "157628",
+      "url": "https://jobs.uber.com/en/jobs/157628/"
+    },
+    "304893": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Senior Engineering Manager, Production Engineering",
+      "job_id": "304893",
+      "url": "https://jobs.uber.com/en/jobs/304893/"
+    },
+    "304160": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Staff Software Engineer \u2013 Service Mesh & Networking",
+      "job_id": "304160",
+      "url": "https://jobs.uber.com/en/jobs/304160/"
+    },
+    "304084": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Sr Software Engineer - Engineer",
+      "job_id": "304084",
+      "url": "https://jobs.uber.com/en/jobs/304084/"
+    },
+    "303962": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Senior Embedded Engineer, MCU Firmware",
+      "job_id": "303962",
+      "url": "https://jobs.uber.com/en/jobs/303962/"
+    },
+    "305519": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Scientist II - Delivery Marketplace (Multiple Teams)",
+      "job_id": "305519",
+      "url": "https://jobs.uber.com/en/jobs/305519/"
+    },
+    "305843": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Manager II, Engineering - Engineer",
+      "job_id": "305843",
+      "url": "https://jobs.uber.com/en/jobs/305843/"
+    },
+    "303355": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Sr Staff Software Engineer",
+      "job_id": "303355",
+      "url": "https://jobs.uber.com/en/jobs/303355/"
+    },
+    "306132": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sr Quality Engineer",
+      "job_id": "306132",
+      "url": "https://jobs.uber.com/en/jobs/306132/"
+    },
+    "306128": {
+      "first_seen": 0,
+      "posted": "2026-12-12",
+      "title": "Sr Staff Engineer - Production Engineering",
+      "job_id": "306128",
+      "url": "https://jobs.uber.com/en/jobs/306128/"
+    },
+    "303784": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Software Engineer II",
+      "job_id": "303784",
+      "url": "https://jobs.uber.com/en/jobs/303784/"
+    },
+    "304218": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Sr Software Engineer - Data Infrastructure",
+      "job_id": "304218",
+      "url": "https://jobs.uber.com/en/jobs/304218/"
+    },
+    "303785": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Principal Engineer - ML / AI \u2013 Foundation Models",
+      "job_id": "303785",
+      "url": "https://jobs.uber.com/en/jobs/303785/"
+    },
+    "303126": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Principal Engineer - Security Foundation",
+      "job_id": "303126",
+      "url": "https://jobs.uber.com/en/jobs/303126/"
+    },
+    "305520": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Scientist - Delivery Marketplace (Multiple Teams)",
+      "job_id": "305520",
+      "url": "https://jobs.uber.com/en/jobs/305520/"
+    },
+    "303598": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Sr Machine Learning Engineer",
+      "job_id": "303598",
+      "url": "https://jobs.uber.com/en/jobs/303598/"
+    },
+    "303946": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Sr Software Engineer",
+      "job_id": "303946",
+      "url": "https://jobs.uber.com/en/jobs/303946/"
+    },
+    "304506": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Manager II, Security Engineering - Engineer",
+      "job_id": "304506",
+      "url": "https://jobs.uber.com/en/jobs/304506/"
+    },
+    "302259": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Staff Security Engineer - Engineer",
+      "job_id": "302259",
+      "url": "https://jobs.uber.com/en/jobs/302259/"
+    },
+    "302340": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Sr Security Technologist - Mergers & Acquisitions",
+      "job_id": "302340",
+      "url": "https://jobs.uber.com/en/jobs/302340/"
+    },
+    "158936": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Staff Machine Learning Engineer - Semantics - AV Labs",
+      "job_id": "158936",
+      "url": "https://jobs.uber.com/en/jobs/158936/"
+    },
+    "304924": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Sr. New Product Technology Program Manager",
+      "job_id": "304924",
+      "url": "https://jobs.uber.com/en/jobs/304924/"
+    },
+    "304857": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Sr Machine Learning Engineer",
+      "job_id": "304857",
+      "url": "https://jobs.uber.com/en/jobs/304857/"
+    },
+    "303030": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Manufacturing Design Engineer",
+      "job_id": "303030",
+      "url": "https://jobs.uber.com/en/jobs/303030/"
+    },
+    "304226": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Sr Software Engineer",
+      "job_id": "304226",
+      "url": "https://jobs.uber.com/en/jobs/304226/"
+    },
+    "302447": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Sr Software Engineer - Backend- Memberships",
+      "job_id": "302447",
+      "url": "https://jobs.uber.com/en/jobs/302447/"
+    },
+    "302743": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Principal Engineer, UAIS",
+      "job_id": "302743",
+      "url": "https://jobs.uber.com/en/jobs/302743/"
+    },
+    "303718": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Sr Software Engineer",
+      "job_id": "303718",
+      "url": "https://jobs.uber.com/en/jobs/303718/"
+    },
+    "303719": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Sr Manager, Applied Science",
+      "job_id": "303719",
+      "url": "https://jobs.uber.com/en/jobs/303719/"
+    },
+    "301681": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Staff Scientist - Earner Program Logistics",
+      "job_id": "301681",
+      "url": "https://jobs.uber.com/en/jobs/301681/"
+    },
+    "303285": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Sr Staff Engineer - Engineer",
+      "job_id": "303285",
+      "url": "https://jobs.uber.com/en/jobs/303285/"
+    },
+    "303031": {
+      "first_seen": 0,
+      "posted": "2026-09-26",
+      "title": "Staff Mechanical Design Engineer - Sensor Cleaning",
+      "job_id": "303031",
+      "url": "https://jobs.uber.com/en/jobs/303031/"
+    },
+    "302991": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Software Engineer II, Data Infrastructure - AV Labs",
+      "job_id": "302991",
+      "url": "https://jobs.uber.com/en/jobs/302991/"
+    },
+    "301909": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Senior Technical Program Manager - Hardware",
+      "job_id": "301909",
+      "url": "https://jobs.uber.com/en/jobs/301909/"
+    },
+    "302384": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Sr Software Engineer - Engineer",
+      "job_id": "302384",
+      "url": "https://jobs.uber.com/en/jobs/302384/"
+    },
+    "301547": {
+      "first_seen": 0,
+      "posted": "2026-09-04",
+      "title": "Sr Software Engineer, MLE - AV Labs",
+      "job_id": "301547",
+      "url": "https://jobs.uber.com/en/jobs/301547/"
+    },
+    "301950": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Staff Technical Program Manager - Hardware",
+      "job_id": "301950",
+      "url": "https://jobs.uber.com/en/jobs/301950/"
+    },
+    "304859": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Sr Software Engineer",
+      "job_id": "304859",
+      "url": "https://jobs.uber.com/en/jobs/304859/"
+    },
+    "157820": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Application Engineer, AV & Collaboration Platforms",
+      "job_id": "157820",
+      "url": "https://jobs.uber.com/en/jobs/157820/"
+    },
+    "302639": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Software Engineer II - Android",
+      "job_id": "302639",
+      "url": "https://jobs.uber.com/en/jobs/302639/"
+    },
+    "302786": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Sr Manager, Science - Merchant",
+      "job_id": "302786",
+      "url": "https://jobs.uber.com/en/jobs/302786/"
+    },
+    "303938": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Sr Staff Machine Learning Engineer- Consumer Incentives",
+      "job_id": "303938",
+      "url": "https://jobs.uber.com/en/jobs/303938/"
+    },
+    "302497": {
+      "first_seen": 0,
+      "posted": "2026-10-03",
+      "title": "Security Engineer II - Design Review / Threat Modelling",
+      "job_id": "302497",
+      "url": "https://jobs.uber.com/en/jobs/302497/"
+    },
+    "303472": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Software Engineer II (Backend) - Fares Platform",
+      "job_id": "303472",
+      "url": "https://jobs.uber.com/en/jobs/303472/"
+    },
+    "302880": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Program Manager II, Tech - Technical Operations",
+      "job_id": "302880",
+      "url": "https://jobs.uber.com/en/jobs/302880/"
+    },
+    "302491": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Sr Staff Technical Program Manager - Program Management (Tech)",
+      "job_id": "302491",
+      "url": "https://jobs.uber.com/en/jobs/302491/"
+    },
+    "153215": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Senior Staff Engineer (Backend) Core Services Eng",
+      "job_id": "153215",
+      "url": "https://jobs.uber.com/en/jobs/153215/"
+    },
+    "303961": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Electrical Engineer II",
+      "job_id": "303961",
+      "url": "https://jobs.uber.com/en/jobs/303961/"
+    },
+    "300477": {
+      "first_seen": 0,
+      "posted": "2026-07-14",
+      "title": "Software Engineer II - AV Labs",
+      "job_id": "300477",
+      "url": "https://jobs.uber.com/en/jobs/300477/"
+    },
+    "301096": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Staff Quality Engineer",
+      "job_id": "301096",
+      "url": "https://jobs.uber.com/en/jobs/301096/"
+    },
+    "301156": {
+      "first_seen": 0,
+      "posted": "2026-08-11",
+      "title": "Machine Learning Engineer II - AV Labs",
+      "job_id": "301156",
+      "url": "https://jobs.uber.com/en/jobs/301156/"
+    },
+    "301146": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Sr System Engineer - AV Labs",
+      "job_id": "301146",
+      "url": "https://jobs.uber.com/en/jobs/301146/"
+    },
+    "145860": {
+      "first_seen": 0,
+      "posted": "2026-07-17",
+      "title": "Staff Machine Learning Engineer - Applied AI",
+      "job_id": "145860",
+      "url": "https://jobs.uber.com/en/jobs/145860/"
+    },
+    "303258": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Senior Software Engineer (Web Frontend) - Mobility Verticals",
+      "job_id": "303258",
+      "url": "https://jobs.uber.com/en/jobs/303258/"
+    },
+    "304214": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Senior Machine Learning Engineer - Pricing",
+      "job_id": "304214",
+      "url": "https://jobs.uber.com/en/jobs/304214/"
+    },
+    "301981": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Sr Machine Learning Engineer",
+      "job_id": "301981",
+      "url": "https://jobs.uber.com/en/jobs/301981/"
+    }
+  }
+}

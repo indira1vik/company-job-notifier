@@ -1,0 +1,2661 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "databricks"
+  },
+  "jobs": {
+    "8688861002": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Accounting Data & Technology Manager",
+      "job_id": "8688861002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8688861002"
+    },
+    "8756154002": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Accounting Manager, Accounts Receivable",
+      "job_id": "8756154002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8756154002"
+    },
+    "8410762002": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
+      "job_id": "8410762002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002"
+    },
+    "8931449002": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+      "job_id": "8931449002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002"
+    },
+    "8824171002": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "AI Sales Director",
+      "job_id": "8824171002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8824171002"
+    },
+    "7803651002": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "AI Transformation Leader",
+      "job_id": "7803651002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7803651002"
+    },
+    "8860646002": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Analyst Relations Manager",
+      "job_id": "8860646002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860646002"
+    },
+    "8933544002": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Applied AI Architect",
+      "job_id": "8933544002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933544002"
+    },
+    "8927855002": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "AVP, Field Engineering",
+      "job_id": "8927855002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927855002"
+    },
+    "8965328002": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "AWS Account Director",
+      "job_id": "8965328002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8965328002"
+    },
+    "8423165002": {
+      "first_seen": 0,
+      "posted": "2026-02-25",
+      "title": "Business Development Representative",
+      "job_id": "8423165002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8423165002"
+    },
+    "8423167002": {
+      "first_seen": 0,
+      "posted": "2026-03-02",
+      "title": "Business Development Representative",
+      "job_id": "8423167002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8423167002"
+    },
+    "8936978002": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Corporate FP&A Manager",
+      "job_id": "8936978002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8936978002"
+    },
+    "8593373002": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Customer Enablement Architect",
+      "job_id": "8593373002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593373002"
+    },
+    "8882986002": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "CustomerLake Sales Specialist",
+      "job_id": "8882986002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8882986002"
+    },
+    "6866538002": {
+      "first_seen": 0,
+      "posted": "2023-08-17",
+      "title": "Data Science Intern (2027 Start)",
+      "job_id": "6866538002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002"
+    },
+    "8920618002": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Delivery Partner Manager, FDE",
+      "job_id": "8920618002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8920618002"
+    },
+    "8736473002": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Delivery Solutions Architect - Digital Native Business",
+      "job_id": "8736473002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8736473002"
+    },
+    "8735549002": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Delivery Solutions Architect - Financial Services",
+      "job_id": "8735549002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735549002"
+    },
+    "8735551002": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Delivery Solutions Architect - Healthcare & Life Sciences",
+      "job_id": "8735551002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735551002"
+    },
+    "8549046002": {
+      "first_seen": 0,
+      "posted": "2026-05-15",
+      "title": "Delivery Solutions Architect - High-Tech & Manufacturing",
+      "job_id": "8549046002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8549046002"
+    },
+    "8739519002": {
+      "first_seen": 0,
+      "posted": "2026-08-26",
+      "title": "Delivery Solutions Architect Manager - Public Sector, DHS, DOD & IC",
+      "job_id": "8739519002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739519002"
+    },
+    "8926037002": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Delivery Solutions Architect Manager - Public Sector, Healthcare, Financials, Science & Logistics",
+      "job_id": "8926037002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926037002"
+    },
+    "8687483002": {
+      "first_seen": 0,
+      "posted": "2026-08-06",
+      "title": "Delivery Solutions Architect - Oil & Gas",
+      "job_id": "8687483002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8687483002"
+    },
+    "8559315002": {
+      "first_seen": 0,
+      "posted": "2026-05-21",
+      "title": "Delivery Solutions Architect - Public Sector",
+      "job_id": "8559315002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8559315002"
+    },
+    "8899463002": {
+      "first_seen": 0,
+      "posted": "2026-10-18",
+      "title": "Delivery Solutions Architect - Public Sector (Defense Industrial Base)",
+      "job_id": "8899463002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899463002"
+    },
+    "8899461002": {
+      "first_seen": 0,
+      "posted": "2026-10-18",
+      "title": "Delivery Solutions Architect - Public Sector (DOJ)",
+      "job_id": "8899461002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899461002"
+    },
+    "8899462002": {
+      "first_seen": 0,
+      "posted": "2026-10-18",
+      "title": "Delivery Solutions Architect - Public Sector (DOW, DHS, Intelligence Community)",
+      "job_id": "8899462002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899462002"
+    },
+    "8899464002": {
+      "first_seen": 0,
+      "posted": "2026-10-18",
+      "title": "Delivery Solutions Architect - Public Sector (Federal)",
+      "job_id": "8899464002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899464002"
+    },
+    "8899465002": {
+      "first_seen": 0,
+      "posted": "2026-10-18",
+      "title": "Delivery Solutions Architect - Public Sector (SLED)",
+      "job_id": "8899465002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899465002"
+    },
+    "8549248002": {
+      "first_seen": 0,
+      "posted": "2026-07-15",
+      "title": "Delivery Solutions Architect - Startups & Emerging Enterprise",
+      "job_id": "8549248002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8549248002"
+    },
+    "8968061002": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Deployment Strategist - AMER Enterprise",
+      "job_id": "8968061002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968061002"
+    },
+    "8968108002": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Deployment Strategist - AMER Industries",
+      "job_id": "8968108002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968108002"
+    },
+    "8811713002": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Deputy Facility Security Officer",
+      "job_id": "8811713002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811713002"
+    },
+    "8860669002": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Director, Event Techology",
+      "job_id": "8860669002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860669002"
+    },
+    "8980004002": {
+      "first_seen": 0,
+      "posted": "2026-12-13",
+      "title": "Director, Field Engineering \u2013 CustomerLake (AMER)",
+      "job_id": "8980004002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002"
+    },
+    "8662803002": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Director, Field Engineering Emerging Enterprises & Startups",
+      "job_id": "8662803002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8662803002"
+    },
+    "8932679002": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Director of Engineering - Databricks Commercialization & Marketplace",
+      "job_id": "8932679002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932679002"
+    },
+    "8604585002": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Director, Order to Revenue Compliance",
+      "job_id": "8604585002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8604585002"
+    },
+    "8637368002": {
+      "first_seen": 0,
+      "posted": "2026-07-20",
+      "title": "Director, People M&A",
+      "job_id": "8637368002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8637368002"
+    },
+    "8942061002": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Director, Sales Development",
+      "job_id": "8942061002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8942061002"
+    },
+    "7795026002": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Director, Strategic Partnerships",
+      "job_id": "7795026002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7795026002"
+    },
+    "8922718002": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Director, Strategic Programs & Operations, CAO",
+      "job_id": "8922718002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922718002"
+    },
+    "8860667002": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Director, Technical Marketing",
+      "job_id": "8860667002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860667002"
+    },
+    "8582308002": {
+      "first_seen": 0,
+      "posted": "2026-06-08",
+      "title": "Director, Travel & Expense",
+      "job_id": "8582308002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8582308002"
+    },
+    "7716357002": {
+      "first_seen": 0,
+      "posted": "2024-11-05",
+      "title": "Emerging Enterprise Account Executive",
+      "job_id": "7716357002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7716357002"
+    },
+    "6736119002": {
+      "first_seen": 0,
+      "posted": "2023-05-04",
+      "title": "Engineering Manager - Compute Infra",
+      "job_id": "6736119002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6736119002"
+    },
+    "8709386002": {
+      "first_seen": 0,
+      "posted": "2026-08-13",
+      "title": "Engineering Manager, CustomerLake Profile Agents",
+      "job_id": "8709386002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8709386002"
+    },
+    "8472398002": {
+      "first_seen": 0,
+      "posted": "2026-03-20",
+      "title": "Engineering Manager - Databricks SQL Control Plane",
+      "job_id": "8472398002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8472398002"
+    },
+    "8940488002": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Engineering Manager - Notebook Dataplane",
+      "job_id": "8940488002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8940488002"
+    },
+    "8324875002": {
+      "first_seen": 0,
+      "posted": "2025-12-04",
+      "title": "Engineering Manager - Streaming",
+      "job_id": "8324875002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8324875002"
+    },
+    "8013809002": {
+      "first_seen": 0,
+      "posted": "2025-05-27",
+      "title": "Engineering Manager - UI Platform",
+      "job_id": "8013809002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8013809002"
+    },
+    "7698278002": {
+      "first_seen": 0,
+      "posted": "2024-10-24",
+      "title": "Enterprise Account Executive",
+      "job_id": "7698278002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7698278002"
+    },
+    "8816440002": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Enterprise Account Executive, Federal Civilian",
+      "job_id": "8816440002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8816440002"
+    },
+    "8870724002": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Enterprise Account Executive, Federal Financials",
+      "job_id": "8870724002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870724002"
+    },
+    "8932854002": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Enterprise Account Executive - Financial Services",
+      "job_id": "8932854002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002"
+    },
+    "8893596002": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Enterprise Account Executive - Financial Services",
+      "job_id": "8893596002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893596002"
+    },
+    "8582321002": {
+      "first_seen": 0,
+      "posted": "2026-08-31",
+      "title": "Enterprise Account Executive - Retail",
+      "job_id": "8582321002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8582321002"
+    },
+    "8989061002": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Enterprise Account Executive, State and Local (PA/NJ)",
+      "job_id": "8989061002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8989061002"
+    },
+    "8870726002": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Enterprise Hunter Account Executive, FSI/ DIB",
+      "job_id": "8870726002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870726002"
+    },
+    "8306218002": {
+      "first_seen": 0,
+      "posted": "2026-01-27",
+      "title": "Field CTO - America Industries",
+      "job_id": "8306218002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8306218002"
+    },
+    "8984921002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Forward Deployed Engineer",
+      "job_id": "8984921002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002"
+    },
+    "8611108002": {
+      "first_seen": 0,
+      "posted": "2026-07-23",
+      "title": "Forward Deployed Engineer (FDE) - Public Sector",
+      "job_id": "8611108002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8611108002"
+    },
+    "8913000002": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Forward Deployed Product Manager",
+      "job_id": "8913000002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8913000002"
+    },
+    "8821955002": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Genie Global Sales Leader",
+      "job_id": "8821955002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8821955002"
+    },
+    "8824175002": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Genie Sales Director (AI/BI)",
+      "job_id": "8824175002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8824175002"
+    },
+    "8937118002": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Geo Core Account Executive - Digital Natives",
+      "job_id": "8937118002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937118002"
+    },
+    "8977380002": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Geo Core Account Executive- Sports",
+      "job_id": "8977380002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8977380002"
+    },
+    "8199399002": {
+      "first_seen": 0,
+      "posted": "2025-10-24",
+      "title": "Global RFx & Questionnaires Program Manager",
+      "job_id": "8199399002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8199399002"
+    },
+    "8843892002": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "GTM Motions & Skills Enablement Lead",
+      "job_id": "8843892002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8843892002"
+    },
+    "8824179002": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "GTM Product Enablement Lead",
+      "job_id": "8824179002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8824179002"
+    },
+    "8407869002": {
+      "first_seen": 0,
+      "posted": "2026-06-30",
+      "title": "Incident Manager",
+      "job_id": "8407869002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407869002"
+    },
+    "8569483002": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Lakebase Associate Director, Financial Services",
+      "job_id": "8569483002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569483002"
+    },
+    "8979905002": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Lakebase Associate Director, Public Sector",
+      "job_id": "8979905002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979905002"
+    },
+    "8569498002": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Lakebase Associate Director Specialist-Manufacturing",
+      "job_id": "8569498002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569498002"
+    },
+    "8569416002": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Lakebase Sales Specialist - Digital Natives",
+      "job_id": "8569416002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569416002"
+    },
+    "8802708002": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Lead Counsel, Channel & Partners",
+      "job_id": "8802708002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8802708002"
+    },
+    "8922115002": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Lead Counsel,  Strategic Alliances",
+      "job_id": "8922115002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922115002"
+    },
+    "8548502002": {
+      "first_seen": 0,
+      "posted": "2026-05-26",
+      "title": "Lead Technical Enablement Specialist, Field Capability & Readiness",
+      "job_id": "8548502002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8548502002"
+    },
+    "8934249002": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Manager, Delivery Solutions Architect - Financial Services",
+      "job_id": "8934249002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934249002"
+    },
+    "8896139002": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Manager, Delivery Solutions Architects - Healthcare & Life Sciences (HLS)",
+      "job_id": "8896139002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8896139002"
+    },
+    "8716713002": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Manager, Developer Relations - Open Source",
+      "job_id": "8716713002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716713002"
+    },
+    "8716189002": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Manager, Developer Relations - Open Source",
+      "job_id": "8716189002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716189002"
+    },
+    "8755470002": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Manager, Field Engineering - Global Telecommunications",
+      "job_id": "8755470002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755470002"
+    },
+    "8476403002": {
+      "first_seen": 0,
+      "posted": "2026-03-31",
+      "title": "Manager, Field Engineering - Global Telecommunications",
+      "job_id": "8476403002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8476403002"
+    },
+    "8612964002": {
+      "first_seen": 0,
+      "posted": "2026-07-02",
+      "title": "Manager, Field Engineering - MFG",
+      "job_id": "8612964002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612964002"
+    },
+    "8976821002": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Manager, Field Engineering - Retail",
+      "job_id": "8976821002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8976821002"
+    },
+    "8614656002": {
+      "first_seen": 0,
+      "posted": "2026-06-30",
+      "title": "Manager, Field Engineering (Specialist) - HCLS",
+      "job_id": "8614656002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8614656002"
+    },
+    "8859577002": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Manager, Field Engineering - Strategic Digital Native Business",
+      "job_id": "8859577002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8859577002"
+    },
+    "8906055002": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Named Core Account Executive",
+      "job_id": "8906055002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8906055002"
+    },
+    "8899912002": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Named Core Account Executive-Automotive",
+      "job_id": "8899912002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899912002"
+    },
+    "8933257002": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Named Core Account Executive, Gaming",
+      "job_id": "8933257002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933257002"
+    },
+    "8937973002": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Named Core Account Executive- Media",
+      "job_id": "8937973002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937973002"
+    },
+    "8929384002": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Named Core Account Executive- Oil & Gas",
+      "job_id": "8929384002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929384002"
+    },
+    "8925470002": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Named Core Account Executive-Oil & Gas",
+      "job_id": "8925470002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925470002"
+    },
+    "8948858002": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Named Hunter Account Executive",
+      "job_id": "8948858002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948858002"
+    },
+    "8829296002": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Named Hunter Enterprise Account Executive, Healthcare",
+      "job_id": "8829296002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829296002"
+    },
+    "8633071002": {
+      "first_seen": 0,
+      "posted": "2026-08-03",
+      "title": "P2P Data & Automation Lead",
+      "job_id": "8633071002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8633071002"
+    },
+    "7011263002": {
+      "first_seen": 0,
+      "posted": "2023-11-07",
+      "title": "PhD GenAI Research Scientist Intern",
+      "job_id": "7011263002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002"
+    },
+    "8860653002": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Principal Brand Content & AI Search Visibility",
+      "job_id": "8860653002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860653002"
+    },
+    "8943066002": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Principal Campaign Marketing Manager, Integrated Campaigns",
+      "job_id": "8943066002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8943066002"
+    },
+    "8407917002": {
+      "first_seen": 0,
+      "posted": "2026-02-09",
+      "title": "Principal Demand Generation Manager, Campaign Development",
+      "job_id": "8407917002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407917002"
+    },
+    "8334738002": {
+      "first_seen": 0,
+      "posted": "2025-12-11",
+      "title": "Principal Engineer, Compute Fleet Management",
+      "job_id": "8334738002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8334738002"
+    },
+    "8487145002": {
+      "first_seen": 0,
+      "posted": "2026-04-03",
+      "title": "Principal Product Marketing Manager, Application Development",
+      "job_id": "8487145002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487145002"
+    },
+    "8612863002": {
+      "first_seen": 0,
+      "posted": "2026-07-06",
+      "title": "Principal Security Field Engineer",
+      "job_id": "8612863002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612863002"
+    },
+    "8787352002": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Product Design Intern (2027 Start)",
+      "job_id": "8787352002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002"
+    },
+    "8843577002": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Product Design New Grad (2027 Start)",
+      "job_id": "8843577002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8843577002"
+    },
+    "8823189002": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Product Finance Director, AI Products & GPU Investment Strategy",
+      "job_id": "8823189002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823189002"
+    },
+    "8823193002": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Product Finance Director, R&D Capital Allocation & Engineering Operations",
+      "job_id": "8823193002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823193002"
+    },
+    "8823191002": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Product Finance Senior Manager, Cloud Platform Costs & Operations",
+      "job_id": "8823191002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823191002"
+    },
+    "8802705002": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Program Manager, Public Sector (Commercial Legal)",
+      "job_id": "8802705002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8802705002"
+    },
+    "8806815002": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Program Manager, Scaled Customer Education",
+      "job_id": "8806815002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8806815002"
+    },
+    "8824166002": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Public Sector Field Enablement Manager",
+      "job_id": "8824166002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8824166002"
+    },
+    "8922724002": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Revenue Operations Manager",
+      "job_id": "8922724002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922724002"
+    },
+    "8679972002": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "SAP Technical Lead",
+      "job_id": "8679972002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679972002"
+    },
+    "8627549002": {
+      "first_seen": 0,
+      "posted": "2026-07-14",
+      "title": "Senior Compensation Manager, GTM",
+      "job_id": "8627549002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8627549002"
+    },
+    "8969719002": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Director, CustomerLake Ecosystem GTM",
+      "job_id": "8969719002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969719002"
+    },
+    "7987657002": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Senior Engineering Manager for Self-Serve (Learning)",
+      "job_id": "7987657002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7987657002"
+    },
+    "7987658002": {
+      "first_seen": 0,
+      "posted": "2025-06-12",
+      "title": "Senior Engineering Manager for Workspace Platform",
+      "job_id": "7987658002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7987658002"
+    },
+    "8978977002": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Engineering Manager - Managed Tables",
+      "job_id": "8978977002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8978977002"
+    },
+    "8190108002": {
+      "first_seen": 0,
+      "posted": "2025-09-29",
+      "title": "Senior Engineering Manager - Notebook Dataplane",
+      "job_id": "8190108002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8190108002"
+    },
+    "8843888002": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Senior Manager, Field Engineering Enablement \u2013 Scaled Programs and Field Capability",
+      "job_id": "8843888002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8843888002"
+    },
+    "8644002002": {
+      "first_seen": 0,
+      "posted": "2026-07-28",
+      "title": "Senior Manager, Global Delivery Excellence",
+      "job_id": "8644002002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8644002002"
+    },
+    "8422798002": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Senior Manager, Global Premier Support",
+      "job_id": "8422798002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8422798002"
+    },
+    "7641390002": {
+      "first_seen": 0,
+      "posted": "2024-11-18",
+      "title": "Senior Manager, Infrastructure Data Science",
+      "job_id": "7641390002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7641390002"
+    },
+    "7734812002": {
+      "first_seen": 0,
+      "posted": "2024-11-18",
+      "title": "Senior Manager, Infrastructure Data Science",
+      "job_id": "7734812002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7734812002"
+    },
+    "8970663002": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Manager, Revenue Accounting",
+      "job_id": "8970663002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8970663002"
+    },
+    "8922726002": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Senior Sales Compensation Manager - Systems",
+      "job_id": "8922726002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922726002"
+    },
+    "8931033002": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Senior Software Engineer - Access Management",
+      "job_id": "8931033002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931033002"
+    },
+    "8635216002": {
+      "first_seen": 0,
+      "posted": "2026-07-15",
+      "title": "Senior Software Engineer, AI Native Web Platform",
+      "job_id": "8635216002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635216002"
+    },
+    "6544383002": {
+      "first_seen": 0,
+      "posted": "2023-06-23",
+      "title": "Senior Software Engineer - Database Engine Internals",
+      "job_id": "6544383002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544383002"
+    },
+    "5048461002": {
+      "first_seen": 0,
+      "posted": "2021-01-26",
+      "title": "Senior Software Engineer - Database Engine Internals",
+      "job_id": "5048461002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5048461002"
+    },
+    "8829053002": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Senior Software Engineer, Digital Employee Experience",
+      "job_id": "8829053002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829053002"
+    },
+    "6544325002": {
+      "first_seen": 0,
+      "posted": "2023-06-23",
+      "title": "Senior Software Engineer - Distributed Data Systems",
+      "job_id": "6544325002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544325002"
+    },
+    "4513122002": {
+      "first_seen": 0,
+      "posted": "2019-11-14",
+      "title": "Senior Software Engineer - Distributed Data Systems",
+      "job_id": "4513122002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002"
+    },
+    "8819053002": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Senior Solutions Architect",
+      "job_id": "8819053002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8819053002"
+    },
+    "8893776002": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Senior Solutions Architect - DNB Named B2B accounts",
+      "job_id": "8893776002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893776002"
+    },
+    "8811715002": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Senior Staff Security Assurance Engineer - Public Sector",
+      "job_id": "8811715002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002"
+    },
+    "8909305002": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Senior Staff Software Engineer, AI Runtime",
+      "job_id": "8909305002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8909305002"
+    },
+    "7807722002": {
+      "first_seen": 0,
+      "posted": "2025-03-19",
+      "title": "Senior Staff Software Engineer - App and Partner Ecosystem",
+      "job_id": "7807722002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7807722002"
+    },
+    "7934466002": {
+      "first_seen": 0,
+      "posted": "2025-03-28",
+      "title": "Senior Staff Software Engineer - Enzyme",
+      "job_id": "7934466002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7934466002"
+    },
+    "7274557002": {
+      "first_seen": 0,
+      "posted": "2024-03-06",
+      "title": "Senior Staff Software Engineer - IAM",
+      "job_id": "7274557002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002"
+    },
+    "7274563002": {
+      "first_seen": 0,
+      "posted": "2024-03-06",
+      "title": "Senior Staff Software Engineer - IAM",
+      "job_id": "7274563002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002"
+    },
+    "8493002002": {
+      "first_seen": 0,
+      "posted": "2026-04-02",
+      "title": "Senior Staff Software Engineer - Lakeflow Pipelines Datasets",
+      "job_id": "8493002002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493002002"
+    },
+    "7274902002": {
+      "first_seen": 0,
+      "posted": "2024-03-06",
+      "title": "Senior Staff Software Engineer - Security Infrastructure",
+      "job_id": "7274902002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274902002"
+    },
+    "7274908002": {
+      "first_seen": 0,
+      "posted": "2024-03-06",
+      "title": "Senior Staff Software Engineer - Security Infrastructure",
+      "job_id": "7274908002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274908002"
+    },
+    "8798215002": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Senior Support Engineer (GovOps)",
+      "job_id": "8798215002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8798215002"
+    },
+    "8824173002": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Skills Systems Architect",
+      "job_id": "8824173002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8824173002"
+    },
+    "8829039002": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Software Engineer, Infrastructure",
+      "job_id": "8829039002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002"
+    },
+    "6865687002": {
+      "first_seen": 0,
+      "posted": "2023-08-04",
+      "title": "Software Engineering Intern (2027)",
+      "job_id": "6865687002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002"
+    },
+    "8893716002": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Solutions Architect - Adtech",
+      "job_id": "8893716002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893716002"
+    },
+    "8909208002": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Solutions Architect - Agencies",
+      "job_id": "8909208002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8909208002"
+    },
+    "8970734002": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Solutions Architect - Agencies",
+      "job_id": "8970734002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8970734002"
+    },
+    "8885039002": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Solutions Architect - Banking and Capital Markets (FINS)",
+      "job_id": "8885039002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885039002"
+    },
+    "8755482002": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+      "job_id": "8755482002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002"
+    },
+    "8569633002": {
+      "first_seen": 0,
+      "posted": "2026-07-27",
+      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+      "job_id": "8569633002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002"
+    },
+    "8755474002": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+      "job_id": "8755474002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002"
+    },
+    "8900134002": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+      "job_id": "8900134002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002"
+    },
+    "8755492002": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+      "job_id": "8755492002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755492002"
+    },
+    "8487768002": {
+      "first_seen": 0,
+      "posted": "2026-05-11",
+      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+      "job_id": "8487768002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002"
+    },
+    "8755476002": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+      "job_id": "8755476002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002"
+    },
+    "6117756002": {
+      "first_seen": 0,
+      "posted": "2022-07-18",
+      "title": "Solutions Architect - Communications, Media, Entertainment & Gaming",
+      "job_id": "6117756002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6117756002"
+    },
+    "8780675002": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Solutions Architect - Consumer Packaged Goods (CPG)",
+      "job_id": "8780675002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8780675002"
+    },
+    "8717334002": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Solutions Architect - Digital Native",
+      "job_id": "8717334002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8717334002"
+    },
+    "8938652002": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Solutions Architect - Digital Native Business (DNB)",
+      "job_id": "8938652002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8938652002"
+    },
+    "8904745002": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Solutions Architect - Digital Native Business (Geo)",
+      "job_id": "8904745002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8904745002"
+    },
+    "8782711002": {
+      "first_seen": 0,
+      "posted": "2026-09-08",
+      "title": "Solutions Architect - Digital Native Business (Healthtech)",
+      "job_id": "8782711002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8782711002"
+    },
+    "6328361002": {
+      "first_seen": 0,
+      "posted": "2022-08-19",
+      "title": "Solutions Architect - Emerging Enterprise",
+      "job_id": "6328361002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6328361002"
+    },
+    "6328388002": {
+      "first_seen": 0,
+      "posted": "2022-08-19",
+      "title": "Solutions Architect - Emerging Enterprise (Startups)",
+      "job_id": "6328388002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6328388002"
+    },
+    "8637768002": {
+      "first_seen": 0,
+      "posted": "2026-07-27",
+      "title": "Solutions Architect - Financial Services (Banking and Payments)",
+      "job_id": "8637768002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8637768002"
+    },
+    "8992199002": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Solutions Architect - Financial Services (Insurance)",
+      "job_id": "8992199002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002"
+    },
+    "8928995002": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Solutions Architect - Financial Services (Insurance)",
+      "job_id": "8928995002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8928995002"
+    },
+    "8502991002": {
+      "first_seen": 0,
+      "posted": "2026-05-07",
+      "title": "Solutions Architect - Games",
+      "job_id": "8502991002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8502991002"
+    },
+    "8951414002": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Solutions Architect - Games",
+      "job_id": "8951414002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951414002"
+    },
+    "8951419002": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Solutions Architect - Games",
+      "job_id": "8951419002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951419002"
+    },
+    "8951434002": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Solutions Architect - Games",
+      "job_id": "8951434002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951434002"
+    },
+    "8085877002": {
+      "first_seen": 0,
+      "posted": "2025-07-21",
+      "title": "Solutions Architect - Healthcare/Life Sciences Team (HLS)",
+      "job_id": "8085877002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8085877002"
+    },
+    "8231231002": {
+      "first_seen": 0,
+      "posted": "2025-10-28",
+      "title": "Solutions Architect - Healthcare/Life Sciences Team (HLS)",
+      "job_id": "8231231002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8231231002"
+    },
+    "6545547002": {
+      "first_seen": 0,
+      "posted": "2022-12-21",
+      "title": "Solutions Architect - Manufacturing",
+      "job_id": "6545547002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6545547002"
+    },
+    "8661758002": {
+      "first_seen": 0,
+      "posted": "2026-08-13",
+      "title": "Solutions Architect - Manufacturing",
+      "job_id": "8661758002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8661758002"
+    },
+    "8415025002": {
+      "first_seen": 0,
+      "posted": "2026-05-11",
+      "title": "Solutions Architect - Public Sector (DoW - 4th Estate)",
+      "job_id": "8415025002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8415025002"
+    },
+    "8893778002": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Solutions Architect - Public Sector (Federal Civilian)",
+      "job_id": "8893778002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893778002"
+    },
+    "8893782002": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Solutions Architect- Public Sector (Federal Healthcare)",
+      "job_id": "8893782002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893782002"
+    },
+    "8969148002": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Solutions Architect - Public Sector (SLED)",
+      "job_id": "8969148002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002"
+    },
+    "6049142002": {
+      "first_seen": 0,
+      "posted": "2022-07-14",
+      "title": "Solutions Architect - Retail, Travel & Hospitality",
+      "job_id": "6049142002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6049142002"
+    },
+    "8563159002": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Solutions Architect - Strategic High Tech",
+      "job_id": "8563159002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8563159002"
+    },
+    "8886944002": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Solutions Engineer",
+      "job_id": "8886944002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8886944002"
+    },
+    "8717331002": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Specialist Solutions Architect - AI/ML (Healthcare & Life Sciences)",
+      "job_id": "8717331002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8717331002"
+    },
+    "8957103002": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Specialist Solutions Architect - AWS Infrastructure & AI Platform",
+      "job_id": "8957103002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8957103002"
+    },
+    "8952028002": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Specialist Solutions Architect - Azure Infrastructure & AI Platform",
+      "job_id": "8952028002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8952028002"
+    },
+    "8967979002": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+      "job_id": "8967979002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002"
+    },
+    "8829047002": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Sr. Automation Engineer - IT Asset Management",
+      "job_id": "8829047002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829047002"
+    },
+    "8679970002": {
+      "first_seen": 0,
+      "posted": "2026-08-09",
+      "title": "Sr Business Systems Analyst, Finance Systems",
+      "job_id": "8679970002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679970002"
+    },
+    "8570009002": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Sr. Counsel, Commercial (Healthcare & Life Sciences)",
+      "job_id": "8570009002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8570009002"
+    },
+    "8459031002": {
+      "first_seen": 0,
+      "posted": "2026-03-13",
+      "title": "Sr. Counsel, Competition",
+      "job_id": "8459031002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8459031002"
+    },
+    "8645429002": {
+      "first_seen": 0,
+      "posted": "2026-08-03",
+      "title": "Sr. Counsel, Privacy Compliance",
+      "job_id": "8645429002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8645429002"
+    },
+    "8922118002": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Sr. Counsel, Product",
+      "job_id": "8922118002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922118002"
+    },
+    "7839474002": {
+      "first_seen": 0,
+      "posted": "2025-01-30",
+      "title": "Sr Designated Support Engineer",
+      "job_id": "7839474002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7839474002"
+    },
+    "8636157002": {
+      "first_seen": 0,
+      "posted": "2026-07-16",
+      "title": "Sr. Director, Americas Field Marketing",
+      "job_id": "8636157002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8636157002"
+    },
+    "8979992002": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr. Director of Accenture Business Group - Americas",
+      "job_id": "8979992002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979992002"
+    },
+    "8632280002": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sr. Director of Corporate Communications",
+      "job_id": "8632280002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8632280002"
+    },
+    "8490644002": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Sr. Engagement Manager, Forward Deployed Engineering - Public Sector",
+      "job_id": "8490644002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8490644002"
+    },
+    "8510921002": {
+      "first_seen": 0,
+      "posted": "2026-04-20",
+      "title": "Sr. Engineering Manager - Agentic Service Platform",
+      "job_id": "8510921002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8510921002"
+    },
+    "8862144002": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Sr. Engineering Manager - AI/BI",
+      "job_id": "8862144002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8862144002"
+    },
+    "8961261002": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Sr. Engineering Manager - Notebook Foundations",
+      "job_id": "8961261002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8961261002"
+    },
+    "8467083002": {
+      "first_seen": 0,
+      "posted": "2026-03-17",
+      "title": "Sr. Engineering Manager - Pipelines Engine",
+      "job_id": "8467083002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8467083002"
+    },
+    "8973446002": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Sr. Executive Assistant",
+      "job_id": "8973446002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8973446002"
+    },
+    "8972937002": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr. Executive Events Manager, CxO Programs",
+      "job_id": "8972937002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8972937002"
+    },
+    "8973052002": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr. Executive Events Manager, Product Advisory Boards",
+      "job_id": "8973052002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8973052002"
+    },
+    "8972939002": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sr. Field Marketing Manager, Lakebase",
+      "job_id": "8972939002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8972939002"
+    },
+    "8438791002": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "job_id": "8438791002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438791002"
+    },
+    "8592952002": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "job_id": "8592952002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592952002"
+    },
+    "8592951002": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "job_id": "8592951002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592951002"
+    },
+    "8592928002": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "job_id": "8592928002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002"
+    },
+    "8592908002": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "job_id": "8592908002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592908002"
+    },
+    "8592942002": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "job_id": "8592942002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002"
+    },
+    "8592938002": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "job_id": "8592938002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592938002"
+    },
+    "8592939002": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "job_id": "8592939002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592939002"
+    },
+    "8592937002": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "job_id": "8592937002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592937002"
+    },
+    "8494154002": {
+      "first_seen": 0,
+      "posted": "2026-04-03",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
+      "job_id": "8494154002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494154002"
+    },
+    "8341313002": {
+      "first_seen": 0,
+      "posted": "2025-12-17",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
+      "job_id": "8341313002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002"
+    },
+    "8657488002": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Public Sector",
+      "job_id": "8657488002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657488002"
+    },
+    "8657478002": {
+      "first_seen": 0,
+      "posted": "2026-09-08",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Public Sector/National Security",
+      "job_id": "8657478002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657478002"
+    },
+    "8979814002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr. Forward Deployed Engineer (Industries)",
+      "job_id": "8979814002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002"
+    },
+    "8657468002": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Sr. Forward Deployed Engineer - Public Sector",
+      "job_id": "8657468002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657468002"
+    },
+    "8823788002": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Sr. Forward Deployed Engineer - Public Sector",
+      "job_id": "8823788002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002"
+    },
+    "7914730002": {
+      "first_seen": 0,
+      "posted": "2026-06-04",
+      "title": "Sr. Manager \u2013 Data & AI Support Engineering",
+      "job_id": "7914730002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7914730002"
+    },
+    "7959180002": {
+      "first_seen": 0,
+      "posted": "2025-04-15",
+      "title": "Sr. Manager, Engineering - Search",
+      "job_id": "7959180002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7959180002"
+    },
+    "8732052002": {
+      "first_seen": 0,
+      "posted": "2026-08-20",
+      "title": "Sr. Manager, Field Engineering",
+      "job_id": "8732052002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8732052002"
+    },
+    "7762173002": {
+      "first_seen": 0,
+      "posted": "2024-12-06",
+      "title": "Sr. Manager, Field Engineering - Financial Services (Hunter)",
+      "job_id": "7762173002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7762173002"
+    },
+    "8586534002": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Sr. Manager, Field Engineering - Real Money Games",
+      "job_id": "8586534002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8586534002"
+    },
+    "8612968002": {
+      "first_seen": 0,
+      "posted": "2026-07-02",
+      "title": "Sr. Manager, Field Engineering - Telco",
+      "job_id": "8612968002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612968002"
+    },
+    "8972941002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr. Partner Marketing Communications Manager",
+      "job_id": "8972941002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8972941002"
+    },
+    "8860665002": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Sr. Partner Marketing Manager, AWS & AI Partners",
+      "job_id": "8860665002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860665002"
+    },
+    "8807797002": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Sr. Partner Solutions Architect - Customer Lake & Lakewatch",
+      "job_id": "8807797002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8807797002"
+    },
+    "8922732002": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Sr. Payroll Analyst",
+      "job_id": "8922732002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922732002"
+    },
+    "8407913002": {
+      "first_seen": 0,
+      "posted": "2026-08-26",
+      "title": "Sr Platform Monitoring Engineer",
+      "job_id": "8407913002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407913002"
+    },
+    "8517577002": {
+      "first_seen": 0,
+      "posted": "2026-04-21",
+      "title": "Sr Production Engineer- Public Sector",
+      "job_id": "8517577002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8517577002"
+    },
+    "8200462002": {
+      "first_seen": 0,
+      "posted": "2025-10-06",
+      "title": "Sr. Product Manager, Compute Platform",
+      "job_id": "8200462002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200462002"
+    },
+    "8200284002": {
+      "first_seen": 0,
+      "posted": "2025-10-06",
+      "title": "Sr. Product Manager, Compute Platform",
+      "job_id": "8200284002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200284002"
+    },
+    "8136071002": {
+      "first_seen": 0,
+      "posted": "2025-08-25",
+      "title": "Sr. Product Manager, Databricks AI",
+      "job_id": "8136071002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8136071002"
+    },
+    "8136204002": {
+      "first_seen": 0,
+      "posted": "2025-08-25",
+      "title": "Sr. Product Manager, Databricks AI",
+      "job_id": "8136204002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8136204002"
+    },
+    "8235785002": {
+      "first_seen": 0,
+      "posted": "2025-10-31",
+      "title": "Sr. Product Manager, Databricks Free Edition",
+      "job_id": "8235785002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8235785002"
+    },
+    "7680573002": {
+      "first_seen": 0,
+      "posted": "2024-10-11",
+      "title": "Sr. Product Manager, Databricks Free Edition",
+      "job_id": "7680573002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7680573002"
+    },
+    "8326570002": {
+      "first_seen": 0,
+      "posted": "2025-12-05",
+      "title": "Sr. Product Manager, Databricks Repos",
+      "job_id": "8326570002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8326570002"
+    },
+    "8326513002": {
+      "first_seen": 0,
+      "posted": "2025-12-05",
+      "title": "Sr. Product Manager, Databricks Repos",
+      "job_id": "8326513002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8326513002"
+    },
+    "6322654002": {
+      "first_seen": 0,
+      "posted": "2022-08-11",
+      "title": "Sr. Product Manager, Data Engineering",
+      "job_id": "6322654002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6322654002"
+    },
+    "7863365002": {
+      "first_seen": 0,
+      "posted": "2025-02-13",
+      "title": "Sr. Product Manager, Data Governance",
+      "job_id": "7863365002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863365002"
+    },
+    "7863522002": {
+      "first_seen": 0,
+      "posted": "2025-02-13",
+      "title": "Sr. Product Manager, Data Governance",
+      "job_id": "7863522002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7863522002"
+    },
+    "8203285002": {
+      "first_seen": 0,
+      "posted": "2025-11-14",
+      "title": "Sr Product Manager, Employee Experience",
+      "job_id": "8203285002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8203285002"
+    },
+    "8876675002": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Sr. Product Manager, Lakebase/Lakehouse",
+      "job_id": "8876675002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876675002"
+    },
+    "8811265002": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Sr. Product Manager, Lakebase/Lakehouse",
+      "job_id": "8811265002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811265002"
+    },
+    "8493857002": {
+      "first_seen": 0,
+      "posted": "2026-04-24",
+      "title": "Sr. Product Marketing Manager, Lakewatch & Agentic Apps",
+      "job_id": "8493857002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493857002"
+    },
+    "8860657002": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Sr. Public Relations Manager",
+      "job_id": "8860657002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860657002"
+    },
+    "8220814002": {
+      "first_seen": 0,
+      "posted": "2026-03-03",
+      "title": "Sr Software Engineer, Agentic Applications",
+      "job_id": "8220814002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8220814002"
+    },
+    "8416951002": {
+      "first_seen": 0,
+      "posted": "2026-03-05",
+      "title": "Sr Software Engineer- Customer Experience Intelligence (CXI)",
+      "job_id": "8416951002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8416951002"
+    },
+    "8493170002": {
+      "first_seen": 0,
+      "posted": "2026-04-21",
+      "title": "Sr Software Engineer, Infrastructure",
+      "job_id": "8493170002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493170002"
+    },
+    "8815669002": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Sr. Software Engineer - Ingestion Core team",
+      "job_id": "8815669002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8815669002"
+    },
+    "8512856002": {
+      "first_seen": 0,
+      "posted": "2026-04-21",
+      "title": "Sr Software Engineer -Public Sector",
+      "job_id": "8512856002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8512856002"
+    },
+    "8632383002": {
+      "first_seen": 0,
+      "posted": "2026-07-21",
+      "title": "Sr. Solutions Architect",
+      "job_id": "8632383002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8632383002"
+    },
+    "8859538002": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Sr. Solutions Architect",
+      "job_id": "8859538002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8859538002"
+    },
+    "8893720002": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Sr. Solutions Architect - AI Natives Business",
+      "job_id": "8893720002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893720002"
+    },
+    "8927839002": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Sr. Solutions Architect, CustomerLake",
+      "job_id": "8927839002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927839002"
+    },
+    "8567963002": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Sr. Solutions Architect - Digital Native Business (Strategic Accounts)",
+      "job_id": "8567963002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8567963002"
+    },
+    "8567961002": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Sr. Solutions Architect - Financial Services (Hunter)",
+      "job_id": "8567961002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8567961002"
+    },
+    "8948988002": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Sr. Solutions Architect - Financial Services (Strategic Banking)",
+      "job_id": "8948988002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948988002"
+    },
+    "8910858002": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Sr. Solutions Architect - Public Sector (LEAPS)",
+      "job_id": "8910858002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910858002"
+    },
+    "8893767002": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Sr. Solutions Architect - Public Sector (Manufacturing / Supply Chain)",
+      "job_id": "8893767002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893767002"
+    },
+    "8221491002": {
+      "first_seen": 0,
+      "posted": "2025-10-21",
+      "title": "Sr. Solutions Architect - Retail, Travel & Hospitality",
+      "job_id": "8221491002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8221491002"
+    },
+    "8747038002": {
+      "first_seen": 0,
+      "posted": "2026-08-31",
+      "title": "Sr. Solutions Architect - Teleco",
+      "job_id": "8747038002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8747038002"
+    },
+    "8886517002": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Sr. Solutions Architect - Travel and Hospitality",
+      "job_id": "8886517002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8886517002"
+    },
+    "8969901002": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Sr. Solutions Engineer",
+      "job_id": "8969901002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002"
+    },
+    "8918561002": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr. Solutions Engineer",
+      "job_id": "8918561002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918561002"
+    },
+    "8918565002": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Sr. Solutions Engineer",
+      "job_id": "8918565002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002"
+    },
+    "8925851002": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Sr. Solutions Engineer",
+      "job_id": "8925851002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925851002"
+    },
+    "8951023002": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Sr. Staff Forward Deployed Engineer",
+      "job_id": "8951023002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002"
+    },
+    "8220902002": {
+      "first_seen": 0,
+      "posted": "2025-10-29",
+      "title": "Sr. Staff Fullstack Engineer, Agentic Applications",
+      "job_id": "8220902002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8220902002"
+    },
+    "8780673002": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Sr. Staff Global Customer Enablement Partnership Lead",
+      "job_id": "8780673002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8780673002"
+    },
+    "8519396002": {
+      "first_seen": 0,
+      "posted": "2026-04-22",
+      "title": "Sr Staff Production Engineer- Public Sector",
+      "job_id": "8519396002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8519396002"
+    },
+    "8614587002": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Sr. Staff Product Security Engineer",
+      "job_id": "8614587002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002"
+    },
+    "8612865002": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Sr. Staff Security Software Engineer - Agentic Security Engineering",
+      "job_id": "8612865002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002"
+    },
+    "8927749002": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Sr. Staff Software Engineer, Agentic Applications",
+      "job_id": "8927749002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002"
+    },
+    "8635182002": {
+      "first_seen": 0,
+      "posted": "2026-07-15",
+      "title": "Sr. Staff Software Engineer, Agentic Applications",
+      "job_id": "8635182002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635182002"
+    },
+    "8555864002": {
+      "first_seen": 0,
+      "posted": "2026-05-18",
+      "title": "Sr. Staff Software Engineer - Managed Tables",
+      "job_id": "8555864002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8555864002"
+    },
+    "8575251002": {
+      "first_seen": 0,
+      "posted": "2026-06-02",
+      "title": "Sr. Staff Software Engineer \u2014 Observability, Insights & Governance",
+      "job_id": "8575251002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575251002"
+    },
+    "8575248002": {
+      "first_seen": 0,
+      "posted": "2026-06-02",
+      "title": "Sr. Staff Software Engineer \u2014 Observability, Insights & Governance",
+      "job_id": "8575248002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002"
+    },
+    "8524420002": {
+      "first_seen": 0,
+      "posted": "2026-04-27",
+      "title": "Sr Staff Strategic Product Operations Manager",
+      "job_id": "8524420002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8524420002"
+    },
+    "8524422002": {
+      "first_seen": 0,
+      "posted": "2026-04-27",
+      "title": "Sr Staff Strategic Product Operations Manager",
+      "job_id": "8524422002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8524422002"
+    },
+    "8445423002": {
+      "first_seen": 0,
+      "posted": "2026-03-02",
+      "title": "Sr. Staff Technical Program Manager - Reliability",
+      "job_id": "8445423002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8445423002"
+    },
+    "8445428002": {
+      "first_seen": 0,
+      "posted": "2026-03-02",
+      "title": "Sr. Staff Technical Program Manager - Reliability",
+      "job_id": "8445428002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8445428002"
+    },
+    "8818577002": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Sr Staff Technical Program Manager- Security",
+      "job_id": "8818577002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8818577002"
+    },
+    "8818416002": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Sr Staff Technical Program Manager- Security",
+      "job_id": "8818416002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8818416002"
+    },
+    "8439170002": {
+      "first_seen": 0,
+      "posted": "2026-03-11",
+      "title": "Sr. Strategy & Operations Program Lead, Accenture Business Group",
+      "job_id": "8439170002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8439170002"
+    },
+    "8589172002": {
+      "first_seen": 0,
+      "posted": "2026-06-11",
+      "title": "Sr Technical Solutions Engineering",
+      "job_id": "8589172002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8589172002"
+    },
+    "8922572002": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Sr. Technology Partner Director, Product Partnerships",
+      "job_id": "8922572002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922572002"
+    },
+    "8936511002": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Sr. Technology Partner Director, Security & Observability ISV Partnerships",
+      "job_id": "8936511002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8936511002"
+    },
+    "8816442002": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Sr Video Producer",
+      "job_id": "8816442002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8816442002"
+    },
+    "8367021002": {
+      "first_seen": 0,
+      "posted": "2026-03-31",
+      "title": "Staff Backend Software Engineer- (AI Platform)",
+      "job_id": "8367021002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8367021002"
+    },
+    "7872746002": {
+      "first_seen": 0,
+      "posted": "2025-02-20",
+      "title": "Staff Backline Engineer \u2013 ML/AI",
+      "job_id": "7872746002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7872746002"
+    },
+    "8980040002": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Staff Business System Analyst, FP&A",
+      "job_id": "8980040002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980040002"
+    },
+    "8716192002": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Staff Developer Advocate, AI and Machine Learning",
+      "job_id": "8716192002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716192002"
+    },
+    "8716730002": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Staff Developer Advocate, Open Source \u2014 Omnigent",
+      "job_id": "8716730002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716730002"
+    },
+    "8716187002": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Staff Developer Advocate, Open Source \u2014 Omnigent",
+      "job_id": "8716187002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716187002"
+    },
+    "6704975002": {
+      "first_seen": 0,
+      "posted": "2025-01-23",
+      "title": "Staff Fullstack Engineer",
+      "job_id": "6704975002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6704975002"
+    },
+    "8220840002": {
+      "first_seen": 0,
+      "posted": "2026-06-04",
+      "title": "Staff Fullstack Engineer, Agentic Applications",
+      "job_id": "8220840002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002"
+    },
+    "8220836002": {
+      "first_seen": 0,
+      "posted": "2025-10-29",
+      "title": "Staff Fullstack Engineer, Agentic Applications",
+      "job_id": "8220836002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002"
+    },
+    "8923831002": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Staff Machine Learning Engineer, CustomerLake (ML/LLM)",
+      "job_id": "8923831002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8923831002"
+    },
+    "8508943002": {
+      "first_seen": 0,
+      "posted": "2026-04-15",
+      "title": "Staff Partner Engineer, Azure",
+      "job_id": "8508943002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8508943002"
+    },
+    "8854693002": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Staff Product Designer, Agentic Coding",
+      "job_id": "8854693002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8854693002"
+    },
+    "8584704002": {
+      "first_seen": 0,
+      "posted": "2026-06-11",
+      "title": "Staff Product Designer, AI Products",
+      "job_id": "8584704002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8584704002"
+    },
+    "8519350002": {
+      "first_seen": 0,
+      "posted": "2026-04-22",
+      "title": "Staff Production Engineer- Public Sector",
+      "job_id": "8519350002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8519350002"
+    },
+    "8407875002": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Staff Production Engineer - Realtime Products",
+      "job_id": "8407875002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407875002"
+    },
+    "8560772002": {
+      "first_seen": 0,
+      "posted": "2026-06-23",
+      "title": "Staff Product Manager, Agentic AI Applications",
+      "job_id": "8560772002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8560772002"
+    },
+    "8679974002": {
+      "first_seen": 0,
+      "posted": "2026-08-07",
+      "title": "Staff Product Manager, SAP",
+      "job_id": "8679974002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679974002"
+    },
+    "7110499002": {
+      "first_seen": 0,
+      "posted": "2024-02-06",
+      "title": "Staff Product Manager, Security",
+      "job_id": "7110499002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110499002"
+    },
+    "7110509002": {
+      "first_seen": 0,
+      "posted": "2024-02-06",
+      "title": "Staff Product Manager, Security",
+      "job_id": "7110509002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110509002"
+    },
+    "8420607002": {
+      "first_seen": 0,
+      "posted": "2026-02-18",
+      "title": "Staff Product Manager, Serverless Workspaces",
+      "job_id": "8420607002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8420607002"
+    },
+    "8427954002": {
+      "first_seen": 0,
+      "posted": "2026-02-18",
+      "title": "Staff Product Manager, Serverless Workspaces",
+      "job_id": "8427954002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8427954002"
+    },
+    "8831555002": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Staff Product Manager, US Public Sector",
+      "job_id": "8831555002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8831555002"
+    },
+    "8430837002": {
+      "first_seen": 0,
+      "posted": "2026-02-23",
+      "title": "Staff Security Assurance Engineer",
+      "job_id": "8430837002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8430837002"
+    },
+    "8184634002": {
+      "first_seen": 0,
+      "posted": "2025-12-02",
+      "title": "Staff Security Detection Engineer",
+      "job_id": "8184634002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8184634002"
+    },
+    "8841962002": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Staff Security Engineer, Enterprise Security",
+      "job_id": "8841962002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8841962002"
+    },
+    "8760165002": {
+      "first_seen": 0,
+      "posted": "2026-08-28",
+      "title": "Staff Software Engineer, Ads Measurement & Orchestration",
+      "job_id": "8760165002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8760165002"
+    },
+    "8468436002": {
+      "first_seen": 0,
+      "posted": "2026-03-18",
+      "title": "Staff Software Engineer - AI Gateway",
+      "job_id": "8468436002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8468436002"
+    },
+    "8582271002": {
+      "first_seen": 0,
+      "posted": "2026-06-08",
+      "title": "Staff Software Engineer, AI Runtime",
+      "job_id": "8582271002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8582271002"
+    },
+    "6779233002": {
+      "first_seen": 0,
+      "posted": "2023-05-31",
+      "title": "Staff Software Engineer - Backend",
+      "job_id": "6779233002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6779233002"
+    },
+    "6544443002": {
+      "first_seen": 0,
+      "posted": "2022-12-27",
+      "title": "Staff Software Engineer - Backend",
+      "job_id": "6544443002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544443002"
+    },
+    "6779232002": {
+      "first_seen": 0,
+      "posted": "2024-07-03",
+      "title": "Staff Software Engineer - Backend",
+      "job_id": "6779232002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6779232002"
+    },
+    "5408888002": {
+      "first_seen": 0,
+      "posted": "2022-12-27",
+      "title": "Staff Software Engineer - Backend",
+      "job_id": "5408888002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5408888002"
+    },
+    "8032546002": {
+      "first_seen": 0,
+      "posted": "2025-06-10",
+      "title": "Staff Software Engineer - Customer Engagement & Docs Platform",
+      "job_id": "8032546002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8032546002"
+    },
+    "8416959002": {
+      "first_seen": 0,
+      "posted": "2026-02-24",
+      "title": "Staff Software Engineer \u2013 Customer Experience Intelligence",
+      "job_id": "8416959002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8416959002"
+    },
+    "8584144002": {
+      "first_seen": 0,
+      "posted": "2026-07-15",
+      "title": "Staff Software Engineer- CXI",
+      "job_id": "8584144002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8584144002"
+    },
+    "6544386002": {
+      "first_seen": 0,
+      "posted": "2023-04-13",
+      "title": "Staff Software Engineer - Database Engine Internals",
+      "job_id": "6544386002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544386002"
+    },
+    "5646866002": {
+      "first_seen": 0,
+      "posted": "2023-04-13",
+      "title": "Staff Software Engineer - Database Engine Internals",
+      "job_id": "5646866002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5646866002"
+    },
+    "8760176002": {
+      "first_seen": 0,
+      "posted": "2026-08-28",
+      "title": "Staff Software Engineer, Data Collection (Tags & SDKs)",
+      "job_id": "8760176002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8760176002"
+    },
+    "6544364002": {
+      "first_seen": 0,
+      "posted": "2023-04-13",
+      "title": "Staff Software Engineer - Distributed Data Systems",
+      "job_id": "6544364002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002"
+    },
+    "5646855002": {
+      "first_seen": 0,
+      "posted": "2023-04-13",
+      "title": "Staff Software Engineer - Distributed Data Systems",
+      "job_id": "5646855002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5646855002"
+    },
+    "8649279002": {
+      "first_seen": 0,
+      "posted": "2026-07-24",
+      "title": "Staff Software Engineer- Foundation Model Inference",
+      "job_id": "8649279002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8649279002"
+    },
+    "8384595002": {
+      "first_seen": 0,
+      "posted": "2026-01-21",
+      "title": "Staff Software Engineer - Frontend (NYC)",
+      "job_id": "8384595002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8384595002"
+    },
+    "8509534002": {
+      "first_seen": 0,
+      "posted": "2026-04-15",
+      "title": "Staff Software Engineer, Fullstack - AI Product (NYC)",
+      "job_id": "8509534002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8509534002"
+    },
+    "8202698002": {
+      "first_seen": 0,
+      "posted": "2025-10-08",
+      "title": "Staff Software Engineer - GenAI inference",
+      "job_id": "8202698002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8202698002"
+    },
+    "8692516002": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Staff Software Engineer \u2013 Genie One Mobile & Desktop",
+      "job_id": "8692516002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8692516002"
+    },
+    "7994801002": {
+      "first_seen": 0,
+      "posted": "2025-05-13",
+      "title": "Staff Software Engineer - IAM",
+      "job_id": "7994801002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7994801002"
+    },
+    "7994790002": {
+      "first_seen": 0,
+      "posted": "2025-05-13",
+      "title": "Staff Software Engineer - IAM",
+      "job_id": "7994790002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7994790002"
+    },
+    "8798198002": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Staff Software Engineer, Lakeflow Pipelines DR",
+      "job_id": "8798198002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8798198002"
+    },
+    "7111068002": {
+      "first_seen": 0,
+      "posted": "2024-01-24",
+      "title": "Staff Software Engineer - Money Team",
+      "job_id": "7111068002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7111068002"
+    },
+    "8517555002": {
+      "first_seen": 0,
+      "posted": "2026-04-21",
+      "title": "Staff Software Engineer- Public Sector",
+      "job_id": "8517555002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8517555002"
+    },
+    "8760171002": {
+      "first_seen": 0,
+      "posted": "2026-08-28",
+      "title": "Staff Software Engineer, Sales Data & Agents",
+      "job_id": "8760171002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8760171002"
+    },
+    "8295792002": {
+      "first_seen": 0,
+      "posted": "2025-11-17",
+      "title": "Staff Software Engineer, Search Quality",
+      "job_id": "8295792002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8295792002"
+    },
+    "7994770002": {
+      "first_seen": 0,
+      "posted": "2025-05-13",
+      "title": "Staff Software Engineer - Security Infrastructure",
+      "job_id": "7994770002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7994770002"
+    },
+    "7994759002": {
+      "first_seen": 0,
+      "posted": "2025-05-13",
+      "title": "Staff Software Engineer - Security Infrastructure",
+      "job_id": "7994759002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7994759002"
+    },
+    "8639477002": {
+      "first_seen": 0,
+      "posted": "2026-07-17",
+      "title": "Staff Software Engineer, Technical Lead, Lakebase Manager (LBM)",
+      "job_id": "8639477002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8639477002"
+    },
+    "8950673002": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Staff Software Engineer - Threat and Abuse Defense",
+      "job_id": "8950673002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002"
+    },
+    "7979523002": {
+      "first_seen": 0,
+      "posted": "2025-04-30",
+      "title": "Staff Software Engineer - User Activation",
+      "job_id": "7979523002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7979523002"
+    },
+    "8798217002": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Staff Systems Development Engineer (GovOps)",
+      "job_id": "8798217002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8798217002"
+    },
+    "8493148002": {
+      "first_seen": 0,
+      "posted": "2026-08-07",
+      "title": "Staff Technical Program Manager - Cleared/Security",
+      "job_id": "8493148002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493148002"
+    },
+    "8521198002": {
+      "first_seen": 0,
+      "posted": "2026-04-23",
+      "title": "Staff Technical Program Manager- Platform Features",
+      "job_id": "8521198002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8521198002"
+    },
+    "8864285002": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Staff Technical Program Manager- Security",
+      "job_id": "8864285002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8864285002"
+    },
+    "8864290002": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Staff Technical Program Manager- Security",
+      "job_id": "8864290002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8864290002"
+    },
+    "8589169002": {
+      "first_seen": 0,
+      "posted": "2026-06-11",
+      "title": "Staff Technical Solution Engineering",
+      "job_id": "8589169002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8589169002"
+    },
+    "8816437002": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Staff Unified Communications Engineer",
+      "job_id": "8816437002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8816437002"
+    },
+    "8103500002": {
+      "first_seen": 0,
+      "posted": "2025-08-05",
+      "title": "Startup Account Executive",
+      "job_id": "8103500002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8103500002"
+    },
+    "8870722002": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Strategic Account Executive, FSI/DIB",
+      "job_id": "8870722002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870722002"
+    },
+    "8895633002": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Strategic Core Account Executive",
+      "job_id": "8895633002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8895633002"
+    },
+    "8929498002": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Strategic Core Account Executive",
+      "job_id": "8929498002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929498002"
+    },
+    "8766584002": {
+      "first_seen": 0,
+      "posted": "2026-08-31",
+      "title": "Strategic Core Account Executive",
+      "job_id": "8766584002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8766584002"
+    },
+    "8931264002": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Strategic Core Account Executive - Telco",
+      "job_id": "8931264002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931264002"
+    },
+    "8431459002": {
+      "first_seen": 0,
+      "posted": "2026-02-20",
+      "title": "Strategic Core Account Executive - Telco",
+      "job_id": "8431459002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8431459002"
+    },
+    "8956726002": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Strategic Enterprise Account Executive",
+      "job_id": "8956726002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8956726002"
+    },
+    "8870940002": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Strategic Enterprise Account Executive - Airlines",
+      "job_id": "8870940002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870940002"
+    },
+    "8902939002": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Strategic Enterprise Account Executive - Financial Services",
+      "job_id": "8902939002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8902939002"
+    },
+    "8870716002": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Strategic Enterprise Account Executive, Healthcare",
+      "job_id": "8870716002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870716002"
+    },
+    "8870720002": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Strategic Enterprise Account Executive, Life Sciences",
+      "job_id": "8870720002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870720002"
+    },
+    "8958602002": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Strategic Enterprise Account Executive, TSA",
+      "job_id": "8958602002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8958602002"
+    },
+    "8762400002": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Strategy & Execution Manager - Deal Desk Transformation",
+      "job_id": "8762400002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8762400002"
+    },
+    "8885667002": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Technical Business Development Manager, Startup & VC Ecosystem",
+      "job_id": "8885667002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885667002"
+    },
+    "8824168002": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Technical Enablement Specialist  - Field Engineering Onboarding",
+      "job_id": "8824168002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8824168002"
+    },
+    "8987604002": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Technical Insider Risk Investigator",
+      "job_id": "8987604002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8987604002"
+    },
+    "8943772002": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "VP, Enterprise - DoW/IC",
+      "job_id": "8943772002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8943772002"
+    }
+  }
+}

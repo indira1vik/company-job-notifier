@@ -1,0 +1,974 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "reddit"
+  },
+  "jobs": {
+    "8404171": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Agency Partner Manager",
+      "job_id": "8404171",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8404171"
+    },
+    "8282760": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Analytics Engineer",
+      "job_id": "8282760",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760"
+    },
+    "8473292": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Associate General Counsel, Tech Transactions",
+      "job_id": "8473292",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8473292"
+    },
+    "8263445": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Backend Engineer III, User Safety",
+      "job_id": "8263445",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8263445"
+    },
+    "8444116": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Client Account Executive, Mid-Market (B2C Services)",
+      "job_id": "8444116",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444116"
+    },
+    "8337440": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Client Account Manager, Large Customer Sales (Big Box Retail)",
+      "job_id": "8337440",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8337440"
+    },
+    "8443418": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Client Account Manager, Large Customer Sales (Media & Entertainment)",
+      "job_id": "8443418",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8443418"
+    },
+    "8465230": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Client Account Manager, Large Customer Sales (Pharma)",
+      "job_id": "8465230",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8465230"
+    },
+    "8049518": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Client Account Manager, Large Customer Sales (Tech)",
+      "job_id": "8049518",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8049518"
+    },
+    "8444258": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Client Account Manager, Large Customer Sales (Tech)",
+      "job_id": "8444258",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444258"
+    },
+    "8329278": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Client Account Manager, Startups",
+      "job_id": "8329278",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8329278"
+    },
+    "8114666": {
+      "first_seen": 0,
+      "posted": "2026-08-10",
+      "title": "Client Partner, Startups",
+      "job_id": "8114666",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8114666"
+    },
+    "8142128": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Director, Intellectual Property",
+      "job_id": "8142128",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8142128"
+    },
+    "8429659": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Director, Mid-Market Sales (B2B Services)",
+      "job_id": "8429659",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8429659"
+    },
+    "8429734": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Director, Mid-Market Sales (B2B Services)",
+      "job_id": "8429734",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8429734"
+    },
+    "8429757": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Director, Mid-Market Sales (Signature Goods)",
+      "job_id": "8429757",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8429757"
+    },
+    "8429663": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Director, Mid-Market Sales (Signature Goods)",
+      "job_id": "8429663",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8429663"
+    },
+    "8444076": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Engineering Manager, Ad Formats Foundation",
+      "job_id": "8444076",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444076"
+    },
+    "8329520": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Engineering Manager, Brand Safety & Verification",
+      "job_id": "8329520",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8329520"
+    },
+    "8379092": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Engineering Manager, Ranking Platform",
+      "job_id": "8379092",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8379092"
+    },
+    "8373909": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Engineering Manager, Reddit Perspectives",
+      "job_id": "8373909",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8373909"
+    },
+    "8194576": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Frontend Engineer, Ads",
+      "job_id": "8194576",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8194576"
+    },
+    "8240716": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Frontend Engineer, Ads Campaign Manager",
+      "job_id": "8240716",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8240716"
+    },
+    "8147559": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Front End Software Engineer, Consumer Engineering",
+      "job_id": "8147559",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8147559"
+    },
+    "8415139": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Full-Stack Software Engineer, Signals",
+      "job_id": "8415139",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139"
+    },
+    "8403042": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Global Head of Partner Enablement",
+      "job_id": "8403042",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8403042"
+    },
+    "8075185": {
+      "first_seen": 0,
+      "posted": "2026-08-06",
+      "title": "Group Product Manager, Finance Technology",
+      "job_id": "8075185",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8075185"
+    },
+    "8192369": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "International Payroll Analyst",
+      "job_id": "8192369",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8192369"
+    },
+    "8404527": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Lead, Agency Development (Indies)",
+      "job_id": "8404527",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8404527"
+    },
+    "8396679": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Lead Client Partner, Large Customer Sales (Tech / AI)",
+      "job_id": "8396679",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8396679"
+    },
+    "8301736": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Lead Forward Deployed Engineer (AI Enablement)",
+      "job_id": "8301736",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8301736"
+    },
+    "8434353": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Lead GTM Enablement Program Manager",
+      "job_id": "8434353",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8434353"
+    },
+    "8414916": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Lead GTM Strategy & Analytics Partner",
+      "job_id": "8414916",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8414916"
+    },
+    "8263435": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Lead Product Adoption Strategist, SMB",
+      "job_id": "8263435",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8263435"
+    },
+    "8414951": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Learning Architect, AI Readiness",
+      "job_id": "8414951",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8414951"
+    },
+    "8414836": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Lower Funnel Product Adoption Strategist",
+      "job_id": "8414836",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8414836"
+    },
+    "7131932": {
+      "first_seen": 0,
+      "posted": "2025-08-14",
+      "title": "Machine Learning Engineer",
+      "job_id": "7131932",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7131932"
+    },
+    "8095009": {
+      "first_seen": 0,
+      "posted": "2026-07-29",
+      "title": "Machine Learning Manager, Feed Ecosystems",
+      "job_id": "8095009",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8095009"
+    },
+    "8486997": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Machine Learning Platform Engineer",
+      "job_id": "8486997",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8486997"
+    },
+    "8395504": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Manager, Business Risk and AI Automation",
+      "job_id": "8395504",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8395504"
+    },
+    "8465367": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Marketing Science Manager",
+      "job_id": "8465367",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8465367"
+    },
+    "8289345": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Principal Data Scientist, User Ecosystem",
+      "job_id": "8289345",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8289345"
+    },
+    "8399817": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Principal Engineer, Security",
+      "job_id": "8399817",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8399817"
+    },
+    "8350761": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Principal Software Engineer, Infrastructure",
+      "job_id": "8350761",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8350761"
+    },
+    "8367400": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Product Manager, AI Foundations",
+      "job_id": "8367400",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8367400"
+    },
+    "8331370": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Product Manager, Developer Ecosystem",
+      "job_id": "8331370",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8331370"
+    },
+    "8148055": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Product Manager, Ecosystem Relevance",
+      "job_id": "8148055",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8148055"
+    },
+    "8498140": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Revenue Strategy & Operations Lead",
+      "job_id": "8498140",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8498140"
+    },
+    "8318903": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Android Engineer, Android Platform",
+      "job_id": "8318903",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8318903"
+    },
+    "8263407": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Senior Android Software Engineer, Consumer Engineering",
+      "job_id": "8263407",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8263407"
+    },
+    "8128860": {
+      "first_seen": 0,
+      "posted": "2026-08-13",
+      "title": "Senior Backend Engineer, Compliance Engineering",
+      "job_id": "8128860",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8128860"
+    },
+    "8044767": {
+      "first_seen": 0,
+      "posted": "2026-07-02",
+      "title": "Senior Backend Engineer, IAM",
+      "job_id": "8044767",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8044767"
+    },
+    "8501777": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Business Engineer - Ads",
+      "job_id": "8501777",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8501777"
+    },
+    "8171546": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Senior Client Account Executive (B2C Services)",
+      "job_id": "8171546",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8171546"
+    },
+    "8448397": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Client Account Executive, Mid-Market (B2C Services)",
+      "job_id": "8448397",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8448397"
+    },
+    "8441025": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Client Account Executive, Mid-Market Sales (Signature Goods)",
+      "job_id": "8441025",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8441025"
+    },
+    "8444505": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Client Account Executive, Mid-Market (Shopping Goods)",
+      "job_id": "8444505",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444505"
+    },
+    "8442276": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Client Account Manager, App Dev Enterprise",
+      "job_id": "8442276",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8442276"
+    },
+    "8411910": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Senior Client Account Manager, Large Customer Sales (Financial Services)",
+      "job_id": "8411910",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8411910"
+    },
+    "8351484": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Client Account Manager, Mid-Market (Goods - Shopping)",
+      "job_id": "8351484",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8351484"
+    },
+    "8140121": {
+      "first_seen": 0,
+      "posted": "2026-08-31",
+      "title": "Senior Client Partner, Large Customer Sales (Big Box Retail)",
+      "job_id": "8140121",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8140121"
+    },
+    "8465203": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Client Partner, Large Customer Sales (Pharma)",
+      "job_id": "8465203",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8465203"
+    },
+    "8407605": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Senior Client Partner, Large Customer Sales (Retail)",
+      "job_id": "8407605",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407605"
+    },
+    "8244090": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Senior Client Partner, Large Customer Sales (Tech)",
+      "job_id": "8244090",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8244090"
+    },
+    "8293700": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Senior Client Partner, Mid-Market Sales (Signature Goods)",
+      "job_id": "8293700",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8293700"
+    },
+    "8196990": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Senior Client Partner, Startups",
+      "job_id": "8196990",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8196990"
+    },
+    "8104403": {
+      "first_seen": 0,
+      "posted": "2026-08-12",
+      "title": "Senior Data Scientist, Ads",
+      "job_id": "8104403",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403"
+    },
+    "8126946": {
+      "first_seen": 0,
+      "posted": "2026-08-12",
+      "title": "Senior Data Scientist - Consumer",
+      "job_id": "8126946",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946"
+    },
+    "8110339": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Senior Data Scientist, Safety",
+      "job_id": "8110339",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8110339"
+    },
+    "8301784": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Senior Forward Deployed Engineer (AI Enablement)",
+      "job_id": "8301784",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8301784"
+    },
+    "8147617": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Senior Frontend Software Engineer, Consumer Engineering",
+      "job_id": "8147617",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8147617"
+    },
+    "8263374": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Senior iOS Software Engineer, Consumer Engineering",
+      "job_id": "8263374",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8263374"
+    },
+    "6960831": {
+      "first_seen": 0,
+      "posted": "2025-08-14",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "6960831",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/6960831"
+    },
+    "8029120": {
+      "first_seen": 0,
+      "posted": "2026-06-26",
+      "title": "Senior Machine Learning Engineer, Ads Forecasting & Scenarios",
+      "job_id": "8029120",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8029120"
+    },
+    "8304463": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Senior Machine Learning Engineer, Ads ML Efficiency",
+      "job_id": "8304463",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8304463"
+    },
+    "8125507": {
+      "first_seen": 0,
+      "posted": "2026-08-12",
+      "title": "Senior Machine Learning Manager, Video Ranking",
+      "job_id": "8125507",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8125507"
+    },
+    "8486996": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Machine Learning Platform Engineer",
+      "job_id": "8486996",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8486996"
+    },
+    "8446546": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Manager, Growth Marketing Strategy & Analytics",
+      "job_id": "8446546",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8446546"
+    },
+    "8414418": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Manager, Large Customer Sales (Pharma)",
+      "job_id": "8414418",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8414418"
+    },
+    "8417622": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Senior Manager, Revenue Strategy & Operations",
+      "job_id": "8417622",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8417622"
+    },
+    "8465326": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Marketing Science Partner",
+      "job_id": "8465326",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8465326"
+    },
+    "8237375": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Partnerships & Insights Manager",
+      "job_id": "8237375",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8237375"
+    },
+    "8439166": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Privacy Engineer, Compliance Engineering",
+      "job_id": "8439166",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8439166"
+    },
+    "8316020": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Product Manager, Ads Ranking",
+      "job_id": "8316020",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8316020"
+    },
+    "8359289": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",
+      "job_id": "8359289",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8359289"
+    },
+    "8415027": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Product Manager, GTM Automation",
+      "job_id": "8415027",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8415027"
+    },
+    "8445428": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Senior Product Security Engineer",
+      "job_id": "8445428",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8445428"
+    },
+    "6909091": {
+      "first_seen": 0,
+      "posted": "2025-08-13",
+      "title": "Senior Software Engineer, Ads",
+      "job_id": "6909091",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/6909091"
+    },
+    "7980795": {
+      "first_seen": 0,
+      "posted": "2026-06-03",
+      "title": "Senior Software Engineer, Agentic Ads Experience",
+      "job_id": "7980795",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7980795"
+    },
+    "8187247": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Senior Software Engineer, Consumer Engineering",
+      "job_id": "8187247",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8187247"
+    },
+    "7950520": {
+      "first_seen": 0,
+      "posted": "2026-05-21",
+      "title": "Senior Software Engineer - DevX",
+      "job_id": "7950520",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7950520"
+    },
+    "8350749": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Senior Software Engineer, GRC",
+      "job_id": "8350749",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8350749"
+    },
+    "8331341": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Senior Software Engineer, Infrastructure Engineering",
+      "job_id": "8331341",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8331341"
+    },
+    "8303798": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Senior Software Engineer, Web Platform",
+      "job_id": "8303798",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8303798"
+    },
+    "8404524": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Specialist, Agency Development (Indies)",
+      "job_id": "8404524",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8404524"
+    },
+    "8369767": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior SRE, Site Experience",
+      "job_id": "8369767",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8369767"
+    },
+    "8282748": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Senior Staff Applied Scientist, Science Platform",
+      "job_id": "8282748",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8282748"
+    },
+    "7974605": {
+      "first_seen": 0,
+      "posted": "2026-06-01",
+      "title": "Senior Staff Data Scientist, Consumer Relevance",
+      "job_id": "7974605",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605"
+    },
+    "8440092": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Staff Engineer, Ads Formats, Catalogs and Safety",
+      "job_id": "8440092",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8440092"
+    },
+    "8368600": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Staff Machine Learning Engineer, Ads Ranking",
+      "job_id": "8368600",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8368600"
+    },
+    "8122606": {
+      "first_seen": 0,
+      "posted": "2026-08-11",
+      "title": "Senior Staff Machine Learning Engineer, Feed Relevance",
+      "job_id": "8122606",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8122606"
+    },
+    "7772274": {
+      "first_seen": 0,
+      "posted": "2026-04-01",
+      "title": "Senior Staff Machine Learning Engineer, GenAI Platform",
+      "job_id": "7772274",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7772274"
+    },
+    "8243010": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Senior Staff Machine Learning Engineer, ML Understanding",
+      "job_id": "8243010",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8243010"
+    },
+    "8157275": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Senior Staff Machine Learning Systems Engineer, Ads ML Platform",
+      "job_id": "8157275",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8157275"
+    },
+    "8369169": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Staff SRE, Site Experience",
+      "job_id": "8369169",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8369169"
+    },
+    "8414757": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Technical Solutions Manager, API",
+      "job_id": "8414757",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8414757"
+    },
+    "8350912": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Senior Technical Solutions Manager, Signals",
+      "job_id": "8350912",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8350912"
+    },
+    "6469397": {
+      "first_seen": 0,
+      "posted": "2025-01-06",
+      "title": "Software Engineer, Ads",
+      "job_id": "6469397",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/6469397"
+    },
+    "8172457": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Software Engineer, Consumer Engineering",
+      "job_id": "8172457",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8172457"
+    },
+    "8337444": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Software Engineer, Infrastructure Engineering",
+      "job_id": "8337444",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8337444"
+    },
+    "8204924": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Staff Backend Engineer, User Safety",
+      "job_id": "8204924",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8204924"
+    },
+    "7721787": {
+      "first_seen": 0,
+      "posted": "2026-03-16",
+      "title": "Staff Data Scientist, Ads",
+      "job_id": "7721787",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7721787"
+    },
+    "8072076": {
+      "first_seen": 0,
+      "posted": "2026-07-17",
+      "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
+      "job_id": "8072076",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076"
+    },
+    "8486463": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Staff Engineer, Ads Recommendations and Forecasting",
+      "job_id": "8486463",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8486463"
+    },
+    "7895156": {
+      "first_seen": 0,
+      "posted": "2026-05-12",
+      "title": "Staff iOS Engineer, Media Foundation",
+      "job_id": "7895156",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7895156"
+    },
+    "8477534": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Staff Machine Learning Engineer, Ads",
+      "job_id": "8477534",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8477534"
+    },
+    "8250389": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Staff Machine Learning Engineer, Ads Creative Effectiveness",
+      "job_id": "8250389",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8250389"
+    },
+    "8334138": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Staff Machine Learning Engineer, Ads Forecasting & Scenarios",
+      "job_id": "8334138",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8334138"
+    },
+    "8382925": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Staff Machine Learning Engineer, Ads Foundational Representations",
+      "job_id": "8382925",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8382925"
+    },
+    "8476557": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Staff Machine Learning Engineer, Ads Measurement",
+      "job_id": "8476557",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8476557"
+    },
+    "8247280": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Staff Machine Learning Engineer, Ads ML Efficiency",
+      "job_id": "8247280",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8247280"
+    },
+    "7747244": {
+      "first_seen": 0,
+      "posted": "2026-03-24",
+      "title": "Staff Machine Learning Engineer, Consumer",
+      "job_id": "7747244",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7747244"
+    },
+    "7731788": {
+      "first_seen": 0,
+      "posted": "2026-03-18",
+      "title": "Staff Machine Learning Systems Engineer",
+      "job_id": "7731788",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7731788"
+    },
+    "8444915": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Staff People Analytics Engineer",
+      "job_id": "8444915",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915"
+    },
+    "8120566": {
+      "first_seen": 0,
+      "posted": "2026-08-10",
+      "title": "Staff Product Designer, Presence",
+      "job_id": "8120566",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8120566"
+    },
+    "8407162": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Staff Product Manager, Agentic Ads Buying",
+      "job_id": "8407162",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162"
+    },
+    "8400056": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Staff Product Manager, Agentic Ads Buying",
+      "job_id": "8400056",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056"
+    },
+    "8237636": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Staff Software Engineer, Android Design System",
+      "job_id": "8237636",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8237636"
+    },
+    "8205702": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Staff Software Engineer, Consumer Engineering",
+      "job_id": "8205702",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8205702"
+    },
+    "8049901": {
+      "first_seen": 0,
+      "posted": "2026-07-07",
+      "title": "Staff Software Engineer, DevPlatform",
+      "job_id": "8049901",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8049901"
+    },
+    "8031491": {
+      "first_seen": 0,
+      "posted": "2026-06-26",
+      "title": "Staff Software Engineer, Identity & Access Management",
+      "job_id": "8031491",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8031491"
+    },
+    "8205402": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Staff Software Engineer - Ingestion Platform",
+      "job_id": "8205402",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8205402"
+    },
+    "8311209": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Staff Software Engineer, iOS Platform",
+      "job_id": "8311209",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8311209"
+    },
+    "8131228": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Staff Software Engineer , Observability",
+      "job_id": "8131228",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8131228"
+    },
+    "8175131": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Staff Software Engineer - Site Defense",
+      "job_id": "8175131",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8175131"
+    },
+    "8018555": {
+      "first_seen": 0,
+      "posted": "2026-06-19",
+      "title": "Staff SRE, Site Experience",
+      "job_id": "8018555",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8018555"
+    },
+    "8244067": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Strategic Finance Senior Manager",
+      "job_id": "8244067",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8244067"
+    },
+    "8282187": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Technical Solutions Manager, App Ads",
+      "job_id": "8282187",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8282187"
+    }
+  }
+}

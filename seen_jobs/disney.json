@@ -1,0 +1,3116 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "disney"
+  },
+  "jobs": {
+    "104851550288": {
+      "first_seen": 0,
+      "posted": "Dec. 20, 2026",
+      "title": "IAM Architect",
+      "job_id": "104851550288",
+      "url": "https://www.disneycareers.com/en/job/burbank/iam-architect/391/104851550288"
+    },
+    "104832104448": {
+      "first_seen": 0,
+      "posted": "Dec. 20, 2026",
+      "title": "Fac Oper. Svcs Hiring Event - Area Mechanic - Electrician - 1/19/2027",
+      "job_id": "104832104448",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/fac-oper-svcs-hiring-event-area-mechanic-electrician-1-19-2027/391/104832104448"
+    },
+    "104832104160": {
+      "first_seen": 0,
+      "posted": "Dec. 20, 2026",
+      "title": "Fac Oper. Svcs Hiring Event- Area Mech HVAC Refrigeration Tech-1/19/27",
+      "job_id": "104832104160",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/fac-oper-svcs-hiring-event-area-mech-hvac-refrigeration-tech-1-19-27/391/104832104160"
+    },
+    "104832104096": {
+      "first_seen": 0,
+      "posted": "Dec. 20, 2026",
+      "title": "Fac Oper. Svcs Hiring Event - Area Mech Technician Kitchen - 1/19/2027",
+      "job_id": "104832104096",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/fac-oper-svcs-hiring-event-area-mech-technician-kitchen-1-19-2027/391/104832104096"
+    },
+    "104832104032": {
+      "first_seen": 0,
+      "posted": "Dec. 20, 2026",
+      "title": "Fac Oper. Svcs Hiring Event - Area Ride & Show Technician - 1/19/2027",
+      "job_id": "104832104032",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/fac-oper-svcs-hiring-event-area-ride-and-show-technician-1-19-2027/391/104832104032"
+    },
+    "104832103984": {
+      "first_seen": 0,
+      "posted": "Dec. 20, 2026",
+      "title": "Fac Oper. Svcs Hiring Event - Attractions Mech - 1/19/2027",
+      "job_id": "104832103984",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/fac-oper-svcs-hiring-event-attractions-mech-1-19-2027/391/104832103984"
+    },
+    "102879206544": {
+      "first_seen": 0,
+      "posted": "Nov. 05, 2026",
+      "title": "Manager of Learning & Talent - Aulani, A Disney Resort & Spa ($128,700 - $157,100)",
+      "job_id": "102879206544",
+      "url": "https://www.disneycareers.com/en/job/kapolei/manager-of-learning-and-talent-aulani-a-disney-resort-and-spa-128-700-157-100/391/102879206544"
+    },
+    "104640098320": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Lead Data Scientist",
+      "job_id": "104640098320",
+      "url": "https://www.disneycareers.com/en/job/glendale/lead-data-scientist/391/104640098320"
+    },
+    "104787122736": {
+      "first_seen": 0,
+      "posted": "Dec. 19, 2026",
+      "title": "Lead Data Engineer",
+      "job_id": "104787122736",
+      "url": "https://www.disneycareers.com/en/job/celebration/lead-data-engineer/391/104787122736"
+    },
+    "104784235472": {
+      "first_seen": 0,
+      "posted": "Dec. 19, 2026",
+      "title": "Senior Network Engineer",
+      "job_id": "104784235472",
+      "url": "https://www.disneycareers.com/en/job/burbank/senior-network-engineer/391/104784235472"
+    },
+    "101912380096": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Senior Software Engineer",
+      "job_id": "101912380096",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-software-engineer/391/101912380096"
+    },
+    "103431216976": {
+      "first_seen": 0,
+      "posted": "Nov. 17, 2026",
+      "title": "Sr Software Engineer - AI and Observability",
+      "job_id": "103431216976",
+      "url": "https://www.disneycareers.com/en/job/new-york/sr-software-engineer-ai-and-observability/391/103431216976"
+    },
+    "103178858176": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Senior Fire Systems Engineer",
+      "job_id": "103178858176",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/senior-fire-systems-engineer/391/103178858176"
+    },
+    "104787113088": {
+      "first_seen": 0,
+      "posted": "Dec. 19, 2026",
+      "title": "Sr Software Engineer - Walt Disney Attractions Technology",
+      "job_id": "104787113088",
+      "url": "https://www.disneycareers.com/en/job/celebration/sr-software-engineer-walt-disney-attractions-technology/391/104787113088"
+    },
+    "104787112928": {
+      "first_seen": 0,
+      "posted": "Dec. 19, 2026",
+      "title": "Account Manager",
+      "job_id": "104787112928",
+      "url": "https://www.disneycareers.com/en/job/celebration/account-manager/391/104787112928"
+    },
+    "104787112912": {
+      "first_seen": 0,
+      "posted": "Dec. 19, 2026",
+      "title": "Mgr, Site Reliability Engineering",
+      "job_id": "104787112912",
+      "url": "https://www.disneycareers.com/en/job/bay-lake/mgr-site-reliability-engineering/391/104787112912"
+    },
+    "102786436480": {
+      "first_seen": 0,
+      "posted": "Nov. 03, 2026",
+      "title": "Analyst, DTC Subscriber Growth & Monetization",
+      "job_id": "102786436480",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/analyst-dtc-subscriber-growth-and-monetization/391/102786436480"
+    },
+    "102007484336": {
+      "first_seen": 0,
+      "posted": "Oct. 15, 2026",
+      "title": "Lead Software Engineer",
+      "job_id": "102007484336",
+      "url": "https://www.disneycareers.com/en/job/seattle/lead-software-engineer/391/102007484336"
+    },
+    "103243191616": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Manager, Systems Reliability Engineering",
+      "job_id": "103243191616",
+      "url": "https://www.disneycareers.com/en/job/orlando/manager-systems-reliability-engineering/391/103243191616"
+    },
+    "103561416560": {
+      "first_seen": 0,
+      "posted": "Nov. 20, 2026",
+      "title": "Senior Security Specialist - Disaster Recovery & Business Continuity",
+      "job_id": "103561416560",
+      "url": "https://www.disneycareers.com/en/job/orlando/senior-security-specialist-disaster-recovery-and-business-continuity/391/103561416560"
+    },
+    "104780019680": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "6abc/WPVI - Studio Crew - Part Time",
+      "job_id": "104780019680",
+      "url": "https://www.disneycareers.com/en/job/philadelphia/6abc-wpvi-studio-crew-part-time/391/104780019680"
+    },
+    "102304309232": {
+      "first_seen": 0,
+      "posted": "Nov. 19, 2026",
+      "title": "Associate Construction Project Manager (Facility Asset Management)",
+      "job_id": "102304309232",
+      "url": "https://www.disneycareers.com/en/job/anaheim/associate-construction-project-manager-facility-asset-management/391/102304309232"
+    },
+    "104175088192": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "Software Engineer II, Frontend",
+      "job_id": "104175088192",
+      "url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii-frontend/391/104175088192"
+    },
+    "104775177104": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Show Control Designer (Project Hire)",
+      "job_id": "104775177104",
+      "url": "https://www.disneycareers.com/en/job/anaheim/show-control-designer-project-hire/391/104775177104"
+    },
+    "104358181728": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Trailer Editor - Expression of Interest",
+      "job_id": "104358181728",
+      "url": "https://www.disneycareers.com/en/job/burbank/trailer-editor-expression-of-interest/391/104358181728"
+    },
+    "104780008784": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Producer",
+      "job_id": "104780008784",
+      "url": "https://www.disneycareers.com/en/job/washington/producer/391/104780008784"
+    },
+    "104780008528": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Manager Security Operations Off Property",
+      "job_id": "104780008528",
+      "url": "https://www.disneycareers.com/en/job/burbank/manager-security-operations-off-property/391/104780008528"
+    },
+    "104775174272": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Security Officer Full-Time",
+      "job_id": "104775174272",
+      "url": "https://www.disneycareers.com/en/job/new-york/security-officer-full-time/391/104775174272"
+    },
+    "104691622320": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Marvel Studios Business & Legal Affairs JD Intern, Summer 2027",
+      "job_id": "104691622320",
+      "url": "https://www.disneycareers.com/en/job/california/marvel-studios-business-and-legal-affairs-jd-intern-summer-2027/391/104691622320"
+    },
+    "104682797776": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Ad Sales Internships, Summer 2027",
+      "job_id": "104682797776",
+      "url": "https://www.disneycareers.com/en/job/new-york/ad-sales-internships-summer-2027/391/104682797776"
+    },
+    "104771201296": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Mgr-Operations Integration",
+      "job_id": "104771201296",
+      "url": "https://www.disneycareers.com/en/job/celebration/mgr-operations-integration/391/104771201296"
+    },
+    "104771200304": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Project Manager (PH)",
+      "job_id": "104771200304",
+      "url": "https://www.disneycareers.com/en/job/celebration/project-manager-ph/391/104771200304"
+    },
+    "104771200928": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Utility Surveyor (Owner & Customer Representative)",
+      "job_id": "104771200928",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/utility-surveyor-owner-and-customer-representative/391/104771200928"
+    },
+    "104493825120": {
+      "first_seen": 0,
+      "posted": "Dec. 12, 2026",
+      "title": "Manager, Workers Compensation",
+      "job_id": "104493825120",
+      "url": "https://www.disneycareers.com/en/job/kissimmee/manager-workers-compensation/391/104493825120"
+    },
+    "104775176976": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Labor Mgr",
+      "job_id": "104775176976",
+      "url": "https://www.disneycareers.com/en/job/bay-lake/labor-mgr/391/104775176976"
+    },
+    "104766670336": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Manager, Awards (FX)",
+      "job_id": "104766670336",
+      "url": "https://www.disneycareers.com/en/job/burbank/manager-awards-fx/391/104766670336"
+    },
+    "104682791648": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Antipiracy Operations Intern, Spring 2027",
+      "job_id": "104682791648",
+      "url": "https://www.disneycareers.com/en/job/burbank/antipiracy-operations-intern-spring-2027/391/104682791648"
+    },
+    "104771201328": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Site Reliability Engineering Intern, Orlando, FL, Summer 2027",
+      "job_id": "104771201328",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/site-reliability-engineering-intern-orlando-fl-summer-2027/391/104771201328"
+    },
+    "104766673776": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "AI Software Engineering Intern, Orlando, FL, Summer 2027",
+      "job_id": "104766673776",
+      "url": "https://www.disneycareers.com/en/job/orlando/ai-software-engineering-intern-orlando-fl-summer-2027/391/104766673776"
+    },
+    "104766673744": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Project - HR Decision Scientist (Remote)",
+      "job_id": "104766673744",
+      "url": "https://www.disneycareers.com/en/job/california/project-hr-decision-scientist-remote/391/104766673744"
+    },
+    "103118491568": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Lead Software Engineer (Java/AI)",
+      "job_id": "103118491568",
+      "url": "https://www.disneycareers.com/en/job/orlando/lead-software-engineer-java-ai/391/103118491568"
+    },
+    "104766670240": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Senior Revenue Management Analyst",
+      "job_id": "104766670240",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/senior-revenue-management-analyst/391/104766670240"
+    },
+    "104766666336": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Estimator",
+      "job_id": "104766666336",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/estimator/391/104766666336"
+    },
+    "104732654272": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Specialist, Digital Marketing (FX)",
+      "job_id": "104732654272",
+      "url": "https://www.disneycareers.com/en/job/burbank/specialist-digital-marketing-fx/391/104732654272"
+    },
+    "104724301472": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Superintendent - Construction",
+      "job_id": "104724301472",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/superintendent-construction/391/104724301472"
+    },
+    "104728763280": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Director, Talent Negotiations",
+      "job_id": "104728763280",
+      "url": "https://www.disneycareers.com/en/job/bristol/director-talent-negotiations/391/104728763280"
+    },
+    "104496669744": {
+      "first_seen": 0,
+      "posted": "Dec. 12, 2026",
+      "title": "Data Engineer",
+      "job_id": "104496669744",
+      "url": "https://www.disneycareers.com/en/job/celebration/data-engineer/391/104496669744"
+    },
+    "104696485472": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Animal Keeper Associate, Small Mammals/Ectotherms",
+      "job_id": "104696485472",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/animal-keeper-associate-small-mammals-ectotherms/391/104696485472"
+    },
+    "104696485392": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Lead Data and Ontology Engineer",
+      "job_id": "104696485392",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/lead-data-and-ontology-engineer/391/104696485392"
+    },
+    "104751627856": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Vocational Rehabilitation Specialist (PH)",
+      "job_id": "104751627856",
+      "url": "https://www.disneycareers.com/en/job/kissimmee/vocational-rehabilitation-specialist-ph/391/104751627856"
+    },
+    "104696482256": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Senior Product Commercialization Manager II",
+      "job_id": "104696482256",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/senior-product-commercialization-manager-ii/391/104696482256"
+    },
+    "104696482304": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Animal Keeper, Small Mammals/Ectotherms",
+      "job_id": "104696482304",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/animal-keeper-small-mammals-ectotherms/391/104696482304"
+    },
+    "104737636208": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Executive Assistant, Original Programming (Disney Junior)",
+      "job_id": "104737636208",
+      "url": "https://www.disneycareers.com/en/job/burbank/executive-assistant-original-programming-disney-junior/391/104737636208"
+    },
+    "104737636160": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Corporate Social Responsibility Manager (Project Hire/Internal Assignment)",
+      "job_id": "104737636160",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/corporate-social-responsibility-manager-project-hire-internal-assignment/391/104737636160"
+    },
+    "104732647248": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Financial Analyst",
+      "job_id": "104732647248",
+      "url": "https://www.disneycareers.com/en/job/glendale/financial-analyst/391/104732647248"
+    },
+    "104691617648": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Labor Relations Manager",
+      "job_id": "104691617648",
+      "url": "https://www.disneycareers.com/en/job/anaheim/labor-relations-manager/391/104691617648"
+    },
+    "104744471488": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Manager - Identity and Access Management Engineering",
+      "job_id": "104744471488",
+      "url": "https://www.disneycareers.com/en/job/orlando/manager-identity-and-access-management-engineering/391/104744471488"
+    },
+    "104741742928": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Material Specialist (Engineering), $23.90/hr - $34.32/hr",
+      "job_id": "104741742928",
+      "url": "https://www.disneycareers.com/en/job/kapolei/material-specialist-engineering-23-90-hr-34-32-hr/391/104741742928"
+    },
+    "104687563760": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Director, Creator Content and Partnerships",
+      "job_id": "104687563760",
+      "url": "https://www.disneycareers.com/en/job/burbank/director-creator-content-and-partnerships/391/104687563760"
+    },
+    "104661330128": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Production Associate - Disney Television Animation",
+      "job_id": "104661330128",
+      "url": "https://www.disneycareers.com/en/job/glendale/production-associate-disney-television-animation/391/104661330128"
+    },
+    "102054967344": {
+      "first_seen": 0,
+      "posted": "Dec. 14, 2026",
+      "title": "Lead Data Analyst",
+      "job_id": "102054967344",
+      "url": "https://www.disneycareers.com/en/job/new-york/lead-data-analyst/391/102054967344"
+    },
+    "104754831360": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Stewarding Guest Service Manager, $73,1000 - $98,000",
+      "job_id": "104754831360",
+      "url": "https://www.disneycareers.com/en/job/kapolei/stewarding-guest-service-manager-73-1000-98-000/391/104754831360"
+    },
+    "103243191920": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Principal Software Engineer (Java/Infrastructure)",
+      "job_id": "103243191920",
+      "url": "https://www.disneycareers.com/en/job/orlando/principal-software-engineer-java-infrastructure/391/103243191920"
+    },
+    "103570330240": {
+      "first_seen": 0,
+      "posted": "Nov. 20, 2026",
+      "title": "Lead Data Analyst, Sports & ESPN Analytics \u2014 ESPN App Merchandising",
+      "job_id": "103570330240",
+      "url": "https://www.disneycareers.com/en/job/new-york/lead-data-analyst-sports-and-espn-analytics-espn-app-merchandising/391/103570330240"
+    },
+    "103388041232": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Sr Business and Information Analyst",
+      "job_id": "103388041232",
+      "url": "https://www.disneycareers.com/en/job/orlando/sr-business-and-information-analyst/391/103388041232"
+    },
+    "104365102688": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Assistant Editor",
+      "job_id": "104365102688",
+      "url": "https://www.disneycareers.com/en/job/burbank/assistant-editor/391/104365102688"
+    },
+    "104435078800": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Sr Manager, Store Design",
+      "job_id": "104435078800",
+      "url": "https://www.disneycareers.com/en/job/kissimmee/sr-manager-store-design/391/104435078800"
+    },
+    "104619212416": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Associate Project Manager - Utilities Support Services",
+      "job_id": "104619212416",
+      "url": "https://www.disneycareers.com/en/job/anaheim/associate-project-manager-utilities-support-services/391/104619212416"
+    },
+    "102601041344": {
+      "first_seen": 0,
+      "posted": "Dec. 18, 2026",
+      "title": "Director, Corporate Development (Mergers & Acquisitions)",
+      "job_id": "102601041344",
+      "url": "https://www.disneycareers.com/en/job/burbank/director-corporate-development-mergers-and-acquisitions/391/102601041344"
+    },
+    "102476131120": {
+      "first_seen": 0,
+      "posted": "Oct. 23, 2026",
+      "title": "Bartender - Part Time, Storyliving by Disney",
+      "job_id": "102476131120",
+      "url": "https://www.disneycareers.com/en/job/rancho-mirage/bartender-part-time-storyliving-by-disney/391/102476131120"
+    },
+    "104728763296": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Producer (Seasonal)",
+      "job_id": "104728763296",
+      "url": "https://www.disneycareers.com/en/job/anaheim/producer-seasonal/391/104728763296"
+    },
+    "104732653952": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Operating Participants Engineering Services Project Manager",
+      "job_id": "104732653952",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/operating-participants-engineering-services-project-manager/391/104732653952"
+    },
+    "104301742864": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Senior Product Mgr II",
+      "job_id": "104301742864",
+      "url": "https://www.disneycareers.com/en/job/new-york/senior-product-mgr-ii/391/104301742864"
+    },
+    "104082096560": {
+      "first_seen": 0,
+      "posted": "Dec. 02, 2026",
+      "title": "Sr Mgr, Software Engineering",
+      "job_id": "104082096560",
+      "url": "https://www.disneycareers.com/en/job/orlando/sr-mgr-software-engineering/391/104082096560"
+    },
+    "104732646320": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Guest Experience Manager - Call Center",
+      "job_id": "104732646320",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/guest-experience-manager-call-center/391/104732646320"
+    },
+    "103404570512": {
+      "first_seen": 0,
+      "posted": "Nov. 17, 2026",
+      "title": "Product Strategy and Operations Principal, Advertising Platforms",
+      "job_id": "103404570512",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/product-strategy-and-operations-principal-advertising-platforms/391/103404570512"
+    },
+    "104730550320": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Senior Software Engineer, Render Pipeline Group",
+      "job_id": "104730550320",
+      "url": "https://www.disneycareers.com/en/job/emeryville/senior-software-engineer-render-pipeline-group/391/104730550320"
+    },
+    "104099788400": {
+      "first_seen": 0,
+      "posted": "Dec. 02, 2026",
+      "title": "Media Engineer II",
+      "job_id": "104099788400",
+      "url": "https://www.disneycareers.com/en/job/the-woodlands/media-engineer-ii/391/104099788400"
+    },
+    "104682791600": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Distribution Operations Associate",
+      "job_id": "104682791600",
+      "url": "https://www.disneycareers.com/en/job/glendale/distribution-operations-associate/391/104682791600"
+    },
+    "102248243136": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Lead Software Engineer (Java/Backend)",
+      "job_id": "102248243136",
+      "url": "https://www.disneycareers.com/en/job/bay-lake/lead-software-engineer-java-backend/391/102248243136"
+    },
+    "102253802848": {
+      "first_seen": 0,
+      "posted": "Oct. 21, 2026",
+      "title": "Lead tvOS Product Software Engineer (Swift)",
+      "job_id": "102253802848",
+      "url": "https://www.disneycareers.com/en/job/bristol/lead-tvos-product-software-engineer-swift/391/102253802848"
+    },
+    "104720146304": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Disney Store: Sales Associate (PT)",
+      "job_id": "104720146304",
+      "url": "https://www.disneycareers.com/en/job/myrtle-beach/disney-store-sales-associate-pt/391/104720146304"
+    },
+    "104700488608": {
+      "first_seen": 0,
+      "posted": "Dec. 17, 2026",
+      "title": "Sr Software Engineer",
+      "job_id": "104700488608",
+      "url": "https://www.disneycareers.com/en/job/celebration/sr-software-engineer/391/104700488608"
+    },
+    "103737747552": {
+      "first_seen": 0,
+      "posted": "Nov. 24, 2026",
+      "title": "Senior Principal Product Software Engineer - Ad Platforms",
+      "job_id": "103737747552",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-principal-product-software-engineer-ad-platforms/391/103737747552"
+    },
+    "104616293824": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Executive Director, Technical Operations for Advertising & Data Platforms",
+      "job_id": "104616293824",
+      "url": "https://www.disneycareers.com/en/job/glendale/executive-director-technical-operations-for-advertising-and-data-platforms/391/104616293824"
+    },
+    "103707376640": {
+      "first_seen": 0,
+      "posted": "Nov. 24, 2026",
+      "title": "Senior Principal Machine Learning Engineer - Ad Platforms",
+      "job_id": "103707376640",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-principal-machine-learning-engineer-ad-platforms/391/103707376640"
+    },
+    "103181369600": {
+      "first_seen": 0,
+      "posted": "Dec. 01, 2026",
+      "title": "Lead Design Technical Program Mgr",
+      "job_id": "103181369600",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/lead-design-technical-program-mgr/391/103181369600"
+    },
+    "104403647600": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Senior Principal Product Software Engineer, Cloud - Ad Platforms",
+      "job_id": "104403647600",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-principal-product-software-engineer-cloud-ad-platforms/391/104403647600"
+    },
+    "104664206176": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Sr Software Engineer",
+      "job_id": "104664206176",
+      "url": "https://www.disneycareers.com/en/job/bay-lake/sr-software-engineer/391/104664206176"
+    },
+    "102815549520": {
+      "first_seen": 0,
+      "posted": "Nov. 03, 2026",
+      "title": "Senior Press Agent, Disney Theatrical Group",
+      "job_id": "102815549520",
+      "url": "https://www.disneycareers.com/en/job/new-york/senior-press-agent-disney-theatrical-group/391/102815549520"
+    },
+    "104137182864": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Director - Software Engineering",
+      "job_id": "104137182864",
+      "url": "https://www.disneycareers.com/en/job/orlando/director-software-engineering/391/104137182864"
+    },
+    "102872909104": {
+      "first_seen": 0,
+      "posted": "Nov. 05, 2026",
+      "title": "Senior Analyst, Domestic Subscriber Planning",
+      "job_id": "102872909104",
+      "url": "https://www.disneycareers.com/en/job/new-york/senior-analyst-domestic-subscriber-planning/391/102872909104"
+    },
+    "103410899168": {
+      "first_seen": 0,
+      "posted": "Nov. 17, 2026",
+      "title": "Associate Manager, Lifecycle Marketing",
+      "job_id": "103410899168",
+      "url": "https://www.disneycareers.com/en/job/burbank/associate-manager-lifecycle-marketing/391/103410899168"
+    },
+    "104148124080": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "Revenue Planning Manager",
+      "job_id": "104148124080",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/revenue-planning-manager/391/104148124080"
+    },
+    "104106834464": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Mgr Product Management",
+      "job_id": "104106834464",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/mgr-product-management/391/104106834464"
+    },
+    "103173475360": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Sr Product Software Engineer",
+      "job_id": "103173475360",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-product-software-engineer/391/103173475360"
+    },
+    "104658393200": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Senior Analyst, Subscriber Planning (Project Hire)",
+      "job_id": "104658393200",
+      "url": "https://www.disneycareers.com/en/job/new-york/senior-analyst-subscriber-planning-project-hire/391/104658393200"
+    },
+    "104691617632": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Senior Product Manager",
+      "job_id": "104691617632",
+      "url": "https://www.disneycareers.com/en/job/orlando/senior-product-manager/391/104691617632"
+    },
+    "104691245632": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Quick Service Culinary Person (Greeter-Cashier-Dish-up) - Part Time",
+      "job_id": "104691245632",
+      "url": "https://www.disneycareers.com/en/job/anaheim/quick-service-culinary-person-greeter-cashier-dish-up-part-time/391/104691245632"
+    },
+    "104687560592": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "2027 Animation Apprenticeship Program",
+      "job_id": "104687560592",
+      "url": "https://www.disneycareers.com/en/job/burbank/2027-animation-apprenticeship-program/391/104687560592"
+    },
+    "102295070672": {
+      "first_seen": 0,
+      "posted": "Oct. 22, 2026",
+      "title": "Lead Real Time Graphics Developer",
+      "job_id": "102295070672",
+      "url": "https://www.disneycareers.com/en/job/charlotte/lead-real-time-graphics-developer/391/102295070672"
+    },
+    "101578658464": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Parks Steward/Dishwasher - Part Time",
+      "job_id": "101578658464",
+      "url": "https://www.disneycareers.com/en/job/anaheim/parks-steward-dishwasher-part-time/391/101578658464"
+    },
+    "102129319792": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Show Systems Specialist",
+      "job_id": "102129319792",
+      "url": "https://www.disneycareers.com/en/job/celebration/show-systems-specialist/391/102129319792"
+    },
+    "104667505440": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Software Engineer",
+      "job_id": "104667505440",
+      "url": "https://www.disneycareers.com/en/job/orlando/software-engineer/391/104667505440"
+    },
+    "101926270976": {
+      "first_seen": 0,
+      "posted": "Oct. 14, 2026",
+      "title": "Video Editor, KTRK - Part Time",
+      "job_id": "101926270976",
+      "url": "https://www.disneycareers.com/en/job/houston/video-editor-ktrk-part-time/391/101926270976"
+    },
+    "104682397152": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "First Officer",
+      "job_id": "104682397152",
+      "url": "https://www.disneycareers.com/en/job/united-states/first-officer/391/104682397152"
+    },
+    "104682397008": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Entertainment Host/ess",
+      "job_id": "104682397008",
+      "url": "https://www.disneycareers.com/en/job/united-states/entertainment-host-ess/391/104682397008"
+    },
+    "104682396976": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Electrical Engineer",
+      "job_id": "104682396976",
+      "url": "https://www.disneycareers.com/en/job/united-states/electrical-engineer/391/104682396976"
+    },
+    "104682396944": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Automation Operator",
+      "job_id": "104682396944",
+      "url": "https://www.disneycareers.com/en/job/united-states/automation-operator/391/104682396944"
+    },
+    "104658393296": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Senior Data Engineer",
+      "job_id": "104658393296",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/senior-data-engineer/391/104658393296"
+    },
+    "104480327360": {
+      "first_seen": 0,
+      "posted": "Dec. 11, 2026",
+      "title": "Security Officer - Daily Hire",
+      "job_id": "104480327360",
+      "url": "https://www.disneycareers.com/en/job/burbank/security-officer-daily-hire/391/104480327360"
+    },
+    "101954923536": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Medical Services Technologist (Registered Radiologic Technologist)",
+      "job_id": "101954923536",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/medical-services-technologist-registered-radiologic-technologist/391/101954923536"
+    },
+    "104319749648": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Manager, Advertising Forecasting",
+      "job_id": "104319749648",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/manager-advertising-forecasting/391/104319749648"
+    },
+    "103397358464": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Manager, Social Media (National Geographic)",
+      "job_id": "103397358464",
+      "url": "https://www.disneycareers.com/en/job/washington/manager-social-media-national-geographic/391/103397358464"
+    },
+    "104619208400": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Multimodal Research Scientist, Applied AI",
+      "job_id": "104619208400",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/multimodal-research-scientist-applied-ai/391/104619208400"
+    },
+    "104658393024": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Event Specialist, D23",
+      "job_id": "104658393024",
+      "url": "https://www.disneycareers.com/en/job/glendale/event-specialist-d23/391/104658393024"
+    },
+    "104625425760": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Member of Technical Staff- Multimodal, Inference & Model Systems",
+      "job_id": "104625425760",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/member-of-technical-staff-multimodal-inference-and-model-systems/391/104625425760"
+    },
+    "104658383056": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Applied ML Engineer, GPU Platform & Compute Infrastructure",
+      "job_id": "104658383056",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/applied-ml-engineer-gpu-platform-and-compute-infrastructure/391/104658383056"
+    },
+    "104658383024": {
+      "first_seen": 0,
+      "posted": "Dec. 16, 2026",
+      "title": "Applied ML Engineer, Inference & Model Systems",
+      "job_id": "104658383024",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/applied-ml-engineer-inference-and-model-systems/391/104658383024"
+    },
+    "104612241856": {
+      "first_seen": 0,
+      "posted": "Dec. 14, 2026",
+      "title": "Economist, Decision Science",
+      "job_id": "104612241856",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/economist-decision-science/391/104612241856"
+    },
+    "104657978512": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Disney Store: Sales Associate (PT)",
+      "job_id": "104657978512",
+      "url": "https://www.disneycareers.com/en/job/tulalip/disney-store-sales-associate-pt/391/104657978512"
+    },
+    "104654130416": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "DVC Dispatch Coordinator",
+      "job_id": "104654130416",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/dvc-dispatch-coordinator/391/104654130416"
+    },
+    "104654130256": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Software Engineer II",
+      "job_id": "104654130256",
+      "url": "https://www.disneycareers.com/en/job/celebration/software-engineer-ii/391/104654130256"
+    },
+    "104179961200": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "Software Engineer II",
+      "job_id": "104179961200",
+      "url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii/391/104179961200"
+    },
+    "104603170928": {
+      "first_seen": 0,
+      "posted": "Dec. 14, 2026",
+      "title": "Senior Corporate Financial Planning Analyst",
+      "job_id": "104603170928",
+      "url": "https://www.disneycareers.com/en/job/burbank/senior-corporate-financial-planning-analyst/391/104603170928"
+    },
+    "102050467216": {
+      "first_seen": 0,
+      "posted": "Oct. 16, 2026",
+      "title": "Security Officer- PART TIME",
+      "job_id": "102050467216",
+      "url": "https://www.disneycareers.com/en/job/durham/security-officer-part-time/391/102050467216"
+    },
+    "103392297696": {
+      "first_seen": 0,
+      "posted": "Nov. 16, 2026",
+      "title": "Senior Financial Analyst, Corporate FP&A",
+      "job_id": "103392297696",
+      "url": "https://www.disneycareers.com/en/job/burbank/senior-financial-analyst-corporate-fp-and-a/391/103392297696"
+    },
+    "104452886560": {
+      "first_seen": 0,
+      "posted": "Dec. 11, 2026",
+      "title": "General Manager, Disney Accelerator",
+      "job_id": "104452886560",
+      "url": "https://www.disneycareers.com/en/job/glendale/general-manager-disney-accelerator/391/104452886560"
+    },
+    "104649049312": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Casting Director (Casual Temporary)",
+      "job_id": "104649049312",
+      "url": "https://www.disneycareers.com/en/job/new-york/casting-director-casual-temporary/391/104649049312"
+    },
+    "103710483248": {
+      "first_seen": 0,
+      "posted": "Nov. 24, 2026",
+      "title": "Technical Program Manager",
+      "job_id": "103710483248",
+      "url": "https://www.disneycareers.com/en/job/new-york/technical-program-manager/391/103710483248"
+    },
+    "104649043216": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Technical Project Manager (Project Hire/Internal Assignment)",
+      "job_id": "104649043216",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/technical-project-manager-project-hire-internal-assignment/391/104649043216"
+    },
+    "104649043104": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Senior Production Accountant",
+      "job_id": "104649043104",
+      "url": "https://www.disneycareers.com/en/job/new-york/senior-production-accountant/391/104649043104"
+    },
+    "104649043056": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Casting Director (Project Hire)",
+      "job_id": "104649043056",
+      "url": "https://www.disneycareers.com/en/job/new-york/casting-director-project-hire/391/104649043056"
+    },
+    "104644828528": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Sr. Digital Producer",
+      "job_id": "104644828528",
+      "url": "https://www.disneycareers.com/en/job/houston/sr-digital-producer/391/104644828528"
+    },
+    "103741794880": {
+      "first_seen": 0,
+      "posted": "Nov. 24, 2026",
+      "title": "Lead Machine Learning Engineer - News",
+      "job_id": "103741794880",
+      "url": "https://www.disneycareers.com/en/job/glendale/lead-machine-learning-engineer-news/391/103741794880"
+    },
+    "104644826000": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Sr Product Mgr",
+      "job_id": "104644826000",
+      "url": "https://www.disneycareers.com/en/job/orlando/sr-product-mgr/391/104644826000"
+    },
+    "102553267520": {
+      "first_seen": 0,
+      "posted": "Oct. 28, 2026",
+      "title": "Sr Mgr Product Software Engineering",
+      "job_id": "102553267520",
+      "url": "https://www.disneycareers.com/en/job/new-york/sr-mgr-product-software-engineering/391/102553267520"
+    },
+    "104640097280": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Sr. Financial Accounting Analyst",
+      "job_id": "104640097280",
+      "url": "https://www.disneycareers.com/en/job/celebration/sr-financial-accounting-analyst/391/104640097280"
+    },
+    "104636456080": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Lead Software Engineer",
+      "job_id": "104636456080",
+      "url": "https://www.disneycareers.com/en/job/celebration/lead-software-engineer/391/104636456080"
+    },
+    "104636455888": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Lead QA Engineer",
+      "job_id": "104636455888",
+      "url": "https://www.disneycareers.com/en/job/celebration/lead-qa-engineer/391/104636455888"
+    },
+    "97096408384": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Area Mechanic - Mechanical, Walt Disney World",
+      "job_id": "97096408384",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/area-mechanic-mechanical-walt-disney-world/391/97096408384"
+    },
+    "91748639472": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Area Mechanic-HVAC Refrigeration Tech, Walt Disney World",
+      "job_id": "91748639472",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/area-mechanic-hvac-refrigeration-tech-walt-disney-world/391/91748639472"
+    },
+    "104621983088": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "ESPN Strategy Intern, New York City, Summer 2027",
+      "job_id": "104621983088",
+      "url": "https://www.disneycareers.com/en/job/new-york/espn-strategy-intern-new-york-city-summer-2027/391/104621983088"
+    },
+    "104636461216": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "ESPN Research Intern, New York City, Summer 2027",
+      "job_id": "104636461216",
+      "url": "https://www.disneycareers.com/en/job/new-york/espn-research-intern-new-york-city-summer-2027/391/104636461216"
+    },
+    "104627254192": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Security Guest Service Manager, $73,100 - $98,000",
+      "job_id": "104627254192",
+      "url": "https://www.disneycareers.com/en/job/kapolei/security-guest-service-manager-73-100-98-000/391/104627254192"
+    },
+    "104619211072": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Digital Marketing Specialist",
+      "job_id": "104619211072",
+      "url": "https://www.disneycareers.com/en/job/burbank/digital-marketing-specialist/391/104619211072"
+    },
+    "104619208368": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Analyst, Marketing Data Product",
+      "job_id": "104619208368",
+      "url": "https://www.disneycareers.com/en/job/burbank/analyst-marketing-data-product/391/104619208368"
+    },
+    "102168083584": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Senior Product Manager (Project Hire)",
+      "job_id": "102168083584",
+      "url": "https://www.disneycareers.com/en/job/celebration/senior-product-manager-project-hire/391/102168083584"
+    },
+    "103566312896": {
+      "first_seen": 0,
+      "posted": "Nov. 20, 2026",
+      "title": "Director, Product Software Engineering",
+      "job_id": "103566312896",
+      "url": "https://www.disneycareers.com/en/job/seattle/director-product-software-engineering/391/103566312896"
+    },
+    "104322656048": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Lead Product Manager",
+      "job_id": "104322656048",
+      "url": "https://www.disneycareers.com/en/job/celebration/lead-product-manager/391/104322656048"
+    },
+    "104322650208": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Manager, Product Management",
+      "job_id": "104322650208",
+      "url": "https://www.disneycareers.com/en/job/celebration/manager-product-management/391/104322650208"
+    },
+    "104616284928": {
+      "first_seen": 0,
+      "posted": "Dec. 15, 2026",
+      "title": "Senior Software Engineer",
+      "job_id": "104616284928",
+      "url": "https://www.disneycareers.com/en/job/bristol/senior-software-engineer/391/104616284928"
+    },
+    "104103860496": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Sr Software Engineer (Python/AWS)",
+      "job_id": "104103860496",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/sr-software-engineer-python-aws/391/104103860496"
+    },
+    "104612244640": {
+      "first_seen": 0,
+      "posted": "Dec. 14, 2026",
+      "title": "Architect, Decision Science",
+      "job_id": "104612244640",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/architect-decision-science/391/104612244640"
+    },
+    "104612244560": {
+      "first_seen": 0,
+      "posted": "Dec. 14, 2026",
+      "title": "Director, Casting",
+      "job_id": "104612244560",
+      "url": "https://www.disneycareers.com/en/job/burbank/director-casting/391/104612244560"
+    },
+    "104611741056": {
+      "first_seen": 0,
+      "posted": "Dec. 14, 2026",
+      "title": "Steam Train System Specialist, Walt Disney World Resort",
+      "job_id": "104611741056",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/steam-train-system-specialist-walt-disney-world-resort/391/104611741056"
+    },
+    "103489080672": {
+      "first_seen": 0,
+      "posted": "Nov. 18, 2026",
+      "title": "Sales Director - Asteria\u2122 A Storyliving by Disney\u2122 Community",
+      "job_id": "103489080672",
+      "url": "https://www.disneycareers.com/en/job/raleigh/sales-director-asteria-a-storyliving-by-disney-community/391/103489080672"
+    },
+    "104607283920": {
+      "first_seen": 0,
+      "posted": "Dec. 14, 2026",
+      "title": "Decision Science Product Manager",
+      "job_id": "104607283920",
+      "url": "https://www.disneycareers.com/en/job/burbank/decision-science-product-manager/391/104607283920"
+    },
+    "104607279808": {
+      "first_seen": 0,
+      "posted": "Dec. 14, 2026",
+      "title": "Photo Editor (National Geographic)",
+      "job_id": "104607279808",
+      "url": "https://www.disneycareers.com/en/job/new-york/photo-editor-national-geographic/391/104607279808"
+    },
+    "104607274912": {
+      "first_seen": 0,
+      "posted": "Dec. 14, 2026",
+      "title": "Senior Manager, Brand Partnership and Production Management",
+      "job_id": "104607274912",
+      "url": "https://www.disneycareers.com/en/job/washington/senior-manager-brand-partnership-and-production-management/391/104607274912"
+    },
+    "102172223216": {
+      "first_seen": 0,
+      "posted": "Oct. 19, 2026",
+      "title": "Manager, Corporate Strategy",
+      "job_id": "102172223216",
+      "url": "https://www.disneycareers.com/en/job/burbank/manager-corporate-strategy/391/102172223216"
+    },
+    "103479856448": {
+      "first_seen": 0,
+      "posted": "Nov. 18, 2026",
+      "title": "Lead Media Systems Engineer (Overnight Shift Supervisor)",
+      "job_id": "103479856448",
+      "url": "https://www.disneycareers.com/en/job/the-woodlands/lead-media-systems-engineer-overnight-shift-supervisor/391/103479856448"
+    },
+    "102947127904": {
+      "first_seen": 0,
+      "posted": "Nov. 06, 2026",
+      "title": "Product Software Engineer II",
+      "job_id": "102947127904",
+      "url": "https://www.disneycareers.com/en/job/bristol/product-software-engineer-ii/391/102947127904"
+    },
+    "104435074880": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Sr. Forward Deployed Engineer",
+      "job_id": "104435074880",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-forward-deployed-engineer/391/104435074880"
+    },
+    "101926270592": {
+      "first_seen": 0,
+      "posted": "Oct. 14, 2026",
+      "title": "Senior Unreal Pipeline Engineer (PH)",
+      "job_id": "101926270592",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-unreal-pipeline-engineer-ph/391/101926270592"
+    },
+    "102907337920": {
+      "first_seen": 0,
+      "posted": "Nov. 05, 2026",
+      "title": "Lead Data Engineer",
+      "job_id": "102907337920",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/lead-data-engineer/391/102907337920"
+    },
+    "103575547072": {
+      "first_seen": 0,
+      "posted": "Nov. 20, 2026",
+      "title": "Senior Enterprise Application Support Analyst",
+      "job_id": "103575547072",
+      "url": "https://www.disneycareers.com/en/job/orlando/senior-enterprise-application-support-analyst/391/103575547072"
+    },
+    "101578658496": {
+      "first_seen": 0,
+      "posted": "Dec. 11, 2026",
+      "title": "Hotel Parking Valet - Part Time",
+      "job_id": "101578658496",
+      "url": "https://www.disneycareers.com/en/job/anaheim/hotel-parking-valet-part-time/391/101578658496"
+    },
+    "103243203488": {
+      "first_seen": 0,
+      "posted": "Dec. 11, 2026",
+      "title": "Senior Manager of Scheduling & Estimating",
+      "job_id": "103243203488",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/senior-manager-of-scheduling-and-estimating/391/103243203488"
+    },
+    "104148136048": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "Software Engineer II",
+      "job_id": "104148136048",
+      "url": "https://www.disneycareers.com/en/job/bristol/software-engineer-ii/391/104148136048"
+    },
+    "100436598944": {
+      "first_seen": 0,
+      "posted": "Dec. 11, 2026",
+      "title": "Club 33 Fine Dining Table Service Culinary Person - Part Time",
+      "job_id": "100436598944",
+      "url": "https://www.disneycareers.com/en/job/anaheim/club-33-fine-dining-table-service-culinary-person-part-time/391/100436598944"
+    },
+    "98577151376": {
+      "first_seen": 0,
+      "posted": "Dec. 11, 2026",
+      "title": "Recreation- Part-Time, Disney's Vero Beach Resort",
+      "job_id": "98577151376",
+      "url": "https://www.disneycareers.com/en/job/vero-beach-south/recreation-part-time-disney-s-vero-beach-resort/391/98577151376"
+    },
+    "104487779616": {
+      "first_seen": 0,
+      "posted": "Dec. 11, 2026",
+      "title": "Senior Systems Media Engineer",
+      "job_id": "104487779616",
+      "url": "https://www.disneycareers.com/en/job/emeryville/senior-systems-media-engineer/391/104487779616"
+    },
+    "104484350416": {
+      "first_seen": 0,
+      "posted": "Dec. 11, 2026",
+      "title": "Food & Beverage Cast Cafe Steward - Full Time, $32.78/Hour",
+      "job_id": "104484350416",
+      "url": "https://www.disneycareers.com/en/job/kapolei/food-and-beverage-cast-cafe-steward-full-time-32-78-hour/391/104484350416"
+    },
+    "102807173136": {
+      "first_seen": 0,
+      "posted": "Dec. 01, 2026",
+      "title": "Sr Studio Operator, Studio Ops",
+      "job_id": "102807173136",
+      "url": "https://www.disneycareers.com/en/job/bristol/sr-studio-operator-studio-ops/391/102807173136"
+    },
+    "104439120032": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Sr. Forward Deployed Product Engineer",
+      "job_id": "104439120032",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-forward-deployed-product-engineer/391/104439120032"
+    },
+    "104449219632": {
+      "first_seen": 0,
+      "posted": "Dec. 11, 2026",
+      "title": "Sales Agent - Cotino\u2122, A Storyliving by Disney\u2122 Community",
+      "job_id": "104449219632",
+      "url": "https://www.disneycareers.com/en/job/palm-desert/sales-agent-cotino-a-storyliving-by-disney-community/391/104449219632"
+    },
+    "104009427504": {
+      "first_seen": 0,
+      "posted": "Nov. 30, 2026",
+      "title": "Fitness Attendant - Tenaya Stone Spa - Part Time",
+      "job_id": "104009427504",
+      "url": "https://www.disneycareers.com/en/job/anaheim/fitness-attendant-tenaya-stone-spa-part-time/391/104009427504"
+    },
+    "103617973632": {
+      "first_seen": 0,
+      "posted": "Nov. 21, 2026",
+      "title": "Sr Manager, HR Business Partner",
+      "job_id": "103617973632",
+      "url": "https://www.disneycareers.com/en/job/new-york/sr-manager-hr-business-partner/391/103617973632"
+    },
+    "104448831968": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Hotel Bellhelp - Part Time",
+      "job_id": "104448831968",
+      "url": "https://www.disneycareers.com/en/job/anaheim/hotel-bellhelp-part-time/391/104448831968"
+    },
+    "104448831952": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Hotel F&B Bushelp - Part Time",
+      "job_id": "104448831952",
+      "url": "https://www.disneycareers.com/en/job/anaheim/hotel-f-and-b-bushelp-part-time/391/104448831952"
+    },
+    "104448831936": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Hotel Room Service Bushelp (In-Room Dining Busser) - Part Time",
+      "job_id": "104448831936",
+      "url": "https://www.disneycareers.com/en/job/anaheim/hotel-room-service-bushelp-in-room-dining-busser-part-time/391/104448831936"
+    },
+    "104448831904": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Linen Production Attendant - Part Time",
+      "job_id": "104448831904",
+      "url": "https://www.disneycareers.com/en/job/anaheim/linen-production-attendant-part-time/391/104448831904"
+    },
+    "104448831888": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Linen Control Attendant - Part Time",
+      "job_id": "104448831888",
+      "url": "https://www.disneycareers.com/en/job/anaheim/linen-control-attendant-part-time/391/104448831888"
+    },
+    "101950486800": {
+      "first_seen": 0,
+      "posted": "Nov. 17, 2026",
+      "title": "Product Designer II (Commerce)",
+      "job_id": "101950486800",
+      "url": "https://www.disneycareers.com/en/job/new-york/product-designer-ii-commerce/391/101950486800"
+    },
+    "103707390848": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Principal Software Engineer - Ad Experiences",
+      "job_id": "103707390848",
+      "url": "https://www.disneycareers.com/en/job/glendale/principal-software-engineer-ad-experiences/391/103707390848"
+    },
+    "104439115136": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Principal Controls Engineer-Design Assurance",
+      "job_id": "104439115136",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/principal-controls-engineer-design-assurance/391/104439115136"
+    },
+    "104444751520": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Plumber - Full Time",
+      "job_id": "104444751520",
+      "url": "https://www.disneycareers.com/en/job/anaheim/plumber-full-time/391/104444751520"
+    },
+    "103243203680": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Staff Software Engineer \u2013 EPM Engineer",
+      "job_id": "103243203680",
+      "url": "https://www.disneycareers.com/en/job/burbank/staff-software-engineer-epm-engineer/391/103243203680"
+    },
+    "103173478608": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Principal Machine Learning Engineer",
+      "job_id": "103173478608",
+      "url": "https://www.disneycareers.com/en/job/glendale/principal-machine-learning-engineer/391/103173478608"
+    },
+    "104435077584": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Forward Deployed Engineer",
+      "job_id": "104435077584",
+      "url": "https://www.disneycareers.com/en/job/glendale/forward-deployed-engineer/391/104435077584"
+    },
+    "104179958352": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "Software Engineer II",
+      "job_id": "104179958352",
+      "url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii/391/104179958352"
+    },
+    "104439115184": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Sr Manager, Retail Strategy Integration",
+      "job_id": "104439115184",
+      "url": "https://www.disneycareers.com/en/job/kissimmee/sr-manager-retail-strategy-integration/391/104439115184"
+    },
+    "104439115152": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Manager, Strategic Insights",
+      "job_id": "104439115152",
+      "url": "https://www.disneycareers.com/en/job/burbank/manager-strategic-insights/391/104439115152"
+    },
+    "104435081488": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Associate Costume Designer (Project Hire)",
+      "job_id": "104435081488",
+      "url": "https://www.disneycareers.com/en/job/anaheim/associate-costume-designer-project-hire/391/104435081488"
+    },
+    "102007484752": {
+      "first_seen": 0,
+      "posted": "Oct. 15, 2026",
+      "title": "Lead Software Engineer",
+      "job_id": "102007484752",
+      "url": "https://www.disneycareers.com/en/job/orlando/lead-software-engineer/391/102007484752"
+    },
+    "104435074720": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Senior Manager, Software Engineering",
+      "job_id": "104435074720",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-manager-software-engineering/391/104435074720"
+    },
+    "104430501456": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Sr Manager, Photo Publicity (FX)",
+      "job_id": "104430501456",
+      "url": "https://www.disneycareers.com/en/job/burbank/sr-manager-photo-publicity-fx/391/104430501456"
+    },
+    "103139703424": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Human Resources Business Partner - Aulani, A Disney Resort & Spa ($117,000 - $143,000)",
+      "job_id": "103139703424",
+      "url": "https://www.disneycareers.com/en/job/kapolei/human-resources-business-partner-aulani-a-disney-resort-and-spa-117-000-143-000/391/103139703424"
+    },
+    "104416301152": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Program Manager - Emergency Preparedness",
+      "job_id": "104416301152",
+      "url": "https://www.disneycareers.com/en/job/anaheim/program-manager-emergency-preparedness/391/104416301152"
+    },
+    "104403648272": {
+      "first_seen": 0,
+      "posted": "Dec. 10, 2026",
+      "title": "Sourcing Specialist-DCL (PH)",
+      "job_id": "104403648272",
+      "url": "https://www.disneycareers.com/en/job/celebration/sourcing-specialist-dcl-ph/391/104403648272"
+    },
+    "104403242528": {
+      "first_seen": 0,
+      "posted": "Dec. 09, 2026",
+      "title": "Executive Chef (Manager, Food Operations)",
+      "job_id": "104403242528",
+      "url": "https://www.disneycareers.com/en/job/united-states/executive-chef-manager-food-operations/391/104403242528"
+    },
+    "102963747664": {
+      "first_seen": 0,
+      "posted": "Nov. 07, 2026",
+      "title": "Lead Software Engineer",
+      "job_id": "102963747664",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/lead-software-engineer/391/102963747664"
+    },
+    "104399664944": {
+      "first_seen": 0,
+      "posted": "Dec. 09, 2026",
+      "title": "Marine Claims Representative",
+      "job_id": "104399664944",
+      "url": "https://www.disneycareers.com/en/job/celebration/marine-claims-representative/391/104399664944"
+    },
+    "103440744800": {
+      "first_seen": 0,
+      "posted": "Dec. 09, 2026",
+      "title": "Analyst, BI Engineering",
+      "job_id": "103440744800",
+      "url": "https://www.disneycareers.com/en/job/burbank/analyst-bi-engineering/391/103440744800"
+    },
+    "104319749856": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Senior Corporate Financial Planning Analyst",
+      "job_id": "104319749856",
+      "url": "https://www.disneycareers.com/en/job/burbank/senior-corporate-financial-planning-analyst/391/104319749856"
+    },
+    "102253024736": {
+      "first_seen": 0,
+      "posted": "Oct. 21, 2026",
+      "title": "Sr. Analyst, Corporate Strategy",
+      "job_id": "102253024736",
+      "url": "https://www.disneycareers.com/en/job/burbank/sr-analyst-corporate-strategy/391/102253024736"
+    },
+    "102476131104": {
+      "first_seen": 0,
+      "posted": "Oct. 23, 2026",
+      "title": "Line Cook - Part Time, Storyliving by Disney",
+      "job_id": "102476131104",
+      "url": "https://www.disneycareers.com/en/job/rancho-mirage/line-cook-part-time-storyliving-by-disney/391/102476131104"
+    },
+    "103479862640": {
+      "first_seen": 0,
+      "posted": "Nov. 18, 2026",
+      "title": "Sr Product Software Engineer (iOS)",
+      "job_id": "103479862640",
+      "url": "https://www.disneycareers.com/en/job/new-york/sr-product-software-engineer-ios/391/103479862640"
+    },
+    "102815549568": {
+      "first_seen": 0,
+      "posted": "Nov. 03, 2026",
+      "title": "Sr Mgr Product Software Engineering",
+      "job_id": "102815549568",
+      "url": "https://www.disneycareers.com/en/job/new-york/sr-mgr-product-software-engineering/391/102815549568"
+    },
+    "104189317600": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "SVP, Media Engineering",
+      "job_id": "104189317600",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/svp-media-engineering/391/104189317600"
+    },
+    "104349163792": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Security Officer (Part-Time)",
+      "job_id": "104349163792",
+      "url": "https://www.disneycareers.com/en/job/burbank/security-officer-part-time/391/104349163792"
+    },
+    "104371294864": {
+      "first_seen": 0,
+      "posted": "Dec. 09, 2026",
+      "title": "Manager, Executive Office (DTC Marketing)",
+      "job_id": "104371294864",
+      "url": "https://www.disneycareers.com/en/job/burbank/manager-executive-office-dtc-marketing/391/104371294864"
+    },
+    "103173477360": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Analytics & Optimization Manager",
+      "job_id": "103173477360",
+      "url": "https://www.disneycareers.com/en/job/celebration/analytics-and-optimization-manager/391/103173477360"
+    },
+    "102205971808": {
+      "first_seen": 0,
+      "posted": "Oct. 20, 2026",
+      "title": "Lead Full Stack Product Software Engineer - ESPN",
+      "job_id": "102205971808",
+      "url": "https://www.disneycareers.com/en/job/bristol/lead-full-stack-product-software-engineer-espn/391/102205971808"
+    },
+    "104371132368": {
+      "first_seen": 0,
+      "posted": "Dec. 09, 2026",
+      "title": "Costuming First Hand - Full Time, Walt Disney World",
+      "job_id": "104371132368",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/costuming-first-hand-full-time-walt-disney-world/391/104371132368"
+    },
+    "104371132336": {
+      "first_seen": 0,
+      "posted": "Dec. 09, 2026",
+      "title": "Full-Time Costuming Production Support Specialist, Walt Disney World",
+      "job_id": "104371132336",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/full-time-costuming-production-support-specialist-walt-disney-world/391/104371132336"
+    },
+    "103532078976": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "VP, Transaction Support & SOX Compliance",
+      "job_id": "103532078976",
+      "url": "https://www.disneycareers.com/en/job/burbank/vp-transaction-support-and-sox-compliance/391/103532078976"
+    },
+    "102916952176": {
+      "first_seen": 0,
+      "posted": "Nov. 06, 2026",
+      "title": "Sr Manager, Marketing Analytics & Insights Synergy",
+      "job_id": "102916952176",
+      "url": "https://www.disneycareers.com/en/job/burbank/sr-manager-marketing-analytics-and-insights-synergy/391/102916952176"
+    },
+    "102956481536": {
+      "first_seen": 0,
+      "posted": "Nov. 25, 2026",
+      "title": "Software Data Engineer",
+      "job_id": "102956481536",
+      "url": "https://www.disneycareers.com/en/job/new-york/software-data-engineer/391/102956481536"
+    },
+    "104358176000": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Sr Product Software Engineer",
+      "job_id": "104358176000",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-product-software-engineer/391/104358176000"
+    },
+    "103243191728": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Sr Product Software Engineer",
+      "job_id": "103243191728",
+      "url": "https://www.disneycareers.com/en/job/new-york/sr-product-software-engineer/391/103243191728"
+    },
+    "102011638032": {
+      "first_seen": 0,
+      "posted": "Oct. 16, 2026",
+      "title": "Principal Data Engineer",
+      "job_id": "102011638032",
+      "url": "https://www.disneycareers.com/en/job/new-york/principal-data-engineer/391/102011638032"
+    },
+    "104358175920": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Sourcing Specialist II (Project Hire)",
+      "job_id": "104358175920",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/sourcing-specialist-ii-project-hire/391/104358175920"
+    },
+    "104184102624": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "Email Marketing Specialist (National Geographic)",
+      "job_id": "104184102624",
+      "url": "https://www.disneycareers.com/en/job/washington/email-marketing-specialist-national-geographic/391/104184102624"
+    },
+    "103136579600": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Manager, Production Technologies",
+      "job_id": "103136579600",
+      "url": "https://www.disneycareers.com/en/job/bristol/manager-production-technologies/391/103136579600"
+    },
+    "104349135216": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Senior Manager, International Content Marketing (Disney Entertainment)",
+      "job_id": "104349135216",
+      "url": "https://www.disneycareers.com/en/job/burbank/senior-manager-international-content-marketing-disney-entertainment/391/104349135216"
+    },
+    "104349163184": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "WLS PER DIEM NEWSPERSON \u2013 METEOROLOGIST (As-Needed)",
+      "job_id": "104349163184",
+      "url": "https://www.disneycareers.com/en/job/chicago/wls-per-diem-newsperson-meteorologist-as-needed/391/104349163184"
+    },
+    "104179198896": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Irrigation Pipefitter - Full Time",
+      "job_id": "104179198896",
+      "url": "https://www.disneycareers.com/en/job/anaheim/irrigation-pipefitter-full-time/391/104179198896"
+    },
+    "102571333584": {
+      "first_seen": 0,
+      "posted": "Oct. 29, 2026",
+      "title": "Sr Technical Product Manager - Project Hire",
+      "job_id": "102571333584",
+      "url": "https://www.disneycareers.com/en/job/celebration/sr-technical-product-manager-project-hire/391/102571333584"
+    },
+    "104340602224": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "WABC Digital Content Producer - As Needed",
+      "job_id": "104340602224",
+      "url": "https://www.disneycareers.com/en/job/new-york/wabc-digital-content-producer-as-needed/391/104340602224"
+    },
+    "104325453152": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Quality Inspector II",
+      "job_id": "104325453152",
+      "url": "https://www.disneycareers.com/en/job/anaheim/quality-inspector-ii/391/104325453152"
+    },
+    "102960731488": {
+      "first_seen": 0,
+      "posted": "Nov. 07, 2026",
+      "title": "Senior Production Site Reliability Engineer - PH",
+      "job_id": "102960731488",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-production-site-reliability-engineer-ph/391/102960731488"
+    },
+    "102907337936": {
+      "first_seen": 0,
+      "posted": "Nov. 05, 2026",
+      "title": "Sr Product Software Engineer - Full Stack",
+      "job_id": "102907337936",
+      "url": "https://www.disneycareers.com/en/job/new-york/sr-product-software-engineer-full-stack/391/102907337936"
+    },
+    "103431222032": {
+      "first_seen": 0,
+      "posted": "Nov. 17, 2026",
+      "title": "Senior Machine Learning Engineering Manager, Ad Platforms",
+      "job_id": "103431222032",
+      "url": "https://www.disneycareers.com/en/job/seattle/senior-machine-learning-engineering-manager-ad-platforms/391/103431222032"
+    },
+    "104319759984": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Sales Associate - Cotino\u2122 A Storyliving by Disney\u2122 Community",
+      "job_id": "104319759984",
+      "url": "https://www.disneycareers.com/en/job/palm-desert/sales-associate-cotino-a-storyliving-by-disney-community/391/104319759984"
+    },
+    "104319749584": {
+      "first_seen": 0,
+      "posted": "Dec. 08, 2026",
+      "title": "Assoc Merchandising Mgr",
+      "job_id": "104319749584",
+      "url": "https://www.disneycareers.com/en/job/kissimmee/assoc-merchandising-mgr/391/104319749584"
+    },
+    "104315585648": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Senior Costume Buyer (Project Hire/ Internal Assignment)",
+      "job_id": "104315585648",
+      "url": "https://www.disneycareers.com/en/job/orlando/senior-costume-buyer-project-hire-internal-assignment/391/104315585648"
+    },
+    "104315585536": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Manager, Projects \u2013 Electrical",
+      "job_id": "104315585536",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/manager-projects-electrical/391/104315585536"
+    },
+    "102286582032": {
+      "first_seen": 0,
+      "posted": "Oct. 22, 2026",
+      "title": "Front-end Product Software Engineer II",
+      "job_id": "102286582032",
+      "url": "https://www.disneycareers.com/en/job/bristol/front-end-product-software-engineer-ii/391/102286582032"
+    },
+    "103873870784": {
+      "first_seen": 0,
+      "posted": "Nov. 27, 2026",
+      "title": "Sr Technical Program Mgr",
+      "job_id": "103873870784",
+      "url": "https://www.disneycareers.com/en/job/bristol/sr-technical-program-mgr/391/103873870784"
+    },
+    "102644648352": {
+      "first_seen": 0,
+      "posted": "Oct. 30, 2026",
+      "title": "Staff Software Engineer",
+      "job_id": "102644648352",
+      "url": "https://www.disneycareers.com/en/job/glendale/staff-software-engineer/391/102644648352"
+    },
+    "104143459888": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Software Engineer II",
+      "job_id": "104143459888",
+      "url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii/391/104143459888"
+    },
+    "102644653344": {
+      "first_seen": 0,
+      "posted": "Oct. 30, 2026",
+      "title": "Senior Business Product Manager I, Content Platforms & Operations",
+      "job_id": "102644653344",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-business-product-manager-i-content-platforms-and-operations/391/102644653344"
+    },
+    "104310583216": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Senior Controls System Engineer (PH)",
+      "job_id": "104310583216",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/senior-controls-system-engineer-ph/391/104310583216"
+    },
+    "104042829152": {
+      "first_seen": 0,
+      "posted": "Dec. 01, 2026",
+      "title": "Senior Systems Engineer - Mechanical FEA Analyst (PH)",
+      "job_id": "104042829152",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/senior-systems-engineer-mechanical-fea-analyst-ph/391/104042829152"
+    },
+    "104103354064": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Seamstress Fitter - Part Time",
+      "job_id": "104103354064",
+      "url": "https://www.disneycareers.com/en/job/anaheim/seamstress-fitter-part-time/391/104103354064"
+    },
+    "102557273968": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Culinary- Part-Time, Disney's Vero Beach Resort",
+      "job_id": "102557273968",
+      "url": "https://www.disneycareers.com/en/job/vero-beach-south/culinary-part-time-disney-s-vero-beach-resort/391/102557273968"
+    },
+    "104306651760": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Lifecycle Marketing Lead (Disney Entertainment)",
+      "job_id": "104306651760",
+      "url": "https://www.disneycareers.com/en/job/new-york/lifecycle-marketing-lead-disney-entertainment/391/104306651760"
+    },
+    "104099783696": {
+      "first_seen": 0,
+      "posted": "Dec. 02, 2026",
+      "title": "Sr Business Product Mgr I",
+      "job_id": "104099783696",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-business-product-mgr-i/391/104099783696"
+    },
+    "104106832032": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Lead Technical Project Manager - Project Hire",
+      "job_id": "104106832032",
+      "url": "https://www.disneycareers.com/en/job/celebration/lead-technical-project-manager-project-hire/391/104106832032"
+    },
+    "78416248240": {
+      "first_seen": 0,
+      "posted": "Sep. 24, 2026",
+      "title": "Area Ride and Show Technician, Walt Disney World",
+      "job_id": "78416248240",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/area-ride-and-show-technician-walt-disney-world/391/78416248240"
+    },
+    "104301303456": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Sous Chef",
+      "job_id": "104301303456",
+      "url": "https://www.disneycareers.com/en/job/united-states/sous-chef/391/104301303456"
+    },
+    "104301303440": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Pastry Chef",
+      "job_id": "104301303440",
+      "url": "https://www.disneycareers.com/en/job/united-states/pastry-chef/391/104301303440"
+    },
+    "104301303424": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Chef de Cuisine",
+      "job_id": "104301303424",
+      "url": "https://www.disneycareers.com/en/job/united-states/chef-de-cuisine/391/104301303424"
+    },
+    "101850888992": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Culinary Cook 1 Pastry/Bakery (Adv. Baker) - PT, Walt Disney World",
+      "job_id": "101850888992",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/culinary-cook-1-pastry-bakery-adv-baker-pt-walt-disney-world/391/101850888992"
+    },
+    "101126355104": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Assistant Sous Chef Pastry/Bakery- PT, Walt Disney World",
+      "job_id": "101126355104",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/assistant-sous-chef-pastry-bakery-pt-walt-disney-world/391/101126355104"
+    },
+    "104286323776": {
+      "first_seen": 0,
+      "posted": "Dec. 07, 2026",
+      "title": "Quick Service Food & Beverage Roles at the Morocco Pavilion at EPCOT",
+      "job_id": "104286323776",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/quick-service-food-and-beverage-roles-at-the-morocco-pavilion-at-epcot/391/104286323776"
+    },
+    "104244122752": {
+      "first_seen": 0,
+      "posted": "Dec. 06, 2026",
+      "title": "Reservation Sales Agent, Disney Central (Orlando, FL) Bench- Full Time",
+      "job_id": "104244122752",
+      "url": "https://www.disneycareers.com/en/job/orlando/reservation-sales-agent-disney-central-orlando-fl-bench-full-time/391/104244122752"
+    },
+    "104188912912": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "Disney's Hilton Head Island Resort- Housekeeping- Full-Time",
+      "job_id": "104188912912",
+      "url": "https://www.disneycareers.com/en/job/hilton-head-island/disney-s-hilton-head-island-resort-housekeeping-full-time/391/104188912912"
+    },
+    "104188912832": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "Cook 3 - AMA AMA Restaurant- Full Time, $35.60/Hour",
+      "job_id": "104188912832",
+      "url": "https://www.disneycareers.com/en/job/kapolei/cook-3-ama-ama-restaurant-full-time-35-60-hour/391/104188912832"
+    },
+    "104009877040": {
+      "first_seen": 0,
+      "posted": "Nov. 30, 2026",
+      "title": "SVP, Head of Publishing",
+      "job_id": "104009877040",
+      "url": "https://www.disneycareers.com/en/job/glendale/svp-head-of-publishing/391/104009877040"
+    },
+    "104184090240": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "Software Development Engineer in Test II",
+      "job_id": "104184090240",
+      "url": "https://www.disneycareers.com/en/job/seattle/software-development-engineer-in-test-ii/391/104184090240"
+    },
+    "103255533904": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Forward Deployed Product Engineer",
+      "job_id": "103255533904",
+      "url": "https://www.disneycareers.com/en/job/glendale/forward-deployed-product-engineer/391/103255533904"
+    },
+    "102462881360": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "Sanitation Systems Operator \u2013 Water Operator, Walt Disney World",
+      "job_id": "102462881360",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/sanitation-systems-operator-water-operator-walt-disney-world/391/102462881360"
+    },
+    "104056094432": {
+      "first_seen": 0,
+      "posted": "Dec. 02, 2026",
+      "title": "Principal Software Engineer",
+      "job_id": "104056094432",
+      "url": "https://www.disneycareers.com/en/job/orlando/principal-software-engineer/391/104056094432"
+    },
+    "102614604624": {
+      "first_seen": 0,
+      "posted": "Oct. 30, 2026",
+      "title": "Sr Product Software Engineer",
+      "job_id": "102614604624",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-product-software-engineer/391/102614604624"
+    },
+    "104148123968": {
+      "first_seen": 0,
+      "posted": "Dec. 04, 2026",
+      "title": "Lead Data Architect",
+      "job_id": "104148123968",
+      "url": "https://www.disneycareers.com/en/job/burbank/lead-data-architect/391/104148123968"
+    },
+    "103243191424": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Product Strategy and Operations Principal, Streaming",
+      "job_id": "103243191424",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/product-strategy-and-operations-principal-streaming/391/103243191424"
+    },
+    "103264557616": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Manager, Software Engineering",
+      "job_id": "103264557616",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/manager-software-engineering/391/103264557616"
+    },
+    "104085791664": {
+      "first_seen": 0,
+      "posted": "Dec. 02, 2026",
+      "title": "Lead Portfolio Analyst",
+      "job_id": "104085791664",
+      "url": "https://www.disneycareers.com/en/job/bristol/lead-portfolio-analyst/391/104085791664"
+    },
+    "103878983504": {
+      "first_seen": 0,
+      "posted": "Nov. 27, 2026",
+      "title": "Lead Technical Program Mgr",
+      "job_id": "103878983504",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/lead-technical-program-mgr/391/103878983504"
+    },
+    "103582780784": {
+      "first_seen": 0,
+      "posted": "Nov. 21, 2026",
+      "title": "Realtime Animation Generalist I - Disney Television Animation",
+      "job_id": "103582780784",
+      "url": "https://www.disneycareers.com/en/job/glendale/realtime-animation-generalist-i-disney-television-animation/391/103582780784"
+    },
+    "104137181360": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Senior Product Owner - Secrets and PAM",
+      "job_id": "104137181360",
+      "url": "https://www.disneycareers.com/en/job/orlando/senior-product-owner-secrets-and-pam/391/104137181360"
+    },
+    "104137179808": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Remote Associate Director",
+      "job_id": "104137179808",
+      "url": "https://www.disneycareers.com/en/job/rhode-island/remote-associate-director/391/104137179808"
+    },
+    "103794204720": {
+      "first_seen": 0,
+      "posted": "Nov. 26, 2026",
+      "title": "Recurring Remote Security",
+      "job_id": "103794204720",
+      "url": "https://www.disneycareers.com/en/job/california/recurring-remote-security/391/103794204720"
+    },
+    "104137176400": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Remote Production Support",
+      "job_id": "104137176400",
+      "url": "https://www.disneycareers.com/en/job/missouri/remote-production-support/391/104137176400"
+    },
+    "97263337936": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Gardener (Sportscape), Walt Disney World",
+      "job_id": "97263337936",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/gardener-sportscape-walt-disney-world/391/97263337936"
+    },
+    "104124366912": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Recurring Remote Hair & Makeup Artist",
+      "job_id": "104124366912",
+      "url": "https://www.disneycareers.com/en/job/connecticut/recurring-remote-hair-and-makeup-artist/391/104124366912"
+    },
+    "103469702592": {
+      "first_seen": 0,
+      "posted": "Nov. 18, 2026",
+      "title": "Senior Software Engineer",
+      "job_id": "103469702592",
+      "url": "https://www.disneycareers.com/en/job/orlando/senior-software-engineer/391/103469702592"
+    },
+    "104128048704": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Senior Analyst, Strategic Development, International Labor Standards",
+      "job_id": "104128048704",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-analyst-strategic-development-international-labor-standards/391/104128048704"
+    },
+    "104128048672": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Specialist, International Labor Standards - Strategic Development",
+      "job_id": "104128048672",
+      "url": "https://www.disneycareers.com/en/job/glendale/specialist-international-labor-standards-strategic-development/391/104128048672"
+    },
+    "104112983136": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Lead Product Software Engineer",
+      "job_id": "104112983136",
+      "url": "https://www.disneycareers.com/en/job/glendale/lead-product-software-engineer/391/104112983136"
+    },
+    "104106828368": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Principal Technical Program Mgr",
+      "job_id": "104106828368",
+      "url": "https://www.disneycareers.com/en/job/glendale/principal-technical-program-mgr/391/104106828368"
+    },
+    "104106828272": {
+      "first_seen": 0,
+      "posted": "Dec. 03, 2026",
+      "title": "Lead Technical Program Mgr",
+      "job_id": "104106828272",
+      "url": "https://www.disneycareers.com/en/job/seattle/lead-technical-program-mgr/391/104106828272"
+    },
+    "104042836288": {
+      "first_seen": 0,
+      "posted": "Dec. 01, 2026",
+      "title": "Costume Buyer (Project Hire/Internal Assignment)",
+      "job_id": "104042836288",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/costume-buyer-project-hire-internal-assignment/391/104042836288"
+    },
+    "104004744848": {
+      "first_seen": 0,
+      "posted": "Nov. 30, 2026",
+      "title": "Manager-Data Engineering",
+      "job_id": "104004744848",
+      "url": "https://www.disneycareers.com/en/job/celebration/manager-data-engineering/391/104004744848"
+    },
+    "103689382336": {
+      "first_seen": 0,
+      "posted": "Nov. 23, 2026",
+      "title": "Principal Software Engineer",
+      "job_id": "103689382336",
+      "url": "https://www.disneycareers.com/en/job/glendale/principal-software-engineer/391/103689382336"
+    },
+    "104056081200": {
+      "first_seen": 0,
+      "posted": "Dec. 02, 2026",
+      "title": "Broadcast Systems Specialist",
+      "job_id": "104056081200",
+      "url": "https://www.disneycareers.com/en/job/houston/broadcast-systems-specialist/391/104056081200"
+    },
+    "101926270960": {
+      "first_seen": 0,
+      "posted": "Oct. 14, 2026",
+      "title": "Senior Data Scientist",
+      "job_id": "101926270960",
+      "url": "https://www.disneycareers.com/en/job/seattle/senior-data-scientist/391/101926270960"
+    },
+    "102266155504": {
+      "first_seen": 0,
+      "posted": "Oct. 22, 2026",
+      "title": "Sr Mgr, Product Management",
+      "job_id": "102266155504",
+      "url": "https://www.disneycareers.com/en/job/burbank/sr-mgr-product-management/391/102266155504"
+    },
+    "104056081168": {
+      "first_seen": 0,
+      "posted": "Dec. 02, 2026",
+      "title": "Software Engineer II",
+      "job_id": "104056081168",
+      "url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii/391/104056081168"
+    },
+    "103186462576": {
+      "first_seen": 0,
+      "posted": "Nov. 12, 2026",
+      "title": "Staff Data Engineer, Audio Content & Dataset Science (Skywalker Sound)",
+      "job_id": "103186462576",
+      "url": "https://www.disneycareers.com/en/job/nicasio/staff-data-engineer-audio-content-and-dataset-science-skywalker-sound/391/103186462576"
+    },
+    "103186460928": {
+      "first_seen": 0,
+      "posted": "Nov. 12, 2026",
+      "title": "Senior Staff R&D Engineer (Skywalker Sound)",
+      "job_id": "103186460928",
+      "url": "https://www.disneycareers.com/en/job/nicasio/senior-staff-r-and-d-engineer-skywalker-sound/391/103186460928"
+    },
+    "103570330208": {
+      "first_seen": 0,
+      "posted": "Nov. 20, 2026",
+      "title": "QE Operator",
+      "job_id": "103570330208",
+      "url": "https://www.disneycareers.com/en/job/new-york/qe-operator/391/103570330208"
+    },
+    "102054722304": {
+      "first_seen": 0,
+      "posted": "Dec. 01, 2026",
+      "title": "Recreation Host/Hostess -Full Time, $29.10/Hour",
+      "job_id": "102054722304",
+      "url": "https://www.disneycareers.com/en/job/kapolei/recreation-host-hostess-full-time-29-10-hour/391/102054722304"
+    },
+    "104051994160": {
+      "first_seen": 0,
+      "posted": "Dec. 01, 2026",
+      "title": "Software Engineer II - Ad Platform, CRM Analytics",
+      "job_id": "104051994160",
+      "url": "https://www.disneycareers.com/en/job/new-york/software-engineer-ii-ad-platform-crm-analytics/391/104051994160"
+    },
+    "104051994128": {
+      "first_seen": 0,
+      "posted": "Dec. 01, 2026",
+      "title": "Staff Civil Engineer",
+      "job_id": "104051994128",
+      "url": "https://www.disneycareers.com/en/job/anaheim/staff-civil-engineer/391/104051994128"
+    },
+    "104009426656": {
+      "first_seen": 0,
+      "posted": "Dec. 01, 2026",
+      "title": "Attractions Roles at the Norway Pavilion at EPCOT",
+      "job_id": "104009426656",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/attractions-roles-at-the-norway-pavilion-at-epcot/391/104009426656"
+    },
+    "104046891024": {
+      "first_seen": 0,
+      "posted": "Dec. 01, 2026",
+      "title": "CG Animation Technical Director II - Disney Television Animation",
+      "job_id": "104046891024",
+      "url": "https://www.disneycareers.com/en/job/glendale/cg-animation-technical-director-ii-disney-television-animation/391/104046891024"
+    },
+    "93708122080": {
+      "first_seen": 0,
+      "posted": "Sep. 24, 2026",
+      "title": "Construction Sewing Specialist - Full Time, Walt Disney World",
+      "job_id": "93708122080",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/construction-sewing-specialist-full-time-walt-disney-world/391/93708122080"
+    },
+    "96764651312": {
+      "first_seen": 0,
+      "posted": "Oct. 08, 2026",
+      "title": "Costume CAM Specialist 2 (Pattern Maker)- Full Time, Walt Disney World",
+      "job_id": "96764651312",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/costume-cam-specialist-2-pattern-maker-full-time-walt-disney-world/391/96764651312"
+    },
+    "103673759552": {
+      "first_seen": 0,
+      "posted": "Nov. 23, 2026",
+      "title": "Garment Cutter - Full Time, Walt Disney World",
+      "job_id": "103673759552",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/garment-cutter-full-time-walt-disney-world/391/103673759552"
+    },
+    "97166611360": {
+      "first_seen": 0,
+      "posted": "Sep. 24, 2026",
+      "title": "Cosmetology Specialist - Full Time - Walt Disney World",
+      "job_id": "97166611360",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/cosmetology-specialist-full-time-walt-disney-world/391/97166611360"
+    },
+    "96629719680": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Housekeeping Houseperson - Full & Part Time, $33.95/Hour",
+      "job_id": "96629719680",
+      "url": "https://www.disneycareers.com/en/job/kapolei/housekeeping-houseperson-full-and-part-time-33-95-hour/391/96629719680"
+    },
+    "101151156432": {
+      "first_seen": 0,
+      "posted": "Sep. 25, 2026",
+      "title": "Cosmetologist - Part Time",
+      "job_id": "101151156432",
+      "url": "https://www.disneycareers.com/en/job/anaheim/cosmetologist-part-time/391/101151156432"
+    },
+    "90056267216": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Housekeeping Room Attendant - Full & Part Time, $32.95/Hour",
+      "job_id": "90056267216",
+      "url": "https://www.disneycareers.com/en/job/kapolei/housekeeping-room-attendant-full-and-part-time-32-95-hour/391/90056267216"
+    },
+    "103269250368": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Housekeeping Room Attendant - Part Time",
+      "job_id": "103269250368",
+      "url": "https://www.disneycareers.com/en/job/anaheim/housekeeping-room-attendant-part-time/391/103269250368"
+    },
+    "103391831936": {
+      "first_seen": 0,
+      "posted": "Nov. 16, 2026",
+      "title": "Housekeeping- Part Time, Disney's Hilton Head Island Resort",
+      "job_id": "103391831936",
+      "url": "https://www.disneycareers.com/en/job/hilton-head-island/housekeeping-part-time-disney-s-hilton-head-island-resort/391/103391831936"
+    },
+    "103561416480": {
+      "first_seen": 0,
+      "posted": "Nov. 20, 2026",
+      "title": "HR Decision Scientist",
+      "job_id": "103561416480",
+      "url": "https://www.disneycareers.com/en/job/burbank/hr-decision-scientist/391/103561416480"
+    },
+    "104037484928": {
+      "first_seen": 0,
+      "posted": "Dec. 01, 2026",
+      "title": "Disney Store Stock Associate (PT)",
+      "job_id": "104037484928",
+      "url": "https://www.disneycareers.com/en/job/sevierville/disney-store-stock-associate-pt/391/104037484928"
+    },
+    "103006370800": {
+      "first_seen": 0,
+      "posted": "Nov. 08, 2026",
+      "title": "VP, Corporate Real Estate \u2013 Design and Delivery",
+      "job_id": "103006370800",
+      "url": "https://www.disneycareers.com/en/job/burbank/vp-corporate-real-estate-design-and-delivery/391/103006370800"
+    },
+    "104013813184": {
+      "first_seen": 0,
+      "posted": "Dec. 01, 2026",
+      "title": "Factual Research & Standards Researcher",
+      "job_id": "104013813184",
+      "url": "https://www.disneycareers.com/en/job/washington/factual-research-and-standards-researcher/391/104013813184"
+    },
+    "102947119280": {
+      "first_seen": 0,
+      "posted": "Nov. 06, 2026",
+      "title": "Staff Machine Learning Engineer",
+      "job_id": "102947119280",
+      "url": "https://www.disneycareers.com/en/job/burbank/staff-machine-learning-engineer/391/102947119280"
+    },
+    "104009427424": {
+      "first_seen": 0,
+      "posted": "Nov. 30, 2026",
+      "title": "Silhouette Artist - Part Time",
+      "job_id": "104009427424",
+      "url": "https://www.disneycareers.com/en/job/anaheim/silhouette-artist-part-time/391/104009427424"
+    },
+    "101277465088": {
+      "first_seen": 0,
+      "posted": "Nov. 30, 2026",
+      "title": "Recreation Lifeguard- Part-Time Disney's Hilton Head Island Resort",
+      "job_id": "101277465088",
+      "url": "https://www.disneycareers.com/en/job/hilton-head-island/recreation-lifeguard-part-time-disney-s-hilton-head-island-resort/391/101277465088"
+    },
+    "103794210720": {
+      "first_seen": 0,
+      "posted": "Nov. 26, 2026",
+      "title": "Senior Analyst, Revenue Planning (Project Hire)",
+      "job_id": "103794210720",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/senior-analyst-revenue-planning-project-hire/391/103794210720"
+    },
+    "104000886512": {
+      "first_seen": 0,
+      "posted": "Nov. 30, 2026",
+      "title": "Senior Manager, AI & Machine Learning Engineering",
+      "job_id": "104000886512",
+      "url": "https://www.disneycareers.com/en/job/orlando/senior-manager-ai-and-machine-learning-engineering/391/104000886512"
+    },
+    "96195949776": {
+      "first_seen": 0,
+      "posted": "Nov. 30, 2026",
+      "title": "Electrician Systems Tech - Alarms, Walt Disney World",
+      "job_id": "96195949776",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/electrician-systems-tech-alarms-walt-disney-world/391/96195949776"
+    },
+    "103995925648": {
+      "first_seen": 0,
+      "posted": "Nov. 30, 2026",
+      "title": "Sr. Quality Assurance Engineer",
+      "job_id": "103995925648",
+      "url": "https://www.disneycareers.com/en/job/orlando/sr-quality-assurance-engineer/391/103995925648"
+    },
+    "103750861136": {
+      "first_seen": 0,
+      "posted": "Nov. 24, 2026",
+      "title": "Carpenter - Full Time",
+      "job_id": "103750861136",
+      "url": "https://www.disneycareers.com/en/job/anaheim/carpenter-full-time/391/103750861136"
+    },
+    "103737026496": {
+      "first_seen": 0,
+      "posted": "Nov. 24, 2026",
+      "title": "Disney's Hilton Head Island Resort Front Desk Full-Time",
+      "job_id": "103737026496",
+      "url": "https://www.disneycareers.com/en/job/hilton-head-island/disney-s-hilton-head-island-resort-front-desk-full-time/391/103737026496"
+    },
+    "103732887488": {
+      "first_seen": 0,
+      "posted": "Nov. 24, 2026",
+      "title": "Manager, SEO & GEO",
+      "job_id": "103732887488",
+      "url": "https://www.disneycareers.com/en/job/celebration/manager-seo-and-geo/391/103732887488"
+    },
+    "88703420496": {
+      "first_seen": 0,
+      "posted": "Nov. 24, 2026",
+      "title": "Transportation Bus Maintenance \u2013 Area Mech Fleet B Mechanic",
+      "job_id": "88703420496",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/transportation-bus-maintenance-area-mech-fleet-b-mechanic/391/88703420496"
+    },
+    "103489079344": {
+      "first_seen": 0,
+      "posted": "Nov. 18, 2026",
+      "title": "Music Assistant",
+      "job_id": "103489079344",
+      "url": "https://www.disneycareers.com/en/job/bristol/music-assistant/391/103489079344"
+    },
+    "102214934112": {
+      "first_seen": 0,
+      "posted": "Oct. 20, 2026",
+      "title": "Sr Product Manager",
+      "job_id": "102214934112",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-product-manager/391/102214934112"
+    },
+    "102898268816": {
+      "first_seen": 0,
+      "posted": "Nov. 09, 2026",
+      "title": "Electrical Technical Operations Manager",
+      "job_id": "102898268816",
+      "url": "https://www.disneycareers.com/en/job/celebration/electrical-technical-operations-manager/391/102898268816"
+    },
+    "102471840688": {
+      "first_seen": 0,
+      "posted": "Oct. 26, 2026",
+      "title": "Sr. Software Engineer - Emerging Technology",
+      "job_id": "102471840688",
+      "url": "https://www.disneycareers.com/en/job/burbank/sr-software-engineer-emerging-technology/391/102471840688"
+    },
+    "102782272784": {
+      "first_seen": 0,
+      "posted": "Nov. 02, 2026",
+      "title": "KGO - Reporter (As-Needed) (Expression Of Interest)",
+      "job_id": "102782272784",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/kgo-reporter-as-needed-expression-of-interest/391/102782272784"
+    },
+    "103570334608": {
+      "first_seen": 0,
+      "posted": "Nov. 20, 2026",
+      "title": "Media Editorial Support Technician I",
+      "job_id": "103570334608",
+      "url": "https://www.disneycareers.com/en/job/burbank/media-editorial-support-technician-i/391/103570334608"
+    },
+    "103255540240": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Lead Data and Governance Engineer",
+      "job_id": "103255540240",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/lead-data-and-governance-engineer/391/103255540240"
+    },
+    "103255540320": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Sr Data Engineer",
+      "job_id": "103255540320",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-data-engineer/391/103255540320"
+    },
+    "103243203808": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Product Manager II - Audience Targeting & Measurement",
+      "job_id": "103243203808",
+      "url": "https://www.disneycareers.com/en/job/glendale/product-manager-ii-audience-targeting-and-measurement/391/103243203808"
+    },
+    "103575550864": {
+      "first_seen": 0,
+      "posted": "Nov. 20, 2026",
+      "title": "VP, Talent Strategy & Development",
+      "job_id": "103575550864",
+      "url": "https://www.disneycareers.com/en/job/new-york/vp-talent-strategy-and-development/391/103575550864"
+    },
+    "102960731632": {
+      "first_seen": 0,
+      "posted": "Nov. 07, 2026",
+      "title": "Director, Strategic Sourcing - Technology",
+      "job_id": "102960731632",
+      "url": "https://www.disneycareers.com/en/job/burbank/director-strategic-sourcing-technology/391/102960731632"
+    },
+    "103566318352": {
+      "first_seen": 0,
+      "posted": "Nov. 20, 2026",
+      "title": "Product Software Engineer II",
+      "job_id": "103566318352",
+      "url": "https://www.disneycareers.com/en/job/glendale/product-software-engineer-ii/391/103566318352"
+    },
+    "102295078192": {
+      "first_seen": 0,
+      "posted": "Oct. 22, 2026",
+      "title": "Supervising Real Time Graphics Developer",
+      "job_id": "102295078192",
+      "url": "https://www.disneycareers.com/en/job/charlotte/supervising-real-time-graphics-developer/391/102295078192"
+    },
+    "102963747632": {
+      "first_seen": 0,
+      "posted": "Nov. 07, 2026",
+      "title": "Product Mgr II, Subscriber Data",
+      "job_id": "102963747632",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/product-mgr-ii-subscriber-data/391/102963747632"
+    },
+    "102295078144": {
+      "first_seen": 0,
+      "posted": "Oct. 22, 2026",
+      "title": "Senior Principal Product Manager, Advertising Strategic Growth",
+      "job_id": "102295078144",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-principal-product-manager-advertising-strategic-growth/391/102295078144"
+    },
+    "102255723680": {
+      "first_seen": 0,
+      "posted": "Oct. 21, 2026",
+      "title": "Manager, Product Software Engineer",
+      "job_id": "102255723680",
+      "url": "https://www.disneycareers.com/en/job/glendale/manager-product-software-engineer/391/102255723680"
+    },
+    "102308576496": {
+      "first_seen": 0,
+      "posted": "Oct. 23, 2026",
+      "title": "Lead Software Engineer \u2013 Data Architect",
+      "job_id": "102308576496",
+      "url": "https://www.disneycareers.com/en/job/celebration/lead-software-engineer-data-architect/391/102308576496"
+    },
+    "102903082432": {
+      "first_seen": 0,
+      "posted": "Nov. 05, 2026",
+      "title": "Senior Analyst, DTC Subscriber Growth & Monetization",
+      "job_id": "102903082432",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/senior-analyst-dtc-subscriber-growth-and-monetization/391/102903082432"
+    },
+    "102854628144": {
+      "first_seen": 0,
+      "posted": "Nov. 04, 2026",
+      "title": "Senior Security Specialist - Compliance",
+      "job_id": "102854628144",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/senior-security-specialist-compliance/391/102854628144"
+    },
+    "103178861968": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Sr Mgr, Software Engineering",
+      "job_id": "103178861968",
+      "url": "https://www.disneycareers.com/en/job/celebration/sr-mgr-software-engineering/391/103178861968"
+    },
+    "103703380464": {
+      "first_seen": 0,
+      "posted": "Nov. 23, 2026",
+      "title": "Director, Motion Picture Labs Services",
+      "job_id": "103703380464",
+      "url": "https://www.disneycareers.com/en/job/burbank/director-motion-picture-labs-services/391/103703380464"
+    },
+    "103142897360": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Meteorologist - Off Air - ABC News (As-Needed) (Expression of Interest)",
+      "job_id": "103142897360",
+      "url": "https://www.disneycareers.com/en/job/new-york/meteorologist-off-air-abc-news-as-needed-expression-of-interest/391/103142897360"
+    },
+    "103164137936": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Principal Software Development Engineer in Test",
+      "job_id": "103164137936",
+      "url": "https://www.disneycareers.com/en/job/new-york/principal-software-development-engineer-in-test/391/103164137936"
+    },
+    "103173477504": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Lead Business Information Analyst",
+      "job_id": "103173477504",
+      "url": "https://www.disneycareers.com/en/job/orlando/lead-business-information-analyst/391/103173477504"
+    },
+    "102782270416": {
+      "first_seen": 0,
+      "posted": "Nov. 02, 2026",
+      "title": "KGO - Newswriters (As-Needed) (Expression Of Interest)",
+      "job_id": "102782270416",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/kgo-newswriters-as-needed-expression-of-interest/391/102782270416"
+    },
+    "102920264752": {
+      "first_seen": 0,
+      "posted": "Nov. 06, 2026",
+      "title": "Data Engineer II",
+      "job_id": "102920264752",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/data-engineer-ii/391/102920264752"
+    },
+    "102960728304": {
+      "first_seen": 0,
+      "posted": "Nov. 07, 2026",
+      "title": "Sr Network Engineer",
+      "job_id": "102960728304",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-network-engineer/391/102960728304"
+    },
+    "102786435168": {
+      "first_seen": 0,
+      "posted": "Nov. 18, 2026",
+      "title": "Analyst, DTC Subscriber Growth & Monetization",
+      "job_id": "102786435168",
+      "url": "https://www.disneycareers.com/en/job/new-york/analyst-dtc-subscriber-growth-and-monetization/391/102786435168"
+    },
+    "102054967616": {
+      "first_seen": 0,
+      "posted": "Oct. 17, 2026",
+      "title": "Senior Site Reliability Engineer",
+      "job_id": "102054967616",
+      "url": "https://www.disneycareers.com/en/job/burbank/senior-site-reliability-engineer/391/102054967616"
+    },
+    "102274791248": {
+      "first_seen": 0,
+      "posted": "Oct. 22, 2026",
+      "title": "Senior Principal Commercialization Manager, Ad Platforms",
+      "job_id": "102274791248",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-principal-commercialization-manager-ad-platforms/391/102274791248"
+    },
+    "101968517248": {
+      "first_seen": 0,
+      "posted": "Oct. 15, 2026",
+      "title": "Lead Product Designer (Ad Platforms)",
+      "job_id": "101968517248",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/lead-product-designer-ad-platforms/391/101968517248"
+    },
+    "102330240336": {
+      "first_seen": 0,
+      "posted": "Oct. 23, 2026",
+      "title": "Principal Machine Learning Engineer",
+      "job_id": "102330240336",
+      "url": "https://www.disneycareers.com/en/job/seattle/principal-machine-learning-engineer/391/102330240336"
+    },
+    "103123351968": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Sr Media Engineer",
+      "job_id": "103123351968",
+      "url": "https://www.disneycareers.com/en/job/los-angeles/sr-media-engineer/391/103123351968"
+    },
+    "103243200512": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Lead Software Engineer",
+      "job_id": "103243200512",
+      "url": "https://www.disneycareers.com/en/job/bay-lake/lead-software-engineer/391/103243200512"
+    },
+    "103173477760": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Sr Manager Product Management",
+      "job_id": "103173477760",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-manager-product-management/391/103173477760"
+    },
+    "103173478416": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Senior Product Manager II",
+      "job_id": "103173478416",
+      "url": "https://www.disneycareers.com/en/job/glendale/senior-product-manager-ii/391/103173478416"
+    },
+    "103164136528": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Principal Product Software Engineer - Java",
+      "job_id": "103164136528",
+      "url": "https://www.disneycareers.com/en/job/glendale/principal-product-software-engineer-java/391/103164136528"
+    },
+    "103444827408": {
+      "first_seen": 0,
+      "posted": "Nov. 18, 2026",
+      "title": "Sr Mechanical Engineer",
+      "job_id": "103444827408",
+      "url": "https://www.disneycareers.com/en/job/anaheim/sr-mechanical-engineer/391/103444827408"
+    },
+    "103392301632": {
+      "first_seen": 0,
+      "posted": "Nov. 16, 2026",
+      "title": "Product Software Engineer II",
+      "job_id": "103392301632",
+      "url": "https://www.disneycareers.com/en/job/glendale/product-software-engineer-ii/391/103392301632"
+    },
+    "103431218400": {
+      "first_seen": 0,
+      "posted": "Nov. 17, 2026",
+      "title": "Manager, Machine Learning Engineering - Ad Platforms",
+      "job_id": "103431218400",
+      "url": "https://www.disneycareers.com/en/job/seattle/manager-machine-learning-engineering-ad-platforms/391/103431218400"
+    },
+    "102163334928": {
+      "first_seen": 0,
+      "posted": "Oct. 19, 2026",
+      "title": "Sr Machine Learning Engineer",
+      "job_id": "102163334928",
+      "url": "https://www.disneycareers.com/en/job/new-york/sr-machine-learning-engineer/391/102163334928"
+    },
+    "103703380640": {
+      "first_seen": 0,
+      "posted": "Nov. 23, 2026",
+      "title": "Sr Product Software Engineer, Data Processing",
+      "job_id": "103703380640",
+      "url": "https://www.disneycareers.com/en/job/seattle/sr-product-software-engineer-data-processing/391/103703380640"
+    },
+    "103260481248": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Production Systems Engineer - Field Services",
+      "job_id": "103260481248",
+      "url": "https://www.disneycareers.com/en/job/los-angeles/production-systems-engineer-field-services/391/103260481248"
+    },
+    "103132322112": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Principal Systems Engineer",
+      "job_id": "103132322112",
+      "url": "https://www.disneycareers.com/en/job/bristol/principal-systems-engineer/391/103132322112"
+    },
+    "102960725088": {
+      "first_seen": 0,
+      "posted": "Nov. 07, 2026",
+      "title": "Associate Sales Counselor, Disney Vacation Club (Project Hire)",
+      "job_id": "102960725088",
+      "url": "https://www.disneycareers.com/en/job/anaheim/associate-sales-counselor-disney-vacation-club-project-hire/391/102960725088"
+    },
+    "103401399328": {
+      "first_seen": 0,
+      "posted": "Nov. 17, 2026",
+      "title": "Associate Director II",
+      "job_id": "103401399328",
+      "url": "https://www.disneycareers.com/en/job/los-angeles/associate-director-ii/391/103401399328"
+    },
+    "102163333120": {
+      "first_seen": 0,
+      "posted": "Oct. 19, 2026",
+      "title": "Head of National Geographic, Consumer Revenue & Growth",
+      "job_id": "102163333120",
+      "url": "https://www.disneycareers.com/en/job/washington/head-of-national-geographic-consumer-revenue-and-growth/391/102163333120"
+    },
+    "103440744784": {
+      "first_seen": 0,
+      "posted": "Nov. 17, 2026",
+      "title": "Media Systems Engineer II",
+      "job_id": "103440744784",
+      "url": "https://www.disneycareers.com/en/job/burbank/media-systems-engineer-ii/391/103440744784"
+    },
+    "102011638000": {
+      "first_seen": 0,
+      "posted": "Oct. 16, 2026",
+      "title": "Sr Product Mgr I",
+      "job_id": "102011638000",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/sr-product-mgr-i/391/102011638000"
+    },
+    "103269649952": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Animation Timer - Disney Television Animation",
+      "job_id": "103269649952",
+      "url": "https://www.disneycareers.com/en/job/glendale/animation-timer-disney-television-animation/391/103269649952"
+    },
+    "103522668624": {
+      "first_seen": 0,
+      "posted": "Nov. 19, 2026",
+      "title": "Director of Product Management",
+      "job_id": "103522668624",
+      "url": "https://www.disneycareers.com/en/job/san-francisco/director-of-product-management/391/103522668624"
+    },
+    "103173476688": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Broadcast Maintenance Technician (Expression of Interest) (As-Needed)",
+      "job_id": "103173476688",
+      "url": "https://www.disneycareers.com/en/job/washington/broadcast-maintenance-technician-expression-of-interest-as-needed/391/103173476688"
+    },
+    "103139703376": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Animatic Editor - Disney Television Animation",
+      "job_id": "103139703376",
+      "url": "https://www.disneycareers.com/en/job/glendale/animatic-editor-disney-television-animation/391/103139703376"
+    },
+    "103164136224": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Manager, Product Software Engineering - Frontend",
+      "job_id": "103164136224",
+      "url": "https://www.disneycareers.com/en/job/new-york/manager-product-software-engineering-frontend/391/103164136224"
+    },
+    "103173476464": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Sr Product Software Engineer",
+      "job_id": "103173476464",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/sr-product-software-engineer/391/103173476464"
+    },
+    "103139703584": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Storyboard Revisionist - Disney Television Animation",
+      "job_id": "103139703584",
+      "url": "https://www.disneycareers.com/en/job/glendale/storyboard-revisionist-disney-television-animation/391/103139703584"
+    },
+    "103435648512": {
+      "first_seen": 0,
+      "posted": "Nov. 17, 2026",
+      "title": "Lead Software Engineer-AI Licensing & Publishing Systems",
+      "job_id": "103435648512",
+      "url": "https://www.disneycareers.com/en/job/orlando/lead-software-engineer-ai-licensing-and-publishing-systems/391/103435648512"
+    },
+    "102819835248": {
+      "first_seen": 0,
+      "posted": "Nov. 03, 2026",
+      "title": "Video Editor",
+      "job_id": "102819835248",
+      "url": "https://www.disneycareers.com/en/job/bristol/video-editor/391/102819835248"
+    },
+    "102214929328": {
+      "first_seen": 0,
+      "posted": "Oct. 20, 2026",
+      "title": "Lead Software Engineer - Full Stack",
+      "job_id": "102214929328",
+      "url": "https://www.disneycareers.com/en/job/glendale/lead-software-engineer-full-stack/391/102214929328"
+    },
+    "102868866560": {
+      "first_seen": 0,
+      "posted": "Nov. 04, 2026",
+      "title": "Sr Business Product Mgr I",
+      "job_id": "102868866560",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-business-product-mgr-i/391/102868866560"
+    },
+    "102963735728": {
+      "first_seen": 0,
+      "posted": "Nov. 07, 2026",
+      "title": "Production Coordinator - Disney Television Animation",
+      "job_id": "102963735728",
+      "url": "https://www.disneycareers.com/en/job/glendale/production-coordinator-disney-television-animation/391/102963735728"
+    },
+    "102261826560": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Senior Product Manager II, Payments",
+      "job_id": "102261826560",
+      "url": "https://www.disneycareers.com/en/job/new-york/senior-product-manager-ii-payments/391/102261826560"
+    },
+    "102202074832": {
+      "first_seen": 0,
+      "posted": "Nov. 06, 2026",
+      "title": "Senior Software Engineer in Test",
+      "job_id": "102202074832",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/senior-software-engineer-in-test/391/102202074832"
+    },
+    "102596511568": {
+      "first_seen": 0,
+      "posted": "Oct. 29, 2026",
+      "title": "Sr Machine Learning Engineer",
+      "job_id": "102596511568",
+      "url": "https://www.disneycareers.com/en/job/santa-monica/sr-machine-learning-engineer/391/102596511568"
+    },
+    "103564320112": {
+      "first_seen": 0,
+      "posted": "Nov. 20, 2026",
+      "title": "Safety & Security Officer",
+      "job_id": "103564320112",
+      "url": "https://www.disneycareers.com/en/job/emeryville/safety-and-security-officer/391/103564320112"
+    },
+    "103526378496": {
+      "first_seen": 0,
+      "posted": "Nov. 19, 2026",
+      "title": "Napa Rose Fine Dining Culinary - Full Time",
+      "job_id": "103526378496",
+      "url": "https://www.disneycareers.com/en/job/anaheim/napa-rose-fine-dining-culinary-full-time/391/103526378496"
+    },
+    "103493848768": {
+      "first_seen": 0,
+      "posted": "Nov. 18, 2026",
+      "title": "Tree Assessment Specialist - Full Time",
+      "job_id": "103493848768",
+      "url": "https://www.disneycareers.com/en/job/anaheim/tree-assessment-specialist-full-time/391/103493848768"
+    },
+    "103400999040": {
+      "first_seen": 0,
+      "posted": "Nov. 16, 2026",
+      "title": "Mold Maker (Plasterer) - Full Time",
+      "job_id": "103400999040",
+      "url": "https://www.disneycareers.com/en/job/anaheim/mold-maker-plasterer-full-time/391/103400999040"
+    },
+    "103391831952": {
+      "first_seen": 0,
+      "posted": "Nov. 16, 2026",
+      "title": "Food and Beverage- Part-Time-Time Disney's Hilton Head Island Resort",
+      "job_id": "103391831952",
+      "url": "https://www.disneycareers.com/en/job/hilton-head-island/food-and-beverage-part-time-time-disney-s-hilton-head-island-resort/391/103391831952"
+    },
+    "103367724000": {
+      "first_seen": 0,
+      "posted": "Nov. 16, 2026",
+      "title": "Sanitation Systems Operator \u2013 Wastewater, Walt Disney World",
+      "job_id": "103367724000",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/sanitation-systems-operator-wastewater-walt-disney-world/391/103367724000"
+    },
+    "101146611488": {
+      "first_seen": 0,
+      "posted": "Nov. 13, 2026",
+      "title": "Hotel Culinary - Dinner Cook - Full Time",
+      "job_id": "101146611488",
+      "url": "https://www.disneycareers.com/en/job/anaheim/hotel-culinary-dinner-cook-full-time/391/101146611488"
+    },
+    "91819026800": {
+      "first_seen": 0,
+      "posted": "Sep. 24, 2026",
+      "title": "Pest Control Operator, Walt Disney World",
+      "job_id": "91819026800",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/pest-control-operator-walt-disney-world/391/91819026800"
+    },
+    "103173061344": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Disney Store: Sales Associate (Seasonal)",
+      "job_id": "103173061344",
+      "url": "https://www.disneycareers.com/en/job/branson/disney-store-sales-associate-seasonal/391/103173061344"
+    },
+    "103173061328": {
+      "first_seen": 0,
+      "posted": "Nov. 11, 2026",
+      "title": "Disney Store: Sales Associate (Seasonal)",
+      "job_id": "103173061328",
+      "url": "https://www.disneycareers.com/en/job/branson/disney-store-sales-associate-seasonal/391/103173061328"
+    },
+    "91849528560": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Disney Store: Sales Associate (PT)",
+      "job_id": "91849528560",
+      "url": "https://www.disneycareers.com/en/job/branson/disney-store-sales-associate-pt/391/91849528560"
+    },
+    "102226497552": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Pool Technician - Full Time, $33.50/Hour",
+      "job_id": "102226497552",
+      "url": "https://www.disneycareers.com/en/job/kapolei/pool-technician-full-time-33-50-hour/391/102226497552"
+    },
+    "101887588384": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Food Retail Host/Hostess (Entry Level) - Full Time, $29.15/Hour",
+      "job_id": "101887588384",
+      "url": "https://www.disneycareers.com/en/job/kapolei/food-retail-host-hostess-entry-level-full-time-29-15-hour/391/101887588384"
+    },
+    "101675660224": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Server Assistant/Busser (Makahiki)-Full Time, $18.25/Hour + Gratuities",
+      "job_id": "101675660224",
+      "url": "https://www.disneycareers.com/en/job/kapolei/server-assistant-busser-makahiki-full-time-18-25-hour-gratuities/391/101675660224"
+    },
+    "101458959376": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Hawaiian Speaking Food & Beverage Host (Olelo)-Full Time,$29.15/Hour",
+      "job_id": "101458959376",
+      "url": "https://www.disneycareers.com/en/job/kapolei/hawaiian-speaking-food-and-beverage-host-olelo-full-time-29-15-hour/391/101458959376"
+    },
+    "100053150832": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Youth Activities Counselor - Part Time(Japanese Speaking), $29.30/hour",
+      "job_id": "100053150832",
+      "url": "https://www.disneycareers.com/en/job/kapolei/youth-activities-counselor-part-time-japanese-speaking-29-30-hour/391/100053150832"
+    },
+    "98444897744": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Bell Valet Services- Dispatcher - Full Time, $31.80/Hour",
+      "job_id": "98444897744",
+      "url": "https://www.disneycareers.com/en/job/kapolei/bell-valet-services-dispatcher-full-time-31-80-hour/391/98444897744"
+    },
+    "93741295472": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Recreation Host/Hostess (Japanese Speaking) -Full Time, $29.10/Hour",
+      "job_id": "93741295472",
+      "url": "https://www.disneycareers.com/en/job/kapolei/recreation-host-hostess-japanese-speaking-full-time-29-10-hour/391/93741295472"
+    },
+    "93122051728": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Server Assistant ('AMA 'AMA)- Full Time, $18.25/Hour + Gratuities",
+      "job_id": "93122051728",
+      "url": "https://www.disneycareers.com/en/job/kapolei/server-assistant-ama-ama-full-time-18-25-hour-gratuities/391/93122051728"
+    },
+    "92139871952": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Food & Beverage Host (Makahiki)-Full Time,$29.15/Hour",
+      "job_id": "92139871952",
+      "url": "https://www.disneycareers.com/en/job/kapolei/food-and-beverage-host-makahiki-full-time-29-15-hour/391/92139871952"
+    },
+    "90056268528": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Front Desk Agent (Japanese Speaking) -Full Time, $35.84/Hour",
+      "job_id": "90056268528",
+      "url": "https://www.disneycareers.com/en/job/kapolei/front-desk-agent-japanese-speaking-full-time-35-84-hour/391/90056268528"
+    },
+    "90056267136": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "PBX Phone Operator - Full Time, $35.84/Hour",
+      "job_id": "90056267136",
+      "url": "https://www.disneycareers.com/en/job/kapolei/pbx-phone-operator-full-time-35-84-hour/391/90056267136"
+    },
+    "90056267008": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Bell Services- Full Time, $21.66/Hour + Gratuities",
+      "job_id": "90056267008",
+      "url": "https://www.disneycareers.com/en/job/kapolei/bell-services-full-time-21-66-hour-gratuities/391/90056267008"
+    },
+    "90050310160": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Valet Services- Full Time, $21.26/Hour + Gratuities",
+      "job_id": "90050310160",
+      "url": "https://www.disneycareers.com/en/job/kapolei/valet-services-full-time-21-26-hour-gratuities/391/90050310160"
+    },
+    "90050307792": {
+      "first_seen": 0,
+      "posted": "Nov. 10, 2026",
+      "title": "Massage Therapist-$16.25/Hour + Commission & Gratuities",
+      "job_id": "90050307792",
+      "url": "https://www.disneycareers.com/en/job/kapolei/massage-therapist-16-25-hour-commission-and-gratuities/391/90050307792"
+    },
+    "83086563344": {
+      "first_seen": 0,
+      "posted": "Nov. 06, 2026",
+      "title": "Transportation Maintenance Mechanic",
+      "job_id": "83086563344",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/transportation-maintenance-mechanic/391/83086563344"
+    },
+    "101565625488": {
+      "first_seen": 0,
+      "posted": "Nov. 06, 2026",
+      "title": "Norway Disney Cultural Representative Program",
+      "job_id": "101565625488",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/norway-disney-cultural-representative-program/391/101565625488"
+    },
+    "102817154400": {
+      "first_seen": 0,
+      "posted": "Nov. 03, 2026",
+      "title": "Staff Engineer, Storage Metadata and Context",
+      "job_id": "102817154400",
+      "url": "https://www.disneycareers.com/en/job/emeryville/staff-engineer-storage-metadata-and-context/391/102817154400"
+    },
+    "102663501136": {
+      "first_seen": 0,
+      "posted": "Oct. 30, 2026",
+      "title": "Bell Services Support - Full-Time, $25.44/hour",
+      "job_id": "102663501136",
+      "url": "https://www.disneycareers.com/en/job/kapolei/bell-services-support-full-time-25-44-hour/391/102663501136"
+    },
+    "102600415856": {
+      "first_seen": 0,
+      "posted": "Oct. 29, 2026",
+      "title": "Maintenance Engineer/Live Audio Engineer - Full Time",
+      "job_id": "102600415856",
+      "url": "https://www.disneycareers.com/en/job/anaheim/maintenance-engineer-live-audio-engineer-full-time/391/102600415856"
+    },
+    "102566617184": {
+      "first_seen": 0,
+      "posted": "Oct. 28, 2026",
+      "title": "Parks Signature Fine Dining Culinary - Dinner Cook - Full Time",
+      "job_id": "102566617184",
+      "url": "https://www.disneycareers.com/en/job/anaheim/parks-signature-fine-dining-culinary-dinner-cook-full-time/391/102566617184"
+    },
+    "102566616960": {
+      "first_seen": 0,
+      "posted": "Oct. 28, 2026",
+      "title": "Parks Signature Fine Dining Culinary - Demi Chef - Full Time",
+      "job_id": "102566616960",
+      "url": "https://www.disneycareers.com/en/job/anaheim/parks-signature-fine-dining-culinary-demi-chef-full-time/391/102566616960"
+    },
+    "97935780880": {
+      "first_seen": 0,
+      "posted": "Oct. 28, 2026",
+      "title": "Pastry Dinner Cook - Part Time",
+      "job_id": "97935780880",
+      "url": "https://www.disneycareers.com/en/job/anaheim/pastry-dinner-cook-part-time/391/97935780880"
+    },
+    "97935780864": {
+      "first_seen": 0,
+      "posted": "Oct. 28, 2026",
+      "title": "Pastry Chef/Head Baker - Full Time",
+      "job_id": "97935780864",
+      "url": "https://www.disneycareers.com/en/job/anaheim/pastry-chef-head-baker-full-time/391/97935780864"
+    },
+    "102524143200": {
+      "first_seen": 0,
+      "posted": "Oct. 27, 2026",
+      "title": "Disney Store Key Holder Cast Member (PT)",
+      "job_id": "102524143200",
+      "url": "https://www.disneycareers.com/en/job/elizabeth/disney-store-key-holder-cast-member-pt/391/102524143200"
+    },
+    "101151157008": {
+      "first_seen": 0,
+      "posted": "Oct. 27, 2026",
+      "title": "Massage Therapist - Tenaya Stone Spa - Part Time",
+      "job_id": "101151157008",
+      "url": "https://www.disneycareers.com/en/job/anaheim/massage-therapist-tenaya-stone-spa-part-time/391/101151157008"
+    },
+    "101151156944": {
+      "first_seen": 0,
+      "posted": "Oct. 27, 2026",
+      "title": "Spa Esthetician - Tenaya Stone Spa - Part Time",
+      "job_id": "101151156944",
+      "url": "https://www.disneycareers.com/en/job/anaheim/spa-esthetician-tenaya-stone-spa-part-time/391/101151156944"
+    },
+    "101151156832": {
+      "first_seen": 0,
+      "posted": "Oct. 27, 2026",
+      "title": "Hairstylist - Tenaya Stone Spa - Part Time",
+      "job_id": "101151156832",
+      "url": "https://www.disneycareers.com/en/job/anaheim/hairstylist-tenaya-stone-spa-part-time/391/101151156832"
+    },
+    "101151156496": {
+      "first_seen": 0,
+      "posted": "Oct. 27, 2026",
+      "title": "Nail Technician - Tenaya Stone Spa - Part Time",
+      "job_id": "101151156496",
+      "url": "https://www.disneycareers.com/en/job/anaheim/nail-technician-tenaya-stone-spa-part-time/391/101151156496"
+    },
+    "94952918656": {
+      "first_seen": 0,
+      "posted": "Oct. 27, 2026",
+      "title": "Electrician Power Systems, Walt Disney World",
+      "job_id": "94952918656",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/electrician-power-systems-walt-disney-world/391/94952918656"
+    },
+    "101151157168": {
+      "first_seen": 0,
+      "posted": "Sep. 25, 2026",
+      "title": "Electrician - Full Time",
+      "job_id": "101151157168",
+      "url": "https://www.disneycareers.com/en/job/anaheim/electrician-full-time/391/101151157168"
+    },
+    "98498340704": {
+      "first_seen": 0,
+      "posted": "Sep. 24, 2026",
+      "title": "Electronic Technician (Sound Mechanic) - Full Time",
+      "job_id": "98498340704",
+      "url": "https://www.disneycareers.com/en/job/anaheim/electronic-technician-sound-mechanic-full-time/391/98498340704"
+    },
+    "98250264688": {
+      "first_seen": 0,
+      "posted": "Sep. 24, 2026",
+      "title": "Maintenance Mechanic (Outside Machinist - Non-Automotive) - Full Time",
+      "job_id": "98250264688",
+      "url": "https://www.disneycareers.com/en/job/anaheim/maintenance-mechanic-outside-machinist-non-automotive-full-time/391/98250264688"
+    },
+    "98250264624": {
+      "first_seen": 0,
+      "posted": "Sep. 24, 2026",
+      "title": "Maintenance Engineer - Full Time",
+      "job_id": "98250264624",
+      "url": "https://www.disneycareers.com/en/job/anaheim/maintenance-engineer-full-time/391/98250264624"
+    },
+    "97446894448": {
+      "first_seen": 0,
+      "posted": "Oct. 19, 2026",
+      "title": "Gardener - Full Time",
+      "job_id": "97446894448",
+      "url": "https://www.disneycareers.com/en/job/anaheim/gardener-full-time/391/97446894448"
+    },
+    "89641941136": {
+      "first_seen": 0,
+      "posted": "Oct. 22, 2026",
+      "title": "CNC Specialist, Walt Disney World",
+      "job_id": "89641941136",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/cnc-specialist-walt-disney-world/391/89641941136"
+    },
+    "81318814576": {
+      "first_seen": 0,
+      "posted": "Oct. 23, 2026",
+      "title": "Tree Trimmer/Arborist, Walt Disney World",
+      "job_id": "81318814576",
+      "url": "https://www.disneycareers.com/en/job/lake-buena-vista/tree-trimmer-arborist-walt-disney-world/391/81318814576"
+    },
+    "95271136880": {
+      "first_seen": 0,
+      "posted": "Oct. 20, 2026",
+      "title": "Disney Store Key Holder Cast Member (PT)",
+      "job_id": "95271136880",
+      "url": "https://www.disneycareers.com/en/job/lancaster/disney-store-key-holder-cast-member-pt/391/95271136880"
+    },
+    "95310996384": {
+      "first_seen": 0,
+      "posted": "Oct. 14, 2026",
+      "title": "Line Cook (On-Call)",
+      "job_id": "95310996384",
+      "url": "https://www.disneycareers.com/en/job/emeryville/line-cook-on-call/391/95310996384"
+    },
+    "100632242512": {
+      "first_seen": 0,
+      "posted": "Sep. 24, 2026",
+      "title": "Disney Store: Sales Associate (Seasonal)",
+      "job_id": "100632242512",
+      "url": "https://www.disneycareers.com/en/job/burbank/disney-store-sales-associate-seasonal/391/100632242512"
+    },
+    "99605788032": {
+      "first_seen": 0,
+      "posted": "Sep. 24, 2026",
+      "title": "Disney Store: Sales Associate (Seasonal)",
+      "job_id": "99605788032",
+      "url": "https://www.disneycareers.com/en/job/destin/disney-store-sales-associate-seasonal/391/99605788032"
+    },
+    "99369348592": {
+      "first_seen": 0,
+      "posted": "Sep. 24, 2026",
+      "title": "Disney Store: Sales Associate (Seasonal)",
+      "job_id": "99369348592",
+      "url": "https://www.disneycareers.com/en/job/lancaster/disney-store-sales-associate-seasonal/391/99369348592"
+    },
+    "101751695024": {
+      "first_seen": 0,
+      "posted": "Oct. 09, 2026",
+      "title": "Disney Store: Sales Associate (Seasonal)",
+      "job_id": "101751695024",
+      "url": "https://www.disneycareers.com/en/job/elizabeth/disney-store-sales-associate-seasonal/391/101751695024"
+    },
+    "92888799568": {
+      "first_seen": 0,
+      "posted": "Mar. 17, 2026",
+      "title": "Senior Research Scientist",
+      "job_id": "92888799568",
+      "url": "https://www.disneycareers.com/en/job/emeryville/senior-research-scientist/391/92888799568"
+    },
+    "100046596512": {
+      "first_seen": 0,
+      "posted": "Oct. 11, 2026",
+      "title": "Product Software Engineer II",
+      "job_id": "100046596512",
+      "url": "https://www.disneycareers.com/en/job/glendale/product-software-engineer-ii/391/100046596512"
+    },
+    "92060003760": {
+      "first_seen": 0,
+      "posted": "Oct. 11, 2026",
+      "title": "Sr Software Engineer - Content Platform Engineering",
+      "job_id": "92060003760",
+      "url": "https://www.disneycareers.com/en/job/glendale/sr-software-engineer-content-platform-engineering/391/92060003760"
+    }
+  }
+}

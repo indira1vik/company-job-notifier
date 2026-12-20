@@ -1,0 +1,1394 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "goldman-sachs"
+  },
+  "jobs": {
+    "190571": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Internal Audit - New York - Associate, Data Analytics & Reporting - 10122198",
+      "job_id": "190571",
+      "url": "https://higher.gs.com/roles/190571"
+    },
+    "190461": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)",
+      "job_id": "190461",
+      "url": "https://higher.gs.com/roles/190461"
+    },
+    "190456": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Platform Solutions - New York - Associate, Divisional CFO - 10023492",
+      "job_id": "190456",
+      "url": "https://higher.gs.com/roles/190456"
+    },
+    "190523": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers- Salt Lake City- Associate, Financial Accounting- 10070036",
+      "job_id": "190523",
+      "url": "https://higher.gs.com/roles/190523"
+    },
+    "190466": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Risk \u2013 Salt Lake City - Associate, Credit Risk - 10323903",
+      "job_id": "190466",
+      "url": "https://higher.gs.com/roles/190466"
+    },
+    "186332": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "The Core Management & Strategy, Divisional CFO, Senior Analyst, Salt Lake City",
+      "job_id": "186332",
+      "url": "https://higher.gs.com/roles/186332"
+    },
+    "180263": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "GBM Private - Capital Solutions Group- Finance & Strategy Analyst",
+      "job_id": "180263",
+      "url": "https://higher.gs.com/roles/180263"
+    },
+    "178651": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Design, Analyst - Chicago",
+      "job_id": "178651",
+      "url": "https://higher.gs.com/roles/178651"
+    },
+    "189787": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Credit Facility Management Team, Analyst - Dallas",
+      "job_id": "189787",
+      "url": "https://higher.gs.com/roles/189787"
+    },
+    "167540": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Wealth Management, Global Leadership Team, Strategy and Execution, Analyst \u2013 New York",
+      "job_id": "167540",
+      "url": "https://higher.gs.com/roles/167540"
+    },
+    "190793": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management Operations - Bank Relationship Management & Market Strategy - Associate - Dallas",
+      "job_id": "190793",
+      "url": "https://higher.gs.com/roles/190793"
+    },
+    "191728": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Corporate Treasury-Salt Lake City-Analyst-Project Management",
+      "job_id": "191728",
+      "url": "https://higher.gs.com/roles/191728"
+    },
+    "170575": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Corporate Treasury, Payments Platform, Software Engineering, Associate, Dallas",
+      "job_id": "170575",
+      "url": "https://higher.gs.com/roles/170575"
+    },
+    "184738": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "The Core Engineering, Shared Services, Data Engineering, Associate, Dallas:",
+      "job_id": "184738",
+      "url": "https://higher.gs.com/roles/184738"
+    },
+    "191673": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Client Solutions Group, Regional Consultant, Associate - Chicago",
+      "job_id": "191673",
+      "url": "https://higher.gs.com/roles/191673"
+    },
+    "186256": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Management, Asset & Wealth Management, Private Wealth Management",
+      "job_id": "186256",
+      "url": "https://higher.gs.com/roles/186256"
+    },
+    "188397": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Marcus by Goldman Sachs, Fraud Quality Assurance Team Leader, Analyst - Richardson, TX/Draper, UT",
+      "job_id": "188397",
+      "url": "https://higher.gs.com/roles/188397"
+    },
+    "191724": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers, FICC -Product Controllers, Associate, Salt Lake City",
+      "job_id": "191724",
+      "url": "https://higher.gs.com/roles/191724"
+    },
+    "191517": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Platform Management, Analyst / Associate - New York",
+      "job_id": "191517",
+      "url": "https://higher.gs.com/roles/191517"
+    },
+    "190387": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Compliance - Salt Lake City - Associate, E-Communications Compliance - 10166712",
+      "job_id": "190387",
+      "url": "https://higher.gs.com/roles/190387"
+    },
+    "184552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management - Platform Management - Analyst / Associate - Dallas",
+      "job_id": "184552",
+      "url": "https://higher.gs.com/roles/184552"
+    },
+    "190383": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets \u2013 New York, New York - Senior Associate, Asset Servicing \u2013 10166546",
+      "job_id": "190383",
+      "url": "https://higher.gs.com/roles/190383"
+    },
+    "187237": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Portfolio Management, FX Trading Analyst, New York",
+      "job_id": "187237",
+      "url": "https://higher.gs.com/roles/187237"
+    },
+    "191610": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Marcus by Goldman Sachs, Marketing, Visual Designer, Associate - New York/Chicago",
+      "job_id": "191610",
+      "url": "https://higher.gs.com/roles/191610"
+    },
+    "189844": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Investment Banking Associate | Capital Solutions - Financial Sponsors Group \u2013 San Francisco",
+      "job_id": "189844",
+      "url": "https://higher.gs.com/roles/189844"
+    },
+    "191611": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Marcus by Goldman Sachs, Marketing, Front-End Developer, Associate - New York/Chicago",
+      "job_id": "191611",
+      "url": "https://higher.gs.com/roles/191611"
+    },
+    "191609": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Marcus by Goldman Sachs, Marketing Copywriter, Associate - New York/Chicago",
+      "job_id": "191609",
+      "url": "https://higher.gs.com/roles/191609"
+    },
+    "190958": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management Operations - Multi Asset Solutions, Client Service - Associate - Dallas",
+      "job_id": "190958",
+      "url": "https://higher.gs.com/roles/190958"
+    },
+    "187343": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Risk - Dallas - Associate - Model Risk",
+      "job_id": "187343",
+      "url": "https://higher.gs.com/roles/187343"
+    },
+    "189785": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "The Core Engineering, Dallas, Associate, SRE",
+      "job_id": "189785",
+      "url": "https://higher.gs.com/roles/189785"
+    },
+    "191066": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets - Private, TxB Risk, Analyst - Dallas",
+      "job_id": "191066",
+      "url": "https://higher.gs.com/roles/191066"
+    },
+    "191065": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets - Private, TxB Risk, Associate - Dallas",
+      "job_id": "191065",
+      "url": "https://higher.gs.com/roles/191065"
+    },
+    "190876": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers, Ayco Corporate Controllers - Expense Analysis Group, Analyst, Albany",
+      "job_id": "190876",
+      "url": "https://higher.gs.com/roles/190876"
+    },
+    "185943": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Investment Strategy Group, SQAA Research Associate, New York",
+      "job_id": "185943",
+      "url": "https://higher.gs.com/roles/185943"
+    },
+    "191547": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "GBM - Public Dept-New York-Associate-Software Engineering",
+      "job_id": "191547",
+      "url": "https://higher.gs.com/roles/191547"
+    },
+    "190789": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets - CSG - Mortgages and Structured Products - Dallas - Analyst",
+      "job_id": "190789",
+      "url": "https://higher.gs.com/roles/190789"
+    },
+    "190790": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets \u2013 Capital Solutions Group \u2013 Mortgages and Structured Products \u2013 Consumer Asset Management",
+      "job_id": "190790",
+      "url": "https://higher.gs.com/roles/190790"
+    },
+    "191128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Investment Banking Cross Markets Group (CMG) \u2013 Industrials, Associate",
+      "job_id": "191128",
+      "url": "https://higher.gs.com/roles/191128"
+    },
+    "191129": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Investment Banking Cross Markets Group (CMG) \u2013 Industrials, Associate",
+      "job_id": "191129",
+      "url": "https://higher.gs.com/roles/191129"
+    },
+    "191146": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, New York Prime Risk Strats, Analyst",
+      "job_id": "191146",
+      "url": "https://higher.gs.com/roles/191146"
+    },
+    "184674": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Client Solutions Group, Management & Strategy, Analyst - New York",
+      "job_id": "184674",
+      "url": "https://higher.gs.com/roles/184674"
+    },
+    "179692": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Risk, Credit Risk, Credit Risk (Global Markets), Associate, Salt Lake City",
+      "job_id": "179692",
+      "url": "https://higher.gs.com/roles/179692"
+    },
+    "190868": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Risk - Dallas - Associate, Enterprise Risk - 10307910",
+      "job_id": "190868",
+      "url": "https://higher.gs.com/roles/190868"
+    },
+    "182060": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Transaction Banking, Leadership and Strategy, Associate",
+      "job_id": "182060",
+      "url": "https://higher.gs.com/roles/182060"
+    },
+    "170693": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, XIG, Primaries Private Equity, Associate - New York",
+      "job_id": "170693",
+      "url": "https://higher.gs.com/roles/170693"
+    },
+    "177645": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer, Global Banking & Markets, Front Office Technology",
+      "job_id": "177645",
+      "url": "https://higher.gs.com/roles/177645"
+    },
+    "189173": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset Management Operations-Salt Lake City-Associate-Trade Management",
+      "job_id": "189173",
+      "url": "https://higher.gs.com/roles/189173"
+    },
+    "190221": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Wealth Management Operations-Salt Lake City-Associate-Trade Management & Settlement Operations",
+      "job_id": "190221",
+      "url": "https://higher.gs.com/roles/190221"
+    },
+    "190964": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets \u2013 Dallas - Senior Associate, Trade Processing - 10166564",
+      "job_id": "190964",
+      "url": "https://higher.gs.com/roles/190964"
+    },
+    "191485": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets- New York- Associate, Sales Trading- 10298177",
+      "job_id": "191485",
+      "url": "https://higher.gs.com/roles/191485"
+    },
+    "190453": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Platform Solutions- Richardson- Associate, Product Management- 10057855",
+      "job_id": "190453",
+      "url": "https://higher.gs.com/roles/190453"
+    },
+    "190875": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers, Ayco Corporate Controllers - Accounts Receivable Analyst, Albany",
+      "job_id": "190875",
+      "url": "https://higher.gs.com/roles/190875"
+    },
+    "187686": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Family Office, Bill Pay, Analyst - Albany",
+      "job_id": "187686",
+      "url": "https://higher.gs.com/roles/187686"
+    },
+    "190665": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management Operations-New York-Associate-MAS Operations Events",
+      "job_id": "190665",
+      "url": "https://higher.gs.com/roles/190665"
+    },
+    "190763": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Wealth Management Operations-Salt Lake City-Associate-External Audit Management",
+      "job_id": "190763",
+      "url": "https://higher.gs.com/roles/190763"
+    },
+    "191278": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Compliance - Richardson - Associate, Financial Crime Controls - 10413214",
+      "job_id": "191278",
+      "url": "https://higher.gs.com/roles/191278"
+    },
+    "190883": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers, AWM Fund Controllers, Analyst, Dallas",
+      "job_id": "190883",
+      "url": "https://higher.gs.com/roles/190883"
+    },
+    "189926": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "GBM Private, Transaction Banking, Sales Strategy & Enablement, Associate - Dallas",
+      "job_id": "189926",
+      "url": "https://higher.gs.com/roles/189926"
+    },
+    "190147": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "GBM Private, Transaction Banking, Vendor Management, Associate - Dallas",
+      "job_id": "190147",
+      "url": "https://higher.gs.com/roles/190147"
+    },
+    "169661": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Transaction Banking, Global Payments Product Manager, Associate",
+      "job_id": "169661",
+      "url": "https://higher.gs.com/roles/169661"
+    },
+    "190415": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management Operations - Portfolio Control Custody Reconciliations - Associate - Dallas",
+      "job_id": "190415",
+      "url": "https://higher.gs.com/roles/190415"
+    },
+    "190687": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Portfolio Strategy, Associate - New York",
+      "job_id": "190687",
+      "url": "https://higher.gs.com/roles/190687"
+    },
+    "191042": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers - Salt Lake City - Associate, Funding & Capital Planning - 10323889",
+      "job_id": "191042",
+      "url": "https://higher.gs.com/roles/191042"
+    },
+    "184720": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, Loan Management, Commercial Real Estate Financing, Associate - Dallas",
+      "job_id": "184720",
+      "url": "https://higher.gs.com/roles/184720"
+    },
+    "191026": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets \u2013 New York - Associate, Sales Trading \u2013 10301524",
+      "job_id": "191026",
+      "url": "https://higher.gs.com/roles/191026"
+    },
+    "185768": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Compliance, Asset Management (\u201cAM\u201d) Compliance, Associate, Salt Lake City or Dallas",
+      "job_id": "185768",
+      "url": "https://higher.gs.com/roles/185768"
+    },
+    "188089": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Investment Banking Associate | Consumer Retail",
+      "job_id": "188089",
+      "url": "https://higher.gs.com/roles/188089"
+    },
+    "189681": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "HCM- Salt Lake City-Associate, Data Analytics & Reporting-10113184",
+      "job_id": "189681",
+      "url": "https://higher.gs.com/roles/189681"
+    },
+    "190959": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Risk Division \u2013 Salt Lake City - Associate, Credit Risk \u2013 10301629",
+      "job_id": "190959",
+      "url": "https://higher.gs.com/roles/190959"
+    },
+    "180700": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Platform Engineer, Global Banking & Markets, Electronic Trading",
+      "job_id": "180700",
+      "url": "https://higher.gs.com/roles/180700"
+    },
+    "190689": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Portfolio Strategy, Analyst - New York",
+      "job_id": "190689",
+      "url": "https://higher.gs.com/roles/190689"
+    },
+    "190547": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets - Public - Oil Trading - Analyst - Houston",
+      "job_id": "190547",
+      "url": "https://higher.gs.com/roles/190547"
+    },
+    "152248": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AWS Solutions Architect, Global Banking & Markets, Cloud Platform",
+      "job_id": "152248",
+      "url": "https://higher.gs.com/roles/152248"
+    },
+    "185848": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets - Capital Solutions Group - IGCM Analyst - New York",
+      "job_id": "185848",
+      "url": "https://higher.gs.com/roles/185848"
+    },
+    "188549": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Operations-Salt Lake City-Associate-Equities Execution Client Operations",
+      "job_id": "188549",
+      "url": "https://higher.gs.com/roles/188549"
+    },
+    "176902": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Alternative Investment Platform, Private Secondaries Group, Analyst - New York",
+      "job_id": "176902",
+      "url": "https://higher.gs.com/roles/176902"
+    },
+    "183356": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer, Global Banking & Markets, Front Office Technology",
+      "job_id": "183356",
+      "url": "https://higher.gs.com/roles/183356"
+    },
+    "190183": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Corporate Treasury-New York-Associate-COO",
+      "job_id": "190183",
+      "url": "https://higher.gs.com/roles/190183"
+    },
+    "189471": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "HCM\u2013Dallas-Associate, Data Analytics & Reporting-10327376",
+      "job_id": "189471",
+      "url": "https://higher.gs.com/roles/189471"
+    },
+    "189556": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "HCM- Dallas- Associate, HRIS- 10082491",
+      "job_id": "189556",
+      "url": "https://higher.gs.com/roles/189556"
+    },
+    "189473": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Risk Division \u2013 Dallas - Associate, Enterprise Risk - 10215385",
+      "job_id": "189473",
+      "url": "https://higher.gs.com/roles/189473"
+    },
+    "190424": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Compliance, Asset Management Compliance, Analyst / Associate, Dallas",
+      "job_id": "190424",
+      "url": "https://higher.gs.com/roles/190424"
+    },
+    "181288": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers, AWM Fund Accounting Private, Associate, Dallas",
+      "job_id": "181288",
+      "url": "https://higher.gs.com/roles/181288"
+    },
+    "187507": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Goldman Sachs Trust Company, Assistant Trust Officer for Estates - New York",
+      "job_id": "187507",
+      "url": "https://higher.gs.com/roles/187507"
+    },
+    "190434": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Alternative Investment Platform, GP Coverage and Sourcing, Associate - San Francisco",
+      "job_id": "190434",
+      "url": "https://higher.gs.com/roles/190434"
+    },
+    "179496": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, Private Non-Financial Risk Management, Associate - Dallas",
+      "job_id": "179496",
+      "url": "https://higher.gs.com/roles/179496"
+    },
+    "189160": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Office, Global Marketing, Brand Strategy & Governance, Associate, New York",
+      "job_id": "189160",
+      "url": "https://higher.gs.com/roles/189160"
+    },
+    "189792": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Debt Capital Markets, Analyst - New York",
+      "job_id": "189792",
+      "url": "https://higher.gs.com/roles/189792"
+    },
+    "184226": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Office, Investor Relations, Senior Analyst, New York",
+      "job_id": "184226",
+      "url": "https://higher.gs.com/roles/184226"
+    },
+    "181887": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, RIA Custody, Managed Accounts & Alternative Assets Platform, Associate - New York",
+      "job_id": "181887",
+      "url": "https://higher.gs.com/roles/181887"
+    },
+    "189849": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers, Regulatory Reporting, Analyst / Associate, Jersey City",
+      "job_id": "189849",
+      "url": "https://higher.gs.com/roles/189849"
+    },
+    "166372": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Tax, Financial Reporting & Tax Compliance, Senior Analyst / Associate, Dallas",
+      "job_id": "166372",
+      "url": "https://higher.gs.com/roles/166372"
+    },
+    "186421": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Quantitative Investment Strategies, Liquid Alternatives, Analyst / Associate - New York",
+      "job_id": "186421",
+      "url": "https://higher.gs.com/roles/186421"
+    },
+    "190212": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Wealth Management Professional, Senior Analyst - Chicago",
+      "job_id": "190212",
+      "url": "https://higher.gs.com/roles/190212"
+    },
+    "187976": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer, Global Investment Research, Agentic Systems",
+      "job_id": "187976",
+      "url": "https://higher.gs.com/roles/187976"
+    },
+    "189608": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Credit, Strategic Capital Management, Associate - New York",
+      "job_id": "189608",
+      "url": "https://higher.gs.com/roles/189608"
+    },
+    "174505": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "The Core Engineering, Associate, Software Engineering, SLC",
+      "job_id": "174505",
+      "url": "https://higher.gs.com/roles/174505"
+    },
+    "187508": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Alternative Investment Platform, GP Coverage & Sourcing, Associate - New York City",
+      "job_id": "187508",
+      "url": "https://higher.gs.com/roles/187508"
+    },
+    "189790": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering - Prime Finance Engineering - Analyst \u2013 New York",
+      "job_id": "189790",
+      "url": "https://higher.gs.com/roles/189790"
+    },
+    "184458": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Operations-Otc & Repo Collateral Mgmt-Salt Lake City-Associate",
+      "job_id": "184458",
+      "url": "https://higher.gs.com/roles/184458"
+    },
+    "188829": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Operations-Salt Lake City-Associate-FX Operations",
+      "job_id": "188829",
+      "url": "https://higher.gs.com/roles/188829"
+    },
+    "189001": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AWM | Private Bank | Capital Markets Methodologies | Associate | Dallas",
+      "job_id": "189001",
+      "url": "https://higher.gs.com/roles/189001"
+    },
+    "189002": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Bank, Capital Markets Methodologies, Analyst - Dallas",
+      "job_id": "189002",
+      "url": "https://higher.gs.com/roles/189002"
+    },
+    "188152": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, Marquee Execution Solutions, Analyst, New York",
+      "job_id": "188152",
+      "url": "https://higher.gs.com/roles/188152"
+    },
+    "184199": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Operations-Transaction Banking-Dallas-Senior Associate-Client Services",
+      "job_id": "184199",
+      "url": "https://higher.gs.com/roles/184199"
+    },
+    "184461": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Operations-Commodities Documentation-Dallas-Associate",
+      "job_id": "184461",
+      "url": "https://higher.gs.com/roles/184461"
+    },
+    "187233": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Operations, Regulatory Reporting, Dallas, Associate",
+      "job_id": "187233",
+      "url": "https://higher.gs.com/roles/187233"
+    },
+    "188822": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Operations-Dallas-Associate-Commodities Sales and Trading Services",
+      "job_id": "188822",
+      "url": "https://higher.gs.com/roles/188822"
+    },
+    "187898": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Operations-Salt Lake City-Associate-Asset Servicing",
+      "job_id": "187898",
+      "url": "https://higher.gs.com/roles/187898"
+    },
+    "188552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Operations-Salt Lake City-Associate-Strategic Analytics and Configuration",
+      "job_id": "188552",
+      "url": "https://higher.gs.com/roles/188552"
+    },
+    "188820": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Operations-Salt Lake City-Associate-Collateral and Margin",
+      "job_id": "188820",
+      "url": "https://higher.gs.com/roles/188820"
+    },
+    "189402": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Program Manager \u2013 Foundational Engineering Leadership \u2013 Associate",
+      "job_id": "189402",
+      "url": "https://higher.gs.com/roles/189402"
+    },
+    "187450": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Goldman Sachs Trust Company, Trust Analyst - New York",
+      "job_id": "187450",
+      "url": "https://higher.gs.com/roles/187450"
+    },
+    "188102": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, ACF IR, Analyst - Dallas",
+      "job_id": "188102",
+      "url": "https://higher.gs.com/roles/188102"
+    },
+    "187873": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers | Analyst | New York / New Jersey",
+      "job_id": "187873",
+      "url": "https://higher.gs.com/roles/187873"
+    },
+    "175104": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Private Wealth Management, Business Development Professional, Associate - Washington D.C",
+      "job_id": "175104",
+      "url": "https://higher.gs.com/roles/175104"
+    },
+    "183413": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Corporate Treasury Operations-Network Management\u2013New York-Associate",
+      "job_id": "183413",
+      "url": "https://higher.gs.com/roles/183413"
+    },
+    "188782": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets - Capital Solutions Group - Commercial Real Estate Financing Group - Assets Origination - Dallas",
+      "job_id": "188782",
+      "url": "https://higher.gs.com/roles/188782"
+    },
+    "188889": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management Operations - Client Services - Dallas - Associate",
+      "job_id": "188889",
+      "url": "https://higher.gs.com/roles/188889"
+    },
+    "188876": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Investment Research, Healthcare and Pharmaceuticals Equity Research Associate- New York",
+      "job_id": "188876",
+      "url": "https://higher.gs.com/roles/188876"
+    },
+    "185920": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Investment Banking Associate | Natural Resources - New York",
+      "job_id": "185920",
+      "url": "https://higher.gs.com/roles/185920"
+    },
+    "187877": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers | Analyst | Salt Lake City",
+      "job_id": "187877",
+      "url": "https://higher.gs.com/roles/187877"
+    },
+    "180899": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers, AWM Fund Controllers, Associate, Dallas",
+      "job_id": "180899",
+      "url": "https://higher.gs.com/roles/180899"
+    },
+    "176907": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Goldman Sachs Trust Company, Assistant Trust Officer, Associate - Wilmington, DE",
+      "job_id": "176907",
+      "url": "https://higher.gs.com/roles/176907"
+    },
+    "187467": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, Transaction Banking Digital Product Manager, Associate - Dallas",
+      "job_id": "187467",
+      "url": "https://higher.gs.com/roles/187467"
+    },
+    "187609": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, GS Ayco, Financial Wellness Coach, Analyst - Newport Beach",
+      "job_id": "187609",
+      "url": "https://higher.gs.com/roles/187609"
+    },
+    "188640": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "The Core Engineering, Software Engineering, Legal Engineering Associate",
+      "job_id": "188640",
+      "url": "https://higher.gs.com/roles/188640"
+    },
+    "188598": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, GS Ayco, Centralized Wealth Management Professional, Analyst - Albany",
+      "job_id": "188598",
+      "url": "https://higher.gs.com/roles/188598"
+    },
+    "186423": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, QIS, Quantitative Equity Portfolio Construction Analyst - New York",
+      "job_id": "186423",
+      "url": "https://higher.gs.com/roles/186423"
+    },
+    "186424": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, QIS, Quantitative Liquid Alternatives Portfolio Construction Analyst - New York",
+      "job_id": "186424",
+      "url": "https://higher.gs.com/roles/186424"
+    },
+    "179120": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers, Private Valuation Oversight/Product Control, Associate, Dallas",
+      "job_id": "179120",
+      "url": "https://higher.gs.com/roles/179120"
+    },
+    "182854": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Internal Audit, Data Strategy & Analytics, New York,Associate",
+      "job_id": "182854",
+      "url": "https://higher.gs.com/roles/182854"
+    },
+    "186494": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Marketing - Designer, Associate - Chicago",
+      "job_id": "186494",
+      "url": "https://higher.gs.com/roles/186494"
+    },
+    "186689": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Mobile Developer (Android), Global Banking & Markets, RIA Engineering",
+      "job_id": "186689",
+      "url": "https://higher.gs.com/roles/186689"
+    },
+    "153277": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Internal Audit, Blockchain Engineering Auditor, Associate, Salt Lake City",
+      "job_id": "153277",
+      "url": "https://higher.gs.com/roles/153277"
+    },
+    "156142": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Internal Audit, Technology Auditor, Associate, Dallas",
+      "job_id": "156142",
+      "url": "https://higher.gs.com/roles/156142"
+    },
+    "187688": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets - CSG - PECC Underwriting - Analyst / Associate - Dallas",
+      "job_id": "187688",
+      "url": "https://higher.gs.com/roles/187688"
+    },
+    "188452": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets - Public - Power Trading - Analyst - Houston",
+      "job_id": "188452",
+      "url": "https://higher.gs.com/roles/188452"
+    },
+    "185075": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, Private Transformation Office, Change Management, Associate - Dallas",
+      "job_id": "185075",
+      "url": "https://higher.gs.com/roles/185075"
+    },
+    "182292": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Marcus by Goldman Sachs, Customer Service Team Leader, Analyst | Draper, UT/Richardson, TX",
+      "job_id": "182292",
+      "url": "https://higher.gs.com/roles/182292"
+    },
+    "176741": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Production Engineer, Global Banking & Markets, FICC Systematic Market Making (SMM) - Associate",
+      "job_id": "176741",
+      "url": "https://higher.gs.com/roles/176741"
+    },
+    "188069": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, Prime Client Services, Associate - New York",
+      "job_id": "188069",
+      "url": "https://higher.gs.com/roles/188069"
+    },
+    "188091": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Human Capital Management-Dallas-Analyst-HRIS",
+      "job_id": "188091",
+      "url": "https://higher.gs.com/roles/188091"
+    },
+    "122986": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Business Development Professional, Associate, Chicago",
+      "job_id": "122986",
+      "url": "https://higher.gs.com/roles/122986"
+    },
+    "153551": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Business Development Professional, Associate, New York United States",
+      "job_id": "153551",
+      "url": "https://higher.gs.com/roles/153551"
+    },
+    "156695": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Private Wealth Advisor, Associate/ Vice President - Philadelphia",
+      "job_id": "156695",
+      "url": "https://higher.gs.com/roles/156695"
+    },
+    "162904": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Private Wealth Advisor, Associate/ Vice President - West Palm Beach",
+      "job_id": "162904",
+      "url": "https://higher.gs.com/roles/162904"
+    },
+    "163953": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Business Development Professional, Associate - Boston",
+      "job_id": "163953",
+      "url": "https://higher.gs.com/roles/163953"
+    },
+    "164394": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Business Development Professional, Associate - Miami",
+      "job_id": "164394",
+      "url": "https://higher.gs.com/roles/164394"
+    },
+    "165402": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Private Wealth Advisor, Associate/ Vice President - Los Angeles",
+      "job_id": "165402",
+      "url": "https://higher.gs.com/roles/165402"
+    },
+    "165894": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Private , Corporate Derivatives Underwriting Associate",
+      "job_id": "165894",
+      "url": "https://higher.gs.com/roles/165894"
+    },
+    "188153": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Public, Equities Systematic Market Making Trading, Analyst, New York City",
+      "job_id": "188153",
+      "url": "https://higher.gs.com/roles/188153"
+    },
+    "187506": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Goldman Sachs Trust Company, Trust Management Professional - New York",
+      "job_id": "187506",
+      "url": "https://higher.gs.com/roles/187506"
+    },
+    "176984": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Wealth Investment Solutions (WIS), Digital Product Manager, Analyst - New York",
+      "job_id": "176984",
+      "url": "https://higher.gs.com/roles/176984"
+    },
+    "187161": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets - Capital Solutions Group - Relationship Lending Group - Dallas",
+      "job_id": "187161",
+      "url": "https://higher.gs.com/roles/187161"
+    },
+    "186316": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, Public, Integrated Marketing, Operations Specialist, Associate - New York",
+      "job_id": "186316",
+      "url": "https://higher.gs.com/roles/186316"
+    },
+    "186315": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, Public, Integrated Marketing Generalist, Associate - New York",
+      "job_id": "186315",
+      "url": "https://higher.gs.com/roles/186315"
+    },
+    "188063": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Wealth Management Professional, Senior Analyst - Miami/West Palm Beach",
+      "job_id": "188063",
+      "url": "https://higher.gs.com/roles/188063"
+    },
+    "186509": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management - Software Engineering - Associate - New York",
+      "job_id": "186509",
+      "url": "https://higher.gs.com/roles/186509"
+    },
+    "187454": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "GBM Finance & Strategy Analyst \u2013 M&A",
+      "job_id": "187454",
+      "url": "https://higher.gs.com/roles/187454"
+    },
+    "186813": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Alternative Investment Platform, Private Secondaries Group, Associate, Dallas",
+      "job_id": "186813",
+      "url": "https://higher.gs.com/roles/186813"
+    },
+    "187744": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Controllers | Analyst | Dallas",
+      "job_id": "187744",
+      "url": "https://higher.gs.com/roles/187744"
+    },
+    "187204": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AM Public-Dallas-Associate-Security Engineering",
+      "job_id": "187204",
+      "url": "https://higher.gs.com/roles/187204"
+    },
+    "187330": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, GS Ayco, Financial Planner, Analyst - Newport Beach",
+      "job_id": "187330",
+      "url": "https://higher.gs.com/roles/187330"
+    },
+    "184683": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets \u2013 Capital Solutions Group - Private Equity Capital Call (PECC) Financing, Analyst - New York",
+      "job_id": "184683",
+      "url": "https://higher.gs.com/roles/184683"
+    },
+    "185344": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets Public, Goldman Sachs Select \u2013 Banking and Lending Onboarding Specialist, Analyst / Associate, Salt Lake City",
+      "job_id": "185344",
+      "url": "https://higher.gs.com/roles/185344"
+    },
+    "184089": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Internal Audit, Credit Risk, New York, Analyst",
+      "job_id": "184089",
+      "url": "https://higher.gs.com/roles/184089"
+    },
+    "184966": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, Equities Sector Specialist, Analyst/Associate - Dallas",
+      "job_id": "184966",
+      "url": "https://higher.gs.com/roles/184966"
+    },
+    "186519": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Alternatives Capital Formation \u2013 Hedge Funds \u2013 Analyst / Associate - New York",
+      "job_id": "186519",
+      "url": "https://higher.gs.com/roles/186519"
+    },
+    "166591": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Investment Banking Associate | Healthcare \u2013 Los Angeles",
+      "job_id": "166591",
+      "url": "https://higher.gs.com/roles/166591"
+    },
+    "154469": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Investment Banking Associate | Secondaries/Sponsor M&A - New York",
+      "job_id": "154469",
+      "url": "https://higher.gs.com/roles/154469"
+    },
+    "186819": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Office, Firmwide Strategy, Associate, New York",
+      "job_id": "186819",
+      "url": "https://higher.gs.com/roles/186819"
+    },
+    "180567": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Associate Applied AI - Deep Learning/Time Series",
+      "job_id": "180567",
+      "url": "https://higher.gs.com/roles/180567"
+    },
+    "175615": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets, Fundamental Strategies Group (Distressed / Loans - Desk Analyst Team), Associate / VP - New York",
+      "job_id": "175615",
+      "url": "https://higher.gs.com/roles/175615"
+    },
+    "184190": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Equity GTM Value Creation, Senior Associate - New York",
+      "job_id": "184190",
+      "url": "https://higher.gs.com/roles/184190"
+    },
+    "186249": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Multi-Asset Solutions, Portfolio Manager, Analyst - New York",
+      "job_id": "186249",
+      "url": "https://higher.gs.com/roles/186249"
+    },
+    "181747": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Internal Audit, PS Consumer, Dallas, Analyst",
+      "job_id": "181747",
+      "url": "https://higher.gs.com/roles/181747"
+    },
+    "176361": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Office, Global Marketing Corporate Reputation Marketing, Associate, New York",
+      "job_id": "176361",
+      "url": "https://higher.gs.com/roles/176361"
+    },
+    "181039": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Goldman Sachs Family Office, Wealth Planning Specialist, Associate - Dallas",
+      "job_id": "181039",
+      "url": "https://higher.gs.com/roles/181039"
+    },
+    "177184": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Investment Banking Associate | Industrials - New York",
+      "job_id": "177184",
+      "url": "https://higher.gs.com/roles/177184"
+    },
+    "167424": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Investment Banking Associate | Industrials - Chicago",
+      "job_id": "167424",
+      "url": "https://higher.gs.com/roles/167424"
+    },
+    "186685": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Banking & Markets - Capital Solutions Group - Latam - Analyst - New York",
+      "job_id": "186685",
+      "url": "https://higher.gs.com/roles/186685"
+    },
+    "186151": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "GBM - STS Solutions Structurer - Associate, New York",
+      "job_id": "186151",
+      "url": "https://higher.gs.com/roles/186151"
+    },
+    "185327": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Goldman Sachs Asset & Wealth Management - Real Estate Portfolio Strategy - Associate \u2013 New York",
+      "job_id": "185327",
+      "url": "https://higher.gs.com/roles/185327"
+    },
+    "186074": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Multi-Asset Solutions, Business Unit COO Team, Analyst - New York",
+      "job_id": "186074",
+      "url": "https://higher.gs.com/roles/186074"
+    },
+    "185405": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Multi Asset Solutions, Lead Portfolio Management Associate - New York",
+      "job_id": "185405",
+      "url": "https://higher.gs.com/roles/185405"
+    },
+    "135625": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AWM | Private Bank | Commercial Real Estate Underwriting | Dallas",
+      "job_id": "135625",
+      "url": "https://higher.gs.com/roles/135625"
+    },
+    "185404": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Multi-Asset Solutions, Lead Portfolio Management, Analyst - New York",
+      "job_id": "185404",
+      "url": "https://higher.gs.com/roles/185404"
+    },
+    "181909": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Private Wealth Management, Goldman Sachs Trust Company, Trust Analyst - Wilmington, DE",
+      "job_id": "181909",
+      "url": "https://higher.gs.com/roles/181909"
+    },
+    "185610": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Platform Management, Employee Funds & Carried Interest Analyst - New York",
+      "job_id": "185610",
+      "url": "https://higher.gs.com/roles/185610"
+    },
+    "166228": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AWM | Private Bank | Capital Call Financing Underwriting | Dallas",
+      "job_id": "166228",
+      "url": "https://higher.gs.com/roles/166228"
+    },
+    "176910": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Quantitative Equity Solutions, Client Portfolio Manager, Associate",
+      "job_id": "176910",
+      "url": "https://higher.gs.com/roles/176910"
+    },
+    "175338": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Public Investing, Performance Strategy, Associate - New York",
+      "job_id": "175338",
+      "url": "https://higher.gs.com/roles/175338"
+    },
+    "183725": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, Wealth Investment Solutions, ETF Portfolio Manager, Associate",
+      "job_id": "183725",
+      "url": "https://higher.gs.com/roles/183725"
+    },
+    "179503": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AWM, Private Bank, Credit Underwriter, Analyst, Dallas, TX",
+      "job_id": "179503",
+      "url": "https://higher.gs.com/roles/179503"
+    },
+    "179878": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Asset & Wealth Management, XIG, Public Strategies Client Portfolio Manager, Associate, West Palm Beach",
+      "job_id": "179878",
+      "url": "https://higher.gs.com/roles/179878"
+    },
+    "119977": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer - FCO Technology Team - Analyst - SLC",
+      "job_id": "119977",
+      "url": "https://higher.gs.com/roles/119977"
+    },
+    "119161": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Internal Audit, Engineering Audit, Associate, Dallas",
+      "job_id": "119161",
+      "url": "https://higher.gs.com/roles/119161"
+    }
+  }
+}

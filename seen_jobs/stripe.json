@@ -1,0 +1,2507 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "stripe"
+  },
+  "jobs": {
+    "8332467": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Account Executive, AI Sales",
+      "job_id": "8332467",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332467"
+    },
+    "8138044": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Account Executive, AI Sales",
+      "job_id": "8138044",
+      "url": "https://stripe.com/jobs/search?gh_jid=8138044"
+    },
+    "8274927": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Account Executive, Amer Platform (Growth Velocity)",
+      "job_id": "8274927",
+      "url": "https://stripe.com/jobs/search?gh_jid=8274927"
+    },
+    "8215824": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Account Executive - Bridge",
+      "job_id": "8215824",
+      "url": "https://stripe.com/jobs/search?gh_jid=8215824"
+    },
+    "8077887": {
+      "first_seen": 0,
+      "posted": "2026-07-22",
+      "title": "Account Executive, Bridge",
+      "job_id": "8077887",
+      "url": "https://stripe.com/jobs/search?gh_jid=8077887"
+    },
+    "8123027": {
+      "first_seen": 0,
+      "posted": "2026-08-11",
+      "title": "Account Executive, Commercial (Grower)",
+      "job_id": "8123027",
+      "url": "https://stripe.com/jobs/search?gh_jid=8123027"
+    },
+    "8379538": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Account Executive, Commercial Hunter",
+      "job_id": "8379538",
+      "url": "https://stripe.com/jobs/search?gh_jid=8379538"
+    },
+    "7277406": {
+      "first_seen": 0,
+      "posted": "2025-12-03",
+      "title": "Account Executive, Commercial (Hunter)",
+      "job_id": "7277406",
+      "url": "https://stripe.com/jobs/search?gh_jid=7277406"
+    },
+    "8470912": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Executive, Enterprise (Grower)",
+      "job_id": "8470912",
+      "url": "https://stripe.com/jobs/search?gh_jid=8470912"
+    },
+    "7993151": {
+      "first_seen": 0,
+      "posted": "2026-06-09",
+      "title": "Account Executive, Enterprise (Grower)",
+      "job_id": "7993151",
+      "url": "https://stripe.com/jobs/search?gh_jid=7993151"
+    },
+    "8431967": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Account Executive, Enterprise (Grower)",
+      "job_id": "8431967",
+      "url": "https://stripe.com/jobs/search?gh_jid=8431967"
+    },
+    "7930343": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Account Executive, Enterprise - Hunter",
+      "job_id": "7930343",
+      "url": "https://stripe.com/jobs/search?gh_jid=7930343"
+    },
+    "8110261": {
+      "first_seen": 0,
+      "posted": "2026-08-06",
+      "title": "Account Executive, Enterprise - Hunter",
+      "job_id": "8110261",
+      "url": "https://stripe.com/jobs/search?gh_jid=8110261"
+    },
+    "8431965": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Account Executive, Enterprise Marketplaces (Grower)",
+      "job_id": "8431965",
+      "url": "https://stripe.com/jobs/search?gh_jid=8431965"
+    },
+    "7576967": {
+      "first_seen": 0,
+      "posted": "2026-02-05",
+      "title": "Account Executive, Enterprise Platforms (Grower)",
+      "job_id": "7576967",
+      "url": "https://stripe.com/jobs/search?gh_jid=7576967"
+    },
+    "8336057": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Executive, Enterprise Platforms, Grower",
+      "job_id": "8336057",
+      "url": "https://stripe.com/jobs/search?gh_jid=8336057"
+    },
+    "7961609": {
+      "first_seen": 0,
+      "posted": "2026-06-11",
+      "title": "Account Executive, Enterprise Platforms, Hunter",
+      "job_id": "7961609",
+      "url": "https://stripe.com/jobs/search?gh_jid=7961609"
+    },
+    "8041894": {
+      "first_seen": 0,
+      "posted": "2026-07-10",
+      "title": "Account Executive, Enterprise Platforms, Tier 2 Grower",
+      "job_id": "8041894",
+      "url": "https://stripe.com/jobs/search?gh_jid=8041894"
+    },
+    "8274920": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Account Executive, Platforms (Grower)",
+      "job_id": "8274920",
+      "url": "https://stripe.com/jobs/search?gh_jid=8274920"
+    },
+    "7298935": {
+      "first_seen": 0,
+      "posted": "2025-10-06",
+      "title": "Account Executive, Platforms (Hunter)",
+      "job_id": "7298935",
+      "url": "https://stripe.com/jobs/search?gh_jid=7298935"
+    },
+    "8412977": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
+      "job_id": "8412977",
+      "url": "https://stripe.com/jobs/search?gh_jid=8412977"
+    },
+    "8412983": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
+      "job_id": "8412983",
+      "url": "https://stripe.com/jobs/search?gh_jid=8412983"
+    },
+    "8181024": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Account Executive Product - Fraud & Risk",
+      "job_id": "8181024",
+      "url": "https://stripe.com/jobs/search?gh_jid=8181024"
+    },
+    "8190044": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Account Executive, Product - Issuing & Treasury (Grower)",
+      "job_id": "8190044",
+      "url": "https://stripe.com/jobs/search?gh_jid=8190044"
+    },
+    "8413289": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Account Executive, Product - Issuing & Treasury (Hunter)",
+      "job_id": "8413289",
+      "url": "https://stripe.com/jobs/search?gh_jid=8413289"
+    },
+    "8049828": {
+      "first_seen": 0,
+      "posted": "2026-07-09",
+      "title": "Account Executive, Product - Link",
+      "job_id": "8049828",
+      "url": "https://stripe.com/jobs/search?gh_jid=8049828"
+    },
+    "8196269": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Account Executive, Product (Payouts) - Hunter",
+      "job_id": "8196269",
+      "url": "https://stripe.com/jobs/search?gh_jid=8196269"
+    },
+    "8467498": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Account Executive, Product (Payouts Velocity Lifecycle)",
+      "job_id": "8467498",
+      "url": "https://stripe.com/jobs/search?gh_jid=8467498"
+    },
+    "8190050": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Account Executive, Product Sales - Billing",
+      "job_id": "8190050",
+      "url": "https://stripe.com/jobs/search?gh_jid=8190050"
+    },
+    "8215758": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Account Executive, Product Sales, Billing (Grower)",
+      "job_id": "8215758",
+      "url": "https://stripe.com/jobs/search?gh_jid=8215758"
+    },
+    "8190059": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Account Executive, Product Sales (Data)",
+      "job_id": "8190059",
+      "url": "https://stripe.com/jobs/search?gh_jid=8190059"
+    },
+    "8154295": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Account Executive, Product Sales, Metronome",
+      "job_id": "8154295",
+      "url": "https://stripe.com/jobs/search?gh_jid=8154295"
+    },
+    "8190042": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Account Executive, Product Sales, Metronome",
+      "job_id": "8190042",
+      "url": "https://stripe.com/jobs/search?gh_jid=8190042"
+    },
+    "8029043": {
+      "first_seen": 0,
+      "posted": "2026-08-10",
+      "title": "Account Executive, Product Sales, Metronome (Hunter)",
+      "job_id": "8029043",
+      "url": "https://stripe.com/jobs/search?gh_jid=8029043"
+    },
+    "8190057": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Account Executive, Product Sales - Open Issuance",
+      "job_id": "8190057",
+      "url": "https://stripe.com/jobs/search?gh_jid=8190057"
+    },
+    "7456716": {
+      "first_seen": 0,
+      "posted": "2025-12-12",
+      "title": "Account Executive, Product Sales - Stablecoin Issuing",
+      "job_id": "7456716",
+      "url": "https://stripe.com/jobs/search?gh_jid=7456716"
+    },
+    "8316059": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Account Executive, Product Sales (Terminal), Enterprise",
+      "job_id": "8316059",
+      "url": "https://stripe.com/jobs/search?gh_jid=8316059"
+    },
+    "8156996": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Account Executive, SMB (Grower)",
+      "job_id": "8156996",
+      "url": "https://stripe.com/jobs/search?gh_jid=8156996"
+    },
+    "8287918": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Account Executive, SMB Hunter",
+      "job_id": "8287918",
+      "url": "https://stripe.com/jobs/search?gh_jid=8287918"
+    },
+    "8280264": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Account Executive, SMB (Hunter)",
+      "job_id": "8280264",
+      "url": "https://stripe.com/jobs/search?gh_jid=8280264"
+    },
+    "8237540": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Account Executive, Startup Platforms (Grower)",
+      "job_id": "8237540",
+      "url": "https://stripe.com/jobs/search?gh_jid=8237540"
+    },
+    "8287920": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Account Executive, Startups (Grower)",
+      "job_id": "8287920",
+      "url": "https://stripe.com/jobs/search?gh_jid=8287920"
+    },
+    "8354752": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Account Executive, Startups (Hunter)",
+      "job_id": "8354752",
+      "url": "https://stripe.com/jobs/search?gh_jid=8354752"
+    },
+    "8304841": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Account Executive, Velocity Platforms (Hunter)",
+      "job_id": "8304841",
+      "url": "https://stripe.com/jobs/search?gh_jid=8304841"
+    },
+    "8267841": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Account Executive, Velocity Platforms (Hunter)",
+      "job_id": "8267841",
+      "url": "https://stripe.com/jobs/search?gh_jid=8267841"
+    },
+    "8267839": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Account Executive, Velocity Platforms (Hunter)",
+      "job_id": "8267839",
+      "url": "https://stripe.com/jobs/search?gh_jid=8267839"
+    },
+    "8304836": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Account Executive, Velocity Platforms (Hunter)",
+      "job_id": "8304836",
+      "url": "https://stripe.com/jobs/search?gh_jid=8304836"
+    },
+    "8375966": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Accounts Receivable Analyst",
+      "job_id": "8375966",
+      "url": "https://stripe.com/jobs/search?gh_jid=8375966"
+    },
+    "8209639": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Administrative Business Partner, Office of the President",
+      "job_id": "8209639",
+      "url": "https://stripe.com/jobs/search?gh_jid=8209639"
+    },
+    "8144196": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "AI Engineer",
+      "job_id": "8144196",
+      "url": "https://stripe.com/jobs/search?gh_jid=8144196"
+    },
+    "8404118": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "AI Solutions Program Manager, Finance",
+      "job_id": "8404118",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404118"
+    },
+    "8499408": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "AI Transformation Lead, Marketing",
+      "job_id": "8499408",
+      "url": "https://stripe.com/jobs/search?gh_jid=8499408"
+    },
+    "8332884": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Americas Field Marketing, Velocity",
+      "job_id": "8332884",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332884"
+    },
+    "8376775": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Analyst Relations Senior Manager",
+      "job_id": "8376775",
+      "url": "https://stripe.com/jobs/search?gh_jid=8376775"
+    },
+    "8311069": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Android Engineer, Identity",
+      "job_id": "8311069",
+      "url": "https://stripe.com/jobs/search?gh_jid=8311069"
+    },
+    "8465328": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Android Engineer, Terminal, US",
+      "job_id": "8465328",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465328"
+    },
+    "6176758": {
+      "first_seen": 0,
+      "posted": "2024-08-25",
+      "title": "Backend/API Engineer, Money as a Service",
+      "job_id": "6176758",
+      "url": "https://stripe.com/jobs/search?gh_jid=6176758"
+    },
+    "6042172": {
+      "first_seen": 0,
+      "posted": "2024-06-14",
+      "title": "Backend Engineer, Core Technology",
+      "job_id": "6042172",
+      "url": "https://stripe.com/jobs/search?gh_jid=6042172"
+    },
+    "7476555": {
+      "first_seen": 0,
+      "posted": "2026-03-03",
+      "title": "Backend Engineer, Developer & End-user Experience Platform",
+      "job_id": "7476555",
+      "url": "https://stripe.com/jobs/search?gh_jid=7476555"
+    },
+    "8131144": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Backend Engineer, Link",
+      "job_id": "8131144",
+      "url": "https://stripe.com/jobs/search?gh_jid=8131144"
+    },
+    "8376773": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Briefing Content Strategist",
+      "job_id": "8376773",
+      "url": "https://stripe.com/jobs/search?gh_jid=8376773"
+    },
+    "7524334": {
+      "first_seen": 0,
+      "posted": "2026-01-08",
+      "title": "Business Development Manager, Agentic Commerce",
+      "job_id": "7524334",
+      "url": "https://stripe.com/jobs/search?gh_jid=7524334"
+    },
+    "8421413": {
+      "first_seen": 0,
+      "posted": "2026-11-27",
+      "title": "Business Operations",
+      "job_id": "8421413",
+      "url": "https://stripe.com/jobs/search?gh_jid=8421413"
+    },
+    "8387826": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Channel Sales Executive, AWS",
+      "job_id": "8387826",
+      "url": "https://stripe.com/jobs/search?gh_jid=8387826"
+    },
+    "8126984": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Channel Sales Executive, SaaS Platforms",
+      "job_id": "8126984",
+      "url": "https://stripe.com/jobs/search?gh_jid=8126984"
+    },
+    "7867389": {
+      "first_seen": 0,
+      "posted": "2026-05-04",
+      "title": "Cloud Security Engineer",
+      "job_id": "7867389",
+      "url": "https://stripe.com/jobs/search?gh_jid=7867389"
+    },
+    "7827403": {
+      "first_seen": 0,
+      "posted": "2026-05-01",
+      "title": "Corporate Communications",
+      "job_id": "7827403",
+      "url": "https://stripe.com/jobs/search?gh_jid=7827403"
+    },
+    "8283782": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Creative Engineer, Stripe Creative Lab",
+      "job_id": "8283782",
+      "url": "https://stripe.com/jobs/search?gh_jid=8283782"
+    },
+    "8354560": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Credit Operations Analyst",
+      "job_id": "8354560",
+      "url": "https://stripe.com/jobs/search?gh_jid=8354560"
+    },
+    "7774312": {
+      "first_seen": 0,
+      "posted": "2026-04-02",
+      "title": "Crypto Product Accounting",
+      "job_id": "7774312",
+      "url": "https://stripe.com/jobs/search?gh_jid=7774312"
+    },
+    "6558993": {
+      "first_seen": 0,
+      "posted": "2025-02-11",
+      "title": "Customer Success Manager",
+      "job_id": "6558993",
+      "url": "https://stripe.com/jobs/search?gh_jid=6558993"
+    },
+    "8178692": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Customer Success Manager, Enterprise",
+      "job_id": "8178692",
+      "url": "https://stripe.com/jobs/search?gh_jid=8178692"
+    },
+    "8501550": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Customer Success Manager, Issuing",
+      "job_id": "8501550",
+      "url": "https://stripe.com/jobs/search?gh_jid=8501550"
+    },
+    "8052814": {
+      "first_seen": 0,
+      "posted": "2026-07-09",
+      "title": "Customer Success Manager, Revenue Suite",
+      "job_id": "8052814",
+      "url": "https://stripe.com/jobs/search?gh_jid=8052814"
+    },
+    "8237366": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Customer Success Manager, Revenue Suite",
+      "job_id": "8237366",
+      "url": "https://stripe.com/jobs/search?gh_jid=8237366"
+    },
+    "5601881": {
+      "first_seen": 0,
+      "posted": "2024-01-09",
+      "title": "Data Analyst",
+      "job_id": "5601881",
+      "url": "https://stripe.com/jobs/search?gh_jid=5601881"
+    },
+    "8194291": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Data Analyst, Intern",
+      "job_id": "8194291",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194291"
+    },
+    "8387820": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Deal Pricing",
+      "job_id": "8387820",
+      "url": "https://stripe.com/jobs/search?gh_jid=8387820"
+    },
+    "8397983": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Deal Pricing Lead",
+      "job_id": "8397983",
+      "url": "https://stripe.com/jobs/search?gh_jid=8397983"
+    },
+    "7958150": {
+      "first_seen": 0,
+      "posted": "2026-08-05",
+      "title": "Deal Strategist",
+      "job_id": "7958150",
+      "url": "https://stripe.com/jobs/search?gh_jid=7958150"
+    },
+    "8387814": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Deal Strategist",
+      "job_id": "8387814",
+      "url": "https://stripe.com/jobs/search?gh_jid=8387814"
+    },
+    "8338344": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Demo Engineer",
+      "job_id": "8338344",
+      "url": "https://stripe.com/jobs/search?gh_jid=8338344"
+    },
+    "8464634": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Design Engineer, Design AI",
+      "job_id": "8464634",
+      "url": "https://stripe.com/jobs/search?gh_jid=8464634"
+    },
+    "8163193": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Design Recruiter",
+      "job_id": "8163193",
+      "url": "https://stripe.com/jobs/search?gh_jid=8163193"
+    },
+    "8203216": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Editorial Director, Brand & Creative Partnerships",
+      "job_id": "8203216",
+      "url": "https://stripe.com/jobs/search?gh_jid=8203216"
+    },
+    "8350430": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Engineering Manager, Adaptive Pricing",
+      "job_id": "8350430",
+      "url": "https://stripe.com/jobs/search?gh_jid=8350430"
+    },
+    "7943804": {
+      "first_seen": 0,
+      "posted": "2026-06-09",
+      "title": "Engineering Manager, AI Conversation Platform",
+      "job_id": "7943804",
+      "url": "https://stripe.com/jobs/search?gh_jid=7943804"
+    },
+    "8393107": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Engineering Manager, Collaboration Engineering",
+      "job_id": "8393107",
+      "url": "https://stripe.com/jobs/search?gh_jid=8393107"
+    },
+    "8330131": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Engineering Manager, Commerce Systems",
+      "job_id": "8330131",
+      "url": "https://stripe.com/jobs/search?gh_jid=8330131"
+    },
+    "8477558": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Engineering Manager, Dashboard Agentic Experiences",
+      "job_id": "8477558",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477558"
+    },
+    "7947546": {
+      "first_seen": 0,
+      "posted": "2026-05-20",
+      "title": "Engineering Manager, Forward Deployed (Privy)",
+      "job_id": "7947546",
+      "url": "https://stripe.com/jobs/search?gh_jid=7947546"
+    },
+    "8346417": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Engineering Manager, Infrastructure (Privy)",
+      "job_id": "8346417",
+      "url": "https://stripe.com/jobs/search?gh_jid=8346417"
+    },
+    "8205280": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Engineering Manager, Machine Learning - Credit Risk",
+      "job_id": "8205280",
+      "url": "https://stripe.com/jobs/search?gh_jid=8205280"
+    },
+    "8301946": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Engineering Manager, Sandboxes",
+      "job_id": "8301946",
+      "url": "https://stripe.com/jobs/search?gh_jid=8301946"
+    },
+    "8238489": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Engineering Manager, Self Serve Direct Onboarding",
+      "job_id": "8238489",
+      "url": "https://stripe.com/jobs/search?gh_jid=8238489"
+    },
+    "8383460": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Engineering Manager, Tax Filing and Remittance",
+      "job_id": "8383460",
+      "url": "https://stripe.com/jobs/search?gh_jid=8383460"
+    },
+    "7769005": {
+      "first_seen": 0,
+      "posted": "2026-05-15",
+      "title": "Engineering Manager, Terminal",
+      "job_id": "7769005",
+      "url": "https://stripe.com/jobs/search?gh_jid=7769005"
+    },
+    "8232743": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Enterprise Account Executive, Privy",
+      "job_id": "8232743",
+      "url": "https://stripe.com/jobs/search?gh_jid=8232743"
+    },
+    "8240148": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Equity and Reporting Accounting",
+      "job_id": "8240148",
+      "url": "https://stripe.com/jobs/search?gh_jid=8240148"
+    },
+    "8332888": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Events Lead, Product & Financial Services",
+      "job_id": "8332888",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332888"
+    },
+    "8222212": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Events Manager, Event Technology and Registration",
+      "job_id": "8222212",
+      "url": "https://stripe.com/jobs/search?gh_jid=8222212"
+    },
+    "7584016": {
+      "first_seen": 0,
+      "posted": "2026-03-04",
+      "title": "Event Strategy & Operations Manager",
+      "job_id": "7584016",
+      "url": "https://stripe.com/jobs/search?gh_jid=7584016"
+    },
+    "8190030": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Executive Advisory Programs Manager",
+      "job_id": "8190030",
+      "url": "https://stripe.com/jobs/search?gh_jid=8190030"
+    },
+    "8314318": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Federal Government Relations Director",
+      "job_id": "8314318",
+      "url": "https://stripe.com/jobs/search?gh_jid=8314318"
+    },
+    "7473983": {
+      "first_seen": 0,
+      "posted": "2025-12-16",
+      "title": "Finance and Strategy Partner",
+      "job_id": "7473983",
+      "url": "https://stripe.com/jobs/search?gh_jid=7473983"
+    },
+    "8397987": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Finance & Strategy Analyst",
+      "job_id": "8397987",
+      "url": "https://stripe.com/jobs/search?gh_jid=8397987"
+    },
+    "8477964": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Finance & Strategy Analyst, Crypto",
+      "job_id": "8477964",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477964"
+    },
+    "8325189": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Finance & Strategy Analyst Rotational Program",
+      "job_id": "8325189",
+      "url": "https://stripe.com/jobs/search?gh_jid=8325189"
+    },
+    "8496305": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Finance & Strategy Intern",
+      "job_id": "8496305",
+      "url": "https://stripe.com/jobs/search?gh_jid=8496305"
+    },
+    "8318680": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Financial Services Transfer Pricing Strategist",
+      "job_id": "8318680",
+      "url": "https://stripe.com/jobs/search?gh_jid=8318680"
+    },
+    "8395851": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Forward Deployed AI Accelerator, Marketing",
+      "job_id": "8395851",
+      "url": "https://stripe.com/jobs/search?gh_jid=8395851"
+    },
+    "7230452": {
+      "first_seen": 0,
+      "posted": "2025-09-08",
+      "title": "Forward Deployed Engineer, Privy",
+      "job_id": "7230452",
+      "url": "https://stripe.com/jobs/search?gh_jid=7230452"
+    },
+    "8175832": {
+      "first_seen": 0,
+      "posted": "2026-09-08",
+      "title": "Fraud Operations Manager",
+      "job_id": "8175832",
+      "url": "https://stripe.com/jobs/search?gh_jid=8175832"
+    },
+    "8112448": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Fraud Strategist",
+      "job_id": "8112448",
+      "url": "https://stripe.com/jobs/search?gh_jid=8112448"
+    },
+    "8353949": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Frontend Engineer, Link",
+      "job_id": "8353949",
+      "url": "https://stripe.com/jobs/search?gh_jid=8353949"
+    },
+    "8289422": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Frontend Engineer, Payments & Risk",
+      "job_id": "8289422",
+      "url": "https://stripe.com/jobs/search?gh_jid=8289422"
+    },
+    "8142764": {
+      "first_seen": 0,
+      "posted": "2026-08-20",
+      "title": "Full Stack Engineer, Bridge",
+      "job_id": "8142764",
+      "url": "https://stripe.com/jobs/search?gh_jid=8142764"
+    },
+    "8118929": {
+      "first_seen": 0,
+      "posted": "2026-08-17",
+      "title": "Full Stack Engineer, Enterprise & Ecosystem",
+      "job_id": "8118929",
+      "url": "https://stripe.com/jobs/search?gh_jid=8118929"
+    },
+    "8214618": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Full Stack Engineer, Enterprise Engineering",
+      "job_id": "8214618",
+      "url": "https://stripe.com/jobs/search?gh_jid=8214618"
+    },
+    "8039548": {
+      "first_seen": 0,
+      "posted": "2026-06-30",
+      "title": "Full Stack Engineer, Support Experience (Greater China Support)",
+      "job_id": "8039548",
+      "url": "https://stripe.com/jobs/search?gh_jid=8039548"
+    },
+    "8206733": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "FX Trading & Risk Management",
+      "job_id": "8206733",
+      "url": "https://stripe.com/jobs/search?gh_jid=8206733"
+    },
+    "8358044": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Global Head of Partner Solutions Architecture",
+      "job_id": "8358044",
+      "url": "https://stripe.com/jobs/search?gh_jid=8358044"
+    },
+    "8024026": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Global Head of Specialist Solutions Architecture, Money Management",
+      "job_id": "8024026",
+      "url": "https://stripe.com/jobs/search?gh_jid=8024026"
+    },
+    "8502393": {
+      "first_seen": 0,
+      "posted": "2026-12-20",
+      "title": "Global Product, Licensing & Expansion Manager",
+      "job_id": "8502393",
+      "url": "https://stripe.com/jobs/search?gh_jid=8502393"
+    },
+    "7461966": {
+      "first_seen": 0,
+      "posted": "2025-12-11",
+      "title": "Global Strategic Alliances Lead, PwC",
+      "job_id": "7461966",
+      "url": "https://stripe.com/jobs/search?gh_jid=7461966"
+    },
+    "8334539": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Government Relations Manager, AI",
+      "job_id": "8334539",
+      "url": "https://stripe.com/jobs/search?gh_jid=8334539"
+    },
+    "8257502": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Growth Marketing Manager, Lifecycle",
+      "job_id": "8257502",
+      "url": "https://stripe.com/jobs/search?gh_jid=8257502"
+    },
+    "8486956": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "GTM Business Operations, Manager",
+      "job_id": "8486956",
+      "url": "https://stripe.com/jobs/search?gh_jid=8486956"
+    },
+    "8397979": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "GTM Program Manager, Pricing & Product Changes",
+      "job_id": "8397979",
+      "url": "https://stripe.com/jobs/search?gh_jid=8397979"
+    },
+    "8016504": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "GTM Recruiter (Fixed Term)",
+      "job_id": "8016504",
+      "url": "https://stripe.com/jobs/search?gh_jid=8016504"
+    },
+    "8404131": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "GTM Recruiter, OpenRouter (Fixed Term)",
+      "job_id": "8404131",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404131"
+    },
+    "8475690": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "GTM Territory Operations, Senior Lead",
+      "job_id": "8475690",
+      "url": "https://stripe.com/jobs/search?gh_jid=8475690"
+    },
+    "8498667": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Head of AMER Deal Strategy",
+      "job_id": "8498667",
+      "url": "https://stripe.com/jobs/search?gh_jid=8498667"
+    },
+    "8387804": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Head of Americas Internal Audit",
+      "job_id": "8387804",
+      "url": "https://stripe.com/jobs/search?gh_jid=8387804"
+    },
+    "8279850": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Head of Commercial Solutions",
+      "job_id": "8279850",
+      "url": "https://stripe.com/jobs/search?gh_jid=8279850"
+    },
+    "8354772": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Head of Enterprise Sales, East",
+      "job_id": "8354772",
+      "url": "https://stripe.com/jobs/search?gh_jid=8354772"
+    },
+    "8382002": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Head of Enterprise Sales, Marketplaces",
+      "job_id": "8382002",
+      "url": "https://stripe.com/jobs/search?gh_jid=8382002"
+    },
+    "8382000": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Head of Enterprise Sales, West",
+      "job_id": "8382000",
+      "url": "https://stripe.com/jobs/search?gh_jid=8382000"
+    },
+    "8404667": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Head of Global Partnerships and Startup and Ecosystem Product, Finance & Strategy",
+      "job_id": "8404667",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404667"
+    },
+    "8165855": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Head of Private Equity and Advisory Partnerships",
+      "job_id": "8165855",
+      "url": "https://stripe.com/jobs/search?gh_jid=8165855"
+    },
+    "8467511": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Head of Specialist Solutions Architecture, Revenue Suite (Billing)",
+      "job_id": "8467511",
+      "url": "https://stripe.com/jobs/search?gh_jid=8467511"
+    },
+    "8110416": {
+      "first_seen": 0,
+      "posted": "2026-08-11",
+      "title": "Head of Startup Sales (Grower) - AMER",
+      "job_id": "8110416",
+      "url": "https://stripe.com/jobs/search?gh_jid=8110416"
+    },
+    "8224607": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Healthcare Industry Lead, Americas",
+      "job_id": "8224607",
+      "url": "https://stripe.com/jobs/search?gh_jid=8224607"
+    },
+    "8241260": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "High School Internship, Software Engineering (Summer 2027)",
+      "job_id": "8241260",
+      "url": "https://stripe.com/jobs/search?gh_jid=8241260"
+    },
+    "8203977": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Implementation Consultant, Professional Services",
+      "job_id": "8203977",
+      "url": "https://stripe.com/jobs/search?gh_jid=8203977"
+    },
+    "7997359": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Indirect Tax Systems Specialist",
+      "job_id": "7997359",
+      "url": "https://stripe.com/jobs/search?gh_jid=7997359"
+    },
+    "8282721": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Indirect Tax (VAT/GST) Advisory Consultant",
+      "job_id": "8282721",
+      "url": "https://stripe.com/jobs/search?gh_jid=8282721"
+    },
+    "7462961": {
+      "first_seen": 0,
+      "posted": "2026-01-02",
+      "title": "Infrastructure Engineer, Privy",
+      "job_id": "7462961",
+      "url": "https://stripe.com/jobs/search?gh_jid=7462961"
+    },
+    "8445140": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Integrated Campaigns Manager, OpenRouter",
+      "job_id": "8445140",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445140"
+    },
+    "7819426": {
+      "first_seen": 0,
+      "posted": "2026-04-29",
+      "title": "Integration Engineer (Chicago)",
+      "job_id": "7819426",
+      "url": "https://stripe.com/jobs/search?gh_jid=7819426"
+    },
+    "8175647": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Integration Engineer (Metronome)",
+      "job_id": "8175647",
+      "url": "https://stripe.com/jobs/search?gh_jid=8175647"
+    },
+    "8080454": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Integration Engineer, Metronome",
+      "job_id": "8080454",
+      "url": "https://stripe.com/jobs/search?gh_jid=8080454"
+    },
+    "8203973": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Integration Engineer, Professional Services",
+      "job_id": "8203973",
+      "url": "https://stripe.com/jobs/search?gh_jid=8203973"
+    },
+    "8311082": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "iOS Engineer, Identity",
+      "job_id": "8311082",
+      "url": "https://stripe.com/jobs/search?gh_jid=8311082"
+    },
+    "8265151": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "IT Support Engineer",
+      "job_id": "8265151",
+      "url": "https://stripe.com/jobs/search?gh_jid=8265151"
+    },
+    "8328323": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "IT Support Engineer",
+      "job_id": "8328323",
+      "url": "https://stripe.com/jobs/search?gh_jid=8328323"
+    },
+    "8368638": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Large User Sales Managers, Platform Partnerships",
+      "job_id": "8368638",
+      "url": "https://stripe.com/jobs/search?gh_jid=8368638"
+    },
+    "8209647": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Large User Sales Managers, Platform Partnerships",
+      "job_id": "8209647",
+      "url": "https://stripe.com/jobs/search?gh_jid=8209647"
+    },
+    "8187580": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Link Social Lead",
+      "job_id": "8187580",
+      "url": "https://stripe.com/jobs/search?gh_jid=8187580"
+    },
+    "8237505": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "M&A/Integration Accounting Lead",
+      "job_id": "8237505",
+      "url": "https://stripe.com/jobs/search?gh_jid=8237505"
+    },
+    "8175671": {
+      "first_seen": 0,
+      "posted": "2026-09-04",
+      "title": "Manager, Competitive Programs",
+      "job_id": "8175671",
+      "url": "https://stripe.com/jobs/search?gh_jid=8175671"
+    },
+    "8181032": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Manager, Customer Success Enterprise",
+      "job_id": "8181032",
+      "url": "https://stripe.com/jobs/search?gh_jid=8181032"
+    },
+    "8181034": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Manager, Customer Success Manager",
+      "job_id": "8181034",
+      "url": "https://stripe.com/jobs/search?gh_jid=8181034"
+    },
+    "8181022": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Manager, Customer Success Platforms",
+      "job_id": "8181022",
+      "url": "https://stripe.com/jobs/search?gh_jid=8181022"
+    },
+    "8212674": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Manager, Go-to-Market Enablement Business Partners",
+      "job_id": "8212674",
+      "url": "https://stripe.com/jobs/search?gh_jid=8212674"
+    },
+    "8335413": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Manager, Marketing Analytics",
+      "job_id": "8335413",
+      "url": "https://stripe.com/jobs/search?gh_jid=8335413"
+    },
+    "8438345": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Manager, Recruiting and Interviewing Operations",
+      "job_id": "8438345",
+      "url": "https://stripe.com/jobs/search?gh_jid=8438345"
+    },
+    "7896538": {
+      "first_seen": 0,
+      "posted": "2026-05-11",
+      "title": "Manager, Sales Development",
+      "job_id": "7896538",
+      "url": "https://stripe.com/jobs/search?gh_jid=7896538"
+    },
+    "8104302": {
+      "first_seen": 0,
+      "posted": "2026-08-05",
+      "title": "Manager, Solution Architecture Platforms",
+      "job_id": "8104302",
+      "url": "https://stripe.com/jobs/search?gh_jid=8104302"
+    },
+    "8175633": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Manager, Solutions Architecture - Enterprise",
+      "job_id": "8175633",
+      "url": "https://stripe.com/jobs/search?gh_jid=8175633"
+    },
+    "8163542": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Manager, Solutions Architecture- Platforms",
+      "job_id": "8163542",
+      "url": "https://stripe.com/jobs/search?gh_jid=8163542"
+    },
+    "8152136": {
+      "first_seen": 0,
+      "posted": "2026-09-04",
+      "title": "Manager, Technical Account Management",
+      "job_id": "8152136",
+      "url": "https://stripe.com/jobs/search?gh_jid=8152136"
+    },
+    "8329719": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Marketing Strategy & Operations Business Partner, OCMO",
+      "job_id": "8329719",
+      "url": "https://stripe.com/jobs/search?gh_jid=8329719"
+    },
+    "8384782": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Marketing Strategy & Operations Lead, Global Demand, Campaigns, Field Marketing",
+      "job_id": "8384782",
+      "url": "https://stripe.com/jobs/search?gh_jid=8384782"
+    },
+    "8257939": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Marketing Technology Program Manager",
+      "job_id": "8257939",
+      "url": "https://stripe.com/jobs/search?gh_jid=8257939"
+    },
+    "8461052": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Market Researcher, Pricing Strategy",
+      "job_id": "8461052",
+      "url": "https://stripe.com/jobs/search?gh_jid=8461052"
+    },
+    "8333074": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Master's Machine Learning Engineer, Intern",
+      "job_id": "8333074",
+      "url": "https://stripe.com/jobs/search?gh_jid=8333074"
+    },
+    "8486680": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Monetization and Contract Success (MACS) Specialist",
+      "job_id": "8486680",
+      "url": "https://stripe.com/jobs/search?gh_jid=8486680"
+    },
+    "8407673": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Network Engineer",
+      "job_id": "8407673",
+      "url": "https://stripe.com/jobs/search?gh_jid=8407673"
+    },
+    "8233889": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Offensive Security Engineer",
+      "job_id": "8233889",
+      "url": "https://stripe.com/jobs/search?gh_jid=8233889"
+    },
+    "8445145": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "OpenRouter Developer Product Marketing Manager",
+      "job_id": "8445145",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445145"
+    },
+    "8445166": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "OpenRouter Enterprise Product Marketing Manager",
+      "job_id": "8445166",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445166"
+    },
+    "8348327": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "OpenRouter Product Accounting",
+      "job_id": "8348327",
+      "url": "https://stripe.com/jobs/search?gh_jid=8348327"
+    },
+    "8445138": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "OpenRouter Startup Partnerships Lead",
+      "job_id": "8445138",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445138"
+    },
+    "8440115": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Paid Media Lead, OpenRouter",
+      "job_id": "8440115",
+      "url": "https://stripe.com/jobs/search?gh_jid=8440115"
+    },
+    "8415849": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Partner Development Manager, Global Networks",
+      "job_id": "8415849",
+      "url": "https://stripe.com/jobs/search?gh_jid=8415849"
+    },
+    "8090126": {
+      "first_seen": 0,
+      "posted": "2026-07-30",
+      "title": "Partner Development Manager, Link - Payments Partnerships",
+      "job_id": "8090126",
+      "url": "https://stripe.com/jobs/search?gh_jid=8090126"
+    },
+    "8275513": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Partner Development Manager, Strategic Payment Partnerships",
+      "job_id": "8275513",
+      "url": "https://stripe.com/jobs/search?gh_jid=8275513"
+    },
+    "8257500": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Partner Marketing Leader, Alliances & Channel",
+      "job_id": "8257500",
+      "url": "https://stripe.com/jobs/search?gh_jid=8257500"
+    },
+    "8227563": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Partner Solutions Engineer, Ecosystem",
+      "job_id": "8227563",
+      "url": "https://stripe.com/jobs/search?gh_jid=8227563"
+    },
+    "8386606": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Payment Advisory Partnerships Lead, Americas",
+      "job_id": "8386606",
+      "url": "https://stripe.com/jobs/search?gh_jid=8386606"
+    },
+    "8374754": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Payments Performance Strategist, Fraud",
+      "job_id": "8374754",
+      "url": "https://stripe.com/jobs/search?gh_jid=8374754"
+    },
+    "7866374": {
+      "first_seen": 0,
+      "posted": "2026-05-04",
+      "title": "People Consultant",
+      "job_id": "7866374",
+      "url": "https://stripe.com/jobs/search?gh_jid=7866374"
+    },
+    "8248092": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "People Partner, Go To Market",
+      "job_id": "8248092",
+      "url": "https://stripe.com/jobs/search?gh_jid=8248092"
+    },
+    "7466921": {
+      "first_seen": 0,
+      "posted": "2026-01-06",
+      "title": "People Partner, Technology",
+      "job_id": "7466921",
+      "url": "https://stripe.com/jobs/search?gh_jid=7466921"
+    },
+    "8386608": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "People Process Optimization Specialist",
+      "job_id": "8386608",
+      "url": "https://stripe.com/jobs/search?gh_jid=8386608"
+    },
+    "8173467": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "People Project Manager - Change Management and Enablement",
+      "job_id": "8173467",
+      "url": "https://stripe.com/jobs/search?gh_jid=8173467"
+    },
+    "8469541": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "People Systems Recruiting Administrator",
+      "job_id": "8469541",
+      "url": "https://stripe.com/jobs/search?gh_jid=8469541"
+    },
+    "8194283": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "PhD Data Scientist, Intern",
+      "job_id": "8194283",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194283"
+    },
+    "8328662": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "PhD Machine Learning Engineer, Intern",
+      "job_id": "8328662",
+      "url": "https://stripe.com/jobs/search?gh_jid=8328662"
+    },
+    "8404125": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Platform Partner Marketing Manager",
+      "job_id": "8404125",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404125"
+    },
+    "8265144": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Privacy Counsel, Americas",
+      "job_id": "8265144",
+      "url": "https://stripe.com/jobs/search?gh_jid=8265144"
+    },
+    "7980578": {
+      "first_seen": 0,
+      "posted": "2026-06-04",
+      "title": "Product Designer - Dashboard",
+      "job_id": "7980578",
+      "url": "https://stripe.com/jobs/search?gh_jid=7980578"
+    },
+    "8464591": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Product Designer, Design AI",
+      "job_id": "8464591",
+      "url": "https://stripe.com/jobs/search?gh_jid=8464591"
+    },
+    "7954207": {
+      "first_seen": 0,
+      "posted": "2026-05-29",
+      "title": "Product Designer, Internal Tools",
+      "job_id": "7954207",
+      "url": "https://stripe.com/jobs/search?gh_jid=7954207"
+    },
+    "8485545": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Product Designer, Revenue",
+      "job_id": "8485545",
+      "url": "https://stripe.com/jobs/search?gh_jid=8485545"
+    },
+    "8282390": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Product Designer, Terminal",
+      "job_id": "8282390",
+      "url": "https://stripe.com/jobs/search?gh_jid=8282390"
+    },
+    "8205126": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Product Designer, Treasury",
+      "job_id": "8205126",
+      "url": "https://stripe.com/jobs/search?gh_jid=8205126"
+    },
+    "8332681": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Product Design Intern",
+      "job_id": "8332681",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332681"
+    },
+    "8260290": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Product Design Manager, Treasury",
+      "job_id": "8260290",
+      "url": "https://stripe.com/jobs/search?gh_jid=8260290"
+    },
+    "8447249": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Product Lead, Authorization Boost",
+      "job_id": "8447249",
+      "url": "https://stripe.com/jobs/search?gh_jid=8447249"
+    },
+    "8332341": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Product Lead, Support Experience",
+      "job_id": "8332341",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332341"
+    },
+    "8477061": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Product Lead, Terminal Hardware",
+      "job_id": "8477061",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477061"
+    },
+    "8186541": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Product Manager, Connected Account Onboarding Experiences",
+      "job_id": "8186541",
+      "url": "https://stripe.com/jobs/search?gh_jid=8186541"
+    },
+    "8195440": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Product Manager, Connect Growth & Monetization",
+      "job_id": "8195440",
+      "url": "https://stripe.com/jobs/search?gh_jid=8195440"
+    },
+    "8384438": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Product Manager, Consumer Bank Network",
+      "job_id": "8384438",
+      "url": "https://stripe.com/jobs/search?gh_jid=8384438"
+    },
+    "7983854": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Product Manager, Disputes",
+      "job_id": "7983854",
+      "url": "https://stripe.com/jobs/search?gh_jid=7983854"
+    },
+    "8384434": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Product Manager, Financial Connections",
+      "job_id": "8384434",
+      "url": "https://stripe.com/jobs/search?gh_jid=8384434"
+    },
+    "8223723": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Product Manager -FX, Bridge",
+      "job_id": "8223723",
+      "url": "https://stripe.com/jobs/search?gh_jid=8223723"
+    },
+    "7984866": {
+      "first_seen": 0,
+      "posted": "2026-06-11",
+      "title": "Product Manager, Identity",
+      "job_id": "7984866",
+      "url": "https://stripe.com/jobs/search?gh_jid=7984866"
+    },
+    "7392697": {
+      "first_seen": 0,
+      "posted": "2026-01-30",
+      "title": "Product Manager, Link - Consumer",
+      "job_id": "7392697",
+      "url": "https://stripe.com/jobs/search?gh_jid=7392697"
+    },
+    "7737124": {
+      "first_seen": 0,
+      "posted": "2026-03-20",
+      "title": "Product Manager: New Grad Accelerator",
+      "job_id": "7737124",
+      "url": "https://stripe.com/jobs/search?gh_jid=7737124"
+    },
+    "8301646": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Product Manager, Radar",
+      "job_id": "8301646",
+      "url": "https://stripe.com/jobs/search?gh_jid=8301646"
+    },
+    "8306158": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Product Manager, Radar - Fraud and Abuse Prevention",
+      "job_id": "8306158",
+      "url": "https://stripe.com/jobs/search?gh_jid=8306158"
+    },
+    "8122188": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Product Manager, Strategic Apps",
+      "job_id": "8122188",
+      "url": "https://stripe.com/jobs/search?gh_jid=8122188"
+    },
+    "8414351": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Product Manager, Stripe Business Network",
+      "job_id": "8414351",
+      "url": "https://stripe.com/jobs/search?gh_jid=8414351"
+    },
+    "7586413": {
+      "first_seen": 0,
+      "posted": "2026-09-04",
+      "title": "Product Manager, Terminal Developer Experiences",
+      "job_id": "7586413",
+      "url": "https://stripe.com/jobs/search?gh_jid=7586413"
+    },
+    "7773461": {
+      "first_seen": 0,
+      "posted": "2026-04-01",
+      "title": "Product Marketing, Data Products",
+      "job_id": "7773461",
+      "url": "https://stripe.com/jobs/search?gh_jid=7773461"
+    },
+    "8090203": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Product Marketing Lead, Billing",
+      "job_id": "8090203",
+      "url": "https://stripe.com/jobs/search?gh_jid=8090203"
+    },
+    "6348471": {
+      "first_seen": 0,
+      "posted": "2024-10-23",
+      "title": "Product Marketing Manager",
+      "job_id": "6348471",
+      "url": "https://stripe.com/jobs/search?gh_jid=6348471"
+    },
+    "8142770": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Product Marketing Manager, Payments",
+      "job_id": "8142770",
+      "url": "https://stripe.com/jobs/search?gh_jid=8142770"
+    },
+    "7832098": {
+      "first_seen": 0,
+      "posted": "2026-04-20",
+      "title": "Product Marketing Manager, Portfolio Pricing",
+      "job_id": "7832098",
+      "url": "https://stripe.com/jobs/search?gh_jid=7832098"
+    },
+    "8233263": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Product Marketing Manager, Revenue suite",
+      "job_id": "8233263",
+      "url": "https://stripe.com/jobs/search?gh_jid=8233263"
+    },
+    "8331124": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Product Marketing Manager, Subscriptions",
+      "job_id": "8331124",
+      "url": "https://stripe.com/jobs/search?gh_jid=8331124"
+    },
+    "8435342": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Product Operations Manager",
+      "job_id": "8435342",
+      "url": "https://stripe.com/jobs/search?gh_jid=8435342"
+    },
+    "8315943": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Product Operations Manager",
+      "job_id": "8315943",
+      "url": "https://stripe.com/jobs/search?gh_jid=8315943"
+    },
+    "8421263": {
+      "first_seen": 0,
+      "posted": "2026-11-27",
+      "title": "Product Strategy & Operations, Crypto S&O",
+      "job_id": "8421263",
+      "url": "https://stripe.com/jobs/search?gh_jid=8421263"
+    },
+    "8148497": {
+      "first_seen": 0,
+      "posted": "2026-09-04",
+      "title": "Product Support Specialist",
+      "job_id": "8148497",
+      "url": "https://stripe.com/jobs/search?gh_jid=8148497"
+    },
+    "8248088": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Product Tax Specialist",
+      "job_id": "8248088",
+      "url": "https://stripe.com/jobs/search?gh_jid=8248088"
+    },
+    "8081754": {
+      "first_seen": 0,
+      "posted": "2026-07-27",
+      "title": "Program Manager, Card Network Office (Card Networks)",
+      "job_id": "8081754",
+      "url": "https://stripe.com/jobs/search?gh_jid=8081754"
+    },
+    "8224617": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Program Manager, Commercial Solutions",
+      "job_id": "8224617",
+      "url": "https://stripe.com/jobs/search?gh_jid=8224617"
+    },
+    "8279867": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Program Manager, Commercial Solutions (Product Integration)",
+      "job_id": "8279867",
+      "url": "https://stripe.com/jobs/search?gh_jid=8279867"
+    },
+    "8175673": {
+      "first_seen": 0,
+      "posted": "2026-09-04",
+      "title": "Program Manager, Competitive Intelligence",
+      "job_id": "8175673",
+      "url": "https://stripe.com/jobs/search?gh_jid=8175673"
+    },
+    "7214197": {
+      "first_seen": 0,
+      "posted": "2025-09-04",
+      "title": "Program Manager, Risk Ops Enablement",
+      "job_id": "7214197",
+      "url": "https://stripe.com/jobs/search?gh_jid=7214197"
+    },
+    "8465119": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Program Manager, Solutions Architecture (Product Interlock)",
+      "job_id": "8465119",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465119"
+    },
+    "8393866": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Real Estate Transactions Manager",
+      "job_id": "8393866",
+      "url": "https://stripe.com/jobs/search?gh_jid=8393866"
+    },
+    "8404120": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Recruiting Biz Ops - Business Analyst",
+      "job_id": "8404120",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404120"
+    },
+    "8230306": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Renewals Analyst",
+      "job_id": "8230306",
+      "url": "https://stripe.com/jobs/search?gh_jid=8230306"
+    },
+    "8210218": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Renewals Specialist",
+      "job_id": "8210218",
+      "url": "https://stripe.com/jobs/search?gh_jid=8210218"
+    },
+    "8350920": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Revenue and Go-to-Market Accounting Lead",
+      "job_id": "8350920",
+      "url": "https://stripe.com/jobs/search?gh_jid=8350920"
+    },
+    "8175824": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Risk Operations Analyst",
+      "job_id": "8175824",
+      "url": "https://stripe.com/jobs/search?gh_jid=8175824"
+    },
+    "8326098": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Risk Partnerships Manager, Networks and Acquiring",
+      "job_id": "8326098",
+      "url": "https://stripe.com/jobs/search?gh_jid=8326098"
+    },
+    "8248507": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "SaaS Platform and AI Partner Marketing Lead",
+      "job_id": "8248507",
+      "url": "https://stripe.com/jobs/search?gh_jid=8248507"
+    },
+    "6570253": {
+      "first_seen": 0,
+      "posted": "2025-02-03",
+      "title": "Sales Development Representative",
+      "job_id": "6570253",
+      "url": "https://stripe.com/jobs/search?gh_jid=6570253"
+    },
+    "7368924": {
+      "first_seen": 0,
+      "posted": "2025-11-03",
+      "title": "Sales Manager, Account Executives - Startups (Grower)",
+      "job_id": "7368924",
+      "url": "https://stripe.com/jobs/search?gh_jid=7368924"
+    },
+    "8458010": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sales Manager, AI Startups - Grower",
+      "job_id": "8458010",
+      "url": "https://stripe.com/jobs/search?gh_jid=8458010"
+    },
+    "8156998": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Sales Manager, Billing",
+      "job_id": "8156998",
+      "url": "https://stripe.com/jobs/search?gh_jid=8156998"
+    },
+    "8326189": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Sales Manager, Billing",
+      "job_id": "8326189",
+      "url": "https://stripe.com/jobs/search?gh_jid=8326189"
+    },
+    "8191718": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Sales Manager, Enterprise Hunter - Public Sector",
+      "job_id": "8191718",
+      "url": "https://stripe.com/jobs/search?gh_jid=8191718"
+    },
+    "8181036": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Sales Manager, Product- Fraud & Risk",
+      "job_id": "8181036",
+      "url": "https://stripe.com/jobs/search?gh_jid=8181036"
+    },
+    "8354768": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Sales Manager, SMB Hunter",
+      "job_id": "8354768",
+      "url": "https://stripe.com/jobs/search?gh_jid=8354768"
+    },
+    "8191706": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Sales Manager, Startups - Hunter",
+      "job_id": "8191706",
+      "url": "https://stripe.com/jobs/search?gh_jid=8191706"
+    },
+    "8164674": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Sales Strategy & Operations Analyst",
+      "job_id": "8164674",
+      "url": "https://stripe.com/jobs/search?gh_jid=8164674"
+    },
+    "8175627": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Scale Partner Marketing Lead",
+      "job_id": "8175627",
+      "url": "https://stripe.com/jobs/search?gh_jid=8175627"
+    },
+    "8306475": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Security Engineer, Privy",
+      "job_id": "8306475",
+      "url": "https://stripe.com/jobs/search?gh_jid=8306475"
+    },
+    "8486684": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Security GRC, Staff Program Manager",
+      "job_id": "8486684",
+      "url": "https://stripe.com/jobs/search?gh_jid=8486684"
+    },
+    "8131129": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Senior Brand Designer, Experiential",
+      "job_id": "8131129",
+      "url": "https://stripe.com/jobs/search?gh_jid=8131129"
+    },
+    "8172672": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Senior Brand Designer, Link",
+      "job_id": "8172672",
+      "url": "https://stripe.com/jobs/search?gh_jid=8172672"
+    },
+    "7793636": {
+      "first_seen": 0,
+      "posted": "2026-04-08",
+      "title": "Senior Designer, Brand Advertising",
+      "job_id": "7793636",
+      "url": "https://stripe.com/jobs/search?gh_jid=7793636"
+    },
+    "8198330": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Senior Manager, Sales Development",
+      "job_id": "8198330",
+      "url": "https://stripe.com/jobs/search?gh_jid=8198330"
+    },
+    "8317306": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Senior Staff Engineer, Big Data Infrastructure",
+      "job_id": "8317306",
+      "url": "https://stripe.com/jobs/search?gh_jid=8317306"
+    },
+    "8403659": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Treasury Specialist, Bridge Capital & Liquidity Risk \u2013 Digital Assets",
+      "job_id": "8403659",
+      "url": "https://stripe.com/jobs/search?gh_jid=8403659"
+    },
+    "8240576": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Social Media Lead",
+      "job_id": "8240576",
+      "url": "https://stripe.com/jobs/search?gh_jid=8240576"
+    },
+    "8128745": {
+      "first_seen": 0,
+      "posted": "2026-08-31",
+      "title": "Software Engineer, Intern (Summer)",
+      "job_id": "8128745",
+      "url": "https://stripe.com/jobs/search?gh_jid=8128745"
+    },
+    "8128744": {
+      "first_seen": 0,
+      "posted": "2026-08-31",
+      "title": "Software Engineer, New Grad",
+      "job_id": "8128744",
+      "url": "https://stripe.com/jobs/search?gh_jid=8128744"
+    },
+    "7235875": {
+      "first_seen": 0,
+      "posted": "2025-09-11",
+      "title": "Software Engineer, Privy",
+      "job_id": "7235875",
+      "url": "https://stripe.com/jobs/search?gh_jid=7235875"
+    },
+    "8127182": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Software Engineer, Revenue and Financial Automation",
+      "job_id": "8127182",
+      "url": "https://stripe.com/jobs/search?gh_jid=8127182"
+    },
+    "7396679": {
+      "first_seen": 0,
+      "posted": "2025-11-14",
+      "title": "Software Engineer, Secrets Infrastructure",
+      "job_id": "7396679",
+      "url": "https://stripe.com/jobs/search?gh_jid=7396679"
+    },
+    "7982720": {
+      "first_seen": 0,
+      "posted": "2026-06-05",
+      "title": "Software Engineer, Secure Devices",
+      "job_id": "7982720",
+      "url": "https://stripe.com/jobs/search?gh_jid=7982720"
+    },
+    "8089353": {
+      "first_seen": 0,
+      "posted": "2026-08-04",
+      "title": "Software Engineer, Vulnerability Management",
+      "job_id": "8089353",
+      "url": "https://stripe.com/jobs/search?gh_jid=8089353"
+    },
+    "8384567": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Software Engineer, Vulnerability Management",
+      "job_id": "8384567",
+      "url": "https://stripe.com/jobs/search?gh_jid=8384567"
+    },
+    "8144185": {
+      "first_seen": 0,
+      "posted": "2026-08-24",
+      "title": "Solutions Architect, Enterprise (Pre-sales)",
+      "job_id": "8144185",
+      "url": "https://stripe.com/jobs/search?gh_jid=8144185"
+    },
+    "8144256": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Solutions Architect, SMB",
+      "job_id": "8144256",
+      "url": "https://stripe.com/jobs/search?gh_jid=8144256"
+    },
+    "8467493": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "SOX IT Controls Lead",
+      "job_id": "8467493",
+      "url": "https://stripe.com/jobs/search?gh_jid=8467493"
+    },
+    "8146604": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Specialist Solutions Architect, Billing",
+      "job_id": "8146604",
+      "url": "https://stripe.com/jobs/search?gh_jid=8146604"
+    },
+    "8144172": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Specialist Solutions Architect, Crypto & Stablecoin",
+      "job_id": "8144172",
+      "url": "https://stripe.com/jobs/search?gh_jid=8144172"
+    },
+    "8144262": {
+      "first_seen": 0,
+      "posted": "2026-08-26",
+      "title": "Specialist Solutions Architect, Data",
+      "job_id": "8144262",
+      "url": "https://stripe.com/jobs/search?gh_jid=8144262"
+    },
+    "8467496": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Specialist Solutions Architect, Money Management",
+      "job_id": "8467496",
+      "url": "https://stripe.com/jobs/search?gh_jid=8467496"
+    },
+    "8465988": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Specialist Solutions Architect, Payments (OCS)",
+      "job_id": "8465988",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465988"
+    },
+    "8090244": {
+      "first_seen": 0,
+      "posted": "2026-07-30",
+      "title": "Specialist Solutions Architect, Tax",
+      "job_id": "8090244",
+      "url": "https://stripe.com/jobs/search?gh_jid=8090244"
+    },
+    "8279202": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Specialist Solutions Architecture, Link",
+      "job_id": "8279202",
+      "url": "https://stripe.com/jobs/search?gh_jid=8279202"
+    },
+    "8201702": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Staff Brand Designer, Creative Lab",
+      "job_id": "8201702",
+      "url": "https://stripe.com/jobs/search?gh_jid=8201702"
+    },
+    "8323907": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Staff Data Scientist, Fraud",
+      "job_id": "8323907",
+      "url": "https://stripe.com/jobs/search?gh_jid=8323907"
+    },
+    "8443759": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Staff Data Scientist, MaaS Risk",
+      "job_id": "8443759",
+      "url": "https://stripe.com/jobs/search?gh_jid=8443759"
+    },
+    "7939868": {
+      "first_seen": 0,
+      "posted": "2026-06-02",
+      "title": "Staff Engineer, ML Platform",
+      "job_id": "7939868",
+      "url": "https://stripe.com/jobs/search?gh_jid=7939868"
+    },
+    "8257354": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Staff Full Stack Software Engineer, Link - Consumer Preference",
+      "job_id": "8257354",
+      "url": "https://stripe.com/jobs/search?gh_jid=8257354"
+    },
+    "8148653": {
+      "first_seen": 0,
+      "posted": "2026-08-24",
+      "title": "Staff Machine Learning Engineer, Financial Connections",
+      "job_id": "8148653",
+      "url": "https://stripe.com/jobs/search?gh_jid=8148653"
+    },
+    "8243615": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Staff Machine Learning Engineer, Radar",
+      "job_id": "8243615",
+      "url": "https://stripe.com/jobs/search?gh_jid=8243615"
+    },
+    "8399913": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Staff Offensive Security Engineer, Proactive threat",
+      "job_id": "8399913",
+      "url": "https://stripe.com/jobs/search?gh_jid=8399913"
+    },
+    "8268059": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Staff Product Designer, Checkout",
+      "job_id": "8268059",
+      "url": "https://stripe.com/jobs/search?gh_jid=8268059"
+    },
+    "7202630": {
+      "first_seen": 0,
+      "posted": "2025-09-26",
+      "title": "Staff Product Designer, Link",
+      "job_id": "7202630",
+      "url": "https://stripe.com/jobs/search?gh_jid=7202630"
+    },
+    "8031782": {
+      "first_seen": 0,
+      "posted": "2026-07-08",
+      "title": "Staff Product Designer, Risk",
+      "job_id": "8031782",
+      "url": "https://stripe.com/jobs/search?gh_jid=8031782"
+    },
+    "8234243": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Staff Product Manager, Accounting Products",
+      "job_id": "8234243",
+      "url": "https://stripe.com/jobs/search?gh_jid=8234243"
+    },
+    "8226893": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Staff Product Manager, Agentic Commerce",
+      "job_id": "8226893",
+      "url": "https://stripe.com/jobs/search?gh_jid=8226893"
+    },
+    "7983725": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Staff Product Manager, Billing",
+      "job_id": "7983725",
+      "url": "https://stripe.com/jobs/search?gh_jid=7983725"
+    },
+    "8065034": {
+      "first_seen": 0,
+      "posted": "2026-07-20",
+      "title": "Staff Product Manager, Connect",
+      "job_id": "8065034",
+      "url": "https://stripe.com/jobs/search?gh_jid=8065034"
+    },
+    "8315951": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Staff Product Manager, Custom Objects",
+      "job_id": "8315951",
+      "url": "https://stripe.com/jobs/search?gh_jid=8315951"
+    },
+    "8234705": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Staff Product Manager, Ecosystem",
+      "job_id": "8234705",
+      "url": "https://stripe.com/jobs/search?gh_jid=8234705"
+    },
+    "7812856": {
+      "first_seen": 0,
+      "posted": "2026-04-21",
+      "title": "Staff Product Manager, Enterprise",
+      "job_id": "7812856",
+      "url": "https://stripe.com/jobs/search?gh_jid=7812856"
+    },
+    "8422270": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Staff Product Manager, Experimental Projects",
+      "job_id": "8422270",
+      "url": "https://stripe.com/jobs/search?gh_jid=8422270"
+    },
+    "8381041": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Staff Product Manager, Foundation Pillar",
+      "job_id": "8381041",
+      "url": "https://stripe.com/jobs/search?gh_jid=8381041"
+    },
+    "7517535": {
+      "first_seen": 0,
+      "posted": "2026-01-21",
+      "title": "Staff Product Manager, GenAI and Agent Foundations",
+      "job_id": "7517535",
+      "url": "https://stripe.com/jobs/search?gh_jid=7517535"
+    },
+    "8165265": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Staff Product Manager, Infrastructure",
+      "job_id": "8165265",
+      "url": "https://stripe.com/jobs/search?gh_jid=8165265"
+    },
+    "8140438": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Staff Product Manager, Mobile",
+      "job_id": "8140438",
+      "url": "https://stripe.com/jobs/search?gh_jid=8140438"
+    },
+    "7913698": {
+      "first_seen": 0,
+      "posted": "2026-05-11",
+      "title": "Staff Product Manager, Sail Core",
+      "job_id": "7913698",
+      "url": "https://stripe.com/jobs/search?gh_jid=7913698"
+    },
+    "7901987": {
+      "first_seen": 0,
+      "posted": "2026-05-07",
+      "title": "Staff Product Manager, Startup Products",
+      "job_id": "7901987",
+      "url": "https://stripe.com/jobs/search?gh_jid=7901987"
+    },
+    "8488861": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Staff Program Manager, Security Business Enablement",
+      "job_id": "8488861",
+      "url": "https://stripe.com/jobs/search?gh_jid=8488861"
+    },
+    "8417797": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Staff Software Engineer, Batch Compute",
+      "job_id": "8417797",
+      "url": "https://stripe.com/jobs/search?gh_jid=8417797"
+    },
+    "8293644": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Staff Software Engineer, Code Forge",
+      "job_id": "8293644",
+      "url": "https://stripe.com/jobs/search?gh_jid=8293644"
+    },
+    "8209967": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Staff Software Engineer, High Availability and Disaster Recovery",
+      "job_id": "8209967",
+      "url": "https://stripe.com/jobs/search?gh_jid=8209967"
+    },
+    "8163540": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Staff Software Engineer, IAM Control Plane",
+      "job_id": "8163540",
+      "url": "https://stripe.com/jobs/search?gh_jid=8163540"
+    },
+    "8404115": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Staff Software Engineer, Mobile Development Productivity",
+      "job_id": "8404115",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404115"
+    },
+    "8177513": {
+      "first_seen": 0,
+      "posted": "2026-09-03",
+      "title": "Staff Software Engineer, Money Movement Platform",
+      "job_id": "8177513",
+      "url": "https://stripe.com/jobs/search?gh_jid=8177513"
+    },
+    "8287912": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Staff Software Engineer, Radar",
+      "job_id": "8287912",
+      "url": "https://stripe.com/jobs/search?gh_jid=8287912"
+    },
+    "8112043": {
+      "first_seen": 0,
+      "posted": "2026-08-06",
+      "title": "Staff Software Engineer, Risk Data Engineering",
+      "job_id": "8112043",
+      "url": "https://stripe.com/jobs/search?gh_jid=8112043"
+    },
+    "8474306": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Staff Software Engineer, Terminal Developer Productivity",
+      "job_id": "8474306",
+      "url": "https://stripe.com/jobs/search?gh_jid=8474306"
+    },
+    "8501360": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Staff Software Engineer, Transactional Databases",
+      "job_id": "8501360",
+      "url": "https://stripe.com/jobs/search?gh_jid=8501360"
+    },
+    "8234710": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Startup Products Strategy & Operations, Insights & Analytics",
+      "job_id": "8234710",
+      "url": "https://stripe.com/jobs/search?gh_jid=8234710"
+    },
+    "8248415": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Startup Products Strategy & Operations, Product Strategy",
+      "job_id": "8248415",
+      "url": "https://stripe.com/jobs/search?gh_jid=8248415"
+    },
+    "8368621": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Startups Sales Manager, Platform Partnerships",
+      "job_id": "8368621",
+      "url": "https://stripe.com/jobs/search?gh_jid=8368621"
+    },
+    "8194397": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Strategic Account Executive, AI Sales",
+      "job_id": "8194397",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194397"
+    },
+    "8383698": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Strategic Account Executive, AI Startups - Grower",
+      "job_id": "8383698",
+      "url": "https://stripe.com/jobs/search?gh_jid=8383698"
+    },
+    "8280266": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Strategic Account Executive, Startups - Grower",
+      "job_id": "8280266",
+      "url": "https://stripe.com/jobs/search?gh_jid=8280266"
+    },
+    "8212325": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Strategic Accounts Sales Leader, AI GTM",
+      "job_id": "8212325",
+      "url": "https://stripe.com/jobs/search?gh_jid=8212325"
+    },
+    "8155580": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Strategic Business Performance, Central Strategy & Operations",
+      "job_id": "8155580",
+      "url": "https://stripe.com/jobs/search?gh_jid=8155580"
+    },
+    "8171095": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Strategy & Operations, Infrastructure",
+      "job_id": "8171095",
+      "url": "https://stripe.com/jobs/search?gh_jid=8171095"
+    },
+    "8053933": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Strategy & Ops, Enterprise",
+      "job_id": "8053933",
+      "url": "https://stripe.com/jobs/search?gh_jid=8053933"
+    },
+    "8139711": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Strategy & Transformation Advisor (Enterprise Commerce Architecture)",
+      "job_id": "8139711",
+      "url": "https://stripe.com/jobs/search?gh_jid=8139711"
+    },
+    "8160699": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Technical Account Manager",
+      "job_id": "8160699",
+      "url": "https://stripe.com/jobs/search?gh_jid=8160699"
+    },
+    "8142304": {
+      "first_seen": 0,
+      "posted": "2026-08-24",
+      "title": "Technical Account Manager, Billing",
+      "job_id": "8142304",
+      "url": "https://stripe.com/jobs/search?gh_jid=8142304"
+    },
+    "8325807": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Technical Operations Engineer",
+      "job_id": "8325807",
+      "url": "https://stripe.com/jobs/search?gh_jid=8325807"
+    },
+    "8379544": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Technical Operations Engineer, Revenue",
+      "job_id": "8379544",
+      "url": "https://stripe.com/jobs/search?gh_jid=8379544"
+    },
+    "8042055": {
+      "first_seen": 0,
+      "posted": "2026-07-07",
+      "title": "Technical Program Manager, Connect",
+      "job_id": "8042055",
+      "url": "https://stripe.com/jobs/search?gh_jid=8042055"
+    },
+    "8282859": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Technical Program Manager, Extensibility Platform",
+      "job_id": "8282859",
+      "url": "https://stripe.com/jobs/search?gh_jid=8282859"
+    },
+    "8223113": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Technical Program Manager, Internal Systems",
+      "job_id": "8223113",
+      "url": "https://stripe.com/jobs/search?gh_jid=8223113"
+    },
+    "8431441": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Technical Program Manager, Security",
+      "job_id": "8431441",
+      "url": "https://stripe.com/jobs/search?gh_jid=8431441"
+    },
+    "8304858": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Technical Program Manager, Terminal",
+      "job_id": "8304858",
+      "url": "https://stripe.com/jobs/search?gh_jid=8304858"
+    },
+    "8154525": {
+      "first_seen": 0,
+      "posted": "2026-08-24",
+      "title": "Technical Recruiter (Fixed Term Contract)",
+      "job_id": "8154525",
+      "url": "https://stripe.com/jobs/search?gh_jid=8154525"
+    },
+    "8163183": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Technical Recruiter (Fixed Term Contract)",
+      "job_id": "8163183",
+      "url": "https://stripe.com/jobs/search?gh_jid=8163183"
+    },
+    "8404144": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Technical Recruiter, OpenRouter (Fixed Term)",
+      "job_id": "8404144",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404144"
+    },
+    "7377101": {
+      "first_seen": 0,
+      "posted": "2025-11-24",
+      "title": "Technical Solutions Engineer",
+      "job_id": "7377101",
+      "url": "https://stripe.com/jobs/search?gh_jid=7377101"
+    },
+    "7917880": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Technical Solutions Engineer",
+      "job_id": "7917880",
+      "url": "https://stripe.com/jobs/search?gh_jid=7917880"
+    },
+    "7919030": {
+      "first_seen": 0,
+      "posted": "2026-05-14",
+      "title": "Technical Solutions Engineer",
+      "job_id": "7919030",
+      "url": "https://stripe.com/jobs/search?gh_jid=7919030"
+    },
+    "8415328": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Third Party Risk Program Manager",
+      "job_id": "8415328",
+      "url": "https://stripe.com/jobs/search?gh_jid=8415328"
+    },
+    "8203220": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Transaction Fraud Architect",
+      "job_id": "8203220",
+      "url": "https://stripe.com/jobs/search?gh_jid=8203220"
+    },
+    "8467481": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Treasury Specialist, Digital Assets",
+      "job_id": "8467481",
+      "url": "https://stripe.com/jobs/search?gh_jid=8467481"
+    },
+    "8265686": {
+      "first_seen": 0,
+      "posted": "2026-10-10",
+      "title": "Writer, Content Marketing",
+      "job_id": "8265686",
+      "url": "https://stripe.com/jobs/search?gh_jid=8265686"
+    }
+  }
+}

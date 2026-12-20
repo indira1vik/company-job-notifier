@@ -1,0 +1,974 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "zscaler"
+  },
+  "jobs": {
+    "5324882007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Executive, Commercial - Chicago",
+      "job_id": "5324882007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324882007"
+    },
+    "5324884007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Executive, Commercial - Heartland",
+      "job_id": "5324884007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324884007"
+    },
+    "5324874007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Executive, Commercial - NYC",
+      "job_id": "5324874007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324874007"
+    },
+    "5273283007": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Account Executive, Commercial - Ohio",
+      "job_id": "5273283007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5273283007"
+    },
+    "5244297007": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Account Executive - DoW - DISA/Fourth Estate",
+      "job_id": "5244297007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5244297007"
+    },
+    "5293336007": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Account Executive - Enterprise, Houston TX",
+      "job_id": "5293336007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5293336007"
+    },
+    "5324868007": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Account Executive - Enterprise, Illinois",
+      "job_id": "5324868007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324868007"
+    },
+    "5324866007": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Account Executive - Enterprise, Missouri",
+      "job_id": "5324866007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324866007"
+    },
+    "5266825007": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Account Executive - Enterprise, North Carolina",
+      "job_id": "5266825007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5266825007"
+    },
+    "5325156007": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Account Executive - Fed Civilian Healthcare",
+      "job_id": "5325156007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5325156007"
+    },
+    "5253939007": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Architect, Software Development",
+      "job_id": "5253939007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253939007"
+    },
+    "5239093007": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Architect, Software Development  (Layer 7 Security & Proxy)",
+      "job_id": "5239093007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239093007"
+    },
+    "5326564007": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Benefits Analyst - AMS",
+      "job_id": "5326564007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5326564007"
+    },
+    "5268700007": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Commercial Sales Engineer - East",
+      "job_id": "5268700007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5268700007"
+    },
+    "5307225007": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Critical Accounts Program Manager",
+      "job_id": "5307225007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5307225007"
+    },
+    "5250704007": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Director, Product Management, ZIA",
+      "job_id": "5250704007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5250704007"
+    },
+    "5277459007": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Director, Sales Engineering - SLED",
+      "job_id": "5277459007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5277459007"
+    },
+    "5230409007": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Director, Software Engineering",
+      "job_id": "5230409007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5230409007"
+    },
+    "5202105007": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Federal SOC Leader",
+      "job_id": "5202105007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5202105007"
+    },
+    "5229505007": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Field CTO - Healthcare - West",
+      "job_id": "5229505007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5229505007"
+    },
+    "5297249007": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Global Escalations Specialist",
+      "job_id": "5297249007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5297249007"
+    },
+    "5208421007": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Insider Risk Security Engineer",
+      "job_id": "5208421007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5208421007"
+    },
+    "5249895007": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Manager, MDR & Threat Hunting",
+      "job_id": "5249895007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5249895007"
+    },
+    "5174759007": {
+      "first_seen": 0,
+      "posted": "2026-06-28",
+      "title": "Principal AI Security Specialist - East",
+      "job_id": "5174759007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5174759007"
+    },
+    "5174765007": {
+      "first_seen": 0,
+      "posted": "2026-06-28",
+      "title": "Principal AI Security Specialist - Federal",
+      "job_id": "5174765007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5174765007"
+    },
+    "5291928007": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Principal Machine Learning Engineer",
+      "job_id": "5291928007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291928007"
+    },
+    "5303529007": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Principal Production Engineer",
+      "job_id": "5303529007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5303529007"
+    },
+    "5257756007": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Principal Product Manager",
+      "job_id": "5257756007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5257756007"
+    },
+    "5288084007": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Principal Product Specialist",
+      "job_id": "5288084007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5288084007"
+    },
+    "5229003007": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Principal Product Specialist-Web Security / SSE / Zero Trust",
+      "job_id": "5229003007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5229003007"
+    },
+    "5226899007": {
+      "first_seen": 0,
+      "posted": "2026-09-08",
+      "title": "Principal Sales Engineer - Federal",
+      "job_id": "5226899007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5226899007"
+    },
+    "5292785007": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Principal Security & Privacy Compliance Architect",
+      "job_id": "5292785007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292785007"
+    },
+    "5277461007": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Principal Site Reliability Engineer",
+      "job_id": "5277461007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5277461007"
+    },
+    "5279081007": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Principal Software Development Engineer",
+      "job_id": "5279081007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279081007"
+    },
+    "5290009007": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Principal Software Development Engineer",
+      "job_id": "5290009007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5290009007"
+    },
+    "5298023007": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Principal Software Development Engineer",
+      "job_id": "5298023007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298023007"
+    },
+    "5271597007": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Principal Software Development Engineer",
+      "job_id": "5271597007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271597007"
+    },
+    "5279083007": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Principal Software Development Engineer",
+      "job_id": "5279083007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279083007"
+    },
+    "5208419007": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Principal Software Development Engineer",
+      "job_id": "5208419007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5208419007"
+    },
+    "5291926007": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Principal Software Development Engineer, AI Security (C++/Rust/Go)",
+      "job_id": "5291926007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291926007"
+    },
+    "5256472007": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Principal Software Development Engineer- Go/Java",
+      "job_id": "5256472007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5256472007"
+    },
+    "5279376007": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Principal Software Development Engineer (Layer 7 Security & Proxy)",
+      "job_id": "5279376007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279376007"
+    },
+    "5255854007": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Principal Software Engineer - Intelligent Data Platform",
+      "job_id": "5255854007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5255854007"
+    },
+    "5196229007": {
+      "first_seen": 0,
+      "posted": "2026-08-12",
+      "title": "Principal Specialist Sales Engineer, Data Security - Majors, East",
+      "job_id": "5196229007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5196229007"
+    },
+    "5327792007": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
+      "job_id": "5327792007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327792007"
+    },
+    "5239534007": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Principal Technical Marketing Engineer",
+      "job_id": "5239534007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239534007"
+    },
+    "5234216007": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Principal Technical Marketing Engineer",
+      "job_id": "5234216007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5234216007"
+    },
+    "5291938007": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Principal Technical Program Manager",
+      "job_id": "5291938007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291938007"
+    },
+    "5291936007": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Principal Technical Program Manager",
+      "job_id": "5291936007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291936007"
+    },
+    "5243486007": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Principal Threat Researcher",
+      "job_id": "5243486007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5243486007"
+    },
+    "5304061007": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Product Marketing Manager -ZPA",
+      "job_id": "5304061007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5304061007"
+    },
+    "5321138007": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Product Sales Account Executive",
+      "job_id": "5321138007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321138007"
+    },
+    "5302887007": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Retention Growth Manager - LATAM",
+      "job_id": "5302887007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5302887007"
+    },
+    "5290470007": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Sales Account Executive - Enterprise",
+      "job_id": "5290470007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5290470007"
+    },
+    "4656399007": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Sales Account Executive - Enterprise",
+      "job_id": "4656399007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/4656399007"
+    },
+    "4662814007": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Sales Account Executive - Majors",
+      "job_id": "4662814007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/4662814007"
+    },
+    "5316686007": {
+      "first_seen": 0,
+      "posted": "2026-12-06",
+      "title": "Sales Account Executive - Majors",
+      "job_id": "5316686007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316686007"
+    },
+    "5239089007": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Security-Compliance Program Manager",
+      "job_id": "5239089007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239089007"
+    },
+    "5239707007": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Security Compliance Specialist",
+      "job_id": "5239707007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239707007"
+    },
+    "4964557007": {
+      "first_seen": 0,
+      "posted": "2025-11-03",
+      "title": "Senior Director, Product Management",
+      "job_id": "4964557007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/4964557007"
+    },
+    "5283484007": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Director, Sales Engineering - Majors",
+      "job_id": "5283484007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283484007"
+    },
+    "5261041007": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Senior Director, Tax Operations",
+      "job_id": "5261041007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5261041007"
+    },
+    "5255124007": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Senior Manager, AMS Deal Desk",
+      "job_id": "5255124007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5255124007"
+    },
+    "5208425007": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Senior Manager \u2013 Finance Transformation (Record to Report)",
+      "job_id": "5208425007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5208425007"
+    },
+    "5326560007": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Manager, Sales Engineering - Enterprise, West",
+      "job_id": "5326560007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5326560007"
+    },
+    "5269992007": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Senior Manager, Software Development Engineering - Client Connector Portal Team",
+      "job_id": "5269992007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5269992007"
+    },
+    "5313896007": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Product Marketing Manager - AI Security",
+      "job_id": "5313896007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5313896007"
+    },
+    "5260490007": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Senior Professional Services Consultant",
+      "job_id": "5260490007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5260490007"
+    },
+    "5129997007": {
+      "first_seen": 0,
+      "posted": "2026-05-11",
+      "title": "Senior Professional Services Consultant - AI Security",
+      "job_id": "5129997007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5129997007"
+    },
+    "5269098007": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Senior Professional Services Consultant -DSPM",
+      "job_id": "5269098007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5269098007"
+    },
+    "5297257007": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Senior Professional Services Consultant - Zero Trust Branch Specialist",
+      "job_id": "5297257007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5297257007"
+    },
+    "5324888007": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Sales Engineer, Enterprise - Chicago",
+      "job_id": "5324888007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324888007"
+    },
+    "5244299007": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Senior Sales Engineer, Enterprise - Minnesota",
+      "job_id": "5244299007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5244299007"
+    },
+    "5324890007": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Sales Engineer, Enterprise - MI/OH/PA",
+      "job_id": "5324890007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324890007"
+    },
+    "5284066007": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Senior Sales Engineer - Federal (NSA & CIA)",
+      "job_id": "5284066007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5284066007"
+    },
+    "5198876007": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Senior Sales Engineer, Majors - Central (Chicago)",
+      "job_id": "5198876007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5198876007"
+    },
+    "5254625007": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Senior Sales Engineer, Majors - Colorado",
+      "job_id": "5254625007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5254625007"
+    },
+    "5198886007": {
+      "first_seen": 0,
+      "posted": "2026-08-10",
+      "title": "Senior Sales Engineer - Majors, New England",
+      "job_id": "5198886007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5198886007"
+    },
+    "5292843007": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Senior Sales Engineer - Majors, NYC Financials",
+      "job_id": "5292843007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292843007"
+    },
+    "5301401007": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Senior Sales Engineer, SLED - Texas",
+      "job_id": "5301401007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5301401007"
+    },
+    "5319126007": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Senior Security Automation Engineer, AI & Business Processes",
+      "job_id": "5319126007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5319126007"
+    },
+    "5043554007": {
+      "first_seen": 0,
+      "posted": "2026-08-05",
+      "title": "Senior Staff Rust Developer",
+      "job_id": "5043554007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5043554007"
+    },
+    "5267237007": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Senior Staff Security Researcher",
+      "job_id": "5267237007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267237007"
+    },
+    "5216928007": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Senior Staff Software Development Engineer (C / Networking / Dataplane)",
+      "job_id": "5216928007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5216928007"
+    },
+    "5212224007": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Senior Staff Software Development Engineer, ZIA Control Plane",
+      "job_id": "5212224007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5212224007"
+    },
+    "5227024007": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Senior Staff Software Engineer \u2013 Test Automation Infrastructure (ZIA Core)",
+      "job_id": "5227024007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5227024007"
+    },
+    "5278555007": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Senior Technical Enablement Engineer",
+      "job_id": "5278555007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278555007"
+    },
+    "5250702007": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Senior Technical Marketing Engineer",
+      "job_id": "5250702007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5250702007"
+    },
+    "5312433007": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Specialist Account Executive - Sec Ops",
+      "job_id": "5312433007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5312433007"
+    },
+    "5247843007": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Sr. Data Center Operations (DCO) Engineer-Federal",
+      "job_id": "5247843007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5247843007"
+    },
+    "5267223007": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Sr Engineering Manager, API Platform",
+      "job_id": "5267223007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267223007"
+    },
+    "5160315007": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Sr Manager, GTM Communications",
+      "job_id": "5160315007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5160315007"
+    },
+    "5287746007": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Sr People Business Partner \u2014 AI-Powered People Strategy, Global BP Team & Corporate Functions",
+      "job_id": "5287746007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5287746007"
+    },
+    "5271575007": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Sr. Production Engineer",
+      "job_id": "5271575007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271575007"
+    },
+    "5271571007": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Sr. Production Engineer",
+      "job_id": "5271571007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271571007"
+    },
+    "5256468007": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Sr. Site Reliability Engineer- Federal",
+      "job_id": "5256468007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5256468007"
+    },
+    "5327396007": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr. Site Reliability Engineer-Federal, Security Clearance",
+      "job_id": "5327396007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327396007"
+    },
+    "5200385007": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Sr. Site Reliability Engineer-Federal, Security Clearance",
+      "job_id": "5200385007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5200385007"
+    },
+    "5239536007": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Sr. Staff Dataplane Software Engineer (Python/Go)",
+      "job_id": "5239536007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239536007"
+    },
+    "5292841007": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr. Staff Machine Learning Engineer",
+      "job_id": "5292841007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292841007"
+    },
+    "5328936007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr Staff Site Reliability Engineer, Cloud Infrastructure & Operations",
+      "job_id": "5328936007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5328936007"
+    },
+    "5252248007": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Sr. Staff Site Reliability Engineer-Federal, Security Clearance",
+      "job_id": "5252248007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5252248007"
+    },
+    "5327400007": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr. Staff Site Reliability Engineer-Federal, Security Clearance",
+      "job_id": "5327400007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327400007"
+    },
+    "5128580007": {
+      "first_seen": 0,
+      "posted": "2026-05-07",
+      "title": "Sr. Staff Site Reliability Engineer-Federal, Security Clearance",
+      "job_id": "5128580007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5128580007"
+    },
+    "5253941007": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Sr. Staff Software Development Engineer",
+      "job_id": "5253941007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253941007"
+    },
+    "5212682007": {
+      "first_seen": 0,
+      "posted": "2026-08-31",
+      "title": "Sr. Staff Software Development Engineer",
+      "job_id": "5212682007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5212682007"
+    },
+    "5270975007": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Sr. Staff Software Development Engineer",
+      "job_id": "5270975007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5270975007"
+    },
+    "5271584007": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Sr. Staff Software Development Engineer",
+      "job_id": "5271584007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271584007"
+    },
+    "5283503007": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Sr. Staff Software Development Engineer",
+      "job_id": "5283503007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283503007"
+    },
+    "5316746007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Staff Software Development Engineer",
+      "job_id": "5316746007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316746007"
+    },
+    "5316748007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Staff Software Development Engineer",
+      "job_id": "5316748007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316748007"
+    },
+    "5256470007": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Sr Staff Software Engineer - Federal",
+      "job_id": "5256470007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5256470007"
+    },
+    "5241708007": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Sr. Staff Software Engineer (Full-Stack)",
+      "job_id": "5241708007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5241708007"
+    },
+    "5113110007": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Sr Staff Software Engineer- Go/Java (Service Platform & Orchestration)",
+      "job_id": "5113110007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5113110007"
+    },
+    "5279380007": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Sr Staff Software Engineer (Layer 7 Security & Proxy)",
+      "job_id": "5279380007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279380007"
+    },
+    "5310617007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr. Staff Threat Hunter",
+      "job_id": "5310617007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5310617007"
+    },
+    "5266829007": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Sr. Threat Researcher",
+      "job_id": "5266829007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5266829007"
+    },
+    "5281290007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Staff Detection Engineer",
+      "job_id": "5281290007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5281290007"
+    },
+    "5298629007": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Staff DevOps Engineer - Platform Engineering (AI Security)",
+      "job_id": "5298629007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298629007"
+    },
+    "5303574007": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Staff Production Engineer",
+      "job_id": "5303574007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5303574007"
+    },
+    "5271573007": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Staff Production Engineer",
+      "job_id": "5271573007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271573007"
+    },
+    "5250694007": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Staff Program Manager \u2013 Product Operations & NPI",
+      "job_id": "5250694007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5250694007"
+    },
+    "5263590007": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Staff Security Engineer (Identity & Access Systems)",
+      "job_id": "5263590007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263590007"
+    },
+    "5200278007": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Staff Site Reliability Engineer-Federal, Security Clearance",
+      "job_id": "5200278007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5200278007"
+    },
+    "5327644007": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Staff Site Reliability Engineer-Federal, Security Clearance",
+      "job_id": "5327644007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327644007"
+    },
+    "5029669007": {
+      "first_seen": 0,
+      "posted": "2026-02-10",
+      "title": "Staff Site Reliability Engineer (Production Engineer)- Federal",
+      "job_id": "5029669007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5029669007"
+    },
+    "5314188007": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Staff Software Development Engineer",
+      "job_id": "5314188007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5314188007"
+    },
+    "5315118007": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Staff Software Development Engineer",
+      "job_id": "5315118007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5315118007"
+    },
+    "5270973007": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Staff Software Development Engineer",
+      "job_id": "5270973007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5270973007"
+    },
+    "5267318007": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Staff Software Development Engineer",
+      "job_id": "5267318007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267318007"
+    },
+    "5249661007": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Staff Software Development Engineer",
+      "job_id": "5249661007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5249661007"
+    },
+    "5242488007": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Staff Software Development Engineer",
+      "job_id": "5242488007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242488007"
+    },
+    "5326927007": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Staff Software Development Engineer-Development, Security, and Operations (DevSecOps)",
+      "job_id": "5326927007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5326927007"
+    },
+    "5113112007": {
+      "first_seen": 0,
+      "posted": "2026-06-18",
+      "title": "Staff Software Engineer- Go/Java (Service Platform & Orchestration)",
+      "job_id": "5113112007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5113112007"
+    },
+    "5292849007": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Staff Software Engineer - Infrastructure & Cloud Platform",
+      "job_id": "5292849007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292849007"
+    },
+    "5042239007": {
+      "first_seen": 0,
+      "posted": "2026-02-12",
+      "title": "Staff Software Engineer - React.js",
+      "job_id": "5042239007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5042239007"
+    },
+    "5243488007": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Staff Threat Researcher",
+      "job_id": "5243488007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5243488007"
+    },
+    "5298603007": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Strategic Leader, Private Equity Relations & Engagement",
+      "job_id": "5298603007",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298603007"
+    }
+  }
+}

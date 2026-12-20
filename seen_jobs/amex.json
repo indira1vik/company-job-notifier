@@ -1,0 +1,1373 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "amex"
+  },
+  "jobs": {
+    "26018107": {
+      "first_seen": 0,
+      "posted": "2026-12-20",
+      "title": "Infrastructure Engineer III",
+      "job_id": "26018107",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018107"
+    },
+    "26017582": {
+      "first_seen": 0,
+      "posted": "2026-12-19",
+      "title": "Centurion Membership Travel Consultant",
+      "job_id": "26017582",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017582"
+    },
+    "26014139": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Analyst-Compliance",
+      "job_id": "26014139",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014139"
+    },
+    "26016018": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Software Engineer I",
+      "job_id": "26016018",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016018"
+    },
+    "26016689": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Platinum Customer Care Professional -TSC-T3",
+      "job_id": "26016689",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016689"
+    },
+    "26016719": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Manager, US Merchant Marketing - Business Insights GTM",
+      "job_id": "26016719",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016719"
+    },
+    "26017010": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Director-Control Management AI & Reporting Enablement",
+      "job_id": "26017010",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017010"
+    },
+    "26017566": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Manager, Agentic Experiences Partnerships & Program Management",
+      "job_id": "26017566",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017566"
+    },
+    "26017575": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Software Engineer II",
+      "job_id": "26017575",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017575"
+    },
+    "26017741": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Associate-Digital Product Management",
+      "job_id": "26017741",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017741"
+    },
+    "26018094": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Director-Digital Product Management",
+      "job_id": "26018094",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018094"
+    },
+    "26018108": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Director - Insurance Digital Product Management; Core Platforms & Integrations",
+      "job_id": "26018108",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018108"
+    },
+    "26018106": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Director, Insurance Distribution & Customer Experience",
+      "job_id": "26018106",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018106"
+    },
+    "26018234": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Director - Enterprise AI Learning",
+      "job_id": "26018234",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018234"
+    },
+    "26018291": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Manager - Technology Risk & Control",
+      "job_id": "26018291",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018291"
+    },
+    "26014807": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director - Amex Offers Digital Media Data Analytics",
+      "job_id": "26014807",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014807"
+    },
+    "26014968": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Customer Experience Concierge Centurion Lounge - MIA",
+      "job_id": "26014968",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014968"
+    },
+    "26016025": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Associate - Cryptographic Payment Key Management",
+      "job_id": "26016025",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016025"
+    },
+    "26016558": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director - Digital Product Management",
+      "job_id": "26016558",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016558"
+    },
+    "26016573": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Software Engineer II",
+      "job_id": "26016573",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016573"
+    },
+    "26016961": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Analyst - Ad Operations",
+      "job_id": "26016961",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016961"
+    },
+    "26017076": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Software Engineer I",
+      "job_id": "26017076",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017076"
+    },
+    "26017174": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director - Digital Product Management",
+      "job_id": "26017174",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017174"
+    },
+    "26017872": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director, Software Engineering - Financial Crimes Technology",
+      "job_id": "26017872",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017872"
+    },
+    "26018024": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Exec/Admin Assistant",
+      "job_id": "26018024",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018024"
+    },
+    "26018080": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director, Internal Fraud & Conduct Risk Investigations",
+      "job_id": "26018080",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018080"
+    },
+    "26018082": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Program Manager, Internal Fraud & Insider Risk Investigations",
+      "job_id": "26018082",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018082"
+    },
+    "26018091": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Analyst-Ops Risk Management",
+      "job_id": "26018091",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018091"
+    },
+    "26018101": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Sr Analyst-Risk Management",
+      "job_id": "26018101",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018101"
+    },
+    "26018117": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Staff - Software Engineer",
+      "job_id": "26018117",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018117"
+    },
+    "26018122": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Sr Manager-Delivery Management - Cross Platform Delivery",
+      "job_id": "26018122",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018122"
+    },
+    "26018141": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Associate - Design Operations",
+      "job_id": "26018141",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018141"
+    },
+    "26018150": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Manager-Audit - Third-Party",
+      "job_id": "26018150",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018150"
+    },
+    "26018163": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director of Product, Emerging Payment Rails",
+      "job_id": "26018163",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018163"
+    },
+    "26018165": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Manager-Business Development",
+      "job_id": "26018165",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018165"
+    },
+    "26018180": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director, Cybersecurity Research \u2013 AI, Applied Cryptography & Emerging Technologies",
+      "job_id": "26018180",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018180"
+    },
+    "26018293": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Agentic AI Engineer III - Enterprise AI Platforms",
+      "job_id": "26018293",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018293"
+    },
+    "26018297": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director, External Communications",
+      "job_id": "26018297",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018297"
+    },
+    "26018303": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Tele Acquisition Consultant",
+      "job_id": "26018303",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018303"
+    },
+    "26018305": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Tele Acquisition Third Party Partner Consultant",
+      "job_id": "26018305",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018305"
+    },
+    "26018306": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Tele Acquisition Manager",
+      "job_id": "26018306",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018306"
+    },
+    "26012402": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Staff Software Engineer - One Data Platform Engineering",
+      "job_id": "26012402",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012402"
+    },
+    "26012970": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Software Engineer - Enterprise Architecture",
+      "job_id": "26012970",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012970"
+    },
+    "26014165": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Staff AI Engineering - Enterprise Architecture",
+      "job_id": "26014165",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014165"
+    },
+    "26015081": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Software Engineer III - Enterprise Architecture",
+      "job_id": "26015081",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015081"
+    },
+    "26015083": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Software Engineer II - Enterprise Architecture",
+      "job_id": "26015083",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015083"
+    },
+    "26016304": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Manager-International Account Development",
+      "job_id": "26016304",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016304"
+    },
+    "26016713": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr Solutions Architect II - Enterprise Architecture",
+      "job_id": "26016713",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016713"
+    },
+    "26017790": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Analyst - Data Governance & Management",
+      "job_id": "26017790",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017790"
+    },
+    "26017798": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr Software Engineer II, Global Commercial Services",
+      "job_id": "26017798",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017798"
+    },
+    "26017899": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Product Designer",
+      "job_id": "26017899",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017899"
+    },
+    "26017944": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr Software Engineer II, Global Commercial Services",
+      "job_id": "26017944",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017944"
+    },
+    "26017974": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Director, Digital Product Mgmt - API Gateways, Managed File Transfer & Agentic Platforms - Enterprise Architecture",
+      "job_id": "26017974",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017974"
+    },
+    "26017999": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr Software Engineer I - Global Commercial Services",
+      "job_id": "26017999",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017999"
+    },
+    "26018020": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Service Designer",
+      "job_id": "26018020",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018020"
+    },
+    "26018064": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Manager, Cyber Operations & Assurance - Quantum Security & Cryptographic Modernization",
+      "job_id": "26018064",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018064"
+    },
+    "26018105": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Customer Care Pro Platinum Disputes Gate",
+      "job_id": "26018105",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018105"
+    },
+    "26018179": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Design Technologist",
+      "job_id": "26018179",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018179"
+    },
+    "26018186": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Manager-Risk Management",
+      "job_id": "26018186",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018186"
+    },
+    "26018243": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Manager, Dining Access Benefit Management",
+      "job_id": "26018243",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018243"
+    },
+    "26018254": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Director-Digital Product Mgmt",
+      "job_id": "26018254",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018254"
+    },
+    "26015819": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Manager, IT Audit - Data Governance",
+      "job_id": "26015819",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015819"
+    },
+    "26016135": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Product Designer",
+      "job_id": "26016135",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016135"
+    },
+    "26016615": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Manager - Tech Ops Engineering",
+      "job_id": "26016615",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016615"
+    },
+    "26016884": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Manager, Product Management \u2013 Enterprise Governance & Platform Health",
+      "job_id": "26016884",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016884"
+    },
+    "26017149": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Manager - Product Management - ICRST",
+      "job_id": "26017149",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017149"
+    },
+    "26017360": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Analyst-Strategic Planning",
+      "job_id": "26017360",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017360"
+    },
+    "26017362": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr Mgr - Strategic Planning & PMO",
+      "job_id": "26017362",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017362"
+    },
+    "26017531": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Analyst-Marketing",
+      "job_id": "26017531",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017531"
+    },
+    "26017643": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Manager-Client Management",
+      "job_id": "26017643",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017643"
+    },
+    "26017667": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Manager, US Consumer Performance Marketing Analytics",
+      "job_id": "26017667",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017667"
+    },
+    "26017670": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Analyst \u2013 Compliance, Committee Governance",
+      "job_id": "26017670",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017670"
+    },
+    "26017736": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Partner Success Manager, DC - Resy",
+      "job_id": "26017736",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017736"
+    },
+    "26017753": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Director-AI Engineering",
+      "job_id": "26017753",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017753"
+    },
+    "26017783": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Director-Product Design",
+      "job_id": "26017783",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017783"
+    },
+    "26017809": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior AI Engineer",
+      "job_id": "26017809",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017809"
+    },
+    "26017818": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "US Complex Investigations Referrals  Manager-Compliance",
+      "job_id": "26017818",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017818"
+    },
+    "26017823": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Technical Project Manager, SDLC Governance Strategy & Execution",
+      "job_id": "26017823",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017823"
+    },
+    "26017831": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Manager \u2013 Compliance, GFCC Training Engagement Manager",
+      "job_id": "26017831",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017831"
+    },
+    "26017998": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Risk Manager - Global Partner Oversight Operations",
+      "job_id": "26017998",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017998"
+    },
+    "26018009": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Vice President, Travel & Lifestyle Fee Insurance Product Management",
+      "job_id": "26018009",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018009"
+    },
+    "26018021": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Manager - Risk Management",
+      "job_id": "26018021",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018021"
+    },
+    "26018099": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Team Leader-Travel",
+      "job_id": "26018099",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018099"
+    },
+    "26018177": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Manager - Digital Product Operations",
+      "job_id": "26018177",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018177"
+    },
+    "26018182": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr Associate \u2013 Servicing Strategy",
+      "job_id": "26018182",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018182"
+    },
+    "26014650": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior AI Engineer II - Forward Deployment Engineer - Enterprise AI Platforms",
+      "job_id": "26014650",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014650"
+    },
+    "26014651": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior AI Engineer II - Forward Deployed Engineer - Enterprise AI Platforms",
+      "job_id": "26014651",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014651"
+    },
+    "26017073": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Financial Analyst \u2013 Regulatory Reporting",
+      "job_id": "26017073",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017073"
+    },
+    "26017359": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Analyst-Product Operations",
+      "job_id": "26017359",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017359"
+    },
+    "26017584": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Cybersecurity Engineer I",
+      "job_id": "26017584",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017584"
+    },
+    "26017668": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Product Manager - Agentic Commerce Strategy & Platform",
+      "job_id": "26017668",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017668"
+    },
+    "26017804": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "AI Engineer II - GSGT Corporate Technology",
+      "job_id": "26017804",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017804"
+    },
+    "26017810": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "AI Engineer III",
+      "job_id": "26017810",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017810"
+    },
+    "26017817": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr AI Engineer II - Enterprise Architecture",
+      "job_id": "26017817",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017817"
+    },
+    "26017819": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr Mgr-Risk Management",
+      "job_id": "26017819",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017819"
+    },
+    "26017833": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Manager-Compliance Global Financial Crimes Compliance Policies, Standards, & Procedures",
+      "job_id": "26017833",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017833"
+    },
+    "26017990": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Talent Acquisition Partner",
+      "job_id": "26017990",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017990"
+    },
+    "26017992": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Talent Acquisition Partner",
+      "job_id": "26017992",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017992"
+    },
+    "26018003": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Analyst-Compliance GFCC Third-Party Payment Processors & Program Coordination",
+      "job_id": "26018003",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018003"
+    },
+    "26018014": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Manager - Digital Product Operations",
+      "job_id": "26018014",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018014"
+    },
+    "26018019": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr Associate - Design Operations",
+      "job_id": "26018019",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018019"
+    },
+    "26018022": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Manager \u2013 Compliance \u2013 Business Architecture and Requirements",
+      "job_id": "26018022",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018022"
+    },
+    "26018027": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Software Engineer I - Java - GNST",
+      "job_id": "26018027",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018027"
+    },
+    "26018090": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Product Manager - Agentic AI Experiences",
+      "job_id": "26018090",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018090"
+    },
+    "26018147": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Customer Experience Concierge - Centurion Lounge Denver",
+      "job_id": "26018147",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018147"
+    },
+    "26014137": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Sr. Manager - Global Financial Crimes Testing",
+      "job_id": "26014137",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014137"
+    },
+    "26016563": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Manager - Program Management",
+      "job_id": "26016563",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016563"
+    },
+    "26016698": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Director - KYC Operations (Americas)",
+      "job_id": "26016698",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016698"
+    },
+    "26017401": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Customer Experience Concierge - Centurion Lounge - ATL",
+      "job_id": "26017401",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017401"
+    },
+    "26017449": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Manager - Strategic Planning, MerchantForce Enablement",
+      "job_id": "26017449",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017449"
+    },
+    "26017568": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Data Engineer I",
+      "job_id": "26017568",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017568"
+    },
+    "26017639": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Manager - GFCC Business Data Enablement & Governance",
+      "job_id": "26017639",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017639"
+    },
+    "26017737": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Sr AI Engineer II - GSGT Corporate Technology",
+      "job_id": "26017737",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017737"
+    },
+    "26017827": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Analyst-Compliance; Termination of Accounts",
+      "job_id": "26017827",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017827"
+    },
+    "26017829": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Director - Compliance, Bribery and Corruption Risk Assessment",
+      "job_id": "26017829",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017829"
+    },
+    "26017830": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Director - Compliance, Sanctions Risk Assessment",
+      "job_id": "26017830",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017830"
+    },
+    "26017876": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Vice President, Personalization",
+      "job_id": "26017876",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017876"
+    },
+    "26017909": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Executive Administrative Assistant",
+      "job_id": "26017909",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017909"
+    },
+    "26017933": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Analyst-Data Science",
+      "job_id": "26017933",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017933"
+    },
+    "26017936": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Analyst \u2013 Compliance, Surveillance Investigations",
+      "job_id": "26017936",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017936"
+    },
+    "26011758": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sr AI Engineer II - Enterprise Architecture",
+      "job_id": "26011758",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011758"
+    },
+    "26016215": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Generative AI Research Scientist - Tech R&D",
+      "job_id": "26016215",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016215"
+    },
+    "26017376": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Manager, Business Development \u2013 Commercial Middle Market Acquisition",
+      "job_id": "26017376",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017376"
+    },
+    "26017473": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Paralegal-Legal Affairs",
+      "job_id": "26017473",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017473"
+    },
+    "26017484": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Mgr-Assistant - Sales & Marketing Technology",
+      "job_id": "26017484",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017484"
+    },
+    "26017527": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Analyst-Compliance; Workforce Strategy",
+      "job_id": "26017527",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017527"
+    },
+    "26017536": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Platinum Travel Consultant - Travel & Concierge Experience - Sunrise, FL",
+      "job_id": "26017536",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017536"
+    },
+    "26017563": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Training Manager - Learning & Development, New Hire & Leader",
+      "job_id": "26017563",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017563"
+    },
+    "26017567": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Manager - Pricing",
+      "job_id": "26017567",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017567"
+    },
+    "26017608": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Manager, Global Sanctions \u2013 Technology & Control Oversight",
+      "job_id": "26017608",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017608"
+    },
+    "26017609": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Analyst, Global Sanctions \u2013 Technology & Control Support",
+      "job_id": "26017609",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017609"
+    },
+    "26017636": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sr Manager - Data Governance & Management",
+      "job_id": "26017636",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017636"
+    },
+    "26017672": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Manager Compliance\u2013 GFCC Regulatory Engagement",
+      "job_id": "26017672",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017672"
+    },
+    "26017675": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Analyst-Compliance",
+      "job_id": "26017675",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017675"
+    },
+    "26017722": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Analyst-Compliance",
+      "job_id": "26017722",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017722"
+    },
+    "26017735": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Managers, Risk Management",
+      "job_id": "26017735",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017735"
+    },
+    "26017748": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Software Engineers",
+      "job_id": "26017748",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017748"
+    },
+    "26017822": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Applied AI Product Sr. Manager",
+      "job_id": "26017822",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017822"
+    },
+    "26017824": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Applied AI Product Manager",
+      "job_id": "26017824",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017824"
+    },
+    "26017846": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Director- Data & Experimentation",
+      "job_id": "26017846",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017846"
+    },
+    "26017052": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Director - Network Product Strategy, Governance & Reporting",
+      "job_id": "26017052",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017052"
+    },
+    "26017059": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Analyst - Data Governance & Management",
+      "job_id": "26017059",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017059"
+    },
+    "26017448": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Manager - Risk Management",
+      "job_id": "26017448",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017448"
+    },
+    "26017540": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Manager-RCSA",
+      "job_id": "26017540",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017540"
+    },
+    "26017607": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Director, Solutions Enablement (Processors & U.S. Debit)",
+      "job_id": "26017607",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017607"
+    },
+    "26017653": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Manager - Operations, Insurance Claims",
+      "job_id": "26017653",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017653"
+    },
+    "26015019": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Product Manager - Agentic Commerce",
+      "job_id": "26015019",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015019"
+    },
+    "26015443": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Product Manager - Agentic Commerce Partner Integrations",
+      "job_id": "26015443",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015443"
+    },
+    "26015721": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Manager - Data Science",
+      "job_id": "26015721",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015721"
+    },
+    "26016937": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Software Engineer II",
+      "job_id": "26016937",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016937"
+    },
+    "26017378": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Manager, Business Development \u2013 Commercial Middle Market Acquisition",
+      "job_id": "26017378",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017378"
+    },
+    "26017532": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Director-Digital Product Management",
+      "job_id": "26017532",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017532"
+    },
+    "26017725": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Product Manager \u2013 Agentic AI Experiences",
+      "job_id": "26017725",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017725"
+    },
+    "26013330": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Director, Design Strategy",
+      "job_id": "26013330",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013330"
+    },
+    "26016414": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Financial Analyst",
+      "job_id": "26016414",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016414"
+    },
+    "26016841": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Manager - Digital Product Management",
+      "job_id": "26016841",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016841"
+    },
+    "26016880": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Manager - IT Audit, Data Governance",
+      "job_id": "26016880",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016880"
+    },
+    "26016955": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Senior Analyst Control Management Business Conduct",
+      "job_id": "26016955",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016955"
+    },
+    "26017056": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Director - Operations Risk Management",
+      "job_id": "26017056",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017056"
+    },
+    "26017115": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Vice President, Product Design",
+      "job_id": "26017115",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017115"
+    },
+    "26017392": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Vice President, Cross Platform Delivery",
+      "job_id": "26017392",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017392"
+    },
+    "26017651": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Analyst - Engagement & Change Management",
+      "job_id": "26017651",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017651"
+    },
+    "26016791": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Manager - CyberOps & Assurance",
+      "job_id": "26016791",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016791"
+    },
+    "26017075": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Staff Architect",
+      "job_id": "26017075",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017075"
+    },
+    "26017411": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Director - Cybersecurity - Data Security Automation & AI Engineering",
+      "job_id": "26017411",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017411"
+    },
+    "26017458": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Analyst, Optimized Investment Management",
+      "job_id": "26017458",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017458"
+    },
+    "26017541": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Cybersecurity Engineer II - Data Security",
+      "job_id": "26017541",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017541"
+    },
+    "26017089": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Cyber Risk Manager - Data SME (2nd Line)",
+      "job_id": "26017089",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017089"
+    },
+    "26017356": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Technology Vendor Associate - IT Labor",
+      "job_id": "26017356",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017356"
+    },
+    "26015075": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Sr AI Engineer II - Enterprise Architecture",
+      "job_id": "26015075",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015075"
+    },
+    "26015902": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Analyst, Risk Management - Transaction Monitoring & Customer Risk",
+      "job_id": "26015902",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015902"
+    },
+    "26016679": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Manager, Risk Management - Financial Crimes CoE",
+      "job_id": "26016679",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016679"
+    },
+    "26016681": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Manager, Risk Management - Financial Crimes CoE",
+      "job_id": "26016681",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016681"
+    },
+    "26017079": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Director & Counsel- Prepaid, Deposits & Enterprise Payments",
+      "job_id": "26017079",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017079"
+    },
+    "26016951": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Associate, Technology Operations Engineering",
+      "job_id": "26016951",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016951"
+    },
+    "26014613": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Sr Software Engineer II - Enterprise Architecture",
+      "job_id": "26014613",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014613"
+    },
+    "26015574": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Senior Manager - Digital Product Management",
+      "job_id": "26015574",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015574"
+    },
+    "26011207": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Sr Staff Software Engineer",
+      "job_id": "26011207",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011207"
+    },
+    "26015802": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Staff AI Engineer",
+      "job_id": "26015802",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015802"
+    },
+    "26011980": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Manager - Data Analytics",
+      "job_id": "26011980",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011980"
+    },
+    "26013784": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Senior Agentic AI Engineer II - Global Infrastructure",
+      "job_id": "26013784",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013784"
+    },
+    "26015396": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Pipeline Future - Senior Manager - Digital Product Management Opportunity",
+      "job_id": "26015396",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015396"
+    },
+    "26011763": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Sr AI Engineer I - Enterprise Architecture",
+      "job_id": "26011763",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011763"
+    },
+    "26013268": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Director - Digital Product Management",
+      "job_id": "26013268",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013268"
+    },
+    "26015204": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Sr Manager - Business Architecture -Enterprise Architecture",
+      "job_id": "26015204",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015204"
+    },
+    "26015423": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Data Engineer III",
+      "job_id": "26015423",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015423"
+    },
+    "26015074": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Pipeline - Account Executive, Resy (Future Opportunities)",
+      "job_id": "26015074",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015074"
+    },
+    "26011094": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Senior Manager - Program Management",
+      "job_id": "26011094",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011094"
+    },
+    "26013608": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Senior Software Engineer I",
+      "job_id": "26013608",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013608"
+    },
+    "26014163": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Staff AI Engineer - Enterprise Architecture",
+      "job_id": "26014163",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014163"
+    },
+    "26012950": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Senior Staff AI Engineer - Global Infrastructure",
+      "job_id": "26012950",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012950"
+    },
+    "26009667": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Senior AI Engineer (GenAI/ LLMs/  Agentic)",
+      "job_id": "26009667",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26009667"
+    },
+    "26012915": {
+      "first_seen": 0,
+      "posted": "2026-08-28",
+      "title": "Sr AI Engineer II - Agentic AI",
+      "job_id": "26012915",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012915"
+    },
+    "26008840": {
+      "first_seen": 0,
+      "posted": "2026-07-20",
+      "title": "Sr Agentic AI Engineer I - Global Servicing Technology",
+      "job_id": "26008840",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008840"
+    },
+    "26009446": {
+      "first_seen": 0,
+      "posted": "2026-06-29",
+      "title": "AI Engineer III",
+      "job_id": "26009446",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26009446"
+    }
+  }
+}

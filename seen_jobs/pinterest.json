@@ -1,0 +1,701 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "pinterest"
+  },
+  "jobs": {
+    "8319154": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Business Development, AI Product Partnerships",
+      "job_id": "8319154",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154"
+    },
+    "8444348": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "CAO Transformation Program Manager",
+      "job_id": "8444348",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8444348"
+    },
+    "8399210": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Client Account Manager II, Travel",
+      "job_id": "8399210",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399210"
+    },
+    "8213988": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Data Analytics Engineer II",
+      "job_id": "8213988",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988"
+    },
+    "8414600": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Data Science Manager II, Content",
+      "job_id": "8414600",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414600"
+    },
+    "8384746": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Data Science Manager II, Search Quality & Intelligence",
+      "job_id": "8384746",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384746"
+    },
+    "8027430": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Director Corporate Strategy, Ads",
+      "job_id": "8027430",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8027430"
+    },
+    "8132504": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Director, Engineering",
+      "job_id": "8132504",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8132504"
+    },
+    "8258175": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Director, Machine Learning Engineering, Ads Quality",
+      "job_id": "8258175",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8258175"
+    },
+    "8430338": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Director of Product Management, Safety",
+      "job_id": "8430338",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430338"
+    },
+    "7494656": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Director, Technical Program Management",
+      "job_id": "7494656",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494656"
+    },
+    "8269069": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Engineering Manager II, Database and Indexer Platform",
+      "job_id": "8269069",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8269069"
+    },
+    "8399949": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Engineering Manager II, Observability",
+      "job_id": "8399949",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399949"
+    },
+    "8495523": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "IT Helpdesk Specialist II",
+      "job_id": "8495523",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8495523"
+    },
+    "8219728": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Lead Ads Product Marketing Manager, RMNs & CPG",
+      "job_id": "8219728",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8219728"
+    },
+    "6121450": {
+      "first_seen": 0,
+      "posted": "2024-07-24",
+      "title": "Machine Learning Engineer, Core Engineering",
+      "job_id": "6121450",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121450"
+    },
+    "6121543": {
+      "first_seen": 0,
+      "posted": "2024-07-23",
+      "title": "Machine Learning Engineer, EPD Ads",
+      "job_id": "6121543",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121543"
+    },
+    "7697137": {
+      "first_seen": 0,
+      "posted": "2026-03-10",
+      "title": "Machine Learning Engineer II, Responsible AI",
+      "job_id": "7697137",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7697137"
+    },
+    "8470797": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Manager II, Engineering \u2013 Conversion Ingestion",
+      "job_id": "8470797",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470797"
+    },
+    "8139439": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Manager II, Engineering - Kubernetes Platform",
+      "job_id": "8139439",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8139439"
+    },
+    "8457529": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Manager, Protective Services & Crisis Management",
+      "job_id": "8457529",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8457529"
+    },
+    "8130614": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Marketing Operations Manager (tvScientific)",
+      "job_id": "8130614",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8130614"
+    },
+    "8138097": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Master's Data Science Internship 2027 (USA)",
+      "job_id": "8138097",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097"
+    },
+    "8138090": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Master's Machine Learning Internship 2027 (USA)",
+      "job_id": "8138090",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090"
+    },
+    "8140169": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "PhD Data Science Internship 2027 (USA)",
+      "job_id": "8140169",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169"
+    },
+    "8140140": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "PhD Machine Learning Internship 2027 (USA)",
+      "job_id": "8140140",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140"
+    },
+    "7683977": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Principal Engineer, AI Platform",
+      "job_id": "7683977",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7683977"
+    },
+    "7683981": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Principal Engineer, Big Data Platform",
+      "job_id": "7683981",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7683981"
+    },
+    "8386360": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Principal Machine Learning Engineer, Ads Quality",
+      "job_id": "8386360",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8386360"
+    },
+    "7685466": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Principal Software Engineer, ML & Media Infra",
+      "job_id": "7685466",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7685466"
+    },
+    "8443069": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Product Manager Intern 2027 (USA)",
+      "job_id": "8443069",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069"
+    },
+    "8312674": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Programmatic Ads Sales Lead",
+      "job_id": "8312674",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8312674"
+    },
+    "8129654": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Programmatic Ads Sales Lead",
+      "job_id": "8129654",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8129654"
+    },
+    "8214783": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Sales Analytics Intern 2027 (USA)",
+      "job_id": "8214783",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214783"
+    },
+    "8474621": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Sales Financial Analyst II",
+      "job_id": "8474621",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8474621"
+    },
+    "8130619": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sales Strategy & Operations Lead (tvScientific)",
+      "job_id": "8130619",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8130619"
+    },
+    "8368950": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Senior Technical Program Manager, Infrastructure",
+      "job_id": "8368950",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8368950"
+    },
+    "8227344": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Software Engineer II, EPD Ads",
+      "job_id": "8227344",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8227344"
+    },
+    "8443043": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Software Engineer Intern, AI Enablement (USA)",
+      "job_id": "8443043",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043"
+    },
+    "7656243": {
+      "first_seen": 0,
+      "posted": "2026-02-25",
+      "title": "Sr. Client Account Manager, Financial Services",
+      "job_id": "7656243",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7656243"
+    },
+    "8331469": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Sr. Client Account Manager, Financial Services",
+      "job_id": "8331469",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8331469"
+    },
+    "8233213": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Sr. Client Account Manager, Luxury Fashion",
+      "job_id": "8233213",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8233213"
+    },
+    "8347744": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Sr. Client Account Manager, Walmart",
+      "job_id": "8347744",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8347744"
+    },
+    "8438893": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Client Partner, Restaurant",
+      "job_id": "8438893",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8438893"
+    },
+    "8280215": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Sr. Communications Lead, Product & Consumer Communications",
+      "job_id": "8280215",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8280215"
+    },
+    "8413811": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr. Counsel",
+      "job_id": "8413811",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8413811"
+    },
+    "8402791": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Sr. Counsel - Product, Engineering & AI",
+      "job_id": "8402791",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402791"
+    },
+    "8280111": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Sr. Data Scientist, Performance Marketing",
+      "job_id": "8280111",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8280111"
+    },
+    "8226882": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Sr. Industry Manager, Fashion",
+      "job_id": "8226882",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8226882"
+    },
+    "8442775": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Sr. Industry Manager, Food",
+      "job_id": "8442775",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8442775"
+    },
+    "8234110": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Sr. Lead Counsel, Labor & Employment",
+      "job_id": "8234110",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234110"
+    },
+    "8454917": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Lead Project & Program Manager",
+      "job_id": "8454917",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8454917"
+    },
+    "6121464": {
+      "first_seen": 0,
+      "posted": "2024-07-24",
+      "title": "Sr. Machine Learning Engineer, Core Engineering",
+      "job_id": "6121464",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121464"
+    },
+    "6121551": {
+      "first_seen": 0,
+      "posted": "2024-07-23",
+      "title": "Sr. Machine Learning Engineer, EPD Ads",
+      "job_id": "6121551",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121551"
+    },
+    "8015504": {
+      "first_seen": 0,
+      "posted": "2026-08-04",
+      "title": "Sr. Manager, Machine Learning Engineering-Applied Research",
+      "job_id": "8015504",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015504"
+    },
+    "8434999": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. People Tech Specialist",
+      "job_id": "8434999",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8434999"
+    },
+    "8427652": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. People Tech Specialist, Knowledge & Employee Self-Service",
+      "job_id": "8427652",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8427652"
+    },
+    "8249279": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Sr. Product Designer - Measurement, Data, & AI",
+      "job_id": "8249279",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8249279"
+    },
+    "7770970": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Sr. Product Manager, Ads Quality Delivery",
+      "job_id": "7770970",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7770970"
+    },
+    "8238389": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Sr. Product Manager, Data and Signals Intelligence",
+      "job_id": "8238389",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8238389"
+    },
+    "8402429": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Sr. Software Engineer, Big Data, tvScientific",
+      "job_id": "8402429",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429"
+    },
+    "8231071": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Sr Software Engineer, EPD Ads",
+      "job_id": "8231071",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8231071"
+    },
+    "8464429": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Sr. Staff Machine Learning Engineer, Growth Science",
+      "job_id": "8464429",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8464429"
+    },
+    "7986197": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Sr. Staff Product Manager, Ads Quality Ranking",
+      "job_id": "7986197",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7986197"
+    },
+    "7577227": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Sr. Staff Software Engineer, AI Platform",
+      "job_id": "7577227",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7577227"
+    },
+    "7746946": {
+      "first_seen": 0,
+      "posted": "2026-04-09",
+      "title": "Sr. Staff Software Engineer, Data Product Platform",
+      "job_id": "7746946",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7746946"
+    },
+    "8244282": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Sr. Staff Software Engineer - Delivery Retrieval Infrastructure",
+      "job_id": "8244282",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244282"
+    },
+    "7770946": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Sr. Staff Software Engineer, Notifications & Growth Platform",
+      "job_id": "7770946",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7770946"
+    },
+    "8458036": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sr. Staff Technical Program Manager, Infrastructure",
+      "job_id": "8458036",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8458036"
+    },
+    "8208419": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Sr. Technical Program Manager, Ads Delivery Infrastructure",
+      "job_id": "8208419",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8208419"
+    },
+    "8015362": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Sr. UX Engineer",
+      "job_id": "8015362",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015362"
+    },
+    "7987856": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Staff Data Scientist, Trust and Safety",
+      "job_id": "7987856",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7987856"
+    },
+    "8015543": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Staff Machine Learning Engineer",
+      "job_id": "8015543",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015543"
+    },
+    "8240355": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Staff Machine Learning Engineer",
+      "job_id": "8240355",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355"
+    },
+    "8238679": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Staff Machine Learning Engineer, Ads Bidding & Pacing",
+      "job_id": "8238679",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8238679"
+    },
+    "8354411": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Staff Machine Learning Engineer, Ads Lightweight Ranking",
+      "job_id": "8354411",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8354411"
+    },
+    "8268923": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Staff Machine Learning Engineer, Content Understanding",
+      "job_id": "8268923",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268923"
+    },
+    "8279563": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Staff Machine Learning Engineer, Homefeed",
+      "job_id": "8279563",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8279563"
+    },
+    "8346516": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Staff Machine Learning Engineer, Homefeed & Search Quality",
+      "job_id": "8346516",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8346516"
+    },
+    "8302281": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Staff Motion Designer, Design Innovation",
+      "job_id": "8302281",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8302281"
+    },
+    "7985302": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Staff Product Manager, Ads Quality Ranking",
+      "job_id": "7985302",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7985302"
+    },
+    "8357828": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Staff Product Manager, Privacy",
+      "job_id": "8357828",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828"
+    },
+    "8230775": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Staff Security Software Engineer, Detection & Response",
+      "job_id": "8230775",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8230775"
+    },
+    "8262940": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Staff Software Engineer",
+      "job_id": "8262940",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8262940"
+    },
+    "8131793": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Staff Software Engineer, App Promotion",
+      "job_id": "8131793",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8131793"
+    },
+    "7832348": {
+      "first_seen": 0,
+      "posted": "2026-05-07",
+      "title": "Staff Software Engineer, Batch Processing Platform",
+      "job_id": "7832348",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7832348"
+    },
+    "7437356": {
+      "first_seen": 0,
+      "posted": "2025-12-17",
+      "title": "Staff Software Engineer, Big Data Storage",
+      "job_id": "7437356",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7437356"
+    },
+    "8400917": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Staff Software Engineer, Content Team",
+      "job_id": "8400917",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8400917"
+    },
+    "8336944": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Staff Software Engineer, Delivery Infrastructure",
+      "job_id": "8336944",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336944"
+    },
+    "7990090": {
+      "first_seen": 0,
+      "posted": "2026-06-30",
+      "title": "Staff Software Engineer, Edge",
+      "job_id": "7990090",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7990090"
+    },
+    "8162539": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Staff Software Engineer, Infrastructure Data Engineering",
+      "job_id": "8162539",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8162539"
+    },
+    "8015346": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Staff Software, Engineering \u2013 Analytics Engineering, Core Data Science",
+      "job_id": "8015346",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015346"
+    },
+    "8046838": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Staff Software Engineer, Service Configuration Deployments",
+      "job_id": "8046838",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8046838"
+    },
+    "8055266": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Staff Software Engineer, Serving Infrastructure",
+      "job_id": "8055266",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8055266"
+    },
+    "8359577": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Staff Systems Engineer, People Data",
+      "job_id": "8359577",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577"
+    },
+    "8328631": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Staff Technical Program Manager, Compliance",
+      "job_id": "8328631",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8328631"
+    },
+    "8209014": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Staff Technical Program Manager, Data Engineering",
+      "job_id": "8209014",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8209014"
+    },
+    "8369211": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Technical Program Manager II",
+      "job_id": "8369211",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8369211"
+    },
+    "8140217": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "UX Quantitative Research Intern (USA)",
+      "job_id": "8140217",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217"
+    }
+  }
+}

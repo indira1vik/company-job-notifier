@@ -1,0 +1,2031 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "dell"
+  },
+  "jobs": {
+    "303228": {
+      "first_seen": 0,
+      "posted": "2026-12-19",
+      "title": "Technical Staff, Software Engineer - IT",
+      "job_id": "303228",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303228"
+    },
+    "293591": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Field Service Engineer 2- Memphis, TN",
+      "job_id": "293591",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/293591"
+    },
+    "296213": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Product and Solutions Sales Specialist 4",
+      "job_id": "296213",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296213"
+    },
+    "300955": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Technical Staff, Storage Architect",
+      "job_id": "300955",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300955"
+    },
+    "301337": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Advisory Forward Deployed Engineer \u2013 AI Strategist",
+      "job_id": "301337",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301337"
+    },
+    "301297": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Forward Deployed Engineer \u2013 AI Architect",
+      "job_id": "301297",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301297"
+    },
+    "301245": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "S8 - C Zone Advisory AI Data Specialist (FDE Unit)",
+      "job_id": "301245",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301245"
+    },
+    "302093": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Applied Data Scientist, User Insights",
+      "job_id": "302093",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302093"
+    },
+    "303245": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Software Senior Principal Engineer",
+      "job_id": "303245",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303245"
+    },
+    "303309": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Advisor, Services Project/Program Management",
+      "job_id": "303309",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303309"
+    },
+    "304402": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Agent Ops, Technical Product Management (Forward Deployed Engineer)",
+      "job_id": "304402",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304402"
+    },
+    "301007": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Principal Systems Development Engineer",
+      "job_id": "301007",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301007"
+    },
+    "301010": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Principal Systems Development Engineer",
+      "job_id": "301010",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301010"
+    },
+    "303277": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Advisor, Services Project/Program Management",
+      "job_id": "303277",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303277"
+    },
+    "303299": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Principal Onsite Service Engineer - AI Data Center - Brownsville, Texas",
+      "job_id": "303299",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303299"
+    },
+    "303273": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Consultant, Services Project/Program Management",
+      "job_id": "303273",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303273"
+    },
+    "293920": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr. Principal Engineer, Mechanical Architect for PC Notebooks",
+      "job_id": "293920",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/293920"
+    },
+    "295836": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Thermal Senior Principal Engineer",
+      "job_id": "295836",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/295836"
+    },
+    "296703": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Integration Support - Federal Customer",
+      "job_id": "296703",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296703"
+    },
+    "297073": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Electrical Senior Engineer \u2013 Cables & Optics",
+      "job_id": "297073",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297073"
+    },
+    "298025": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Field Service Engineer 2",
+      "job_id": "298025",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298025"
+    },
+    "301664": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Customer Engineer, Senior Principal Hardware Engineer",
+      "job_id": "301664",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301664"
+    },
+    "301699": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "OpenBMC Dev Engineer - Principal Systems Dev Engineer",
+      "job_id": "301699",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301699"
+    },
+    "302425": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Software Principal Engineer",
+      "job_id": "302425",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302425"
+    },
+    "302422": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Principal Systems Development Engineer",
+      "job_id": "302422",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302422"
+    },
+    "302420": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Principal Systems Development Engineer",
+      "job_id": "302420",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302420"
+    },
+    "302556": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Consultant, Commodity Management",
+      "job_id": "302556",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302556"
+    },
+    "303397": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "AI Product Manager",
+      "job_id": "303397",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303397"
+    },
+    "303396": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "AI Engineer",
+      "job_id": "303396",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303396"
+    },
+    "304000": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Principal Engineering Technologist",
+      "job_id": "304000",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304000"
+    },
+    "304043": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Principal Engineering Technologist",
+      "job_id": "304043",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304043"
+    },
+    "292008": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Firmware Senior Principal Engineer \u2013 System Development",
+      "job_id": "292008",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/292008"
+    },
+    "293023": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Platform Lead Design Engineer - Network Switch",
+      "job_id": "293023",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/293023"
+    },
+    "299380": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Software Principal Engineer / Web App Developer",
+      "job_id": "299380",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299380"
+    },
+    "299386": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Software Principal Engineer",
+      "job_id": "299386",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299386"
+    },
+    "301672": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Principal Systems Development Engineer",
+      "job_id": "301672",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301672"
+    },
+    "301692": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Consultant, Technical Program Management",
+      "job_id": "301692",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301692"
+    },
+    "301693": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Advisor, Engineering Project Management",
+      "job_id": "301693",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301693"
+    },
+    "301847": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Platform Lead Design Engineer - Network Switch",
+      "job_id": "301847",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301847"
+    },
+    "301895": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Principal Systems Development Engineer",
+      "job_id": "301895",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301895"
+    },
+    "302214": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Technical Staff, Mechanical Engineering Technologist",
+      "job_id": "302214",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302214"
+    },
+    "302965": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Advisor, Engineering Project Management",
+      "job_id": "302965",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302965"
+    },
+    "303007": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Advisor, Engineering Project Management",
+      "job_id": "303007",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303007"
+    },
+    "303219": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Consultant, Business Operations",
+      "job_id": "303219",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303219"
+    },
+    "303286": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Consultant, Account Services Management",
+      "job_id": "303286",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303286"
+    },
+    "303398": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "AI Product Manager",
+      "job_id": "303398",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303398"
+    },
+    "303634": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Account Manager 1, Inside Sales",
+      "job_id": "303634",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303634"
+    },
+    "303971": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Consultant, Account Services Management - West Virginia",
+      "job_id": "303971",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303971"
+    },
+    "303921": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Technical Support Engineer 2",
+      "job_id": "303921",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303921"
+    },
+    "304041": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Principal Systems Development Engineer/Technical Program Manager (Custom Data Center Solutions)",
+      "job_id": "304041",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304041"
+    },
+    "304111": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Consultant, Account Services Management- Vega, Texas",
+      "job_id": "304111",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304111"
+    },
+    "304086": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior AI Server Product Manager",
+      "job_id": "304086",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304086"
+    },
+    "304459": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Project Manager",
+      "job_id": "304459",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304459"
+    },
+    "304462": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Principal Consultant - AI Infrastructure Services",
+      "job_id": "304462",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304462"
+    },
+    "296275": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Quality Assurance Engineer",
+      "job_id": "296275",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296275"
+    },
+    "301591": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Software Senior Principal Engineer",
+      "job_id": "301591",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301591"
+    },
+    "302700": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Advisor, Procurement",
+      "job_id": "302700",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302700"
+    },
+    "303256": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Director, Data Science",
+      "job_id": "303256",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303256"
+    },
+    "303302": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Software Principal Engineers / Technical Staff, Networking",
+      "job_id": "303302",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303302"
+    },
+    "303264": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Advisor, Data Science",
+      "job_id": "303264",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303264"
+    },
+    "303336": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Software Senior Principal Engineers, Network Security",
+      "job_id": "303336",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303336"
+    },
+    "303263": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Consultant, Data Engineering",
+      "job_id": "303263",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303263"
+    },
+    "303339": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Principal Software Engineers, Platform",
+      "job_id": "303339",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303339"
+    },
+    "304438": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Product Manager, AI Networking Solutions and Operations",
+      "job_id": "304438",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304438"
+    },
+    "303467": {
+      "first_seen": 0,
+      "posted": "2026-12-13",
+      "title": "Principal Engineer, Field Service - Brownsville, Texas",
+      "job_id": "303467",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303467"
+    },
+    "303464": {
+      "first_seen": 0,
+      "posted": "2026-12-13",
+      "title": "Principal Engineer, Field Service - Barstow, Texas",
+      "job_id": "303464",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303464"
+    },
+    "303424": {
+      "first_seen": 0,
+      "posted": "2026-12-13",
+      "title": "Principal Engineer, Field Service - Vega, Texas",
+      "job_id": "303424",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303424"
+    },
+    "303469": {
+      "first_seen": 0,
+      "posted": "2026-12-13",
+      "title": "Principal Engineer, Field Service - Weld County, Colorado",
+      "job_id": "303469",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303469"
+    },
+    "303470": {
+      "first_seen": 0,
+      "posted": "2026-12-13",
+      "title": "Principal Engineer, Field Service  - Brownsville, Texas",
+      "job_id": "303470",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303470"
+    },
+    "303465": {
+      "first_seen": 0,
+      "posted": "2026-12-13",
+      "title": "Principal Engineer, Field Service - Brownsville, Texas",
+      "job_id": "303465",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303465"
+    },
+    "303468": {
+      "first_seen": 0,
+      "posted": "2026-12-13",
+      "title": "Principal Engineer, Field Service - Paul's Valley, Oklahoma",
+      "job_id": "303468",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303468"
+    },
+    "301203": {
+      "first_seen": 0,
+      "posted": "2026-12-12",
+      "title": "AI Customer Product Manager",
+      "job_id": "301203",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301203"
+    },
+    "303429": {
+      "first_seen": 0,
+      "posted": "2026-12-12",
+      "title": "Senior Project Manager - AI Infrastructure Deployment",
+      "job_id": "303429",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303429"
+    },
+    "297589": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Principal Engineer, Solutions Architecture",
+      "job_id": "297589",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297589"
+    },
+    "299999": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Analyst, Technical Program Management \u2014 AI Delivery and Enablement",
+      "job_id": "299999",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299999"
+    },
+    "300003": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Analyst, Technical Program Management \u2014 AI Delivery and Enablement",
+      "job_id": "300003",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300003"
+    },
+    "303024": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Supply Management",
+      "job_id": "303024",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303024"
+    },
+    "303106": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Advisor, Services Project/Program Management",
+      "job_id": "303106",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303106"
+    },
+    "303427": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Principal Engineer, Field Service - Vega, Texas",
+      "job_id": "303427",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303427"
+    },
+    "303428": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Product and Solutions Sales Specialist 4",
+      "job_id": "303428",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303428"
+    },
+    "304042": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Consultant, Account Services Management",
+      "job_id": "304042",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304042"
+    },
+    "300228": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Field Service Engineer 2",
+      "job_id": "300228",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300228"
+    },
+    "301205": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior AI Customer Product Manager",
+      "job_id": "301205",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301205"
+    },
+    "301246": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "AI Server, Product Manager",
+      "job_id": "301246",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301246"
+    },
+    "301625": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Electrical Engineering Technician 5",
+      "job_id": "301625",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301625"
+    },
+    "301608": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Principal Systems Development Engineer",
+      "job_id": "301608",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301608"
+    },
+    "302702": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Consultant, Commodity Management",
+      "job_id": "302702",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302702"
+    },
+    "302703": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Advisor, Commodity Management",
+      "job_id": "302703",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302703"
+    },
+    "303265": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Software Engineer for Infrastructure Automation - IT",
+      "job_id": "303265",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303265"
+    },
+    "303323": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Project Manager - AI Infrastructure Deployment",
+      "job_id": "303323",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303323"
+    },
+    "303330": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Project Manager - AI Infrastructure Deployment",
+      "job_id": "303330",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303330"
+    },
+    "303271": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Project Manager - AI Infrastructure Deployment",
+      "job_id": "303271",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303271"
+    },
+    "303333": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Principal Software Engineer \u2013 Agentic AI Development-IT",
+      "job_id": "303333",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303333"
+    },
+    "303312": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Technical Staff, Software Engineer IT- Incentive Compensation",
+      "job_id": "303312",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303312"
+    },
+    "303308": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Principal Software Engineer IT - Incentive Compensation",
+      "job_id": "303308",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303308"
+    },
+    "303328": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Project Manager - AI Infrastructure Deployment",
+      "job_id": "303328",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303328"
+    },
+    "303321": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Program Manager, AI Infrastructure Deployment",
+      "job_id": "303321",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303321"
+    },
+    "303578": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Factory Support, Hardware Principal Engineer",
+      "job_id": "303578",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303578"
+    },
+    "304051": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Manager 1, Production Operations",
+      "job_id": "304051",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304051"
+    },
+    "299127": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "AI Evangelist / Product Management / Unstructured Storage",
+      "job_id": "299127",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299127"
+    },
+    "300665": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Consultant, Product Management ( Unstructured Storage and AI)",
+      "job_id": "300665",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300665"
+    },
+    "300667": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "AI Evangelist / Product Management / Unstructured Storage",
+      "job_id": "300667",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300667"
+    },
+    "300966": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Technical Staff, Thermal Architect",
+      "job_id": "300966",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300966"
+    },
+    "300959": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Technical Staff, Thermal Architect",
+      "job_id": "300959",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300959"
+    },
+    "301029": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Consultant, AI Product Evangelist / Product Management",
+      "job_id": "301029",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301029"
+    },
+    "301212": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Technical Program Manager, Infrastructure Solutions",
+      "job_id": "301212",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301212"
+    },
+    "301145": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Technical Staff, Network Architect",
+      "job_id": "301145",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301145"
+    },
+    "301707": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "System Dev Engineer",
+      "job_id": "301707",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301707"
+    },
+    "302212": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Technical Staff, Network Architect",
+      "job_id": "302212",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302212"
+    },
+    "302545": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Consultant, Commodity Management",
+      "job_id": "302545",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302545"
+    },
+    "302558": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Advisor, Commodity Management",
+      "job_id": "302558",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302558"
+    },
+    "302557": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Consultant, Commodity Management",
+      "job_id": "302557",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302557"
+    },
+    "302620": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Consultant, Account Services Management",
+      "job_id": "302620",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302620"
+    },
+    "303337": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Engineer, Service Delivery",
+      "job_id": "303337",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303337"
+    },
+    "303241": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Principal Engineer, Service Delivery",
+      "job_id": "303241",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303241"
+    },
+    "303431": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Consultant, IT Architecture",
+      "job_id": "303431",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303431"
+    },
+    "293668": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Principal Electrical Engineering Technologist",
+      "job_id": "293668",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/293668"
+    },
+    "303332": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Software Engineer - IT",
+      "job_id": "303332",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303332"
+    },
+    "303444": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Consultant Solutions Architecture",
+      "job_id": "303444",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303444"
+    },
+    "303959": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Consultant, Product Management SONiC and Fabric Management",
+      "job_id": "303959",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303959"
+    },
+    "304022": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Onsite Service Engineer - AI Data Center",
+      "job_id": "304022",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304022"
+    },
+    "304044": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Principal Onsite Service Engineer - AI Data Center",
+      "job_id": "304044",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304044"
+    },
+    "304119": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "AI Server, Senior Product Manager",
+      "job_id": "304119",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304119"
+    },
+    "304079": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Product Manager, AI Networking Solutions and Operations",
+      "job_id": "304079",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304079"
+    },
+    "291128": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Regulatory Compliance Principal Engineer Liquid Cooling",
+      "job_id": "291128",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/291128"
+    },
+    "299300": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Global Operations Procurement Supply Chain Co-op Intern",
+      "job_id": "299300",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299300"
+    },
+    "300030": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Unified Comms Engineer - Federal Customer",
+      "job_id": "300030",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300030"
+    },
+    "300909": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Technical Staff, Storage Architect",
+      "job_id": "300909",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300909"
+    },
+    "300956": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Technical Staff, Storage Architect",
+      "job_id": "300956",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300956"
+    },
+    "301167": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Technical Staff, Data Center Architect",
+      "job_id": "301167",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301167"
+    },
+    "301159": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Technical Staff, Data Center Architect",
+      "job_id": "301159",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301159"
+    },
+    "301698": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "System Engineer - Senior Principal Hardware Engineer",
+      "job_id": "301698",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301698"
+    },
+    "302581": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Consultant, Commodity Management",
+      "job_id": "302581",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302581"
+    },
+    "303456": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Consultant, Services Project/Program Management",
+      "job_id": "303456",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303456"
+    },
+    "295656": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Principal Reliability Engineer",
+      "job_id": "295656",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/295656"
+    },
+    "295755": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Principal Mechanical Engineer (Product Design & Integration)",
+      "job_id": "295755",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/295755"
+    },
+    "295828": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Principal Mechanical Engineer (Product Design & Integration)",
+      "job_id": "295828",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/295828"
+    },
+    "300013": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Strategic Project Manager, Voice of Customer",
+      "job_id": "300013",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300013"
+    },
+    "301199": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior AI Server Product Manager",
+      "job_id": "301199",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301199"
+    },
+    "301139": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Technical Staff, Network Architect",
+      "job_id": "301139",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301139"
+    },
+    "301195": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "AI Server Product Manager",
+      "job_id": "301195",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301195"
+    },
+    "301202": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "AI Server Product Manager",
+      "job_id": "301202",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301202"
+    },
+    "304030": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Onsite Service Engineer - AI Data Center - Vega, Texas",
+      "job_id": "304030",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304030"
+    },
+    "294001": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Principal Electrical Systems Architect (Next Gen Laptop Platforms)",
+      "job_id": "294001",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/294001"
+    },
+    "296573": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Quality Engineer 1",
+      "job_id": "296573",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296573"
+    },
+    "297957": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Technical Staff, Platform Architect",
+      "job_id": "297957",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297957"
+    },
+    "301211": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Technical Program Manager, Infrastructure Solutions",
+      "job_id": "301211",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301211"
+    },
+    "301609": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Customer Interface - Senior Principal Hardware Engineer",
+      "job_id": "301609",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301609"
+    },
+    "301671": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "System Engineer - Senior Principal Hardware Engineer",
+      "job_id": "301671",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301671"
+    },
+    "301662": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Customer Engineer - Principal Hardware Engineer",
+      "job_id": "301662",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301662"
+    },
+    "301850": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Hardware Senior Principal Systems Lead Engineer",
+      "job_id": "301850",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301850"
+    },
+    "301854": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Hardware Principal Systems Lead Engineer",
+      "job_id": "301854",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301854"
+    },
+    "302208": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Hardware Engineer",
+      "job_id": "302208",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302208"
+    },
+    "302941": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Customer Interface - Principal Hardware Engineer",
+      "job_id": "302941",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302941"
+    },
+    "303822": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Technical Support Engineer 2 -  Round Rock, Texas",
+      "job_id": "303822",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303822"
+    },
+    "292706": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Principal Systems Development Engineer",
+      "job_id": "292706",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/292706"
+    },
+    "300960": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Technical Staff, Thermal Architect",
+      "job_id": "300960",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300960"
+    },
+    "294442": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Principal Signal Integrity Engineer",
+      "job_id": "294442",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/294442"
+    },
+    "294986": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Principal Systems Development Engineer",
+      "job_id": "294986",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/294986"
+    },
+    "299320": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Technical Staff, Technical Marketing",
+      "job_id": "299320",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299320"
+    },
+    "299385": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Consultant, Technical Program Management",
+      "job_id": "299385",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299385"
+    },
+    "299688": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Principal Mechanical Engineer (Rack Portfolio Development)",
+      "job_id": "299688",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299688"
+    },
+    "301172": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Product Management Consultant, Dell Networking - Racks",
+      "job_id": "301172",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301172"
+    },
+    "301210": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Validation Senior Principal Software Engineer",
+      "job_id": "301210",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301210"
+    },
+    "301174": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Product Management Consultant, Dell Networking - Switches",
+      "job_id": "301174",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301174"
+    },
+    "301611": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Principal Concept Architect, Hardware Engineering",
+      "job_id": "301611",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301611"
+    },
+    "301690": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Principal Electrical Engineer",
+      "job_id": "301690",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301690"
+    },
+    "293604": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Electrical Systems Senior Principal Engineer",
+      "job_id": "293604",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/293604"
+    },
+    "295005": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Senior Electrical Engineer",
+      "job_id": "295005",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/295005"
+    },
+    "296327": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Senior Advisor, Cybersecurity Engineering & Operations",
+      "job_id": "296327",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296327"
+    },
+    "297058": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Digital Support Self-Serve Senior Strategic Consultant",
+      "job_id": "297058",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297058"
+    },
+    "297384": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Messaging and Streaming Platform Engineer",
+      "job_id": "297384",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297384"
+    },
+    "299182": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Electrical Engineer 1 -Power",
+      "job_id": "299182",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299182"
+    },
+    "300034": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Interactive Visual Design Senior Engineer",
+      "job_id": "300034",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300034"
+    },
+    "300911": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Technical Staff, Storage Architect",
+      "job_id": "300911",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300911"
+    },
+    "300974": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Technical Staff, Platform Architect",
+      "job_id": "300974",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300974"
+    },
+    "300952": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Technical Staff, Storage Architect",
+      "job_id": "300952",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300952"
+    },
+    "300973": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Technical Staff, Platform Architect",
+      "job_id": "300973",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300973"
+    },
+    "301162": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Technical Staff, Data Center Architect",
+      "job_id": "301162",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301162"
+    },
+    "301163": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Technical Staff, Data Center Architect",
+      "job_id": "301163",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301163"
+    },
+    "301364": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Technical Marketing Engineer \u2013 Senior Principal Engineering Technologist, HPC & AI",
+      "job_id": "301364",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301364"
+    },
+    "301366": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Technical Marketing Engineer \u2013 Rack-Scale Infrastructure & Customer Demonstrations",
+      "job_id": "301366",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301366"
+    },
+    "301489": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Technical Staff, Network Architect",
+      "job_id": "301489",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301489"
+    },
+    "301622": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Senior Principal, Test Technician",
+      "job_id": "301622",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301622"
+    },
+    "300111": {
+      "first_seen": 0,
+      "posted": "2026-11-27",
+      "title": "Senior Principal Engineer - Liquid Cooling & AI Infrastructure",
+      "job_id": "300111",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300111"
+    },
+    "303088": {
+      "first_seen": 0,
+      "posted": "2026-11-27",
+      "title": "Principal Systems Development Engineer",
+      "job_id": "303088",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303088"
+    },
+    "299998": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "SOC Operator - Federal Customer (Chantilly, VA)",
+      "job_id": "299998",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299998"
+    },
+    "301709": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Senior Principal\u00a0Systems Development Engineer",
+      "job_id": "301709",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301709"
+    },
+    "301704": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Systems Principal Engineer",
+      "job_id": "301704",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301704"
+    },
+    "295153": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Product Management \u2013 Memory Commodity Planning",
+      "job_id": "295153",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/295153"
+    },
+    "299860": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Staff Technologist-AI Architect",
+      "job_id": "299860",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299860"
+    },
+    "300549": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "AI Product Manager",
+      "job_id": "300549",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300549"
+    },
+    "300907": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Technical Staff, Storage Architect",
+      "job_id": "300907",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300907"
+    },
+    "301175": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "System Management PdM",
+      "job_id": "301175",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301175"
+    },
+    "301313": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Product Manager - Security Planning",
+      "job_id": "301313",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301313"
+    },
+    "301307": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Senior Product Management - Storage Solutions Portfolio Planner",
+      "job_id": "301307",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301307"
+    },
+    "300080": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Principal Engineer, Service Delivery - Networking",
+      "job_id": "300080",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300080"
+    },
+    "301713": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Senior Systems Development Engineer",
+      "job_id": "301713",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301713"
+    },
+    "302039": {
+      "first_seen": 0,
+      "posted": "2026-11-21",
+      "title": "Principal Systems Development Engineer",
+      "job_id": "302039",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302039"
+    },
+    "300703": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Principal Systems Development Engineer",
+      "job_id": "300703",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300703"
+    },
+    "301844": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Cable & Optics Senior Principal Electrical Engineer",
+      "job_id": "301844",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301844"
+    },
+    "301836": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Cable & Optics Senior Principal Electrical Engineer",
+      "job_id": "301836",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301836"
+    },
+    "295958": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Principal Software Engineer \u2013 DevSecOps",
+      "job_id": "295958",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/295958"
+    },
+    "301648": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Mechanical Principal Engineer",
+      "job_id": "301648",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301648"
+    },
+    "300910": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Technical Staff, Storage Architect",
+      "job_id": "300910",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300910"
+    },
+    "300972": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Technical Staff, Platform Architect",
+      "job_id": "300972",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300972"
+    },
+    "300964": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Technical Staff, Thermal Architect",
+      "job_id": "300964",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300964"
+    },
+    "300953": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Technical Staff, Storage Architect",
+      "job_id": "300953",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300953"
+    },
+    "301165": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Technical Staff, Data Center Architect",
+      "job_id": "301165",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301165"
+    },
+    "301161": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Technical Staff, Data Center Architect",
+      "job_id": "301161",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301161"
+    },
+    "301148": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Technical Staff, Network Architect",
+      "job_id": "301148",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301148"
+    },
+    "302215": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Technical Staff, AI Architect",
+      "job_id": "302215",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302215"
+    },
+    "302716": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Inside Product Specialist - Early Career",
+      "job_id": "302716",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302716"
+    },
+    "300928": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Corporate Human Rights Specialist",
+      "job_id": "300928",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300928"
+    },
+    "300975": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Technical Staff, Platform Architect",
+      "job_id": "300975",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300975"
+    },
+    "300006": {
+      "first_seen": 0,
+      "posted": "2026-11-15",
+      "title": "Deployment Engineer - Federal Customer",
+      "job_id": "300006",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300006"
+    },
+    "292815": {
+      "first_seen": 0,
+      "posted": "2026-11-14",
+      "title": "Principal Systems Development Engineer",
+      "job_id": "292815",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/292815"
+    },
+    "298503": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Senior Consultant, Strategic Business Development",
+      "job_id": "298503",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298503"
+    },
+    "300345": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Technical Staff, Hardware Engineering - AI Server Systems",
+      "job_id": "300345",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300345"
+    },
+    "301043": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Senior Principal Mechanical Engineer (Modular Data Center Architecture)",
+      "job_id": "301043",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301043"
+    },
+    "301351": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Long Range Server Planning",
+      "job_id": "301351",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301351"
+    },
+    "292859": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Systems Development Engineer 2",
+      "job_id": "292859",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/292859"
+    },
+    "298750": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Principal Thermal Engineer",
+      "job_id": "298750",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298750"
+    },
+    "301193": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Core Compute Customer PDM",
+      "job_id": "301193",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301193"
+    },
+    "301187": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Core Compute Customer PDM",
+      "job_id": "301187",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301187"
+    },
+    "302193": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Manufacturing Engineer",
+      "job_id": "302193",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302193"
+    },
+    "293523": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Program Security Officer - Defense and Intelligence Security Team",
+      "job_id": "293523",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/293523"
+    },
+    "297421": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Senior Advisor, Data Science",
+      "job_id": "297421",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297421"
+    },
+    "300347": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Principal Engineer, Technical Support",
+      "job_id": "300347",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300347"
+    },
+    "301552": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Server Lab Infrastructure Principal Engineer",
+      "job_id": "301552",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301552"
+    },
+    "295179": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Senior Principal Electrical Systems Architect",
+      "job_id": "295179",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/295179"
+    },
+    "297379": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Oracle Database Automation Engineer",
+      "job_id": "297379",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297379"
+    },
+    "R288068": {
+      "first_seen": 0,
+      "posted": "2026-11-01",
+      "title": "Mechanical Principal Engineer",
+      "job_id": "R288068",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/R288068"
+    },
+    "294441": {
+      "first_seen": 0,
+      "posted": "2026-11-01",
+      "title": "Technical Staff, Engineering Technologist (Signal Integrity)",
+      "job_id": "294441",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/294441"
+    },
+    "296040": {
+      "first_seen": 0,
+      "posted": "2026-11-01",
+      "title": "Mechanical Senior Engineer",
+      "job_id": "296040",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296040"
+    },
+    "301824": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Electrical Senior Principal Engineer",
+      "job_id": "301824",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301824"
+    },
+    "300873": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Principal AI PC Performance Architect",
+      "job_id": "300873",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300873"
+    },
+    "300870": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Senior Principal AI PC Performance Architect",
+      "job_id": "300870",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300870"
+    },
+    "300867": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Senior Principal AI PC Performance Architect",
+      "job_id": "300867",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300867"
+    },
+    "300876": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Principal AI PC Performance Architect",
+      "job_id": "300876",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300876"
+    },
+    "296612": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Security Engineer - Federal Customer",
+      "job_id": "296612",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296612"
+    },
+    "295505": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Sr. Consultant Machine Learning & Knowledge Graph Engineer",
+      "job_id": "295505",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/295505"
+    },
+    "300359": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Principal Engineer, Field Service, Denver, Colorado",
+      "job_id": "300359",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300359"
+    },
+    "300357": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Principal Engineer, Field Service - Warren, Ohio",
+      "job_id": "300357",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300357"
+    },
+    "300474": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Principal Engineer, Field Service - Denton, Texas",
+      "job_id": "300474",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300474"
+    },
+    "300473": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Principal Engineer, Field Service - Afton, Texas",
+      "job_id": "300473",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300473"
+    },
+    "301484": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Thermal Principal Engineer",
+      "job_id": "301484",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301484"
+    },
+    "299171": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "PCB Librarian / eCAD Library Engineer",
+      "job_id": "299171",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299171"
+    },
+    "299124": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Senior HPC Principal Engineer, Solutions Architecture",
+      "job_id": "299124",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299124"
+    },
+    "299122": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Deployment Engineer - Federal Customer",
+      "job_id": "299122",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299122"
+    },
+    "294642": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Senior Advisor, Technical Account Manager",
+      "job_id": "294642",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/294642"
+    },
+    "296702": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "DevOps Storage Engineer - Federal Customer",
+      "job_id": "296702",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296702"
+    },
+    "296674": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Test & Validation Integration Engineer - Federal Customer",
+      "job_id": "296674",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296674"
+    },
+    "298743": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Technical Product Manager, Agentic AI Security",
+      "job_id": "298743",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298743"
+    },
+    "299273": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Senior Principal Engineer-Thermal Controls Strategy and Architecture",
+      "job_id": "299273",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299273"
+    },
+    "300551": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Senior Principal AI Security Solutions Architect",
+      "job_id": "300551",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300551"
+    },
+    "299287": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Principal Mechanical Engineer (Advanced Development & Feasibility)",
+      "job_id": "299287",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299287"
+    },
+    "297947": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Senior Systems Engineer, Data Management",
+      "job_id": "297947",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297947"
+    },
+    "299183": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Senior Principal Engineer \u2013 eCAD PCB Layout",
+      "job_id": "299183",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299183"
+    },
+    "296522": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Director, Data Center Field Service - Memphis, Tennessee",
+      "job_id": "296522",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296522"
+    },
+    "300048": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Director, Data Center Field Service, Denton, Texas",
+      "job_id": "300048",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300048"
+    },
+    "300052": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Director, Data Center Field Service, Childress, Texas",
+      "job_id": "300052",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300052"
+    },
+    "296520": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Consultant, Business Continuity",
+      "job_id": "296520",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296520"
+    },
+    "298595": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Global Operations Supplier Process Engineer Co-Op",
+      "job_id": "298595",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298595"
+    },
+    "294714": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Sr. Advisor, Product Marketing - AI Solutions",
+      "job_id": "294714",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/294714"
+    },
+    "291956": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Consultant, Cryptography Security Architect",
+      "job_id": "291956",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/291956"
+    },
+    "295350": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Signal Integrity Principal Engineer",
+      "job_id": "295350",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/295350"
+    },
+    "293524": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Systems Engineer \u2013 Research Infrastructure & Lab Platforms - Federal Customer",
+      "job_id": "293524",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/293524"
+    },
+    "299286": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "NextGen Sales Academy Associate Inside Sales Representative",
+      "job_id": "299286",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299286"
+    },
+    "298024": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "VRC Account Executive 1, Inside Sales",
+      "job_id": "298024",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298024"
+    },
+    "299107": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Systems Engineer \u2013 Research Infrastructure & Lab Platforms - Government Customer",
+      "job_id": "299107",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/299107"
+    },
+    "298016": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "VRC Account Executive 1, Inside Sales",
+      "job_id": "298016",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298016"
+    },
+    "298661": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Sr. Network WAN Engineer - Federal Customer (Active TS-SCI Security Clearance Required)",
+      "job_id": "298661",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298661"
+    },
+    "298659": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Sr. DevOps Engineer - Federal Customer (Active TS-SCI Security Clearance required)",
+      "job_id": "298659",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298659"
+    },
+    "298656": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Sr. Security Engineer - Federal Customer (Active TS-SCI Security Clearance required)",
+      "job_id": "298656",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298656"
+    },
+    "298660": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Sr. Unified Comms Engineer - Federal Customer (Active TS-SCI Security Clearance required)",
+      "job_id": "298660",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298660"
+    },
+    "298700": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Network Automation Engineer - Federal Customer (Active TS-SCI Security Clearance Required)",
+      "job_id": "298700",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298700"
+    },
+    "294725": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Senior Consultant, Account Services Management - Plano, Texas",
+      "job_id": "294725",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/294725"
+    },
+    "294726": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Senior Consultant, Account Services Management - Springfield, Ohio",
+      "job_id": "294726",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/294726"
+    },
+    "297101": {
+      "first_seen": 0,
+      "posted": "2026-09-03",
+      "title": "Principal Engineer, Field Service - Ellendale, North Dakota",
+      "job_id": "297101",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297101"
+    },
+    "297099": {
+      "first_seen": 0,
+      "posted": "2026-09-03",
+      "title": "Principal Engineer, Field Service - Spartanburg, South Carolina",
+      "job_id": "297099",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297099"
+    },
+    "296671": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Hardware, Mechanical Power Engineer - Federal Customer",
+      "job_id": "296671",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296671"
+    },
+    "296677": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Network Automation Engineer - Federal Customer (Active TS-SCI Security Clearance required)",
+      "job_id": "296677",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296677"
+    },
+    "296672": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "DevOps Engineer - Federal Customer",
+      "job_id": "296672",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296672"
+    },
+    "296618": {
+      "first_seen": 0,
+      "posted": "2026-08-17",
+      "title": "Network Engineer - Federal Customer (Active TS/SCI Clearance Required)",
+      "job_id": "296618",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296618"
+    },
+    "296610": {
+      "first_seen": 0,
+      "posted": "2026-08-17",
+      "title": "Hardware, Mechanical Power Engineer - Federal Customer",
+      "job_id": "296610",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296610"
+    },
+    "296613": {
+      "first_seen": 0,
+      "posted": "2026-08-17",
+      "title": "Automation Engineer, Infrastructure - Federal Customer",
+      "job_id": "296613",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296613"
+    },
+    "296678": {
+      "first_seen": 0,
+      "posted": "2026-08-17",
+      "title": "Facility Security & IT Specialist - Federal Customer",
+      "job_id": "296678",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296678"
+    },
+    "292418": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Principal Graphics and Visual Designer",
+      "job_id": "292418",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/292418"
+    }
+  }
+}

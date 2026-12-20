@@ -1,0 +1,1814 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "netflix"
+  },
+  "jobs": {
+    "790320175578": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer L4, Media Infra Systems & Observability",
+      "job_id": "JR44172",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320175578"
+    },
+    "790320197220": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Game Designer, Internal Development",
+      "job_id": "JR44182",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320197220"
+    },
+    "790320197406": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Game Producer - Mainstream, Narrative, & New Experiences",
+      "job_id": "JR44184",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320197406"
+    },
+    "790320198150": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Artist - ISX",
+      "job_id": "JR44186",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320198150"
+    },
+    "790320198555": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Space & Occupancy",
+      "job_id": "JR44188",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320198555"
+    },
+    "790320198561": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Program Analyst, FPO Strategic Operations",
+      "job_id": "JR44187",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320198561"
+    },
+    "790320198858": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Specialist, Talent Experiences & Gifting - UCAN",
+      "job_id": "JR44191",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320198858"
+    },
+    "790320199217": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Creative Technologist, Art Direction - Games GenAI",
+      "job_id": "JR44192",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320199217"
+    },
+    "790320199894": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 4 - Data Foundations",
+      "job_id": "JR44197",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320199894"
+    },
+    "790320200449": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "CG Experimental Artist - Ink",
+      "job_id": "JR44201",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320200449"
+    },
+    "790320200610": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "CG Experimental Artist- Ink",
+      "job_id": "JR44202",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320200610"
+    },
+    "790320201066": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Site Reliability Engineer 5, Edge Security & Reliability \u2013 Open Connect",
+      "job_id": "JR44205",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320201066"
+    },
+    "790320171050": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Game Designer - ISX",
+      "job_id": "JR44164",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320171050"
+    },
+    "790320171999": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Internet Measurement Research Intern - OpenConnect Edge & Traffic Control,  Summer 2027",
+      "job_id": "JR44167",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320171999"
+    },
+    "790320171313": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Game Engineer - ISX",
+      "job_id": "JR44165",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320171313"
+    },
+    "790320174448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Security Engineer, Security Incident Response Team (AppSec Focused)",
+      "job_id": "JR44168",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320174448"
+    },
+    "790320138886": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Video Algorithms & Media Systems Intern, Spring/Summer 2027",
+      "job_id": "JR44142",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320138886"
+    },
+    "790320138918": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Engineering Manager - Open Connect Foundation Infrastructure & Security",
+      "job_id": "JR44143",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320138918"
+    },
+    "790319953147": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Creative Tech Researcher 5",
+      "job_id": "JR44025",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319953147"
+    },
+    "790320091367": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Specialist, Marketplace Engagement - Ads Marketing",
+      "job_id": "JR44126",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320091367"
+    },
+    "790320074572": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Personalization & Merchandising Science",
+      "job_id": "JR44122",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320074572"
+    },
+    "790320067575": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Technology Audit",
+      "job_id": "JR44107",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320067575"
+    },
+    "790320070401": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sales Operations Manager, US Mid-Market",
+      "job_id": "JR44109",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320070401"
+    },
+    "790320072613": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Ad Sales (US - Publicis & Havas)",
+      "job_id": "JR44118",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320072613"
+    },
+    "790320072049": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Game Producer, Party & Puzzle Games",
+      "job_id": "JR44115",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320072049"
+    },
+    "790320072051": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager - Content Understanding Foundations",
+      "job_id": "JR44114",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320072051"
+    },
+    "790320033149": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Facilities & Technical Operations",
+      "job_id": "JR44089",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320033149"
+    },
+    "790320031797": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Account Manager (US - FLEX)",
+      "job_id": "JR44085",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320031797"
+    },
+    "790320034283": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Assistant, Enterprise Security",
+      "job_id": "JR44090",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320034283"
+    },
+    "790320034868": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Security Software Engineer 5 - Platform Security",
+      "job_id": "JR44094",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320034868"
+    },
+    "790320033056": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Title Management, Brand Partnerships - Film",
+      "job_id": "JR44087",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320033056"
+    },
+    "790320005409": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager - Telemetry and Data Infrastructure",
+      "job_id": "JR44070",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320005409"
+    },
+    "790320009999": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager - Consumer Authorization",
+      "job_id": "JR44078",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320009999"
+    },
+    "790319955593": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer 5 - Content Enterprise",
+      "job_id": "JR44031",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319955593"
+    },
+    "790319981352": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Integration Engineer 5 - Ads Engineering",
+      "job_id": "JR44054",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319981352"
+    },
+    "790319953522": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Conversational Designer",
+      "job_id": "JR44027",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319953522"
+    },
+    "790319953523": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Software Engineer, L4 - GenAI Engineering, AI Strategy and Innovation",
+      "job_id": "JR44026",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319953523"
+    },
+    "790319955827": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technical Program Manager 6 - Commerce Engineering",
+      "job_id": "JR44034",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319955827"
+    },
+    "790319953001": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Software Engineer (L7) -  Member Experience Core Systems",
+      "job_id": "JR44024",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319953001"
+    },
+    "790319933471": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, F&S, Ads Revenue & Yield Analytics - UCAN",
+      "job_id": "JR44009",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319933471"
+    },
+    "790319931839": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Commercial Partnerships (Music)",
+      "job_id": "JR44008",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319931839"
+    },
+    "790319898872": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Media Systems Engineer",
+      "job_id": "JR43983",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319898872"
+    },
+    "790319899435": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer \u2013 Model Development and Management, AI Platform",
+      "job_id": "JR43985",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319899435"
+    },
+    "790319901209": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Program Manager, Ads Live Operations",
+      "job_id": "JR43993",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319901209"
+    },
+    "790319879891": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Business Security Partner (L5)",
+      "job_id": "JR43964",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319879891"
+    },
+    "790319879926": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AV Events Engineer",
+      "job_id": "JR43967",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319879926"
+    },
+    "790319878697": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Security Engineer (L5), Compliance & Audit",
+      "job_id": "JR43960",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319878697"
+    },
+    "790319854842": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AV Builds Engineer",
+      "job_id": "JR43939",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319854842"
+    },
+    "790319856035": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Ads Signals & Targeting",
+      "job_id": "JR43941",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319856035"
+    },
+    "790319860473": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Coordinator, Cue Sheets",
+      "job_id": "JR43949",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319860473"
+    },
+    "790319839467": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Communications - Product & Technology",
+      "job_id": "JR43929",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319839467"
+    },
+    "790319836457": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - TV Test Infrastructure",
+      "job_id": "JR43923",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319836457"
+    },
+    "790319717521": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Post Services  - UCAN Operations",
+      "job_id": "JR43840",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319717521"
+    },
+    "790319816796": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Ads Account Foundations",
+      "job_id": "JR43897",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319816796"
+    },
+    "790319816797": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Creative Studio",
+      "job_id": "JR43898",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319816797"
+    },
+    "790319819644": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
+      "job_id": "JR43907",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319819644"
+    },
+    "790319819645": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
+      "job_id": "JR43905",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319819645"
+    },
+    "790319816118": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Talent Tech Engineering",
+      "job_id": "JR43895",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319816118"
+    },
+    "790319796809": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Business Partner, Finance Procurement Operations",
+      "job_id": "JR43878",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319796809"
+    },
+    "790319740951": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Coordinator, Term Deal Payroll/PACT - Payment Administration & Contract Tracking",
+      "job_id": "JR43850",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319740951"
+    },
+    "790319742534": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Scientist 5 (L5) - Human Understanding & Applied AI, Content & Studio",
+      "job_id": "JR43853",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319742534"
+    },
+    "790319332434": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Software Engineer (L5) - Machine Learning",
+      "job_id": "JR43427",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319332434"
+    },
+    "790319179574": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager - TV and Web Discover",
+      "job_id": "JR43233",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319179574"
+    },
+    "790319702952": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Associate, Ads Finance & Strategy",
+      "job_id": "JR43827",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319702952"
+    },
+    "790319608444": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Program Manager, Operations (Human Data Operations)",
+      "job_id": "JR43759",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319608444"
+    },
+    "790319664444": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Counsel, Patent and Patent Litigation",
+      "job_id": "JR43815",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319664444"
+    },
+    "790319634370": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Counsel, Commerce Legal",
+      "job_id": "JR43808",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319634370"
+    },
+    "790319612569": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Analytics Engineer 5 - Content and Studio",
+      "job_id": "JR43773",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319612569"
+    },
+    "790319599628": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Engineering Manager - Ads Audience, Identity, Signals and Measurement",
+      "job_id": "JR43740",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319599628"
+    },
+    "790319610169": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5, AI Observability",
+      "job_id": "JR43763",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319610169"
+    },
+    "790319579328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Operations Optimization - Experiences",
+      "job_id": "JR43718",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319579328"
+    },
+    "790319557901": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Programming - Experiences",
+      "job_id": "JR43693",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319557901"
+    },
+    "790319560051": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Search & Voice Systems",
+      "job_id": "JR43704",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319560051"
+    },
+    "790319561012": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full-stack Engineer 4, User Data & Consent Experiences",
+      "job_id": "JR43707",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319561012"
+    },
+    "790319562368": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Playtest L5 Researcher, Netflix Games",
+      "job_id": "JR43711",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319562368"
+    },
+    "790319559393": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Administrative Assistant, NSFTM",
+      "job_id": "JR43699",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319559393"
+    },
+    "790319554234": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Live Streaming Software Engineer (L5)",
+      "job_id": "JR43689",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319554234"
+    },
+    "790319538405": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineering 5 - Ads Finance",
+      "job_id": "JR43668",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319538405"
+    },
+    "790319542220": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Administrative Assistant, Finance & Strategy",
+      "job_id": "JR43674",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319542220"
+    },
+    "790319545244": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager, Editorial & Post-Production Tools",
+      "job_id": "JR43683",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319545244"
+    },
+    "790319545961": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of US Enterprise Sales",
+      "job_id": "JR43684",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319545961"
+    },
+    "790319500686": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Consumer Products Solutions",
+      "job_id": "JR43636",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319500686"
+    },
+    "790319503363": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Business Partner, Finance Procurement Operations - Studio",
+      "job_id": "JR43657",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319503363"
+    },
+    "790319503349": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sales Solutions Lead (UCAN - Programmatic)",
+      "job_id": "JR43656",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319503349"
+    },
+    "790319503891": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Administrative Assistant, Content Licensing",
+      "job_id": "JR43660",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319503891"
+    },
+    "790319479285": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Audience Strategy - Publishing",
+      "job_id": "JR43603",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319479285"
+    },
+    "790319479902": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Scientist 5 - Bidding & Pacing",
+      "job_id": "JR43604",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319479902"
+    },
+    "790319483034": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Game Reliability Manager",
+      "job_id": "JR43613",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319483034"
+    },
+    "790319484232": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technical Program Manager 6 - Content Promotion & Distribution",
+      "job_id": "JR43621",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319484232"
+    },
+    "790319460010": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Distributed Systems Engineer (L5) - Traffic & Capacity",
+      "job_id": "JR43576",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319460010"
+    },
+    "790319445079": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Global Product Marketing Sr. Manager, Programmatic & Delivery \u2013 Ads",
+      "job_id": "JR43544",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319445079"
+    },
+    "790319418775": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Associate, Content & Business Products and Delivery F&S - Customer Service",
+      "job_id": "JR43490",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319418775"
+    },
+    "790319418868": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Associate, Content & Business Products and Delivery F&S - Studio",
+      "job_id": "JR43488",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319418868"
+    },
+    "790319420361": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Analytics Engineer 6 - Demand Science, Ads DSE",
+      "job_id": "JR43491",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319420361"
+    },
+    "790319425242": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Data Systems, AIMS",
+      "job_id": "JR43505",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319425242"
+    },
+    "790319425305": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Contracts Manager, Procurement Legal",
+      "job_id": "JR43508",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319425305"
+    },
+    "790319425306": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Games Content Acquisition & Licensing",
+      "job_id": "JR43509",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319425306"
+    },
+    "790318794183": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Mid-Market Sales",
+      "job_id": "JR42901",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318794183"
+    },
+    "790319425266": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Specialist, Communications - Advertising & Corporate",
+      "job_id": "JR43506",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319425266"
+    },
+    "790319389829": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Engineer 6 - TL, Messaging Algorithms",
+      "job_id": "JR43472",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319389829"
+    },
+    "790319390945": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Product Designer, Commerce XD",
+      "job_id": "JR43482",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319390945"
+    },
+    "790319386313": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer in Test 5 - Discovery & Viewing Experiences",
+      "job_id": "JR43463",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319386313"
+    },
+    "790319386317": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer in Test 5 - Android Player",
+      "job_id": "JR43465",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319386317"
+    },
+    "790319373407": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sales Solutions Lead (UCAN - Tech Integrations)",
+      "job_id": "JR43444",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319373407"
+    },
+    "790319377698": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Data Engineering Manager - Member Foundations & Innovation",
+      "job_id": "JR43458",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319377698"
+    },
+    "790319354369": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Technical Artist",
+      "job_id": "JR43433",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319354369"
+    },
+    "790319354933": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - TV (Ads)",
+      "job_id": "JR43435",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319354933"
+    },
+    "790319295260": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Operations Lead: Core Discovery",
+      "job_id": "JR43385",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319295260"
+    },
+    "790319328319": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technical Program Manager 5 - Enterprise Business Products",
+      "job_id": "JR43416",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319328319"
+    },
+    "790319328688": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - TV & Web Player",
+      "job_id": "JR43418",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319328688"
+    },
+    "790319330280": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Research Manager - Innovation & Scale",
+      "job_id": "JR43420",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319330280"
+    },
+    "790319332361": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager, Online Serving and Inference, AI Platform",
+      "job_id": "JR43425",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319332361"
+    },
+    "790319328210": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Development Engineer in Test 5, TV & Web Player - Developer Experience & Release Quality",
+      "job_id": "JR43413",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319328210"
+    },
+    "790319328735": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 4 - TV & Web Player",
+      "job_id": "JR43417",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319328735"
+    },
+    "790319330420": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technical Director Pre Production - Netflix Animation Studios",
+      "job_id": "JR43423",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319330420"
+    },
+    "790319293839": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technical Lead Manager, Applied Science & AI Evals - Games GenAI",
+      "job_id": "JR43384",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319293839"
+    },
+    "790319298965": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Associate, Corporate FP&A",
+      "job_id": "JR43394",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319298965"
+    },
+    "790319262079": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Solutions Lead, Ads Platform",
+      "job_id": "JR43362",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319262079"
+    },
+    "790319262364": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Internal Communications",
+      "job_id": "JR43366",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319262364"
+    },
+    "790319259458": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Coordinator, Logistics - Fort Monmouth",
+      "job_id": "JR43351",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319259458"
+    },
+    "790319262762": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Director, Sourcing",
+      "job_id": "JR43367",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319262762"
+    },
+    "790319259450": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Stage Specialist - Fort Monmouth",
+      "job_id": "JR43349",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319259450"
+    },
+    "790319262115": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Account Manager (US)",
+      "job_id": "JR43363",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319262115"
+    },
+    "790319235151": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager - Measurement Science & Analytics",
+      "job_id": "JR43278",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319235151"
+    },
+    "790319238812": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager - OnlineDataStores (ODS)",
+      "job_id": "JR43282",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319238812"
+    },
+    "790319239100": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager - Promotional Artwork Engineering",
+      "job_id": "JR43283",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319239100"
+    },
+    "790319241993": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager - Android Player",
+      "job_id": "JR43285",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319241993"
+    },
+    "790319241995": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager - Platform Apps and Innovation",
+      "job_id": "JR43287",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319241995"
+    },
+    "790319242363": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Marketing Operations Manager - UCAN (Live)",
+      "job_id": "JR43288",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319242363"
+    },
+    "790319242487": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager - Data Developer Experience",
+      "job_id": "JR43291",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319242487"
+    },
+    "790319210998": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Creative Technologist, Games GenAI",
+      "job_id": "JR43261",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319210998"
+    },
+    "790319214370": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Client Security & Protocols Engineering Manager",
+      "job_id": "JR43266",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319214370"
+    },
+    "790319216248": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Studio Admin - Fort Monmouth",
+      "job_id": "JR43270",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319216248"
+    },
+    "790319216289": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Specialist, Site and Services - Fort Monmouth",
+      "job_id": "JR43271",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319216289"
+    },
+    "790319212246": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Administrative Assistant, Experience Design",
+      "job_id": "JR43265",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319212246"
+    },
+    "790319216247": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Logistics - Fort Monmouth",
+      "job_id": "JR43269",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319216247"
+    },
+    "790319216290": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Coordinator, Site and Services - Fort Monmouth",
+      "job_id": "JR43272",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319216290"
+    },
+    "790319216323": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Specialist, Studio Safety - Fort Monmouth",
+      "job_id": "JR43275",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319216323"
+    },
+    "790319188137": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Associate, Payments Product Strategy",
+      "job_id": "JR43250",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319188137"
+    },
+    "790319177604": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director of Product Management - TV Platform and Tools",
+      "job_id": "JR43232",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319177604"
+    },
+    "790319186617": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer (L4/L5) - Studio Media Algorithms",
+      "job_id": "JR43248",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319186617"
+    },
+    "790316811164": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff/ Principal Software Engineer (L6/L7): AI Platform Model Serving",
+      "job_id": "JR41408",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316811164"
+    },
+    "790319143985": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Administrative Assistant - Corporate Legal",
+      "job_id": "JR43210",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319143985"
+    },
+    "790319147092": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Counsel/Manager, Business & Legal Affairs - Original Stand-Up, Sketch &  Comedy Formats",
+      "job_id": "JR43217",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319147092"
+    },
+    "790319146642": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Device Certification Infrastructure",
+      "job_id": "JR43214",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319146642"
+    },
+    "790319098004": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, FP&A, Content",
+      "job_id": "JR43188",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319098004"
+    },
+    "790319071789": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Security & Intelligence - UCAN",
+      "job_id": "JR43127",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319071789"
+    },
+    "790319048039": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Privacy Legal",
+      "job_id": "JR43114",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319048039"
+    },
+    "790319019747": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Finance & Strategy, Experiences",
+      "job_id": "JR43080",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319019747"
+    },
+    "790319022521": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager - Asset Ordering & Copy Fulfillment",
+      "job_id": "JR43089",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319022521"
+    },
+    "790319298864": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Coordinator, Communications - Kids & Family and Animation",
+      "job_id": "JR43392",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319298864"
+    },
+    "790319298863": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Specialist, Communications - Kids & Family and Animation",
+      "job_id": "JR43391",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319298863"
+    },
+    "790318998945": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Client Partner (US - Insurance)",
+      "job_id": "JR43073",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318998945"
+    },
+    "790318999845": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Web & Digital Marketing - Experiences",
+      "job_id": "JR43075",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318999845"
+    },
+    "790318993874": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Marketing Manager (UCAN) Media Effectiveness",
+      "job_id": "JR43019",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318993874"
+    },
+    "790318981529": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Distributed Systems Engineer (L5+6) - Cloud App Platform",
+      "job_id": "JR43033",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318981529"
+    },
+    "790318904468": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Intern - Summer 2027",
+      "job_id": "JR42989",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318904468"
+    },
+    "790318930882": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Solutions Engineer 5 - Content Promotion & Distribution",
+      "job_id": "JR43005",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318930882"
+    },
+    "790318907811": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Demand Partnerships Lead, Sales Solutions (UCAN)",
+      "job_id": "JR42991",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318907811"
+    },
+    "790318883356": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Executive Producer - Mainstream, Narrative & New Experiences (Games)",
+      "job_id": "JR42979",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318883356"
+    },
+    "790318883368": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Strategy and Operations (Games)",
+      "job_id": "JR42981",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318883368"
+    },
+    "790318708699": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Software Engineer 5 - AI for Member Systems (AIMS)",
+      "job_id": "JR42842",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318708699"
+    },
+    "790318706848": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Research Engineer 4 - AI for Member Systems (AIMS)",
+      "job_id": "JR42836",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318706848"
+    },
+    "790318706851": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Research Engineer 5 - AI for Member Systems (AIMS)",
+      "job_id": "JR42835",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318706851"
+    },
+    "790318707028": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Research Scientist 5 - AI for Member Systems (AIMS)",
+      "job_id": "JR42837",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318707028"
+    },
+    "790317912743": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer (L6) - Compute Node Runtime",
+      "job_id": "JR42215",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317912743"
+    },
+    "790318596466": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technical Program Manager (L6) - AI & GenAI Platform",
+      "job_id": "JR42723",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318596466"
+    },
+    "790318629584": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Cloud Infrastructure Finance & Strategy",
+      "job_id": "JR42789",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318629584"
+    },
+    "790318616256": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Business Security Partner (L5)",
+      "job_id": "JR42767",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318616256"
+    },
+    "790318597004": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 4 - Revenue Infrastructure",
+      "job_id": "JR42725",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318597004"
+    },
+    "790318598054": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Ad Ops Demand Mgmt Specialist (UCAN)",
+      "job_id": "JR42729",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318598054"
+    },
+    "790318601444": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Scientist 5 - Ads Targeting",
+      "job_id": "JR42736",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318601444"
+    },
+    "790318601563": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Product Manager, Plans Innovation",
+      "job_id": "JR42737",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318601563"
+    },
+    "790318587883": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager, Core Discovery",
+      "job_id": "JR42716",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318587883"
+    },
+    "790318181132": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager, Ads Platform - Sales Products",
+      "job_id": "JR42342",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318181132"
+    },
+    "790318527356": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager, Ads (Billing and Finance)",
+      "job_id": "JR42677",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318527356"
+    },
+    "790318524298": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Ads Creative Infrastructure",
+      "job_id": "JR42662",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318524298"
+    },
+    "790318497575": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Manager, Tax Planning and Business Advisory",
+      "job_id": "JR42615",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318497575"
+    },
+    "790318471725": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Netflix is a Joke Social Marketing",
+      "job_id": "JR42578",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318471725"
+    },
+    "790318427402": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Applied AI - Title Launch Management",
+      "job_id": "JR42511",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318427402"
+    },
+    "790318448244": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Scaled Content Systems",
+      "job_id": "JR42541",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318448244"
+    },
+    "790318448253": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Group Product Manager, Title Launch Management",
+      "job_id": "JR42542",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318448253"
+    },
+    "790318344742": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager, Ads Platform - Experimentation & Incrementality Measurement",
+      "job_id": "JR42427",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318344742"
+    },
+    "790318313236": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Localization Platform & Intelligence",
+      "job_id": "JR42392",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318313236"
+    },
+    "790318269464": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Language Producer,  Global English - Content Localization",
+      "job_id": "JR42363",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318269464"
+    },
+    "790318040862": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 4 - Android",
+      "job_id": "JR42271",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318040862"
+    },
+    "790318041034": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - iOS",
+      "job_id": "JR42272",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318041034"
+    },
+    "790318041617": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Staff Data Engineer (L6) - Ads",
+      "job_id": "JR42273",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318041617"
+    },
+    "790317756596": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technology Product Manager 6 - TV Platform and Device Technologies",
+      "job_id": "JR42057",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317756596"
+    },
+    "790317940553": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 4- Ink",
+      "job_id": "JR42236",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317940553"
+    },
+    "790317912171": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Distributed Systems Engineer (L5) - Compute",
+      "job_id": "JR42212",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317912171"
+    },
+    "790317890482": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - TV Client Foundations",
+      "job_id": "JR42179",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317890482"
+    },
+    "790316845719": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 6 - Feature Infrastructure",
+      "job_id": "JR41463",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316845719"
+    },
+    "790316330050": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, UCAN Marketing - Live Title Creative",
+      "job_id": "JR41151",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316330050"
+    },
+    "790317759230": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Analytics Engineer 5 - Infrastructure Efficiency & Productivity",
+      "job_id": "JR42062",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317759230"
+    },
+    "790317761054": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Studio Finance & Strategy",
+      "job_id": "JR42068",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317761054"
+    },
+    "790317653620": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager,  Animation Publicity",
+      "job_id": "JR41957",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317653620"
+    },
+    "790317684274": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer (L6), Platform Security",
+      "job_id": "JR41995",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317684274"
+    },
+    "790317691412": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Software Engineer (L5) - Personalization Data",
+      "job_id": "JR42004",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317691412"
+    },
+    "790317633866": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Market Planning & Operations Manager (UCAN) - Commercial Planning",
+      "job_id": "JR41936",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317633866"
+    },
+    "790317607391": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Engineering Manager - Agent Platform, AI Platform",
+      "job_id": "JR41903",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317607391"
+    },
+    "790317610342": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Product Manager, Compute Platform - Cloud Infrastructure",
+      "job_id": "JR41917",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317610342"
+    },
+    "790317595774": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Manager, Product Management (Ad Sales Products)",
+      "job_id": "JR41888",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317595774"
+    },
+    "790316432035": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager, Content Understanding Foundations",
+      "job_id": "JR41176",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316432035"
+    },
+    "790317589519": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Visualization Engineer 5 - AI Infrastructure & Productivity Tooling",
+      "job_id": "JR41877",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317589519"
+    },
+    "790317582272": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager, AI for Member Systems \u2014 Page Construction | Ranking Models",
+      "job_id": "JR41873",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317582272"
+    },
+    "790317562896": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Ads Forecasting and Simulation",
+      "job_id": "JR41845",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317562896"
+    },
+    "790317534842": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager - Games, Social Platform (L5)",
+      "job_id": "JR41822",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317534842"
+    },
+    "790317535096": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager - Games, Kids (L5)",
+      "job_id": "JR41825",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317535096"
+    },
+    "790317370294": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Bidding & Pacing - Ads DSE",
+      "job_id": "JR41797",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317370294"
+    },
+    "790317332872": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Character Designer- Ink",
+      "job_id": "JR41777",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317332872"
+    },
+    "790317299745": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Story Artist- Ink",
+      "job_id": "JR41752",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317299745"
+    },
+    "790317300191": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Visual Development Artist- Ink",
+      "job_id": "JR41753",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317300191"
+    },
+    "790315763934": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager L6, Data Platform - Analytics Experience",
+      "job_id": "JR40363",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315763934"
+    },
+    "790316790147": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Finance Program Manager - M&A",
+      "job_id": "JR41368",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316790147"
+    },
+    "790317144081": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 3- Ink",
+      "job_id": "JR41639",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317144081"
+    },
+    "790317123344": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineering 6 - Ads Finance",
+      "job_id": "JR41601",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317123344"
+    },
+    "790317054439": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Creative Director, Creative Publishing",
+      "job_id": "JR41564",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317054439"
+    },
+    "790316972401": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager - Talent Technology",
+      "job_id": "JR41507",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316972401"
+    },
+    "790316828714": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineering 5 - Ads Conversion Attribution",
+      "job_id": "JR41426",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316828714"
+    },
+    "790315962589": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Distributed Systems Engineer 6 - Ads Policies",
+      "job_id": "JR40690",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315962589"
+    },
+    "790315757011": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 6 - Creative Studio",
+      "job_id": "JR40353",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315757011"
+    },
+    "790316857527": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Ads Pricing & Packaging",
+      "job_id": "JR41477",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316857527"
+    },
+    "790316165312": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 4/5 \u2013 Model Development and Management, AI Platform",
+      "job_id": "JR40898",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316165312"
+    },
+    "790316292023": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 \u2013 Agent Platform, AI Platform",
+      "job_id": "JR41100",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316292023"
+    },
+    "790316208712": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist 6 - Ad Marketplace",
+      "job_id": "JR40989",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316208712"
+    },
+    "790316191847": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Distributed Systems Engineer 6 - Ad Eventing",
+      "job_id": "JR40960",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316191847"
+    },
+    "790302428910": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer 5 - Decisioning & Optimization",
+      "job_id": "JR33085",
+      "url": "https://explore.jobs.netflix.net/careers/job/790302428910"
+    },
+    "790316060519": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Manager - Ads Finance",
+      "job_id": "JR40792",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316060519"
+    },
+    "790316016080": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Enterprise Security (UCAN)",
+      "job_id": "JR40764",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316016080"
+    },
+    "790315141428": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Ads Identity Graph",
+      "job_id": "JR39786",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315141428"
+    },
+    "790316013491": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Security Engineer 5 - Cloud Architecture, Tooling and Security",
+      "job_id": "JR40755",
+      "url": "https://explore.jobs.netflix.net/careers/job/790316013491"
+    },
+    "790315989769": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Scientist 5 - Ads Bidding",
+      "job_id": "JR40735",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315989769"
+    },
+    "790315141431": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 6 - Ads Conversions API",
+      "job_id": "JR39787",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315141431"
+    },
+    "790315927614": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Manager, Ads Signal Modeling and Targeting",
+      "job_id": "JR40624",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315927614"
+    },
+    "790315922662": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 6 - Ads Account Foundations",
+      "job_id": "JR40610",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315922662"
+    },
+    "790315820670": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Manager, Creative Production (Live, Sports Sponsorships)",
+      "job_id": "JR40463",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315820670"
+    },
+    "790315141457": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Engineer 5 - Ads Signals Conversion API",
+      "job_id": "JR39788",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315141457"
+    },
+    "790315764775": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Engineering Manager, Privacy Infrastructure Engineering",
+      "job_id": "JR40096",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315764775"
+    },
+    "790315422460": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 6 - Ads Pricing & Packaging",
+      "job_id": "JR40022",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315422460"
+    },
+    "790315228907": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Scientist 5 - Ad Ranking",
+      "job_id": "JR39909",
+      "url": "https://explore.jobs.netflix.net/careers/job/790315228907"
+    },
+    "790314629098": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Ads Engineering",
+      "job_id": "JR39277",
+      "url": "https://explore.jobs.netflix.net/careers/job/790314629098"
+    },
+    "790314368280": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 4 - Ads Signals Conversion API",
+      "job_id": "JR39080",
+      "url": "https://explore.jobs.netflix.net/careers/job/790314368280"
+    },
+    "790311819897": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Distributed Systems Engineer 6 - Ads Member Experience",
+      "job_id": "JR35649",
+      "url": "https://explore.jobs.netflix.net/careers/job/790311819897"
+    },
+    "790313551840": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Engineer (L5) - Ads",
+      "job_id": "JR38106",
+      "url": "https://explore.jobs.netflix.net/careers/job/790313551840"
+    },
+    "790313529500": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 4 - Ads Engineering",
+      "job_id": "JR38054",
+      "url": "https://explore.jobs.netflix.net/careers/job/790313529500"
+    },
+    "790313345439": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Engineer (L5)",
+      "job_id": "JR37949",
+      "url": "https://explore.jobs.netflix.net/careers/job/790313345439"
+    },
+    "790311890356": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 6 - Ad Serving Platform",
+      "job_id": "JR35942",
+      "url": "https://explore.jobs.netflix.net/careers/job/790311890356"
+    },
+    "790303283925": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 6 - Ads Identity & Privacy",
+      "job_id": "JR33623",
+      "url": "https://explore.jobs.netflix.net/careers/job/790303283925"
+    },
+    "790302428788": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer 5 - Ads Platform Engineering",
+      "job_id": "JR33083",
+      "url": "https://explore.jobs.netflix.net/careers/job/790302428788"
+    },
+    "790300762468": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 \u2013 Training Platform, AI Platform",
+      "job_id": "JR31231",
+      "url": "https://explore.jobs.netflix.net/careers/job/790300762468"
+    },
+    "790300763299": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer \u2013  Data and Feature Infrastructure, AI Platform",
+      "job_id": "JR31232",
+      "url": "https://explore.jobs.netflix.net/careers/job/790300763299"
+    },
+    "790300350307": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 4/5 \u2013 Model Serving Systems, AI Platform",
+      "job_id": "JR31056",
+      "url": "https://explore.jobs.netflix.net/careers/job/790300350307"
+    },
+    "790298021186": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 5 - Member, Commerce & Games Engineering",
+      "job_id": "JR28716",
+      "url": "https://explore.jobs.netflix.net/careers/job/790298021186"
+    },
+    "790298020581": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Distributed Systems Engineer (L5) - Data Platform",
+      "job_id": "JR28718",
+      "url": "https://explore.jobs.netflix.net/careers/job/790298020581"
+    },
+    "790298014263": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Engineer 6 - AI Foundation & Tooling, Ads Platform",
+      "job_id": "AJRT30201",
+      "url": "https://explore.jobs.netflix.net/careers/job/790298014263"
+    },
+    "790298020874": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer 4 - Member, Commerce & Games Engineering",
+      "job_id": "JR28715",
+      "url": "https://explore.jobs.netflix.net/careers/job/790298020874"
+    },
+    "790298021069": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Distributed Systems Engineer (L4) - Data Platform",
+      "job_id": "JR28717",
+      "url": "https://explore.jobs.netflix.net/careers/job/790298021069"
+    }
+  }
+}
