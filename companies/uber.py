@@ -4,12 +4,12 @@ from urllib.parse import parse_qs, urlencode, urlsplit, urlunsplit
 from playwright.async_api import TimeoutError as PlaywrightTimeout
 
 from companies.base import CompanyDefinition
-from companies.filters import (
+from core.filters import (
     EXCLUDED_LEVEL_KEYWORDS,
     DEFAULT_EXCLUDED_TITLE_PHRASES,
-    ENGINEERING_TITLE_KEYWORDS,
+    WANTED_TITLE_KEYWORDS,
 )
-from uber_parser import get_total_pages, get_total_results, parse_jobs
+from companies.parsers.uber import get_total_pages, get_total_results, parse_jobs
 
 # Uber moved careers to jobs.uber.com (Cloudflare-protected). The search API only
 # honours `team` and `page`, so the US-only filter is applied client-side.
@@ -160,5 +160,5 @@ COMPANY = CompanyDefinition(
     fetch_page_html=fetch_page_html,
     excluded_role_keywords=EXCLUDED_ROLE_KEYWORDS,
     excluded_title_phrases=EXCLUDED_TITLE_PHRASES,
-    included_title_keywords=ENGINEERING_TITLE_KEYWORDS,
+    included_title_keywords=WANTED_TITLE_KEYWORDS,
 )

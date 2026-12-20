@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 import httpx
 
-import config
+from core import config
 
 TELEGRAM_API = f"https://api.telegram.org/bot{config.TELEGRAM_BOT_TOKEN}"
 

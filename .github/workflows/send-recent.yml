@@ -50,4 +50,4 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           COMPANIES: ${{ inputs.companies }}
           POSTED_ON: ${{ inputs.posted_on }}
-        run: python send_recent.py ${POSTED_ON:+--posted-on "$POSTED_ON"}
+        run: python tools/send_recent.py ${POSTED_ON:+--posted-on "$POSTED_ON"}

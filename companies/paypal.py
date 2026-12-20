@@ -1,4 +1,4 @@
-from companies.workday import is_us_posting, workday_company
+from companies.platforms.workday import is_us_posting, workday_company
 
 COMPANY = workday_company(
     slug="paypal",

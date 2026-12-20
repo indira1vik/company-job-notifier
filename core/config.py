@@ -36,7 +36,8 @@ PAGE_LOAD_TIMEOUT = int(os.getenv("PAGE_LOAD_TIMEOUT", "30000"))
 JOB_CARD_TIMEOUT = int(os.getenv("JOB_CARD_TIMEOUT", "8000"))
 
 # State
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+# The project folder (this file is in core/).
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEEN_JOBS_DIR = os.path.join(BASE_DIR, "seen_jobs")
 # Saved jobs per company. Above this, the oldest jobs the site no longer lists are dropped.
 # Jobs still listed are always kept (even over the limit), or they would be alerted again.

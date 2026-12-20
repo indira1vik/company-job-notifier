@@ -7,15 +7,15 @@ import time
 from datetime import date, datetime, timedelta
 from typing import Any, Sequence
 
-import config
-from companies.filters import (
+from core import config
+from core.filters import (
     CORE_ROLE_PHRASES,
     HARDWARE_DOMAIN_PHRASES,
     NON_SOFTWARE_TITLE_PHRASES,
     SOFTWARE_TITLE_KEYWORDS,
     TARGET_LEVEL_KEYWORDS,
 )
-from config import CompanyRuntimeConfig
+from core.config import CompanyRuntimeConfig
 
 STATE_VERSION = 3
 

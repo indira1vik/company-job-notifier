@@ -1,12 +1,12 @@
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from companies.base import CompanyDefinition
-from companies.filters import (
+from core.filters import (
     EXCLUDED_LEVEL_KEYWORDS,
     DEFAULT_EXCLUDED_TITLE_PHRASES,
-    ENGINEERING_TITLE_KEYWORDS,
+    WANTED_TITLE_KEYWORDS,
 )
-from google_parser import get_total_pages, get_total_results, parse_jobs
+from companies.parsers.google import get_total_pages, get_total_results, parse_jobs
 
 GOOGLE_SEARCH_URL = (
     "https://www.google.com/about/careers/applications/jobs/results/"
@@ -48,7 +48,7 @@ COMPANY = CompanyDefinition(
     get_total_results=get_total_results,
     excluded_role_keywords=EXCLUDED_ROLE_KEYWORDS,
     excluded_title_phrases=EXCLUDED_TITLE_PHRASES,
-    included_title_keywords=ENGINEERING_TITLE_KEYWORDS,
-    # google_parser keeps only jobs whose employer is "Google" (not YouTube, for example).
+    included_title_keywords=WANTED_TITLE_KEYWORDS,
+    # companies/parsers/google.py keeps only jobs whose employer is "Google" (not YouTube, for example).
     filters_locally=True,
 )

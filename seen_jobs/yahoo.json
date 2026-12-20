@@ -1,0 +1,1016 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "yahoo"
+  },
+  "jobs": {
+    "JR0026111": {
+      "first_seen": 1790709699.9355507,
+      "posted": "Posted Today",
+      "title": "Sr. Data Engineer - Data Modeling & Governance",
+      "job_id": "JR0026111",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Software-Engineer---Analytics-Platform--Yahoo-Mail_JR0026111"
+    },
+    "JR0027247": {
+      "first_seen": 1790879101.5596783,
+      "posted": "Posted Today",
+      "title": "Software Dev Engineer II",
+      "job_id": "JR0027247",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Software-Dev-Engineer-II_JR0027247"
+    },
+    "JR0027085": {
+      "first_seen": 1790710510.6911514,
+      "posted": "Posted 2 Days Ago",
+      "title": "Senior Data Scientist, Product Analytics \u2014 Yahoo.com/Homepage",
+      "job_id": "JR0027085",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Data-Scientist--Product-Analytics---Yahoocom-Homepage_JR0027085"
+    },
+    "JR0026993": {
+      "first_seen": 1790710510.691158,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Principal AI/ML Architect, Yahoo Mail",
+      "job_id": "JR0026993",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Principal-AI-ML-Architect--Yahoo-Mail_JR0026993"
+    },
+    "JR0027227": {
+      "first_seen": 1790710510.6911585,
+      "posted": "Posted 22 Days Ago",
+      "title": "Principal Partner Success Engineer",
+      "job_id": "JR0027227",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Partner-Success-Engineer_JR0027227"
+    },
+    "JR0027339": {
+      "first_seen": 1790709699.9355528,
+      "posted": "Posted 27 Days Ago",
+      "title": "Backend Engineer II, Location Platforms",
+      "job_id": "JR0027339",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Full-Stack-Engineer-II--Platforms_JR0027339"
+    },
+    "JR0027507": {
+      "first_seen": 1790709699.9355536,
+      "posted": "Posted 29 Days Ago",
+      "title": "Sr Software Dev Engineer",
+      "job_id": "JR0027507",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Software-Dev-Engineer_JR0027507"
+    },
+    "JR0026448": {
+      "first_seen": 1790710510.6911612,
+      "posted": "Posted 30 Days Ago",
+      "title": "Chief Architect",
+      "job_id": "JR0026448",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Google-Cloud-Architect_JR0026448"
+    },
+    "JR0027182": {
+      "first_seen": 1790710510.6911616,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Principal Applied Research Scientist \u2013 Generative AI and NLP",
+      "job_id": "JR0027182",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Applied-Research-Scientist---Generative-AI-and-NLP_JR0027182"
+    },
+    "JR0027468": {
+      "first_seen": 1790709699.9355552,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Lead Quality Engineer",
+      "job_id": "JR0027468",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Lead-Quality-Engineer_JR0027468"
+    },
+    "JR0027484": {
+      "first_seen": 1790709699.9355564,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Senior Software Engineer, DevEx",
+      "job_id": "JR0027484",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Software-Engineer--DevEx_JR0027484"
+    },
+    "JR0027483": {
+      "first_seen": 1790710510.6911623,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Principal Engineer, DevEx",
+      "job_id": "JR0027483",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Engineer--DevEx_JR0027483"
+    },
+    "JR0027415": {
+      "first_seen": 1790710510.691163,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Principal Research Scientist",
+      "job_id": "JR0027415",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Research-Scientist_JR0027415"
+    },
+    "JR0027286": {
+      "first_seen": 1790710510.6911657,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Principal Engineer \u2013 Data Intelligence",
+      "job_id": "JR0027286",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Engineer---Data-Intelligence_JR0027286-1"
+    },
+    "JR0027417": {
+      "first_seen": 1790709699.9355574,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Paranoids Cyber Experience Engineer",
+      "job_id": "JR0027417",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Cyber-Experience-Engineer_JR0027417"
+    },
+    "JR0027189": {
+      "first_seen": 1790709699.935558,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "JR0027189",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Machine-Learning-Engineer_JR0027189"
+    },
+    "JR0027109": {
+      "first_seen": 1790710510.6911678,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Principal Product Engineer",
+      "job_id": "JR0027109",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Product-Engineer_JR0027109"
+    },
+    "JR0027186": {
+      "first_seen": 1790709699.9355593,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Senior Software Dev Engineer",
+      "job_id": "JR0027186",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Software-Dev-Engineer_JR0027186"
+    },
+    "JR0027391": {
+      "first_seen": 1790709699.93556,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Paranoids Senior Product Security Engineer",
+      "job_id": "JR0027391",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Senior-Product-Security-Engineer_JR0027391"
+    },
+    "JR0027385": {
+      "first_seen": 1790709699.9355607,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Paranoids Senior Product Security Engineer",
+      "job_id": "JR0027385",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Senior-Product-Security-Engineer_JR0027385"
+    },
+    "JR0027169": {
+      "first_seen": 1790710510.6911683,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Senior Research Scientist - Personalization/Ads Ranking",
+      "job_id": "JR0027169",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Research-Scientist---Monetization_JR0027169"
+    },
+    "JR0027106": {
+      "first_seen": 1790709699.9355617,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "JR0027106",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Machine-Learning-Engineer_JR0027106"
+    },
+    "JR0027302": {
+      "first_seen": 1790709699.9355626,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Fullstack Sr Software Dev Engineer",
+      "job_id": "JR0027302",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Fullstack-Sr-Software-Dev-Engineer_JR0027302"
+    },
+    "JR0026878": {
+      "first_seen": 1790710510.6911688,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Sr Research Scientist",
+      "job_id": "JR0026878",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Research-Scientist_JR0026878"
+    },
+    "JR0027144": {
+      "first_seen": 1790710510.69117,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Principal Software Engineer, Yahoo Mail",
+      "job_id": "JR0027144",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Software-Engineer--Yahoo-Mail_JR0027144"
+    },
+    "JR0027039": {
+      "first_seen": 1790710510.6911714,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Senior Research Scientist",
+      "job_id": "JR0027039",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Research-Scientist---NLP_JR0027039-1"
+    },
+    "JR0027211": {
+      "first_seen": 1790709699.935564,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Senior Software Engineer - Developer Experience & Tools",
+      "job_id": "JR0027211",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Software-Engineer---Developer-Experience---Tools_JR0027211"
+    },
+    "JR0026410": {
+      "first_seen": 0,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Senior Data Scientist, Distribution & Partnerships",
+      "job_id": "JR0026410",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Data-Analyst---Yahoo-Homepage_JR0026410"
+    },
+    "JR0027568": {
+      "first_seen": 1790884116.782072,
+      "posted": "2026-10-01",
+      "title": "Senior Director, CRM",
+      "job_id": "JR0027568",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Director--CRM_JR0027568"
+    },
+    "JR0027607": {
+      "first_seen": 1790884116.7820735,
+      "posted": "2026-10-01",
+      "title": "Director of Desktop System Management",
+      "job_id": "JR0027607",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director-of-Desktop-System-Management_JR0027607"
+    },
+    "JR0027561": {
+      "first_seen": 1790884116.7820745,
+      "posted": "2026-10-01",
+      "title": "HR Senior Project Manager",
+      "job_id": "JR0027561",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/HR-Senior-Project-Manager_JR0027561"
+    },
+    "JR0027472": {
+      "first_seen": 1790884116.782075,
+      "posted": "2026-10-01",
+      "title": "Senior Manager, Partner Manager, Yahoo Everywhere Partnerships",
+      "job_id": "JR0027472",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Partner-Manager--Yahoo-Everywhere-Partnerships_JR0027472"
+    },
+    "JR0027552": {
+      "first_seen": 1790884116.7820756,
+      "posted": "2026-10-01",
+      "title": "Head of Industry Sales, Entertainment",
+      "job_id": "JR0027552",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Head-of-Industry-Sales--Entertainment_JR0027552-1"
+    },
+    "JR0027573": {
+      "first_seen": 1790884116.7820764,
+      "posted": "2026-10-01",
+      "title": "GM of Yahoo Streaming",
+      "job_id": "JR0027573",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/GM-of-Yahoo-Streaming_JR0027573-1"
+    },
+    "JR0027452": {
+      "first_seen": 1790884116.7820768,
+      "posted": "2026-10-01",
+      "title": "Senior Manager/Director of Engineering, Search Query Understanding and Guidance",
+      "job_id": "JR0027452",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director-of-Engineering--Search-Query-Understanding-and-Guidance_JR0027452"
+    },
+    "JR0027527": {
+      "first_seen": 1790884116.7820778,
+      "posted": "2026-10-01",
+      "title": "Brand Sales Strategist, Yahoo News Group",
+      "job_id": "JR0027527",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Brand-Sales-Strategy--News-Group_JR0027527"
+    },
+    "JR0027413": {
+      "first_seen": 1790884116.7820785,
+      "posted": "2026-10-01",
+      "title": "Event Operations Coordinator",
+      "job_id": "JR0027413",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Event-Operations-Coordinator_JR0027413"
+    },
+    "JR0027394": {
+      "first_seen": 1790884116.7820792,
+      "posted": "2026-10-01",
+      "title": "Director, Corporate Accounting",
+      "job_id": "JR0027394",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Corporate-Accounting_JR0027394"
+    },
+    "JR0027464": {
+      "first_seen": 1790884116.7820797,
+      "posted": "2026-10-01",
+      "title": "Manager, Business Operations, Yahoo DSP",
+      "job_id": "JR0027464",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Manager--Business-Operations_JR0027464"
+    },
+    "JR0027485": {
+      "first_seen": 1790884116.7820804,
+      "posted": "2026-10-01",
+      "title": "Director, CTO FP&A",
+      "job_id": "JR0027485",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Director--CTO-FP-A_JR0027485"
+    },
+    "JR0027165": {
+      "first_seen": 1790884116.7820814,
+      "posted": "2026-10-01",
+      "title": "Director, Software Apps Engineering \u2013 AI-Native Development and Product Experiences",
+      "job_id": "JR0027165",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Software-Apps-Engineering_JR0027165"
+    },
+    "JR0027509": {
+      "first_seen": 1790884116.782082,
+      "posted": "2026-10-01",
+      "title": "Insights Lead",
+      "job_id": "JR0027509",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Insights-Lead_JR0027509"
+    },
+    "JR0027510": {
+      "first_seen": 1790884116.7820828,
+      "posted": "2026-10-01",
+      "title": "Performance Measurement Lead, Yahoo Ads",
+      "job_id": "JR0027510",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Performance-Measurement-Lead--Yahoo-Ads_JR0027510"
+    },
+    "JR0027549": {
+      "first_seen": 1790884116.7820847,
+      "posted": "2026-10-01",
+      "title": "Director, Product Management, Partner Search",
+      "job_id": "JR0027549",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Product-Management--Partner-Search_JR0027549"
+    },
+    "JR0027379": {
+      "first_seen": 1790884116.7820854,
+      "posted": "2026-10-01",
+      "title": "Compensation Partner",
+      "job_id": "JR0027379",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Compensation-Partner_JR0027379"
+    },
+    "JR0027529": {
+      "first_seen": 1790884116.7820861,
+      "posted": "2026-10-01",
+      "title": "Brand Sales Strategist,  Yahoo Sports",
+      "job_id": "JR0027529",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Brand-Sales-Strategist---Yahoo-Sports_JR0027529"
+    },
+    "JR0027414": {
+      "first_seen": 1790884116.7820868,
+      "posted": "2026-10-01",
+      "title": "Consumer Ad Quality Lead",
+      "job_id": "JR0027414",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Consumer-Ad-Quality-Lead_JR0027414"
+    },
+    "JR0027467": {
+      "first_seen": 1790884116.782088,
+      "posted": "2026-10-01",
+      "title": "Paranoids Detection Engineering Senior Manager",
+      "job_id": "JR0027467",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Detection-Engineering-Senior-Manager_JR0027467-1"
+    },
+    "JR0027380": {
+      "first_seen": 1790884116.7820885,
+      "posted": "2026-10-01",
+      "title": "Principal Product Designer, Yahoo News",
+      "job_id": "JR0027380",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Product-Designer--Yahoo-News_JR0027380-1"
+    },
+    "JR0027470": {
+      "first_seen": 1790884116.7820892,
+      "posted": "2026-10-01",
+      "title": "Director, Product Management, Search Monetization",
+      "job_id": "JR0027470",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Product-Management--Search-Monetization_JR0027470"
+    },
+    "JR0027476": {
+      "first_seen": 1790884116.7820897,
+      "posted": "2026-10-01",
+      "title": "Paranoids, Weekend Night Shift - Forensic and Incident Response Operations (FIRE) Analyst",
+      "job_id": "JR0027476",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids--Weekend-Night-Shift---Forensic-and-Incident-Response-Operations--FIRE--Analyst-_JR0027476"
+    },
+    "JR0027479": {
+      "first_seen": 1790884116.7820902,
+      "posted": "2026-10-01",
+      "title": "Senior Manager, HR AI Strategy & Governance",
+      "job_id": "JR0027479",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--HR-AI-Strategy---Governance_JR0027479"
+    },
+    "JR0027480": {
+      "first_seen": 1790884116.782091,
+      "posted": "2026-10-01",
+      "title": "Principal Product Designer, Yahoo Everywhere",
+      "job_id": "JR0027480",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Product-Designer--Yahoo-Everywhere_JR0027480"
+    },
+    "JR0027500": {
+      "first_seen": 1790884116.7820919,
+      "posted": "2026-10-01",
+      "title": "Client Experience Specialist (Yahoo Ads)",
+      "job_id": "JR0027500",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Client-Experience-Specialist--Yahoo-Ads-_JR0027500"
+    },
+    "JR0027502": {
+      "first_seen": 1790884116.7820923,
+      "posted": "2026-10-01",
+      "title": "Client Experience Specialist",
+      "job_id": "JR0027502",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Client-Experience-Specialist_JR0027502"
+    },
+    "JR0027501": {
+      "first_seen": 1790884116.7820926,
+      "posted": "2026-10-01",
+      "title": "Client Experience Specialist (Yahoo Ads)",
+      "job_id": "JR0027501",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Client-Experience-Specialist--Yahoo-Ads-_JR0027501"
+    },
+    "JR0027490": {
+      "first_seen": 1790884116.782093,
+      "posted": "2026-10-01",
+      "title": "Client Performance Senior Specialist - Brand Clients",
+      "job_id": "JR0027490",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Client-Performance-Senior-Specialist---Brand-Clients_JR0027490"
+    },
+    "JR0027486": {
+      "first_seen": 1790884116.7820938,
+      "posted": "2026-10-01",
+      "title": "Client Performance Senior Specialist - Performance Clients",
+      "job_id": "JR0027486",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Client-Performance-Senior-Specialist_JR0027486"
+    },
+    "JR0027496": {
+      "first_seen": 1790884116.7820942,
+      "posted": "2026-10-01",
+      "title": "Yahoo Ads Account Executive, Real Money Gaming",
+      "job_id": "JR0027496",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Yahoo-Ads-Account-Executive--Real-Money-Gaming_JR0027496"
+    },
+    "JR0027183": {
+      "first_seen": 1790884116.782095,
+      "posted": "2026-10-01",
+      "title": "Sr Product Designer, Growth & Experimentation",
+      "job_id": "JR0027183",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Product-Designer--Growth---Experimentation_JR0027183"
+    },
+    "JR0027539": {
+      "first_seen": 1790884116.7820954,
+      "posted": "2026-10-01",
+      "title": "Director, Technology Strategy & Operations",
+      "job_id": "JR0027539",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Technology-Strategy---Operations_JR0027539"
+    },
+    "JR0027440": {
+      "first_seen": 1790884116.7820961,
+      "posted": "2026-10-01",
+      "title": "Client Services Sr. Account Specialist",
+      "job_id": "JR0027440",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Client-Services-Sr-Account-Specialist_JR0027440"
+    },
+    "JR0027426": {
+      "first_seen": 1790884116.7820966,
+      "posted": "2026-10-01",
+      "title": "Director - Tax Operations",
+      "job_id": "JR0027426",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director---Tax-Operations_JR0027426"
+    },
+    "JR0027537": {
+      "first_seen": 1790884116.782097,
+      "posted": "2026-10-01",
+      "title": "Paranoids Senior Security GRC Analyst",
+      "job_id": "JR0027537",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Senior-Security-GRC-Analyst-_JR0027537"
+    },
+    "JR0027478": {
+      "first_seen": 1790884116.7820978,
+      "posted": "2026-10-01",
+      "title": "Global Agency, Director - NYC",
+      "job_id": "JR0027478",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Global-Agency--Director---NYC_JR0027478"
+    },
+    "JR0027481": {
+      "first_seen": 1790884116.7820985,
+      "posted": "2026-10-01",
+      "title": "Global Agency, Director - TX",
+      "job_id": "JR0027481",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Global-Agency--Director---TX_JR0027481"
+    },
+    "JR0027457": {
+      "first_seen": 1790884116.782099,
+      "posted": "2026-10-01",
+      "title": "Senior Manager, Product Solutions - DSP",
+      "job_id": "JR0027457",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Product-Solutions---DSP_JR0027457"
+    },
+    "JR0027463": {
+      "first_seen": 1790884116.7820995,
+      "posted": "2026-10-01",
+      "title": "Price and Yield Manager",
+      "job_id": "JR0027463",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Price-and-Yield-Senior-Manager_JR0027463"
+    },
+    "JR0027330": {
+      "first_seen": 1790884116.7821,
+      "posted": "2026-10-01",
+      "title": "Privacy Counsel",
+      "job_id": "JR0027330",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Privacy-Counsel_JR0027330"
+    },
+    "JR0027441": {
+      "first_seen": 1790884116.7821004,
+      "posted": "2026-10-01",
+      "title": "Senior Director, Head of West Sales, Yahoo DSP",
+      "job_id": "JR0027441",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Director--Head-of-West-Sales--Yahoo-DSP_JR0027441"
+    },
+    "JR0027334": {
+      "first_seen": 1790884116.782101,
+      "posted": "2026-10-01",
+      "title": "Director of Programming, Yahoo Finance",
+      "job_id": "JR0027334",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director-Programming--Yahoo-Finance_JR0027334"
+    },
+    "JR0027469": {
+      "first_seen": 1790884116.7821014,
+      "posted": "2026-10-01",
+      "title": "Senior Director, Growth & Subscriptions",
+      "job_id": "JR0027469",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Director--Growth---Subscriptions_JR0027469"
+    },
+    "JR0027473": {
+      "first_seen": 1790884116.782102,
+      "posted": "2026-10-01",
+      "title": "Product Manager, Yahoo DSP (Supply)",
+      "job_id": "JR0027473",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Product-Manager--Yahoo-DSP--Supply-_JR0027473"
+    },
+    "JR0027403": {
+      "first_seen": 1790884116.7821028,
+      "posted": "2026-10-01",
+      "title": "Director, Growth and Subscriptions",
+      "job_id": "JR0027403",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Growth-and-Subscriptions_JR0027403-1"
+    },
+    "JR0027454": {
+      "first_seen": 1790888651.3409092,
+      "posted": "2026-10-01",
+      "title": "Sr Finance Analyst",
+      "job_id": "JR0027454",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Finance-Analyst_JR0027454"
+    },
+    "JR0027371": {
+      "first_seen": 1790957715.8385277,
+      "posted": "2026-10-02",
+      "title": "Director, Organic Marketing (ASO)",
+      "job_id": "JR0027371",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Organic-Marketing--ASO-_JR0027371"
+    },
+    "JR0026854": {
+      "first_seen": 1791212694.702889,
+      "posted": "2026-10-05",
+      "title": "Principal Software Dev Engineer",
+      "job_id": "JR0026854",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Software-Dev-Engineer_JR0026854"
+    },
+    "JR0027499": {
+      "first_seen": 1791223481.1738868,
+      "posted": "2026-10-05",
+      "title": "Senior Social Video Producer, Yahoo News",
+      "job_id": "JR0027499",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Social-Video-Producer--Yahoo-News_JR0027499-1"
+    },
+    "JR0027565": {
+      "first_seen": 1791226508.485569,
+      "posted": "2026-10-05",
+      "title": "Privacy Technologist",
+      "job_id": "JR0027565",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Privacy-Technologist_JR0027565"
+    },
+    "JR0027400": {
+      "first_seen": 1791303898.6100566,
+      "posted": "2026-10-06",
+      "title": "Global Opex Finance Manager",
+      "job_id": "JR0027400",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Global-Opex-Finance-Manager_JR0027400"
+    },
+    "JR0027450": {
+      "first_seen": 1791307499.8677547,
+      "posted": "2026-10-06",
+      "title": "Paranoids Endpoint Security Engineer",
+      "job_id": "JR0027450",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Endpoint-Security-Engineer_JR0027450"
+    },
+    "JR0027585": {
+      "first_seen": 1791329084.9434953,
+      "posted": "2026-10-06",
+      "title": "Paranoids Corporate System Security Engineer II",
+      "job_id": "JR0027585",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Corporate-System-Security-Engineer-II_JR0027585"
+    },
+    "JR0027591": {
+      "first_seen": 1791329677.9909036,
+      "posted": "2026-10-06",
+      "title": "Paranoids Senior Corporate Product Assurance\u00a0Engineer",
+      "job_id": "JR0027591",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Senior-Corporate-Product-Assurance-Engineer_JR0027591"
+    },
+    "JR0026186": {
+      "first_seen": 1791398074.339436,
+      "posted": "2026-10-07",
+      "title": "Paranoids Forensic and Incident Response Operations (FIRE) Night Shift Lead",
+      "job_id": "JR0026186",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Forensic-and-Incident-Response-Operations--FIRE--Analyst_JR0026186"
+    },
+    "JR0027600": {
+      "first_seen": 1791408891.9806712,
+      "posted": "2026-10-07",
+      "title": "Client Services Sr Lead",
+      "job_id": "JR0027600",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Client-Services-Sr-Lead_JR0027600"
+    },
+    "JR0027489": {
+      "first_seen": 1791494668.3287985,
+      "posted": "2026-10-08",
+      "title": "Client Performance Senior Specialist - Brand Clients",
+      "job_id": "JR0027489",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Client-Performance-Senior-Specialist---Brand-Clients_JR0027489"
+    },
+    "JR0027542": {
+      "first_seen": 1791559484.743605,
+      "posted": "2026-10-09",
+      "title": "Sr Manager, Corporate Accounting",
+      "job_id": "JR0027542",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Manager--Corporate-Accounting_JR0027542"
+    },
+    "JR0027436": {
+      "first_seen": 1791929699.256066,
+      "posted": "2026-10-13",
+      "title": "Principal UI Engineer \u2013 Design/Developer Tools",
+      "job_id": "JR0027436",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-UI-Engineer---Design-Developer-Tools_JR0027436"
+    },
+    "JR0027423": {
+      "first_seen": 1791989673.3978817,
+      "posted": "2026-10-14",
+      "title": "Sr. Manager, Revenue Analytics & Forecasting, Yahoo DSP",
+      "job_id": "JR0027423",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Manager--Revenue-Analytics---Forecasting--Yahoo-DSP_JR0027423"
+    },
+    "JR0027540": {
+      "first_seen": 1792010075.7545552,
+      "posted": "2026-10-14",
+      "title": "Principal Design Engineer",
+      "job_id": "JR0027540",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Design-Engineer_JR0027540"
+    },
+    "JR0027570": {
+      "first_seen": 1792173269.2187054,
+      "posted": "2026-10-16",
+      "title": "Senior Manager, Global Agency Partnerships - Omnicom (NYC)",
+      "job_id": "JR0027570",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Global-Agency-Partnerships---Omnicom--NYC-_JR0027570"
+    },
+    "JR0027543": {
+      "first_seen": 1792179284.8525226,
+      "posted": "2026-10-16",
+      "title": "Director, Transaction & Revenue Systems",
+      "job_id": "JR0027543",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Transaction---Revenue-Systems_JR0027543"
+    },
+    "JR0026920": {
+      "first_seen": 1792180478.52342,
+      "posted": "2026-10-16",
+      "title": "Fullstack Software Dev Engineer II",
+      "job_id": "JR0026920",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Fullstack-Software-Dev-Engineer-II_JR0026920"
+    },
+    "JR0027593": {
+      "first_seen": 1792432509.5460958,
+      "posted": "2026-10-19",
+      "title": "Paranoids Child Safety Investigator",
+      "job_id": "JR0027593",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Child-Safety-Investigator_JR0027593"
+    },
+    "JR0027632": {
+      "first_seen": 1792628071.492389,
+      "posted": "2026-10-22",
+      "title": "Principal Manager, Product",
+      "job_id": "JR0027632",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Manager--Product_JR0027632"
+    },
+    "JR0027396": {
+      "first_seen": 1792689877.590378,
+      "posted": "2026-10-22",
+      "title": "Senior Accountant",
+      "job_id": "JR0027396",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Accountant_JR0027396"
+    },
+    "JR0027494": {
+      "first_seen": 1792697113.8152115,
+      "posted": "2026-10-22",
+      "title": "Yahoo Ads Sales Director, AI & Tech",
+      "job_id": "JR0027494",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Yahoo-Ads-Sales-Director--AI---Tech_JR0027494"
+    },
+    "JR0027627": {
+      "first_seen": 1792777503.6023238,
+      "posted": "2026-10-23",
+      "title": "Senior Marketing Specialist, CRM Operations",
+      "job_id": "JR0027627",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Marketing-Specialist--CRM-Operations_JR0027627"
+    },
+    "JR0027625": {
+      "first_seen": 1793034270.4517796,
+      "posted": "2026-10-26",
+      "title": "Vertical Strategist, Retail/QSR",
+      "job_id": "JR0027625",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Vertical-Strategist--Retail-QSR_JR0027625"
+    },
+    "JR0027504": {
+      "first_seen": 1793039664.203112,
+      "posted": "2026-10-26",
+      "title": "Yahoo Ads Sales Director, Pharma",
+      "job_id": "JR0027504",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Yahoo-Ads-Sales-Director--Pharma_JR0027504"
+    },
+    "JR0027506": {
+      "first_seen": 1793039664.203114,
+      "posted": "2026-10-26",
+      "title": "Yahoo Ads Sales Director, CPG",
+      "job_id": "JR0027506",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Yahoo-Ads-Sales-Director--CPG_JR0027506"
+    },
+    "JR0027613": {
+      "first_seen": 1793048977.5491395,
+      "posted": "2026-10-26",
+      "title": "FP&A Consolidations Manager",
+      "job_id": "JR0027613",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/FP-A-Consolidations-Manager_JR0027613"
+    },
+    "JR0027329": {
+      "first_seen": 1793086417.2886155,
+      "posted": "2026-10-27",
+      "title": "Marketing Program Manager",
+      "job_id": "JR0027329",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Marketing-Program-Manager_JR0027329"
+    },
+    "JR0027599": {
+      "first_seen": 1793123658.3367755,
+      "posted": "2026-10-27",
+      "title": "Manager, Design & Graphics Operations, Yahoo Sports",
+      "job_id": "JR0027599",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Manager--Design---Graphics-Operations--Yahoo-Sports_JR0027599"
+    },
+    "JR0026936": {
+      "first_seen": 1793172238.970172,
+      "posted": "2026-10-28",
+      "title": "Brand Designer",
+      "job_id": "JR0026936",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Brand-Designer_JR0026936"
+    },
+    "JR0027522": {
+      "first_seen": 1793207696.1405857,
+      "posted": "2026-10-28",
+      "title": "Director of Brand Strategy, Yahoo Finance",
+      "job_id": "JR0027522",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director-of-Brand-Strategy--Yahoo-Finance_JR0027522"
+    },
+    "JR0027623": {
+      "first_seen": 1793207696.1405883,
+      "posted": "2026-10-28",
+      "title": "Senior Manager, Corporate and Enterprise Business Development",
+      "job_id": "JR0027623",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Corporate-and-Enterprise-Business-Development_JR0027623"
+    },
+    "JR0027589": {
+      "first_seen": 1793291097.0779567,
+      "posted": "2026-10-29",
+      "title": "Paranoids Senior Technical Security Engineer - Product Security",
+      "job_id": "JR0027589",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Senior-Technical-Security-Engineer---Product-Security_JR0027589"
+    },
+    "JR0027586": {
+      "first_seen": 1793381062.3555276,
+      "posted": "2026-10-30",
+      "title": "Paranoids Senior Technical Security Engineer - Product Security",
+      "job_id": "JR0027586",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Senior-Technical-Security-Engineer---Product-Security_JR0027586"
+    },
+    "JR0027300": {
+      "first_seen": 1793388075.468022,
+      "posted": "2026-10-30",
+      "title": "Senior Manager, Corporate Development",
+      "job_id": "JR0027300",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Corporate-Development_JR0027300"
+    },
+    "JR0026959": {
+      "first_seen": 1793388075.4680233,
+      "posted": "2026-10-30",
+      "title": "Sr. Product Manager, Platforms",
+      "job_id": "JR0026959",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Product-Manager--Platforms_JR0026959"
+    },
+    "JR0027648": {
+      "first_seen": 1793397683.2689452,
+      "posted": "2026-10-30",
+      "title": "Director, Sales Development",
+      "job_id": "JR0027648",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Sales-Development_JR0027648"
+    },
+    "JR0027621": {
+      "first_seen": 1793635308.12654,
+      "posted": "2026-11-02",
+      "title": "Accounting Manager",
+      "job_id": "JR0027621",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Accounting-Manager_JR0027621"
+    },
+    "JR0027624": {
+      "first_seen": 1793641442.5175965,
+      "posted": "2026-11-02",
+      "title": "Paranoids Senior Container Security Engineer",
+      "job_id": "JR0027624",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Senior-Container-Security-Engineer_JR0027624-1"
+    },
+    "JR0027608": {
+      "first_seen": 1793808704.3070614,
+      "posted": "2026-11-04",
+      "title": "Director, BD, Yahoo",
+      "job_id": "JR0027608",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--BD--Yahoo_JR0027608"
+    },
+    "JR0027602": {
+      "first_seen": 1793986906.191404,
+      "posted": "2026-11-06",
+      "title": "Data Center Hardware Technician - Lockport, NY (on-site)",
+      "job_id": "JR0027602",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Data-Center-Hardware-Technician---Lockport--NY--on-site-_JR0027602"
+    },
+    "JR0027656": {
+      "first_seen": 1794245502.938456,
+      "posted": "2026-11-09",
+      "title": "Paranoids Technical Program Manager/ Business Analyst",
+      "job_id": "JR0027656",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Technical-Program-Manager--Business-Analyst_JR0027656"
+    },
+    "JR0027571": {
+      "first_seen": 1794249362.380893,
+      "posted": "2026-11-09",
+      "title": "Paranoids Technical Security Engineer I",
+      "job_id": "JR0027571",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Technical-Security-Engineer-I_JR0027571"
+    },
+    "JR0027653": {
+      "first_seen": 1794514291.5964675,
+      "posted": "2026-11-12",
+      "title": "Internal Audit Senior Manager, Technology Audit",
+      "job_id": "JR0027653",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Internal-Audit-Senior-Manager--Technology-Audit_JR0027653"
+    },
+    "JR0027667": {
+      "first_seen": 1794529291.4936857,
+      "posted": "2026-11-13",
+      "title": "Vice President, Research, Yahoo DSP",
+      "job_id": "JR0027667",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Vice-President--Research--Yahoo-DSP_JR0027667"
+    },
+    "JR0027686": {
+      "first_seen": 1795090414.5807126,
+      "posted": "2026-11-19",
+      "title": "Senior Director, Paid Social & Native",
+      "job_id": "JR0027686",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Director--Paid-Social---Native_JR0027686"
+    },
+    "JR0027223": {
+      "first_seen": 1795118363.97496,
+      "posted": "2026-11-19",
+      "title": "Senior Data Scientist - Yahoo Mail",
+      "job_id": "JR0027223",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Data-Scientist---Yahoo-Mail_JR0027223"
+    },
+    "JR0027663": {
+      "first_seen": 1795215120.9552536,
+      "posted": "2026-11-20",
+      "title": "Paranoids Information Security Business Partner",
+      "job_id": "JR0027663",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Information-Security-Business-Partner_JR0027663"
+    },
+    "JR0027661": {
+      "first_seen": 1795463513.8563836,
+      "posted": "2026-11-23",
+      "title": "Sr. Designer",
+      "job_id": "JR0027661",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Designer_JR0027661"
+    },
+    "JR0027684": {
+      "first_seen": 1795468062.8255157,
+      "posted": "2026-11-23",
+      "title": "Paranoids Sr. Technical Security Engineer - Product Security",
+      "job_id": "JR0027684",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Sr-Technical-Security-Engineer---Product-Security_JR0027684"
+    },
+    "JR0027666": {
+      "first_seen": 1795544492.2577698,
+      "posted": "2026-11-24",
+      "title": "Distinguished Designer",
+      "job_id": "JR0027666",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Distinguished-Designer_JR0027666"
+    },
+    "JR0027665": {
+      "first_seen": 1795544492.257775,
+      "posted": "2026-11-24",
+      "title": "Senior Principal Designer",
+      "job_id": "JR0027665",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Principal-Designer_JR0027665"
+    },
+    "JR0027689": {
+      "first_seen": 1796064857.8638046,
+      "posted": "2026-11-30",
+      "title": "Senior Backend Software Engineer",
+      "job_id": "JR0027689",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Backend-Software-Engineer_JR0027689"
+    },
+    "JR0027697": {
+      "first_seen": 1796150526.9769194,
+      "posted": "2026-12-01",
+      "title": "Sr. Director, Business & Product Operations",
+      "job_id": "JR0027697",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Director--Business---Product-Operations_JR0027697"
+    },
+    "JR0027645": {
+      "first_seen": 1796166118.4933047,
+      "posted": "2026-12-01",
+      "title": "Senior Manager, Partner Enablement \u2013 DSP Business Development",
+      "job_id": "JR0027645",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Partner-Enablement---DSP-Business-Development_JR0027645-1"
+    },
+    "JR0027694": {
+      "first_seen": 1796237660.8213522,
+      "posted": "2026-12-02",
+      "title": "Principal Backend Engineer",
+      "job_id": "JR0027694",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Backend-Engineer_JR0027694"
+    },
+    "JR0027685": {
+      "first_seen": 1796245316.3220203,
+      "posted": "2026-12-02",
+      "title": "Senior Manager, Paid Media",
+      "job_id": "JR0027685",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Manager--Paid-Media_JR0027685"
+    },
+    "JR0027662": {
+      "first_seen": 1796663510.8598258,
+      "posted": "2026-12-07",
+      "title": "Distinguished Technical Program Manager, Yahoo DSP Engineering",
+      "job_id": "JR0027662",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Distinguished-Technical-Program-Manager--Yahoo-DSP-Engineering_JR0027662"
+    },
+    "JR0027705": {
+      "first_seen": 1796744644.4906645,
+      "posted": "2026-12-08",
+      "title": "Privacy Specialist",
+      "job_id": "JR0027705",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Privacy-Specialist_JR0027705"
+    },
+    "JR0027673": {
+      "first_seen": 1796835334.105279,
+      "posted": "2026-12-09",
+      "title": "Principal Software Dev Engineer, Back End",
+      "job_id": "JR0027673",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Software-Dev-Engineer--Back-End_JR0027673"
+    },
+    "JR0027374": {
+      "first_seen": 1796859116.6334436,
+      "posted": "2026-12-09",
+      "title": "Sr. Copywriter",
+      "job_id": "JR0027374",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sr-Copywriter_JR0027374"
+    },
+    "JR0027703": {
+      "first_seen": 1797276121.0269406,
+      "posted": "2026-12-14",
+      "title": "Paranoids Business Operations Analyst",
+      "job_id": "JR0027703",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Business-Operations-Analyst_JR0027703"
+    },
+    "JR0027688": {
+      "first_seen": 1797282131.7113693,
+      "posted": "2026-12-14",
+      "title": "Director, Corporate Business Development, New Products",
+      "job_id": "JR0027688",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Director--Corporate-Business-Development--New-Products_JR0027688"
+    },
+    "JR0027652": {
+      "first_seen": 1797297730.4209592,
+      "posted": "2026-12-15",
+      "title": "Social Media Editor, Basketball Lead, Yahoo Sports",
+      "job_id": "JR0027652",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Social-Media-Editor--Basketball-Lead--Yahoo-Sports_JR0027652"
+    },
+    "JR0027702": {
+      "first_seen": 1797364922.6813679,
+      "posted": "2026-12-15",
+      "title": "Paranoids Senior Technical Program Manager",
+      "job_id": "JR0027702",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Paranoids-Senior-Technical-Program-Manager-_JR0027702"
+    },
+    "JR0027727": {
+      "first_seen": 1797373332.1482713,
+      "posted": "2026-12-15",
+      "title": "Mid Market Account Partner",
+      "job_id": "JR0027727",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Mid-Market-Account-Partner_JR0027727"
+    },
+    "JR0027670": {
+      "first_seen": 1797442299.6708918,
+      "posted": "2026-12-16",
+      "title": "Analyst, Supply and Inventory Partnerships, Yahoo DSP",
+      "job_id": "JR0027670",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Analyst--Supply-and-Inventory-Partnerships--Yahoo-DSP_JR0027670"
+    },
+    "JR0027751": {
+      "first_seen": 1797532292.3381784,
+      "posted": "2026-12-17",
+      "title": "Sales Operations and Strategy Sr mgr",
+      "job_id": "JR0027751",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Sales-Operations-and-Strategy-Sr-mgr_JR0027751"
+    },
+    "JR0027711": {
+      "first_seen": 1797623500.9033487,
+      "posted": "2026-12-18",
+      "title": "Tax Senior Analyst",
+      "job_id": "JR0027711",
+      "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Tax-Senior-Analyst_JR0027711"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 from datetime import date
 
-import config
-from state import filter_new_jobs, load_seen_jobs, mark_jobs_seen, posted_date, prune_seen_jobs, seed_seen_jobs
+from core import config
+from core.state import filter_new_jobs, load_seen_jobs, mark_jobs_seen, posted_date, prune_seen_jobs, seed_seen_jobs
 
 TODAY = date(2026, 10, 30)
 
@@ -43,7 +43,7 @@ def test_seeding_merges_and_never_removes(seen_dir):
 def test_request_with_retry_retries_server_errors(monkeypatch):
     import asyncio
 
-    from companies import json_api
+    from companies.platforms import json_api
 
     async def no_sleep(seconds):
         return None

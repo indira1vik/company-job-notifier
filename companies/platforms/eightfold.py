@@ -1,11 +1,11 @@
 """Adapter for Eightfold AI career sites (e.g. explore.jobs.netflix.net) via their public jobs API."""
 
-from companies import json_api
+from companies.platforms import json_api
 from companies.base import CompanyDefinition
-from companies.filters import (
+from core.filters import (
     EXCLUDED_LEVEL_KEYWORDS,
     DEFAULT_EXCLUDED_TITLE_PHRASES,
-    ENGINEERING_TITLE_KEYWORDS,
+    WANTED_TITLE_KEYWORDS,
 )
 
 PAGE_SIZE = 10  # fixed by the API
@@ -78,6 +78,6 @@ def eightfold_company(
         fetch_page_html=fetch_page_html,
         excluded_role_keywords=EXCLUDED_LEVEL_KEYWORDS,
         excluded_title_phrases=DEFAULT_EXCLUDED_TITLE_PHRASES + extra_excluded_title_phrases,
-        included_title_keywords=ENGINEERING_TITLE_KEYWORDS,
+        included_title_keywords=WANTED_TITLE_KEYWORDS,
         page_concurrency=4,
     )

@@ -21,7 +21,6 @@ from companies.stripe import COMPANY as STRIPE
 from companies.reddit import COMPANY as REDDIT
 from companies.redhat import COMPANY as REDHAT
 from companies.yahoo import COMPANY as YAHOO
-from companies.amd import COMPANY as AMD
 from companies.disney import COMPANY as DISNEY
 from companies.ford import COMPANY as FORD
 from companies.intel import COMPANY as INTEL
@@ -63,7 +62,6 @@ COMPANIES: dict[str, CompanyDefinition] = {
     JPMC.slug: JPMC,
     NVIDIA.slug: NVIDIA,
     SAMSUNG.slug: SAMSUNG,
-    AMD.slug: AMD,
     DISNEY.slug: DISNEY,
     FORD.slug: FORD,
     INTEL.slug: INTEL,

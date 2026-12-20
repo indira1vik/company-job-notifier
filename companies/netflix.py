@@ -1,4 +1,4 @@
-from companies.eightfold import eightfold_company
+from companies.platforms.eightfold import eightfold_company
 
 COMPANY = eightfold_company(
     slug="netflix",

@@ -1,0 +1,2745 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "adobe"
+  },
+  "jobs": {
+    "R171220": {
+      "first_seen": 0,
+      "posted": "Posted 6 Days Ago",
+      "title": "Director and Associate General Counsel, Corporate Legal",
+      "job_id": "R171220",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director-and-Associate-General-Counsel--Corporate-Legal_R171220"
+    },
+    "R171707": {
+      "first_seen": 0,
+      "posted": "Posted 8 Days Ago",
+      "title": "Group Manager, Product Marketing - Creative Cloud Portfolio and Monetization",
+      "job_id": "R171707",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Group-Manager--Product-Marketing_R171707"
+    },
+    "R171637": {
+      "first_seen": 0,
+      "posted": "Posted 9 Days Ago",
+      "title": "Program Manager (IT)",
+      "job_id": "R171637",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Program-Manager--IT-_R171637"
+    },
+    "R172256": {
+      "first_seen": 0,
+      "posted": "Posted 9 Days Ago",
+      "title": "Senior Manager, Deal Desk Strategy and Reporting",
+      "job_id": "R172256",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Senior-Manager--Deal-Desk-Strategy-and-Reporting_R172256"
+    },
+    "R171875": {
+      "first_seen": 0,
+      "posted": "Posted 10 Days Ago",
+      "title": "Staff Security Data Engineer",
+      "job_id": "R171875",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1"
+    },
+    "R171555": {
+      "first_seen": 0,
+      "posted": "Posted 16 Days Ago",
+      "title": "Senior Engineering Program Manager",
+      "job_id": "R171555",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Engineering-Program-Manager_R171555"
+    },
+    "R171834": {
+      "first_seen": 0,
+      "posted": "Posted 17 Days Ago",
+      "title": "Senior Manager, Employee Relations",
+      "job_id": "R171834",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Manager--Employee-Relations_R171834"
+    },
+    "R172032": {
+      "first_seen": 0,
+      "posted": "Posted 17 Days Ago",
+      "title": "Senior Technical Consultant - Customer Journeys",
+      "job_id": "R172032",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Customer-Journeys-Technical-Consultant_R172032"
+    },
+    "R172037": {
+      "first_seen": 0,
+      "posted": "Posted 18 Days Ago",
+      "title": "Senior Data Architect",
+      "job_id": "R172037",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Data-Architect_R172037"
+    },
+    "R171718": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Machine Learning Engineer",
+      "job_id": "R171718",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Machine-Learning-Engineer_R171718"
+    },
+    "R171719": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Machine Learning Engineer",
+      "job_id": "R171719",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Machine-Learning-Engineer_R171719"
+    },
+    "R171569": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Legal Counsel- Privacy",
+      "job_id": "R171569",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Senior-Legal-Counsel--Privacy_R171569"
+    },
+    "R171717": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Staff Engineer",
+      "job_id": "R171717",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Staff-Engineer_R171717"
+    },
+    "R171768": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr / Staff Machine Learning Engineer",
+      "job_id": "R171768",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Staff-Machine-Learning-Engineer_R171768"
+    },
+    "R171575": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Manager, Federal Government Relations (Legislative Branch)",
+      "job_id": "R171575",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Washington-DC/Manager--Federal-Government-Relations--Legislative-Branch-_R171575"
+    },
+    "R170844": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Product Manager, Data Platform - Knowledge & Retrieval",
+      "job_id": "R170844",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Product-Manager--Data-Platform---Knowledge---Retrieval_R170844-1"
+    },
+    "R171542": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Product Manager, Privacy Engineering",
+      "job_id": "R171542",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Product-Manager--Privacy-Engineering_R171542"
+    },
+    "R171638": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Manager, Cyber Threat Research & Intelligence",
+      "job_id": "R171638",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Manager--Cyber-Threat-Research---Intelligence_R171638"
+    },
+    "R171448": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Head of Technical Accounting and External Reporting, ESG Controller",
+      "job_id": "R171448",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director-of-Technical-Accounting-and-External-Reporting--ESG-Controller_R171448"
+    },
+    "R171074": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Product Manager - AI for Engineering",
+      "job_id": "R171074",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Principal-Product-Manager---AI-for-Engineering_R171074"
+    },
+    "R171503": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Manager, Accounting",
+      "job_id": "R171503",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Manager--Accounting_R171503"
+    },
+    "R171376": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Security IAM Engineer",
+      "job_id": "R171376",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Senior-Security-IAM-Engineer_R171376"
+    },
+    "R171192": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "LOA & Benefits Program Manager US & Canada",
+      "job_id": "R171192",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/US---Canada-Benefits-Program-Manager_R171192"
+    },
+    "R171055": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Adobe Customer Solutions (ACS) Account Executive - Public Sector",
+      "job_id": "R171055",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/McLean/Adobe-Customer-Solutions--ACS--Account-Executive---Public-Sector_R171055"
+    },
+    "R170685": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director, Channel Planning",
+      "job_id": "R170685",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Director--Channel-Planning_R170685"
+    },
+    "R170800": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principle\u00a0Engineering\u00a0Program Manager, Agentic Builder Experiences",
+      "job_id": "R170800",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principle-Engineering-Program-Manager--Agentic-Builder-Experiences-_R170800-1"
+    },
+    "R169646": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior TPRM Consultant (Partner Engagements)",
+      "job_id": "R169646",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Senior-TPRM-Consultant--Partner-Engagements-_R169646"
+    },
+    "R171262": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Software Development Engineer 4",
+      "job_id": "R171262",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Software-Development-Engineer-4_R171262"
+    },
+    "R170346": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director of Product Management - Adobe Builders eXperience (ABX)",
+      "job_id": "R170346",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director-of-Product-Management---Adobe-Builders-eXperience--ABX-_R170346-1"
+    },
+    "R170582": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Software Engineer",
+      "job_id": "R170582",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Software-Engineer_R170582"
+    },
+    "R170011": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Operations AI Developer",
+      "job_id": "R170011",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Operations-AI-Developer_R170011-1"
+    },
+    "R170371": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Manager, External Reporting and Equity Accounting",
+      "job_id": "R170371",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Manager--External-Reporting-and-Equity-Accounting_R170371-1"
+    },
+    "R169401": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Product Manager",
+      "job_id": "R169401",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Senior-Product-Manager_R169401"
+    },
+    "R169572": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "M&A Finance Integration Lead",
+      "job_id": "R169572",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-M-A-Finance-Integration-Analyst_R169572-1"
+    },
+    "R166065": {
+      "first_seen": 0,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Procurement - Technology - Cloud Category Manager",
+      "job_id": "R166065",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Procurement---Technology---Cloud-Category-Manager_R166065"
+    },
+    "R172592": {
+      "first_seen": 0,
+      "posted": "Posted Today",
+      "title": "Senior Software Development Engineer",
+      "job_id": "R172592",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Senior-Software-Development-Engineer_R172592"
+    },
+    "R172118": {
+      "first_seen": 0,
+      "posted": "Posted Today",
+      "title": "Director Privacy Counsel",
+      "job_id": "R172118",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Director-Privacy-Counsel_R172118"
+    },
+    "R169307": {
+      "first_seen": 0,
+      "posted": "Posted Yesterday",
+      "title": "Staff Software Development Engineer",
+      "job_id": "R169307",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Staff-Software-Development-Engineer_R169307"
+    },
+    "R172585": {
+      "first_seen": 0,
+      "posted": "Posted Yesterday",
+      "title": "2027 University Graduate - Solutions Consulting Analyst",
+      "job_id": "R172585",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Austin/XMLNAME-2027-University-Graduate---Solutions-Consulting-Analyst_R172585"
+    },
+    "R171608": {
+      "first_seen": 0,
+      "posted": "Posted Yesterday",
+      "title": "Executive Creative Producer",
+      "job_id": "R171608",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Executive-Creative-Producer_R171608"
+    },
+    "R172082": {
+      "first_seen": 0,
+      "posted": "Posted Yesterday",
+      "title": "2027 University Graduate - Sales Development Representative",
+      "job_id": "R172082",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Sales-Development-Representative_R172082"
+    },
+    "R171801": {
+      "first_seen": 0,
+      "posted": "Posted Yesterday",
+      "title": "Senior AI / Machine Learning Engineer \u2014 Fraud Prevention",
+      "job_id": "R171801",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-AI---Machine-Learning-Engineer---Fraud-Detection_R171801-1"
+    },
+    "R171806": {
+      "first_seen": 0,
+      "posted": "Posted Yesterday",
+      "title": "Senior Data Scientist, ML\u2014 Fraud Prevention",
+      "job_id": "R171806",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Data-Scientist--ML--Fraud-Detection---Effectiveness_R171806-1"
+    },
+    "R172096": {
+      "first_seen": 0,
+      "posted": "Posted Yesterday",
+      "title": "Policy and Incident Specialist",
+      "job_id": "R172096",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Policy-and-Incident-Specialist_R172096-1"
+    },
+    "R172027": {
+      "first_seen": 0,
+      "posted": "Posted Yesterday",
+      "title": "Senior Technical Account Manager",
+      "job_id": "R172027",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Senior-Technical-Account-Manager_R172027"
+    },
+    "R172273": {
+      "first_seen": 0,
+      "posted": "Posted Yesterday",
+      "title": "Product Legal Counsel - Customer Experience Orchestration (CXO)",
+      "job_id": "R172273",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Legal-Counsel_R172273"
+    },
+    "R172283": {
+      "first_seen": 0,
+      "posted": "Posted 2 Days Ago",
+      "title": "Sr. Director, AI, Data Science & Engineering",
+      "job_id": "R172283",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Director--AI--Data-Science---Engineering_R172283"
+    },
+    "R171676": {
+      "first_seen": 0,
+      "posted": "Posted 2 Days Ago",
+      "title": "Group Product Design Manager, Systems",
+      "job_id": "R171676",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Group-Product-Design-Manager--Systems_R171676"
+    },
+    "R171950": {
+      "first_seen": 0,
+      "posted": "Posted 2 Days Ago",
+      "title": "Senior Technical Account Manager",
+      "job_id": "R171950",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Technical-Account-Manager-4_R171950"
+    },
+    "R171902": {
+      "first_seen": 0,
+      "posted": "Posted 2 Days Ago",
+      "title": "Enterprise Technical Account Manager",
+      "job_id": "R171902",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Atlanta/Enterprise-Technical-Account-Manager_R171902"
+    },
+    "R171928": {
+      "first_seen": 0,
+      "posted": "Posted 2 Days Ago",
+      "title": "Enterprise Technical Account Manager",
+      "job_id": "R171928",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Austin/Enterprise-Technical-Account-Manager_R171928"
+    },
+    "R172471": {
+      "first_seen": 0,
+      "posted": "Posted 2 Days Ago",
+      "title": "2027 MBA Intern - Corporate Strategy",
+      "job_id": "R172471",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-Intern---Corporate-Strategy_R172471"
+    },
+    "R171824": {
+      "first_seen": 0,
+      "posted": "Posted 3 Days Ago",
+      "title": "Senior Designer, Adobe Creative",
+      "job_id": "R171824",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Graphics-Designer-Art-Director-4_R171824"
+    },
+    "R168905": {
+      "first_seen": 0,
+      "posted": "Posted 3 Days Ago",
+      "title": "Principal Product Manager, GenAI Training Data",
+      "job_id": "R168905",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-Product-Manager--Research-and-AI---Data_R168905"
+    },
+    "R172064": {
+      "first_seen": 0,
+      "posted": "Posted 3 Days Ago",
+      "title": "2027 Intern - Applied and Research Scientist/Engineer",
+      "job_id": "R172064",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064"
+    },
+    "R169945": {
+      "first_seen": 0,
+      "posted": "Posted 3 Days Ago",
+      "title": "Senior Forward Deployed Engineer",
+      "job_id": "R169945",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Field-Engineer---Customer-Engagements_R169945-1"
+    },
+    "R171931": {
+      "first_seen": 0,
+      "posted": "Posted 3 Days Ago",
+      "title": "Technical Account Director",
+      "job_id": "R171931",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Technical-Account-Director_R171931"
+    },
+    "R172095": {
+      "first_seen": 0,
+      "posted": "Posted 3 Days Ago",
+      "title": "Forward Deployed AI Engineer, Marketing Intelligence & Consumer Insights",
+      "job_id": "R172095",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Forward-Deployed-AI-Engineer--Marketing-Intelligence---Consumer-Insights_R172095"
+    },
+    "R171531": {
+      "first_seen": 0,
+      "posted": "Posted 3 Days Ago",
+      "title": "Sr. Technical Account Manager",
+      "job_id": "R171531",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Sr-Technical-Account-Manager_R171531"
+    },
+    "R171945": {
+      "first_seen": 0,
+      "posted": "Posted 6 Days Ago",
+      "title": "Trade and Compliance Legal Counsel",
+      "job_id": "R171945",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Trade-and-Compliance-Legal-Counsel_R171945"
+    },
+    "R170830": {
+      "first_seen": 0,
+      "posted": "Posted 7 Days Ago",
+      "title": "Enterprise Architect",
+      "job_id": "R170830",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Enterprise-Architect_R170830"
+    },
+    "R171519": {
+      "first_seen": 0,
+      "posted": "Posted 7 Days Ago",
+      "title": "2027 Intern - Machine Learning Engineer",
+      "job_id": "R171519",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519"
+    },
+    "R172076": {
+      "first_seen": 0,
+      "posted": "Posted 7 Days Ago",
+      "title": "EHS Regional Manager (Americas)",
+      "job_id": "R172076",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/EHS-Regional-Manager--Americas-_R172076"
+    },
+    "R171624": {
+      "first_seen": 0,
+      "posted": "Posted 7 Days Ago",
+      "title": "Staff Product Security Engineer",
+      "job_id": "R171624",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Staff-Product-Security-Engineer_R171624"
+    },
+    "R171159": {
+      "first_seen": 0,
+      "posted": "Posted 8 Days Ago",
+      "title": "Executive Assistant",
+      "job_id": "R171159",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Executive-Assistant_R171159"
+    },
+    "R172262": {
+      "first_seen": 0,
+      "posted": "Posted 8 Days Ago",
+      "title": "2027 MBA Intern \u2013 Product Marketing Manager",
+      "job_id": "R172262",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Marketing-Manager_R172262"
+    },
+    "R172261": {
+      "first_seen": 0,
+      "posted": "Posted 8 Days Ago",
+      "title": "2027 MBA Intern \u2013 Product Manager",
+      "job_id": "R172261",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Manager_R172261"
+    },
+    "R171536": {
+      "first_seen": 0,
+      "posted": "Posted 8 Days Ago",
+      "title": "Director of Strategy, Adobe Marketing Organization",
+      "job_id": "R171536",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Marketing-Strategy---Operations-Director_R171536"
+    },
+    "R168909": {
+      "first_seen": 0,
+      "posted": "Posted 9 Days Ago",
+      "title": "Senior Product Manager,  Chief Accounting Office",
+      "job_id": "R168909",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Product-Manager---Chief-Accounting-Office_R168909-1"
+    },
+    "R169530": {
+      "first_seen": 0,
+      "posted": "Posted 10 Days Ago",
+      "title": "Senior Manager, Channel Lead - YouTube",
+      "job_id": "R169530",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Social-Media-Strategist---YouTube_R169530"
+    },
+    "R171802": {
+      "first_seen": 0,
+      "posted": "Posted 10 Days Ago",
+      "title": "Senior Program Manager, Employee Experience M&A",
+      "job_id": "R171802",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Program-Manager--Employee-Experience-M-A_R171802"
+    },
+    "R171757": {
+      "first_seen": 0,
+      "posted": "Posted 13 Days Ago",
+      "title": "Data Scientist, Adobe.com",
+      "job_id": "R171757",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Data-Scientist--Adobecom_R171757"
+    },
+    "R171594": {
+      "first_seen": 0,
+      "posted": "Posted 14 Days Ago",
+      "title": "Software Development Engineer",
+      "job_id": "R171594",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Software-Development-Engineer_R171594"
+    },
+    "R172119": {
+      "first_seen": 0,
+      "posted": "Posted 14 Days Ago",
+      "title": "Senior Videographer, Social Creative",
+      "job_id": "R172119",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Senior-Videographer--Social-Creative_R172119"
+    },
+    "R172121": {
+      "first_seen": 0,
+      "posted": "Posted 14 Days Ago",
+      "title": "Motion Graphics Designer/ Animator",
+      "job_id": "R172121",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Motion-Graphics-Designer--Animator_R172121"
+    },
+    "R172120": {
+      "first_seen": 0,
+      "posted": "Posted 14 Days Ago",
+      "title": "Motion Producer",
+      "job_id": "R172120",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Motion-Producer_R172120"
+    },
+    "R172085": {
+      "first_seen": 0,
+      "posted": "Posted 14 Days Ago",
+      "title": "2027 University Graduate - Machine Learning Engineer",
+      "job_id": "R172085",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085"
+    },
+    "R172083": {
+      "first_seen": 0,
+      "posted": "Posted 14 Days Ago",
+      "title": "2027 University Graduate - Software Engineer",
+      "job_id": "R172083",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083"
+    },
+    "R171670": {
+      "first_seen": 0,
+      "posted": "Posted 14 Days Ago",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "R171670",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Machine-Learning-Engineer_R171670"
+    },
+    "R171796": {
+      "first_seen": 0,
+      "posted": "Posted 14 Days Ago",
+      "title": "Software Development Engineer",
+      "job_id": "R171796",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Software-Development-Engineer_R171796"
+    },
+    "R170716": {
+      "first_seen": 0,
+      "posted": "Posted 15 Days Ago",
+      "title": "AI Engineer 4",
+      "job_id": "R170716",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/AI-Engineer-4_R170716-1"
+    },
+    "R172099": {
+      "first_seen": 0,
+      "posted": "Posted 15 Days Ago",
+      "title": "Executive Assistant, Adobe Creative",
+      "job_id": "R172099",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Executive-Assistant--Adobe-Creative_R172099"
+    },
+    "R171620": {
+      "first_seen": 0,
+      "posted": "Posted 15 Days Ago",
+      "title": "Data Product Engineer",
+      "job_id": "R171620",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Data-Product-Engineer_R171620-1"
+    },
+    "R170006": {
+      "first_seen": 0,
+      "posted": "Posted 15 Days Ago",
+      "title": "IT Services Category Manager",
+      "job_id": "R170006",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Technology-Services-Sourcing-Category-Manager_R170006-1"
+    },
+    "R171671": {
+      "first_seen": 0,
+      "posted": "Posted 15 Days Ago",
+      "title": "Staff Machine Learning Engineer",
+      "job_id": "R171671",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Staff-Machine-Learning-Engineer_R171671"
+    },
+    "R171900": {
+      "first_seen": 0,
+      "posted": "Posted 16 Days Ago",
+      "title": "2027 MBA University Graduate - Product Manager",
+      "job_id": "R171900",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-MBA-University-Graduate---Product-Manager_R171900"
+    },
+    "R171642": {
+      "first_seen": 0,
+      "posted": "Posted 16 Days Ago",
+      "title": "Sr. Financial Analyst, Marketing Finance",
+      "job_id": "R171642",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Financial-Analyst--Marketing-Finance_R171642"
+    },
+    "R170691": {
+      "first_seen": 0,
+      "posted": "Posted 17 Days Ago",
+      "title": "AI Product Designer",
+      "job_id": "R170691",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-User-Experience-Designer_R170691"
+    },
+    "R171523": {
+      "first_seen": 0,
+      "posted": "Posted 17 Days Ago",
+      "title": "Head of Brand Design, Adobe Creative",
+      "job_id": "R171523",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Head-of-Brand--Creative-Studio_R171523"
+    },
+    "R171217": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Creative Strategist, Motion/3D",
+      "job_id": "R171217",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Creative-Strategist--Motion-3D_R171217-1"
+    },
+    "R170128": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director, Content Strategy & Insights",
+      "job_id": "R170128",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director--Content-Strategy---Insights_R170128"
+    },
+    "R171812": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director, Employee Experience M&A",
+      "job_id": "R171812",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director--Employee-Experience-M-A_R171812"
+    },
+    "R171509": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director, HR Business Partner",
+      "job_id": "R171509",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director--HR-Business-Partner_R171509"
+    },
+    "R171895": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Founding Full Stack Engineer, Creator Services",
+      "job_id": "R171895",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Founding-Full-Stack-Engineer--Creator-Services_R171895"
+    },
+    "R170721": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Intellectual Property Attorney",
+      "job_id": "R170721",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Intellectual-Property-Attorney_R170721"
+    },
+    "R171537": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Legal Counsel - Adobe Acrobat",
+      "job_id": "R171537",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Legal-Counsel---Adobe-Acrobat_R171537"
+    },
+    "R171344": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "People Manager Consultant and Coach",
+      "job_id": "R171344",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Manager-Success-Partner_R171344-1"
+    },
+    "R171848": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Payments & Commercial Abuse Analyst",
+      "job_id": "R171848",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Payments---Commercial-Abuse-Analyst_R171848"
+    },
+    "R169720": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. AI Strategist",
+      "job_id": "R169720",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-AI-Strategist_R169720"
+    },
+    "R171198": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Architect \u2014 Distributed Systems & Agentic AI Security, Governance",
+      "job_id": "R171198",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-Architect---Security--Privacy-and-Governance-in-Large-scale-Enterprise-Agentic-AI-Solutions_R171198"
+    },
+    "R171035": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Enterprise Architect",
+      "job_id": "R171035",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Illinois/Principal-Enterprise-Architect_R171035"
+    },
+    "R165817": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Applied Scientist",
+      "job_id": "R165817",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Applied-Scientist_R165817"
+    },
+    "R170815": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "R170815",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Machine-Learning-Engineer_R170815"
+    },
+    "R171775": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Manager, Adversarial Fraud Testing \u2014 Global Consumer Trust",
+      "job_id": "R171775",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Manager--Adversarial-Fraud-Testing---Global-Consumer-Trust_R171775"
+    },
+    "R171810": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Software Development Engineer",
+      "job_id": "R171810",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Software-Development-Engineer_R171810-1"
+    },
+    "R171675": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Software Development Engineer",
+      "job_id": "R171675",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Software-Development-Engineer_R171675-1"
+    },
+    "R171333": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Program Manager, Talent Systems & Process Design",
+      "job_id": "R171333",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Program-Manager--Talent-Systems---Process-Design_R171333"
+    },
+    "R169973": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Staff Data Scientist - International Product Marketing",
+      "job_id": "R169973",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Staff-Data-Scientist---International-Product-Marketing_R169973-1"
+    },
+    "R171818": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Strategy and Business Operations Manager",
+      "job_id": "R171818",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Strategy-and-Business-Operations-Manager_R171818"
+    },
+    "R171849": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Threat Intelligence / Reverse Engineering Investigator",
+      "job_id": "R171849",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Threat-Intelligence---Reverse-Engineering-Investigator_R171849"
+    },
+    "R171889": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Venture Lead, Creator Services - Adobe Incubator",
+      "job_id": "R171889",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Venture-Lead--Creator-Services---Adobe-Incubator_R171889"
+    },
+    "R171442": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Western Region Sr. Security Manager",
+      "job_id": "R171442",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Western-Region-Sr-Security-Manager_R171442"
+    },
+    "R171828": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "2027 Intern - Digital Strategy Analyst, Strategic Advisory",
+      "job_id": "R171828",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-Intern---Digital-Strategy-Analyst_R171828"
+    },
+    "R171856": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "2027 Intern - Enterprise Architecture Analyst",
+      "job_id": "R171856",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-Intern---Enterprise-Architecture-Analyst_R171856"
+    },
+    "R171869": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "2027 Intern - Sales Velocity Analyst",
+      "job_id": "R171869",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-Intern---Sales-Velocity-Analyst_R171869"
+    },
+    "R171682": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "2027 MBA University Graduate - Manager, Corporate Strategy",
+      "job_id": "R171682",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-University-Graduate---Manager--Corporate-Strategy_R171682"
+    },
+    "R171776": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Adversarial Fraud Engineer \u2014 Global Consumer Trust",
+      "job_id": "R171776",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Adversarial-Fraud-Engineer---Global-Consumer-Trust_R171776"
+    },
+    "R171614": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Media Planner",
+      "job_id": "R171614",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Channel-Planner_R171614"
+    },
+    "R171468": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Dir, Software Development",
+      "job_id": "R171468",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Dir--Software-Development_R171468"
+    },
+    "R170943": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Enterprise Sales Account Manager - State & Local Government",
+      "job_id": "R170943",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Minnesota/Enterprise-Sales-Account-Manager---State---Local-Government_R170943-1"
+    },
+    "R171138": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Group Manager -\u00a0Motion\u00a0Graphics\u00a0&\u00a0Editorial",
+      "job_id": "R171138",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Group-Manager---Motion-Graphics---Editorial-_R171138"
+    },
+    "R171522": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Head of Campaign, Adobe Creative",
+      "job_id": "R171522",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Head-of-Campaign--Creative-Studio_R171522"
+    },
+    "R171520": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Head of Copy, Adobe Creative",
+      "job_id": "R171520",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Head-of-Copy--Creative-Studio_R171520"
+    },
+    "R171521": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Head of Design, Adobe Creative",
+      "job_id": "R171521",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Head-of-Design--Creative-Studio_R171521"
+    },
+    "R171288": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Editorial Lead",
+      "job_id": "R171288",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Head-of-Editorial_R171288"
+    },
+    "R171422": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Business Systems Analyst",
+      "job_id": "R171422",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/M-A-IT-Business-Analyst_R171422"
+    },
+    "R171630": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Manager, Corporate Development (M&A Integration)",
+      "job_id": "R171630",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Manager--Coprporate-Development--M-A-Integration-_R171630"
+    },
+    "R171338": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Program Manager, Frame.io",
+      "job_id": "R171338",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Principal-Program-Manager--Frameio_R171338-1"
+    },
+    "R171628": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Research Scientist II",
+      "job_id": "R171628",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Research-Scientist-II_R171628"
+    },
+    "R171508": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Financial Analyst, Creative Cloud Non Enterprise",
+      "job_id": "R171508",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Financial-Analyst--Creative-Cloud-Non-Enterprise_R171508"
+    },
+    "R171549": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "R171549",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Machine-Learning-Engineer_R171549-1"
+    },
+    "R171588": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Manager, Legal Operations",
+      "job_id": "R171588",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Manager--Legal-Operations_R171588"
+    },
+    "R171774": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Manager, Policy & Incident",
+      "job_id": "R171774",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Manager--Policy---Incident_R171774"
+    },
+    "R171629": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Product Security Engineer",
+      "job_id": "R171629",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Product-Security-Engineer_R171629"
+    },
+    "R171562": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Solutions Consultant",
+      "job_id": "R171562",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-New-York/Senior-Solutions-Consultant_R171562"
+    },
+    "R171047": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Software Development Engineer",
+      "job_id": "R171047",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Software-Development-Engineer_R171047"
+    },
+    "R171559": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Software Development Engineer",
+      "job_id": "R171559",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Software-Development-Engineer_R171559"
+    },
+    "R171752": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Applied AI Engineer",
+      "job_id": "R171752",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Sr-Applied-AI-Engineer_R171752"
+    },
+    "R171564": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Director, Engineering, Adobe Intelligence Platform",
+      "job_id": "R171564",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Director--Engineering--Adobe-Intelligence-Platform_R171564"
+    },
+    "R171666": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "2027 Intern - Software Engineer",
+      "job_id": "R171666",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666"
+    },
+    "R171696": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "2027 Intern - Solutions Consulting Analyst",
+      "job_id": "R171696",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-Intern---Solutions-Consulting-Analyst_R171696"
+    },
+    "R171021": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Associate Sr. Legal Counsel \u2013 Compliance Investigations",
+      "job_id": "R171021",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Associate-Sr-Legal-Counsel_R171021"
+    },
+    "R171517": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Data Scientist - Mobile",
+      "job_id": "R171517",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Data-Science-Engineer_R171517"
+    },
+    "R171177": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Data Scientist",
+      "job_id": "R171177",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Data-Scientist_R171177-1"
+    },
+    "R171053": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director of Product Marketing",
+      "job_id": "R171053",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Director-of-Product-Marketing_R171053-1"
+    },
+    "R171341": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Engineering Program Manager",
+      "job_id": "R171341",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Engineering-Program-Manager_R171341"
+    },
+    "R171313": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Finance Lead GTM, Global HQ",
+      "job_id": "R171313",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Lead-Financial-Analyst--GTM_R171313"
+    },
+    "R165641": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Lead Forward Deployed Engineer, Creative AI",
+      "job_id": "R165641",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Lead-Forward-Deployed-Creative-Technologist_R165641"
+    },
+    "R169057": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Manager, Forward Deployed Engineering, Creative AI",
+      "job_id": "R169057",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Manager--Forward-Deployed-Creative-Technologist_R169057"
+    },
+    "R171421": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "M&A IT & Business System Integration Manager",
+      "job_id": "R171421",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Mgr--Merger-Acquisition-Integration_R171421"
+    },
+    "R170850": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Platform Engineer 4",
+      "job_id": "R170850",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Platform-Engineer-4_R170850-1"
+    },
+    "R169058": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Forward Deployed Engineer, Creative AI",
+      "job_id": "R169058",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-Forward-Deployed-Creative-Technologist_R169058"
+    },
+    "R171052": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Program Manager, Transformation",
+      "job_id": "R171052",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Program-Manager--Transformation_R171052"
+    },
+    "R170831": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Enterprise Architect",
+      "job_id": "R170831",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Washington/Senior-Enterprise-Architect_R170831"
+    },
+    "R170837": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Enterprise Archtiect",
+      "job_id": "R170837",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Washington/Senior-Enterprise-Archtiect_R170837-1"
+    },
+    "R167579": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior\u00a0Global\u00a0Total Rewards Operations & Project Manager",
+      "job_id": "R167579",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Global-Total-Rewards-Operations---Project-Manager_R167579"
+    },
+    "R170516": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Manager, GTM Data Science",
+      "job_id": "R170516",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Manager--GTM-Data-Science_R170516"
+    },
+    "R171403": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Public Relations Manager",
+      "job_id": "R171403",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Senior-Public-Relations-Manager_R171403"
+    },
+    "R171215": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Security Automation Engineer",
+      "job_id": "R171215",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Senior-SOAR-Engineer_R171215"
+    },
+    "R171268": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr Web Analytics & Insights Manager",
+      "job_id": "R171268",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Austin/Sr-Web-Analytics---Insights-Manager_R171268"
+    },
+    "R171443": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Vice President, Product and Software Security",
+      "job_id": "R171443",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Vice-President--Product-and-Software-Security_R171443"
+    },
+    "R170712": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Affiliate Strategy Manager",
+      "job_id": "R170712",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Affiliate-Strategy-Manager_R170712"
+    },
+    "R171010": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director, Digital Strategy - Technology",
+      "job_id": "R171010",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Director--Digital-Strategy---Technology_R171010"
+    },
+    "R171278": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director, Partner Sales - Accenture",
+      "job_id": "R171278",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Director--Partner-Sales---Accenture_R171278"
+    },
+    "R170411": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director, Sales Operations, Technical Pre-Sales",
+      "job_id": "R170411",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Director--TPS-Strategy---Business-Operations_R170411"
+    },
+    "R171054": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Executive Assistant",
+      "job_id": "R171054",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Executive-Assistant_R171054-1"
+    },
+    "R171085": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Executive Assistant",
+      "job_id": "R171085",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Executive-Assistant_R171085"
+    },
+    "R165421": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Software Development Engineer 5",
+      "job_id": "R165421",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Machine-Learning-Engineer-50_R165421"
+    },
+    "R170924": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Mgr, FP&A 5",
+      "job_id": "R170924",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Mgr--FP-A-5_R170924-1"
+    },
+    "R171171": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Mgr, Facilities 4",
+      "job_id": "R171171",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Mgr--Facilities-4_R171171"
+    },
+    "R169714": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Product Manager, Adobe Express",
+      "job_id": "R169714",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Principal-Product-Manager--Adobe-Express_R169714-1"
+    },
+    "R170775": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Product Marketing Manager",
+      "job_id": "R170775",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Principal-Product-Marketing-Manager_R170775"
+    },
+    "R171088": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Pro Design Principal Product Manager, Growth",
+      "job_id": "R171088",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Pro-Design-Principal-Product-Manager--Growth_R171088"
+    },
+    "R167732": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Computer Scientist",
+      "job_id": "R167732",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Quality-Engineer--Nextcam_R167732"
+    },
+    "R171168": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Computer Scientist",
+      "job_id": "R171168",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Computer-Scientist_R171168"
+    },
+    "R157976": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director, Corporate Strategy",
+      "job_id": "R157976",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Director--Corporate-Strategy_R157976-1"
+    },
+    "R170167": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Engineering Manager  | iOS Video Applications",
+      "job_id": "R170167",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-California/Senior-Engineering-Manager----iOS-Video-Applications_R170167-1"
+    },
+    "R169410": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Enterprise Architect",
+      "job_id": "R169410",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Washington/Senior-Enterprise-Architect_R169410-1"
+    },
+    "R170308": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Legal Specialist",
+      "job_id": "R170308",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Legal-Specialist_R170308"
+    },
+    "R170928": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Software Development Engineer 5",
+      "job_id": "R170928",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Software-Development-Engineer-5_R170928"
+    },
+    "R171007": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Software Development Engineer 5",
+      "job_id": "R171007",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Software-Development-Engineer-5_R171007"
+    },
+    "R170818": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Software Development Engineer",
+      "job_id": "R170818",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Software-Development-Engineer_R170818"
+    },
+    "R168179": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr Manager, Adobe Ventures",
+      "job_id": "R168179",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Sr-Manager--Adobe-Ventures_R168179"
+    },
+    "R170841": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Manager, Customer Marketing, Creators",
+      "job_id": "R170841",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Sr-Manager--Customer-Marketing--Creators_R170841"
+    },
+    "R170589": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Systems Design/Architecture Engineer 5",
+      "job_id": "R170589",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Systems-Design-Architecture-Engineer-5_R170589"
+    },
+    "R170977": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "2027 Intern - Adobe Sales Academy BDR",
+      "job_id": "R170977",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Adobe-Sales-Academy-BDR_R170977"
+    },
+    "R170489": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Business Development Representative",
+      "job_id": "R170489",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Business-Development-Representative_R170489-1"
+    },
+    "R170809": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director, M&A Finance",
+      "job_id": "R170809",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director--M-A-Finance_R170809"
+    },
+    "R170847": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director of Engineering \u2013 Machine Learning & AI Products",
+      "job_id": "R170847",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director-of-Engineering---Machine-Learning---AI-Products_R170847"
+    },
+    "R164620": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director of Product Communications",
+      "job_id": "R164620",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Director-of-Product-Communications--Creators---Creative-Professionals_R164620"
+    },
+    "R170342": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Group Manager, Business Systems & Workflow",
+      "job_id": "R170342",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Group-Manager--Business-Systems---Workflow_R170342-1"
+    },
+    "R170418": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Group Manager, Communications Strategy & Ops",
+      "job_id": "R170418",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Group-Manager--Communications-Strategy---Ops_R170418"
+    },
+    "R170387": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior AI/ DevOps Engineer",
+      "job_id": "R170387",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Job-Posting-Title-AI--DevOps-Engineer_R170387-1"
+    },
+    "R170555": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Product Manager, AI Brand Visibility",
+      "job_id": "R170555",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-Product-Manager--AI-Brand-Visibility_R170555"
+    },
+    "R170683": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Product Manager, Emerging Design Experiences",
+      "job_id": "R170683",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-Product-Manager--Emerging-Design-Experiences_R170683-1"
+    },
+    "R170627": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Product Manager",
+      "job_id": "R170627",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-Product-Manager_R170627"
+    },
+    "R170891": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Product Marketing Manager, Firefly",
+      "job_id": "R170891",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-Product-Marketing-Manager--Firefly_R170891-1"
+    },
+    "R170588": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Scientist - Data Pipeline Engineer",
+      "job_id": "R170588",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-Scientist---Data-Pipeline-Engineer_R170588"
+    },
+    "R170188": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Product Manager",
+      "job_id": "R170188",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Prinicpal-Product-Manager_R170188"
+    },
+    "R168509": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Backend Engineer \u2013 Cloud Platform",
+      "job_id": "R168509",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Backend-Engineer---Cloud-Platform_R168509"
+    },
+    "R167834": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Data Scientist, GTM Data Science",
+      "job_id": "R167834",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Data-Scientist--GTM-Data-Science_R167834"
+    },
+    "R170677": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Manager, Business Process Optimization Program Management",
+      "job_id": "R170677",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Senior-Manager--Business-Process-Optimization-Program-Management_R170677-1"
+    },
+    "R170560": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Product Manager, AI Brand Visibility",
+      "job_id": "R170560",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Product-Manager--AI-Brand-Visibility_R170560"
+    },
+    "R170115": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Product Manager, Adobe.com for business",
+      "job_id": "R170115",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Senior-Product-Manager--Adobecom-for-business_R170115"
+    },
+    "R164352": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Software Developer Engineer 3/4",
+      "job_id": "R164352",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Software-Developer-Engineer_R164352"
+    },
+    "R164904": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Software Development Engineer",
+      "job_id": "R164904",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Software-Development-Engineer_R164904"
+    },
+    "R170086": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Front-end Engineer, AI",
+      "job_id": "R170086",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Software-Development-Engineer_R170086"
+    },
+    "R170522": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Database Reliability Engineer",
+      "job_id": "R170522",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Database-Reliability-Engineer_R170522"
+    },
+    "R170728": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr DevOps Engineer",
+      "job_id": "R170728",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-DevOps-Engineer_R170728"
+    },
+    "R170842": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Director, Engineering - Digital Video & Audio (DVA)",
+      "job_id": "R170842",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Director--Engineering---Digital-Video---Audio--DVA-_R170842-1"
+    },
+    "R168265": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Director, Strategic Accounts",
+      "job_id": "R168265",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Director--Strategic-Partner-Accounts_R168265"
+    },
+    "R170947": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr Machine Learning Engineer, Adobe Firefly Services",
+      "job_id": "R170947",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Machine-Learning-Engineer--Adobe-Firefly-Services_R170947"
+    },
+    "R170605": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. iOS Engineer",
+      "job_id": "R170605",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Sr-iOS-Engineer_R170605"
+    },
+    "R168649": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director, Marketing Finance",
+      "job_id": "R168649",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director--Marketing-Finance_R168649"
+    },
+    "R161570": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Enterprise Architect",
+      "job_id": "R161570",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Enterprise-Architect_R161570"
+    },
+    "R168398": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Global\u00a0Agency Lead\u00a0WPP\u00a0\u2013\u00a0Director\u00a0Partner Sales",
+      "job_id": "R168398",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Global-Agency-Lead-WPP---Director-Partner-Sales-_R168398"
+    },
+    "R165611": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director Product Manager",
+      "job_id": "R165611",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Group-Product-Manager--Manager-Product-Management_R165611-1"
+    },
+    "R162351": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Manager, Corporate Strategy",
+      "job_id": "R162351",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Manager--Corporate-Strategy_R162351"
+    },
+    "R170076": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior AI Systems Engineer \u2014 C++ / Applied AI",
+      "job_id": "R170076",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-AI-Systems-Engineer---C-----Applied-AI_R170076"
+    },
+    "R169581": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Architect",
+      "job_id": "R169581",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Principal-Architect_R169581"
+    },
+    "R170048": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Principal Product Manager, Adobe Express",
+      "job_id": "R170048",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Principal-Product-Manager--Adobe-Express_R170048-1"
+    },
+    "R166368": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Research Scientist",
+      "job_id": "R166368",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Research-Scientist_R166368"
+    },
+    "R167438": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr Security Engineer",
+      "job_id": "R167438",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Security-Engineer_R167438"
+    },
+    "R160087": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "R160087",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Machine-Learning-Engineer_R160087"
+    },
+    "R170043": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Product Manager - International Strategy & Product Management",
+      "job_id": "R170043",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Product-Manager_R170043-1"
+    },
+    "R170122": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Program Manager, GSO",
+      "job_id": "R170122",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Program-Manager--GSO_R170122"
+    },
+    "R168187": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Software Development Engineer",
+      "job_id": "R168187",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Software-Development-Engineer_R168187-1"
+    },
+    "R166535": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "AEP Lead Data Solutions Engineer",
+      "job_id": "R166535",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/AEP-Lead-Data-Solutions-Engineer_R166535"
+    },
+    "R167500": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Director of Enterprise Portfolio Commercialization",
+      "job_id": "R167500",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director-of-Enterprise-Portfolio-Commercialization_R167500"
+    },
+    "R167646": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Enterprise Sales Account Director - State & Local Government - Northwest",
+      "job_id": "R167646",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Enterprise-Sales-Account-Director---State---Local-Government---Northwest_R167646"
+    },
+    "R166886": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Research Engineer",
+      "job_id": "R166886",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Research-Engineer_R166886"
+    },
+    "R165684": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sales process Architect",
+      "job_id": "R165684",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sales-process-Architect_R165684"
+    },
+    "R156806": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Applied Researcher",
+      "job_id": "R156806",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Applied-Researcher_R156806"
+    },
+    "R167714": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Growth Product Manager",
+      "job_id": "R167714",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Senior-Growth-Product-Manager_R167714-1"
+    },
+    "R147125": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Senior Software Engineer",
+      "job_id": "R147125",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Software-Engineer_R147125-1"
+    },
+    "R160198": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Software Engineer \u2013 Adobe Experience Platform",
+      "job_id": "R160198",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Software-Engineer---Adobe-Experience-Platform_R160198-1"
+    },
+    "R167981": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Manager, Corporate Strategy",
+      "job_id": "R167981",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Manager--Corporate-Strategy_R167981"
+    },
+    "R164092": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Sales Operations Manager",
+      "job_id": "R164092",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Sr-Sales-Operations-Manager_R164092"
+    },
+    "R165261": {
+      "first_seen": 0,
+      "posted": "Posted 20 Days Ago",
+      "title": "Sr. Software Engineer",
+      "job_id": "R165261",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Software-Engineer_R165261"
+    },
+    "R170840": {
+      "first_seen": 0,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Product Specialist, Firefly",
+      "job_id": "R170840",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Product-Specialist--Firefly_R170840"
+    },
+    "R170909": {
+      "first_seen": 0,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Mgr, Enterprise Sales Firefly",
+      "job_id": "R170909",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Mgr--Enterprise-Sales-Firefly_R170909"
+    },
+    "R170631": {
+      "first_seen": 0,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Software Development Engineer",
+      "job_id": "R170631",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Software-Development-Engineer_R170631"
+    },
+    "R170471": {
+      "first_seen": 0,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Senior Engineering Program Manager - GenAI",
+      "job_id": "R170471",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Engineering-Program-Manager---GenAI_R170471"
+    },
+    "R165146": {
+      "first_seen": 0,
+      "posted": "Posted 30+ Days Ago",
+      "title": "Software Engineer in Quality Engineering",
+      "job_id": "R165146",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Software-Quality-Engineer_R165146"
+    },
+    "R164494": {
+      "first_seen": 0,
+      "posted": "Posted 30+ Days Ago",
+      "title": "CAO Strategy and Operations Lead",
+      "job_id": "R164494",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/CAO-Strategy-and-Operations-Lead_R164494"
+    },
+    "R169745": {
+      "first_seen": 1791836120.3709538,
+      "posted": "2026-10-12",
+      "title": "Senior Director, Global Engagement",
+      "job_id": "R169745",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Director--Global-Engagement_R169745-1"
+    },
+    "R172593": {
+      "first_seen": 1791904520.9687743,
+      "posted": "2026-10-13",
+      "title": "Senior Enterprise Technical Account Manager",
+      "job_id": "R172593",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Chicago/Senior-Enterprise-Technical-Account-Manager_R172593"
+    },
+    "R172328": {
+      "first_seen": 1791912948.5014284,
+      "posted": "2026-10-13",
+      "title": "2027 University Graduate - Enterprise Architecture Analyst",
+      "job_id": "R172328",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Austin/XMLNAME-2027-University-Graduate---Enterprise-Architecture-Analyst_R172328"
+    },
+    "R172087": {
+      "first_seen": 1791965766.480085,
+      "posted": "2026-10-14",
+      "title": "Product Manager",
+      "job_id": "R172087",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Product-Manager_R172087"
+    },
+    "R172777": {
+      "first_seen": 1791996355.4356482,
+      "posted": "2026-10-14",
+      "title": "Executive Protection Officer / Global Security Specialist",
+      "job_id": "R172777",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Executive-Protection-Officer---Global-Security-Specialist_R172777-1"
+    },
+    "R172772": {
+      "first_seen": 1792001159.8953593,
+      "posted": "2026-10-14",
+      "title": "Executive Protection Officer / Global Security Specialist",
+      "job_id": "R172772",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Executive-Protection-Officer---Global-Security-Specialist_R172772"
+    },
+    "R172779": {
+      "first_seen": 1792077928.3869073,
+      "posted": "2026-10-15",
+      "title": "Core Agent Engineer",
+      "job_id": "R172779",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Core-Agent-Engineer_R172779-1"
+    },
+    "R170600": {
+      "first_seen": 1792093510.4482286,
+      "posted": "2026-10-15",
+      "title": "Sr Staff Machine Learning Engineer, Adobe Firefly Services",
+      "job_id": "R170600",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Sr-Staff-Machine-Learning-Engineer--Adobe-Firefly-Services_R170600"
+    },
+    "R172265": {
+      "first_seen": 1792137918.8225493,
+      "posted": "2026-10-16",
+      "title": "Sr. Manager Risk & Controls",
+      "job_id": "R172265",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Manager-Risk---Controls_R172265"
+    },
+    "R172305": {
+      "first_seen": 1792396479.2532938,
+      "posted": "2026-10-19",
+      "title": "Legal Contracting AI Intelligence Program Manager",
+      "job_id": "R172305",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Legal-Contracting-AI-Intelligence-Program-Manager_R172305"
+    },
+    "R172284": {
+      "first_seen": 1792396479.2532966,
+      "posted": "2026-10-19",
+      "title": "Sr. Compensation Business Partner",
+      "job_id": "R172284",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Compensation-Business-Partner_R172284-1"
+    },
+    "R172996": {
+      "first_seen": 1792428307.978904,
+      "posted": "2026-10-19",
+      "title": "2027 Intern - Experience Researcher",
+      "job_id": "R172996",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Experience-Researcher_R172996"
+    },
+    "R172997": {
+      "first_seen": 1792428915.0349562,
+      "posted": "2026-10-19",
+      "title": "2027 Intern - Data, AI & Innovation",
+      "job_id": "R172997",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Data--AI---Innovation_R172997"
+    },
+    "R173000": {
+      "first_seen": 1792430140.8878505,
+      "posted": "2026-10-19",
+      "title": "2027 Intern - Security Engineer",
+      "job_id": "R173000",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/XMLNAME-2027-Intern---Security-Engineer_R173000"
+    },
+    "R172998": {
+      "first_seen": 1792430140.8878522,
+      "posted": "2026-10-19",
+      "title": "2027 Intern - AI & Architecture",
+      "job_id": "R172998",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998"
+    },
+    "R170591": {
+      "first_seen": 1792446307.7442727,
+      "posted": "2026-10-19",
+      "title": "Sr. Principal Scientist",
+      "job_id": "R170591",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Sr-Principal-Scientist_R170591"
+    },
+    "R172776": {
+      "first_seen": 1792515968.4704592,
+      "posted": "2026-10-20",
+      "title": "Director of Engineering, Real Time Experience (RTX)",
+      "job_id": "R172776",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director-of-Engineering--Real-Time-Experience--RTX-_R172776"
+    },
+    "R173001": {
+      "first_seen": 1792524346.2562795,
+      "posted": "2026-10-20",
+      "title": "2027 Intern - Security Engineer",
+      "job_id": "R173001",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001"
+    },
+    "R173025": {
+      "first_seen": 1792532144.6320503,
+      "posted": "2026-10-20",
+      "title": "Sr Associate, Corporate Strategy",
+      "job_id": "R173025",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Associate--Corporate-Strategy_R173025"
+    },
+    "R172778": {
+      "first_seen": 1792611922.5014367,
+      "posted": "2026-10-21",
+      "title": "Sr. Director, Enterprise Sales",
+      "job_id": "R172778",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-California/Sr-Director--Enterprise-Sales_R172778-1"
+    },
+    "R173009": {
+      "first_seen": 1792611922.5014386,
+      "posted": "2026-10-21",
+      "title": "Sr. Director, Enterprise Sales",
+      "job_id": "R173009",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-California/Sr-Director--Enterprise-Sales_R173009-1"
+    },
+    "R173010": {
+      "first_seen": 1792611922.50144,
+      "posted": "2026-10-21",
+      "title": "Sr. Director, Enterprise Sales",
+      "job_id": "R173010",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-California/Sr-Director--Enterprise-Sales_R173010"
+    },
+    "R173029": {
+      "first_seen": 1792614324.5360482,
+      "posted": "2026-10-21",
+      "title": "2027 SAMI Intern \u2013 Adobe Sales Academy BDR",
+      "job_id": "R173029",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-SAMI-Intern---Adobe-Sales-Academy-BDR_R173029"
+    },
+    "R172922": {
+      "first_seen": 1792624521.6629465,
+      "posted": "2026-10-21",
+      "title": "2027 MBA Intern - Digital Strategy Associate, Strategic Advisory",
+      "job_id": "R172922",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-MBA-Intern---Digital-Strategy-Associate--Strategic-Advisory_R172922"
+    },
+    "R173030": {
+      "first_seen": 1792688801.367764,
+      "posted": "2026-10-22",
+      "title": "Enterprise Solutions Consultant",
+      "job_id": "R173030",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-California/Enterprise-Solutions-Consultant_R173030"
+    },
+    "R172771": {
+      "first_seen": 1792776930.024911,
+      "posted": "2026-10-23",
+      "title": "2027 MBA University Graduate \u2013 Product Marketing Manager",
+      "job_id": "R172771",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-MBA-University-Graduate---Product-Marketing-Manager_R172771"
+    },
+    "R172745": {
+      "first_seen": 1793023305.1514366,
+      "posted": "2026-10-26",
+      "title": "2027 MBA Intern - Corporate Development",
+      "job_id": "R172745",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-Intern---Corporate-Development_R172745"
+    },
+    "R173239": {
+      "first_seen": 1793115200.059304,
+      "posted": "2026-10-27",
+      "title": "Mobile Engineering Manager - Adobe Scan",
+      "job_id": "R173239",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Mobile-Engineering-Manager---Adobe-Scan_R173239"
+    },
+    "R172595": {
+      "first_seen": 1793122476.2943382,
+      "posted": "2026-10-27",
+      "title": "Sr. Director, Engineering - Customer Experience Services",
+      "job_id": "R172595",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Director--Engineering---Customer-Experience-Services_R172595"
+    },
+    "R173252": {
+      "first_seen": 1793219113.842106,
+      "posted": "2026-10-28",
+      "title": "Forward Deployed Engineer",
+      "job_id": "R173252",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Forward-Deployed-Engineer_R173252"
+    },
+    "R171830": {
+      "first_seen": 1793225075.5391808,
+      "posted": "2026-10-28",
+      "title": "Compliance Risk & Assurance",
+      "job_id": "R171830",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Compliance-Risk---Assurance_R171830-1"
+    },
+    "R172786": {
+      "first_seen": 1793259862.854183,
+      "posted": "2026-10-29",
+      "title": "2027 University Graduate - Technical Support Consultant",
+      "job_id": "R172786",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172786"
+    },
+    "R172785": {
+      "first_seen": 1793259862.8541844,
+      "posted": "2026-10-29",
+      "title": "2027 University Graduate - Technical Support Consultant",
+      "job_id": "R172785",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172785"
+    },
+    "R172476": {
+      "first_seen": 1793318690.0576985,
+      "posted": "2026-10-30",
+      "title": "Sr Global Public Policy Manager",
+      "job_id": "R172476",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Washington-DC/Sr-Manager--Global-Public-Policy_R172476"
+    },
+    "R171712": {
+      "first_seen": 1793639052.2028475,
+      "posted": "2026-11-02",
+      "title": "Business Intelligence Engineer, Marketing Finance",
+      "job_id": "R171712",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Finance-Lead--Marketing-Finance_R171712"
+    },
+    "R173420": {
+      "first_seen": 1793642512.9481902,
+      "posted": "2026-11-02",
+      "title": "Sr. Director, Revenue Accounting",
+      "job_id": "R173420",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Director--Revenue-Accounting_R173420"
+    },
+    "R173280": {
+      "first_seen": 1793664696.3236341,
+      "posted": "2026-11-03",
+      "title": "2027 University Graduate - Enterprise Architecture Analyst",
+      "job_id": "R173280",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Austin/XMLNAME-2027-University-Graduate---Enterprise-Architecture-Analyst_R173280"
+    },
+    "R173430": {
+      "first_seen": 1793668314.3628995,
+      "posted": "2026-11-03",
+      "title": "Global Alliance Director, Microsoft",
+      "job_id": "R173430",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Global-Alliance-Director--Microsoft_R173430"
+    },
+    "R173250": {
+      "first_seen": 1793728302.7782974,
+      "posted": "2026-11-03",
+      "title": "Senior Manager, Adobe Commerce",
+      "job_id": "R173250",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Austin/Senior-Manager--Adobe-Commerce_R173250-1"
+    },
+    "R173414": {
+      "first_seen": 1793809289.9245915,
+      "posted": "2026-11-04",
+      "title": "2027 Intern - Media & Editorial Generalist",
+      "job_id": "R173414",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Media---Editorial-Generalist_R173414"
+    },
+    "R173411": {
+      "first_seen": 1793825487.237299,
+      "posted": "2026-11-04",
+      "title": "2027 Intern - Brand Creative",
+      "job_id": "R173411",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411"
+    },
+    "R173443": {
+      "first_seen": 1793826702.2235632,
+      "posted": "2026-11-04",
+      "title": "Mgr, Software Development",
+      "job_id": "R173443",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Mgr--Software-Development_R173443"
+    },
+    "R171470": {
+      "first_seen": 1793829273.0776405,
+      "posted": "2026-11-04",
+      "title": "Senior Software Development Engineer",
+      "job_id": "R171470",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Senior-Software-Development-Engineer_R171470"
+    },
+    "R171615": {
+      "first_seen": 1793904687.4522758,
+      "posted": "2026-11-05",
+      "title": "Sr. Media Planner",
+      "job_id": "R171615",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Oregon/Sr-Media-Planner_R171615"
+    },
+    "R173005": {
+      "first_seen": 1793914888.1334846,
+      "posted": "2026-11-05",
+      "title": "2027 Intern - FP&A Finance & Reporting",
+      "job_id": "R173005",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---FP-A-Finance---Reporting_R173005"
+    },
+    "R173038": {
+      "first_seen": 1793945503.469797,
+      "posted": "2026-11-06",
+      "title": "Director Cybersecurity and Fraud Public Policy",
+      "job_id": "R173038",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Washington-DC/Director-Cybersecurity-and-Fraud-Public-Policy_R173038"
+    },
+    "R173412": {
+      "first_seen": 1794000250.8130171,
+      "posted": "2026-11-06",
+      "title": "2027 Intern \u2014 Employee Communications",
+      "job_id": "R173412",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Employee-Communications_R173412"
+    },
+    "R173455": {
+      "first_seen": 1794251720.0140073,
+      "posted": "2026-11-09",
+      "title": "2027 University Graduate - Data Engineer",
+      "job_id": "R173455",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Engineer_R173455"
+    },
+    "R171389": {
+      "first_seen": 1794259309.3810337,
+      "posted": "2026-11-09",
+      "title": "Enterprise Sales Account Director - DHS/DOJ",
+      "job_id": "R171389",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Virginia/Enterprise-Sales-Account-Director---DHS-DOJ_R171389"
+    },
+    "R171373": {
+      "first_seen": 1794333105.2406132,
+      "posted": "2026-11-10",
+      "title": "Senior Manager, IT SOX Compliance",
+      "job_id": "R171373",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Manager--IT-SOX-Compliance_R171373"
+    },
+    "R173508": {
+      "first_seen": 1794343891.786041,
+      "posted": "2026-11-10",
+      "title": "2027 MBA Intern - Integrated GTM Strategy",
+      "job_id": "R173508",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-Intern---Integrated-GTM-Strategy_R173508"
+    },
+    "R173462": {
+      "first_seen": 1794430950.9234524,
+      "posted": "2026-11-11",
+      "title": "2027 University Graduate - Data Scientist",
+      "job_id": "R173462",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462"
+    },
+    "R173259": {
+      "first_seen": 1794436899.7950974,
+      "posted": "2026-11-11",
+      "title": "Senior Manager, Machine Learning Engineering",
+      "job_id": "R173259",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Senior-Manager--Machine-Learning-Engineering_R173259"
+    },
+    "R173258": {
+      "first_seen": 1794437122.4392865,
+      "posted": "2026-11-11",
+      "title": "Sr. Machine Learning Engineer",
+      "job_id": "R173258",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Machine-Learning-Engineer_R173258"
+    },
+    "R173563": {
+      "first_seen": 1794453695.9904325,
+      "posted": "2026-11-12",
+      "title": "Mgr, Product Management 5",
+      "job_id": "R173563",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Mgr--Product-Management-5_R173563-1"
+    },
+    "R173413": {
+      "first_seen": 1794501112.6992826,
+      "posted": "2026-11-12",
+      "title": "2027 Intern - Communications",
+      "job_id": "R173413",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Communications_R173413"
+    },
+    "R172327": {
+      "first_seen": 1794847907.6159666,
+      "posted": "2026-11-16",
+      "title": "2027 University Graduate - Enterprise Architecture Analyst",
+      "job_id": "R172327",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-University-Graduate---Enterprise-Architecture-Analyst_R172327"
+    },
+    "R173700": {
+      "first_seen": 1794975307.9645834,
+      "posted": "2026-11-18",
+      "title": "Global Alliance Manager, Infosys",
+      "job_id": "R173700",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Austin/Global-Alliance-Manager--Infosys_R173700"
+    },
+    "R173699": {
+      "first_seen": 1794977678.999638,
+      "posted": "2026-11-18",
+      "title": "Global Alliance Manager, PwC",
+      "job_id": "R173699",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Global-Alliance-Manager--PwC_R173699"
+    },
+    "R173701": {
+      "first_seen": 1794977678.9996405,
+      "posted": "2026-11-18",
+      "title": "Global Alliance Director, AWS",
+      "job_id": "R173701",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Global-Alliance-Director--AWS_R173701"
+    },
+    "R173448": {
+      "first_seen": 1794991458.7832031,
+      "posted": "2026-11-18",
+      "title": "System Architect, 3P Integrations, Agentic Product",
+      "job_id": "R173448",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/System-Architect--3P-Integrations--Agentic-Product_R173448"
+    },
+    "R173687": {
+      "first_seen": 1795008338.7685084,
+      "posted": "2026-11-18",
+      "title": "Solutions Consulting Manager",
+      "job_id": "R173687",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Solutions-Consulting-Manager_R173687"
+    },
+    "R173693": {
+      "first_seen": 1795017728.7291408,
+      "posted": "2026-11-18",
+      "title": "Solutions Consulting Manager",
+      "job_id": "R173693",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Solutions-Consulting-Manager_R173693"
+    },
+    "R173697": {
+      "first_seen": 1795025524.9172168,
+      "posted": "2026-11-18",
+      "title": "Customer Success Manager",
+      "job_id": "R173697",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Customer-Success-Manager_R173697"
+    },
+    "R173727": {
+      "first_seen": 1795039876.5680459,
+      "posted": "2026-11-18",
+      "title": "Sr. Director, Regional Partner Sales",
+      "job_id": "R173727",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-New-York/Sr-Director--Regional-Partner-Sales_R173727"
+    },
+    "R173565": {
+      "first_seen": 1795101115.3616164,
+      "posted": "2026-11-19",
+      "title": "Sr. Product Manager, Customer Journey & Engagement Platform",
+      "job_id": "R173565",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Sr-Product-Manager--Customer-Journey---Engagement-Platform_R173565"
+    },
+    "R173566": {
+      "first_seen": 1795101277.786612,
+      "posted": "2026-11-19",
+      "title": "Business Process Architect",
+      "job_id": "R173566",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Business-Process-Architect_R173566-1"
+    },
+    "R173409": {
+      "first_seen": 1795105906.6032329,
+      "posted": "2026-11-19",
+      "title": "2027 Intern - Video Production",
+      "job_id": "R173409",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Video-Production_R173409"
+    },
+    "R170381": {
+      "first_seen": 1795111908.125233,
+      "posted": "2026-11-19",
+      "title": "Sr. Analyst, External Reporting and Equity Accounting",
+      "job_id": "R170381",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Analyst--External-Reporting-and-Equity-Accounting_R170381-1"
+    },
+    "R173581": {
+      "first_seen": 1795210805.532884,
+      "posted": "2026-11-20",
+      "title": "2027 University Graduate - Applied Scientist",
+      "job_id": "R173581",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Applied-Scientist_R173581"
+    },
+    "R173691": {
+      "first_seen": 1795449326.2421842,
+      "posted": "2026-11-23",
+      "title": "Governance Product Manager",
+      "job_id": "R173691",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Governance-Product-Manager_R173691-1"
+    },
+    "R173463": {
+      "first_seen": 1795450573.2331693,
+      "posted": "2026-11-23",
+      "title": "2027 University Graduate - Sales Strategy & Operations Manager",
+      "job_id": "R173463",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Sales-Strategy---Operations-Manager_R173463"
+    },
+    "R173692": {
+      "first_seen": 1795455584.6371646,
+      "posted": "2026-11-23",
+      "title": "Data Governance Engineer",
+      "job_id": "R173692",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Data-Governance-Engineer_R173692-1"
+    },
+    "R173584": {
+      "first_seen": 1795462853.912161,
+      "posted": "2026-11-23",
+      "title": "2027 University Graduate - Research Scientist",
+      "job_id": "R173584",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173584"
+    },
+    "R173791": {
+      "first_seen": 1795464326.1322572,
+      "posted": "2026-11-23",
+      "title": "Workforce Strategy Analyst, People Analytics",
+      "job_id": "R173791",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Workforce-Strategy-Analyst--People-Analytics_R173791"
+    },
+    "R173464": {
+      "first_seen": 1795467361.8489249,
+      "posted": "2026-11-23",
+      "title": "2027 University Graduate - Process Analyst",
+      "job_id": "R173464",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Process-Analyst_R173464"
+    },
+    "R173801": {
+      "first_seen": 1795475270.0534601,
+      "posted": "2026-11-23",
+      "title": "Machine Learning Engineer - Incubation",
+      "job_id": "R173801",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Machine-Learning-Engineer---Incubation_R173801"
+    },
+    "R172059": {
+      "first_seen": 1795551118.9362142,
+      "posted": "2026-11-24",
+      "title": "Sr. Revenue Systems Analyst",
+      "job_id": "R172059",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Revenue-Systems-Analyst_R172059"
+    },
+    "R171573": {
+      "first_seen": 1795551118.936216,
+      "posted": "2026-11-24",
+      "title": "Sr. Revenue Recognition Accountant",
+      "job_id": "R171573",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Revenue-Recognition-Accountant_R171573"
+    },
+    "R171399": {
+      "first_seen": 1795626855.5996485,
+      "posted": "2026-11-25",
+      "title": "Senior Revenue Assurance Analyst",
+      "job_id": "R171399",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Denver/Senior-Revenue-Assurance-Analyst_R171399-1"
+    },
+    "R173794": {
+      "first_seen": 1795629824.1394596,
+      "posted": "2026-11-25",
+      "title": "Technical Accounting Manager",
+      "job_id": "R173794",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Technical-Accounting-Manager_R173794"
+    },
+    "R173690": {
+      "first_seen": 1795635100.3017726,
+      "posted": "2026-11-25",
+      "title": "Treasury Analyst 2",
+      "job_id": "R173690",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Treasury-Analyst-2_R173690"
+    },
+    "R173040": {
+      "first_seen": 1795635100.3017745,
+      "posted": "2026-11-25",
+      "title": "2027 MBA University Graduate - ACS Account Executive",
+      "job_id": "R173040",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-MBA-University-Graduate---ACS-Account-Executive_R173040"
+    },
+    "R173650": {
+      "first_seen": 1796028140.8759506,
+      "posted": "2026-11-30",
+      "title": "Product Manager, Channel Partners",
+      "job_id": "R173650",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Product-Manager--Channel-Partners_R173650-1"
+    },
+    "R173819": {
+      "first_seen": 1796063512.8170936,
+      "posted": "2026-11-30",
+      "title": "Program Manager (IT) 4",
+      "job_id": "R173819",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Program-Manager--IT--4_R173819"
+    },
+    "R173798": {
+      "first_seen": 1796063640.0797913,
+      "posted": "2026-11-30",
+      "title": "Software Development Engineer 3",
+      "job_id": "R173798",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Software-Development-Engineer-3_R173798"
+    },
+    "R173826": {
+      "first_seen": 1796064702.4984949,
+      "posted": "2026-11-30",
+      "title": "Internal Product Manager 3",
+      "job_id": "R173826",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Internal-Product-Manager-3_R173826"
+    },
+    "R173799": {
+      "first_seen": 1796070114.3306546,
+      "posted": "2026-11-30",
+      "title": "Lead Employee Relations Consultant",
+      "job_id": "R173799",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Lead-Employee-Relations-Consultant_R173799"
+    },
+    "R173804": {
+      "first_seen": 1796091139.9341316,
+      "posted": "2026-12-01",
+      "title": "2027 Intern \u2013 Experience Design",
+      "job_id": "R173804",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804"
+    },
+    "R173408": {
+      "first_seen": 1796153796.560928,
+      "posted": "2026-12-01",
+      "title": "2027 Intern - Product Manager, Adobe.com (AI Acquisition Growth)",
+      "job_id": "R173408",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408"
+    },
+    "R171870": {
+      "first_seen": 1796157936.2054443,
+      "posted": "2026-12-01",
+      "title": "Lead Financial Analyst",
+      "job_id": "R171870",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Lead-Financial-Analyst_R171870"
+    },
+    "R173600": {
+      "first_seen": 1796243058.886715,
+      "posted": "2026-12-02",
+      "title": "2027 University Graduate - Research Scientist/Engineer",
+      "job_id": "R173600",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600"
+    },
+    "R173849": {
+      "first_seen": 1796247149.3142185,
+      "posted": "2026-12-02",
+      "title": "Sr. Product Manager",
+      "job_id": "R173849",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Sr-Product-Manager_R173849"
+    },
+    "R173575": {
+      "first_seen": 1796247282.646702,
+      "posted": "2026-12-02",
+      "title": "2027 University Graduate - Machine Learning Engineer",
+      "job_id": "R173575",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575"
+    },
+    "R173576": {
+      "first_seen": 1796250147.2448487,
+      "posted": "2026-12-02",
+      "title": "2027 University Graduate - User Researcher",
+      "job_id": "R173576",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---User-Researcher_R173576"
+    },
+    "R173589": {
+      "first_seen": 1796250278.4534295,
+      "posted": "2026-12-02",
+      "title": "2027 University Graduate - Research Scientist/Engineer",
+      "job_id": "R173589",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589"
+    },
+    "R173802": {
+      "first_seen": 1796256249.9688108,
+      "posted": "2026-12-03",
+      "title": "Senior Engineer, Backend & AI Systems",
+      "job_id": "R173802",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Engineer--Backend---AI-Systems_R173802-1"
+    },
+    "R173577": {
+      "first_seen": 1796265845.7964258,
+      "posted": "2026-12-03",
+      "title": "2027 University Graduate - Applied Scientist",
+      "job_id": "R173577",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577"
+    },
+    "R173871": {
+      "first_seen": 1796320164.1097713,
+      "posted": "2026-12-03",
+      "title": "Sr Manager, Adobe Ventures",
+      "job_id": "R173871",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Sr-Manager--Adobe-Ventures_R173871"
+    },
+    "R173872": {
+      "first_seen": 1796327095.2546356,
+      "posted": "2026-12-03",
+      "title": "Sr. Software Development Engineer",
+      "job_id": "R173872",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Software-Development-Engineer_R173872"
+    },
+    "R173821": {
+      "first_seen": 1796404477.556703,
+      "posted": "2026-12-04",
+      "title": "Software Development Engineer 3",
+      "job_id": "R173821",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Software-Development-Engineer-3_R173821"
+    },
+    "R173229": {
+      "first_seen": 1796415127.199193,
+      "posted": "2026-12-04",
+      "title": "Payments & Commercial Abuse Analyst",
+      "job_id": "R173229",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Chicago/Payments---Commercial-Abuse-Analyst_R173229"
+    },
+    "R173864": {
+      "first_seen": 1796425315.9156332,
+      "posted": "2026-12-04",
+      "title": "Executive Assistant",
+      "job_id": "R173864",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Executive-Assistant_R173864"
+    },
+    "R173230": {
+      "first_seen": 1796425441.9629238,
+      "posted": "2026-12-04",
+      "title": "Threat Intelligence / Reverse Engineering Investigator",
+      "job_id": "R173230",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Threat-Intelligence---Reverse-Engineering-Investigator_R173230"
+    },
+    "R171570": {
+      "first_seen": 1796637741.3237689,
+      "posted": "2026-12-07",
+      "title": "SR. Mgr, Tax",
+      "job_id": "R171570",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/SR-Mgr--Tax_R171570"
+    },
+    "R173714": {
+      "first_seen": 1796639546.6442971,
+      "posted": "2026-12-07",
+      "title": "Senior Project Delivery Manager, Workplace Strategy & Design",
+      "job_id": "R173714",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Project-Delivery-Manager--Workplace-Strategy---Design_R173714"
+    },
+    "R173920": {
+      "first_seen": 1796665010.6902738,
+      "posted": "2026-12-07",
+      "title": "Enterprise Sales Account Manager",
+      "job_id": "R173920",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Utah/Enterprise-Sales-Account-Manager_R173920"
+    },
+    "R173894": {
+      "first_seen": 1796673724.9931588,
+      "posted": "2026-12-07",
+      "title": "Sr Analyst, Data Governance and Automation",
+      "job_id": "R173894",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Sr-Analyst--Data-Governance-and-Automation_R173894"
+    },
+    "R173895": {
+      "first_seen": 1796673724.993161,
+      "posted": "2026-12-07",
+      "title": "Internal Product Manager 3",
+      "job_id": "R173895",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Internal-Product-Manager-3_R173895"
+    },
+    "R168181": {
+      "first_seen": 1796682141.9724417,
+      "posted": "2026-12-07",
+      "title": "Procurement Manager - Demand Intelligence & Strategic Consumption",
+      "job_id": "R168181",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Procurement-Manager---Demand-Intelligence---Strategic-Consumption_R168181"
+    },
+    "R173582": {
+      "first_seen": 1796688293.1690943,
+      "posted": "2026-12-08",
+      "title": "2027 University Graduate - Research Scientist/Engineerr",
+      "job_id": "R173582",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582"
+    },
+    "R173587": {
+      "first_seen": 1796688293.169096,
+      "posted": "2026-12-08",
+      "title": "2027 University Graduate - Research Scientist",
+      "job_id": "R173587",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587"
+    },
+    "R173924": {
+      "first_seen": 1796749194.1755142,
+      "posted": "2026-12-08",
+      "title": "Executive Assistant to the SVP, Research, Technology & Design",
+      "job_id": "R173924",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Executive-Assistant-to-the-SVP--Research--Technology---Design_R173924"
+    },
+    "R173797": {
+      "first_seen": 1796754258.4440846,
+      "posted": "2026-12-08",
+      "title": "Revenue Operations Analyst 3",
+      "job_id": "R173797",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Revenue-Operations-Analyst-3_R173797"
+    },
+    "R173949": {
+      "first_seen": 1796822547.6929657,
+      "posted": "2026-12-09",
+      "title": "Enterprise Account Director, Creativity and Productivity",
+      "job_id": "R173949",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Atlanta/Enterprise-Account-Director--Creativity-and-Productivity_R173949"
+    },
+    "R174005": {
+      "first_seen": 1796822547.6929698,
+      "posted": "2026-12-09",
+      "title": "Enterprise Sales, Firefly Product Specialist",
+      "job_id": "R174005",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Enterprise-Sales--Firefly-Product-Specialist_R174005"
+    },
+    "R173948": {
+      "first_seen": 1796822547.6929712,
+      "posted": "2026-12-09",
+      "title": "Enterprise Account Director, Creativity and Productivity",
+      "job_id": "R173948",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Enterprise-Account-Director--Creativity-and-Productivity_R173948"
+    },
+    "R173850": {
+      "first_seen": 1796840531.2541049,
+      "posted": "2026-12-09",
+      "title": "Senior Enterprise Resilience Risk Analyst",
+      "job_id": "R173850",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-California/Senior-Enterprise-Resilience-Risk-Analyst_R173850"
+    },
+    "R173843": {
+      "first_seen": 1796840531.254107,
+      "posted": "2026-12-09",
+      "title": "Principal Product Marketing Manager, Firefly",
+      "job_id": "R173843",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Principal-Product-Marketing-Manager--Firefly_R173843"
+    },
+    "R173886": {
+      "first_seen": 1796844124.543727,
+      "posted": "2026-12-09",
+      "title": "Category Manager",
+      "job_id": "R173886",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Category-Manager_R173886"
+    },
+    "R173837": {
+      "first_seen": 1796913741.1072214,
+      "posted": "2026-12-10",
+      "title": "Internal Product Manager 3",
+      "job_id": "R173837",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Internal-Product-Manager-3_R173837"
+    },
+    "R173695": {
+      "first_seen": 1796913741.1072235,
+      "posted": "2026-12-10",
+      "title": "Customer Success Manager",
+      "job_id": "R173695",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Austin/Customer-Success-Manager_R173695"
+    },
+    "R173852": {
+      "first_seen": 1796913870.8563719,
+      "posted": "2026-12-10",
+      "title": "Production Service Engineer 3",
+      "job_id": "R173852",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Production-Service-Engineer-3_R173852"
+    },
+    "R174002": {
+      "first_seen": 1796928731.675917,
+      "posted": "2026-12-10",
+      "title": "Executive Assistant 3",
+      "job_id": "R174002",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Executive-Assistant-3_R174002-1"
+    },
+    "R173931": {
+      "first_seen": 1796954546.6022666,
+      "posted": "2026-12-11",
+      "title": "AMER Ecosystem and Engagement Lead, Adobe for Startups",
+      "job_id": "R173931",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/AMER-Ecosystem-and-Engagement-Lead--Adobe-for-Startups_R173931"
+    },
+    "R173614": {
+      "first_seen": 1796955125.8754535,
+      "posted": "2026-12-11",
+      "title": "2027 Intern - Design Program Manager",
+      "job_id": "R173614",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Program-Manager_R173614"
+    },
+    "R173616": {
+      "first_seen": 1796961723.954607,
+      "posted": "2026-12-11",
+      "title": "2027 Intern - Design Engineer",
+      "job_id": "R173616",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616"
+    },
+    "R174039": {
+      "first_seen": 1797003126.9541366,
+      "posted": "2026-12-11",
+      "title": "Enterprise Sales Account Director - State & Local Government",
+      "job_id": "R174039",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Texas/Enterprise-Sales-Account-Director---State---Local-Government_R174039"
+    },
+    "R174033": {
+      "first_seen": 1797006153.8951492,
+      "posted": "2026-12-11",
+      "title": "Enterprise Sales Account Director - State & Local Government - Northwest",
+      "job_id": "R174033",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Enterprise-Sales-Account-Director---State---Local-Government---Northwest_R174033-1"
+    },
+    "R174040": {
+      "first_seen": 1797006153.895152,
+      "posted": "2026-12-11",
+      "title": "Enterprise Sales Account Director - State & Local Government Southeast",
+      "job_id": "R174040",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Florida/Enterprise-Sales-Account-Director---State---Local-Government-Southeast_R174040"
+    },
+    "R174155": {
+      "first_seen": 1797021149.955049,
+      "posted": "2026-12-11",
+      "title": "Sr. Director, Content",
+      "job_id": "R174155",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Sr-Director--Content_R174155"
+    },
+    "R173406": {
+      "first_seen": 1797021149.9550512,
+      "posted": "2026-12-11",
+      "title": "2027 MBA Intern - Enterprise FP&A",
+      "job_id": "R173406",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Enterprise-FP-A_R173406"
+    },
+    "R173608": {
+      "first_seen": 1797280338.9967296,
+      "posted": "2026-12-14",
+      "title": "2027 Intern - Design Program Manager, Internal Communications",
+      "job_id": "R173608",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608"
+    },
+    "R163668": {
+      "first_seen": 1797282753.606626,
+      "posted": "2026-12-14",
+      "title": "Senior Director, Enterprise Strategy & Integrated GTM",
+      "job_id": "R163668",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Director--Enterprise-Strategy---Integrated-GTM_R163668"
+    },
+    "R173953": {
+      "first_seen": 1797304333.7733724,
+      "posted": "2026-12-15",
+      "title": "Director, Sales Operations, Customer Value and Experience",
+      "job_id": "R173953",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director--Sales-Operations--Customer-Value-and-Experience_R173953"
+    },
+    "R174171": {
+      "first_seen": 1797364931.3829474,
+      "posted": "2026-12-15",
+      "title": "Account Director, Enterprise Sales - HLS",
+      "job_id": "R174171",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Florida/Account-Director--Enterprise-Sales---HLS_R174171-1"
+    },
+    "R173593": {
+      "first_seen": 1797365048.4175348,
+      "posted": "2026-12-15",
+      "title": "2027 University Graduate - Research Scientist/Engineer",
+      "job_id": "R173593",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173593"
+    },
+    "R174206": {
+      "first_seen": 1797376311.4330368,
+      "posted": "2026-12-15",
+      "title": "Internal Product Manager 4",
+      "job_id": "R174206",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Internal-Product-Manager-4_R174206"
+    },
+    "R173572": {
+      "first_seen": 1797376311.433039,
+      "posted": "2026-12-15",
+      "title": "2027 University Graduate - Associate Product Designer",
+      "job_id": "R173572",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Associate-Product-Designer_R173572"
+    },
+    "R173591": {
+      "first_seen": 1797477844.694798,
+      "posted": "2026-12-17",
+      "title": "2027 University Graduate - Research Scientist",
+      "job_id": "R173591",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591"
+    },
+    "R173610": {
+      "first_seen": 1797487338.2449436,
+      "posted": "2026-12-17",
+      "title": "2027 Intern - Design Research",
+      "job_id": "R173610",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Research_R173610"
+    },
+    "R173807": {
+      "first_seen": 1797492732.360131,
+      "posted": "2026-12-17",
+      "title": "Product Delivery Analyst",
+      "job_id": "R173807",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Lehi/Product-Delivery-Analyst_R173807"
+    },
+    "R174117": {
+      "first_seen": 1797542517.8680024,
+      "posted": "2026-12-17",
+      "title": "2027 Intern - User Researcher",
+      "job_id": "R174117",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---User-Researcher_R174117"
+    },
+    "R174290": {
+      "first_seen": 1797614682.8930435,
+      "posted": "2026-12-18",
+      "title": "Senior Learning Architect",
+      "job_id": "R174290",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Chicago/Senior-Learning-Architect_R174290"
+    },
+    "R174305": {
+      "first_seen": 1797640337.2838109,
+      "posted": "2026-12-19",
+      "title": "Sr. Director, Planning, Strategy & Operation",
+      "job_id": "R174305",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Director--Planning--Strategy---Operation_R174305"
+    },
+    "R174304": {
+      "first_seen": 1797644517.5285735,
+      "posted": "2026-12-19",
+      "title": "Sr. Director, Corporate Marketing",
+      "job_id": "R174304",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Director--Corporate-Marketing_R174304"
+    }
+  }
+}

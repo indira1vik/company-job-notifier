@@ -1,4 +1,4 @@
-from companies.oracle_hcm import oracle_hcm_company
+from companies.platforms.oracle_hcm import oracle_hcm_company
 
 COMPANY = oracle_hcm_company(
     slug="dell",

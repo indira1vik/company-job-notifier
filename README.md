@@ -1,20 +1,20 @@
-# FAANG+ Jobs Notifier
+# Company Jobs Notifier
 
-Got bored checking careers page for major tech companies so I vibe coded a Job Notifier (Scrapes every 90 mins).
+Got bored checking careers page for major tech companies so I vibe coded a Job Notifier (Scrapes every hour).
 
 
-A fully automated job-board monitor that scrapes career pages across 40 tech and finance companies, deduplicates listings against a persisted state store, and sends Telegram digests (9 AM, 3 PM, 6 PM and 9 PM) with every new opening. Runs on GitHub Actions, triggered every 90 minutes.
+A fully automated job-board monitor that scrapes career pages across 43 tech and finance companies, deduplicates listings against a persisted state store, and sends Telegram digests (9 AM, 3 PM, 6 PM and 9 PM) with every new opening. Runs on GitHub Actions, triggered every hour.
 
 > **Operations guide:** current status, every company's configuration, filters, triggers and runbooks are in [docs/OPERATIONS.md](docs/OPERATIONS.md).
 
 ## Features
 
-- **44 companies out of the box** — Adobe, Amazon, AMD, Atlassian, American Express, Apple, Capital One, Cerebras, Cisco, CVS Health (two adapters), Databricks, Dell, Disney, DoorDash, Ford, GoDaddy, Goldman Sachs, Google, HP, IBM, Intel, Intuit, JPMorgan Chase, Lyft, Meta, Microsoft, Netflix, NVIDIA, Oracle, Palo Alto Networks, Paramount, PayPal, Pinterest, Red Hat, Reddit, Salesforce, Samsung, Snowflake, Spotify, Stripe, Uber, Yahoo, and Zscaler
+- **43 companies out of the box** — Adobe, Amazon, Atlassian, American Express, Apple, Capital One, Cerebras, Cisco, CVS Health (two adapters), Databricks, Dell, Disney, DoorDash, Ford, GoDaddy, Goldman Sachs, Google, HP, IBM, Intel, Intuit, JPMorgan Chase, Lyft, Meta, Microsoft, Netflix, NVIDIA, Oracle, Palo Alto Networks, Paramount, PayPal, Pinterest, Red Hat, Reddit, Salesforce, Samsung, Snowflake, Spotify, Stripe, Uber, Yahoo, and Zscaler
 - **Headless browser scraping** — Playwright + Chromium handles JS-heavy career pages and interactive pagination without brittle DOM hacks
 - **Full-list comparison** — every run reads each company's complete US listing, one company at a time, and compares it with `seen_jobs/<slug>.json`, so a new job is found wherever the site puts it; new jobs are marked seen when queued and leave the digest queue only once delivered, so nothing repeats or is lost
-- **Telegram digests** — new jobs are queued (`seen_jobs/_digest.json`) and sent at each of `DIGEST_HOURS` (9 AM, 3 PM, 6 PM, 9 PM), grouped by company, with the title linked to the posting plus location, post date, pay range, years of experience, remote/hybrid/onsite, team and job ID when the posting lists them (`details.py`; long runs are split into numbered parts)
-- **Safe by default** — a company's first run saves its current jobs without alerts; jobs posted over 30 days ago are saved quietly; a flood guard catches sites that change their job IDs; a stuck site is stopped after 10 minutes; `full_scrape.py` can seed state by hand
-- **Title filtering** — shared rules in `companies/filters.py`: US-only SWE, data, ML and AI roles at every level; managers, directors, VPs, interns, customer-facing and hardware engineering roles are dropped (whole-word matching)
+- **Telegram digests** — new jobs are queued (`seen_jobs/_digest.json`) and sent at each of `DIGEST_HOURS` (9 AM, 3 PM, 6 PM, 9 PM), grouped by company, with the title linked to the posting plus location, post date, pay range, years of experience, remote/hybrid/onsite, team and job ID when the posting lists them (`core/details.py`; long runs are split into numbered parts)
+- **Safe by default** — a company's first run saves its current jobs without alerts; jobs posted over 30 days ago are saved quietly; a flood guard catches sites that change their job IDs; a stuck site is stopped after 10 minutes; `tools/full_scrape.py` can seed state by hand
+- **Title filtering** — your wanted titles are the first list in `core/filters.py` (now: new grad and junior roles, software engineer/developer, SDE/SWE, full stack, frontend, backend, Android, IT help desk and IT support); senior and higher levels, managers, interns, sales and hardware roles are dropped (whole-word matching)
 - **Scraper health in the digest** — a company that errors or returns 0 jobs for 3 runs in a row (`HEALTH_FAILURE_THRESHOLD`) is listed as "broken" in the next digest's issues section, and as "recovered" when it works again; state lives in `seen_jobs/_health.json`
 - **Plug-in adapter architecture** — adding a new company is a single file that implements `CompanyDefinition`; no core code changes required
 - **GitHub Actions CI/CD** — both workflows commit updated state back to the repo, cache the Playwright browser binary, and handle concurrent run conflicts with `git pull --rebase`
@@ -23,18 +23,18 @@ A fully automated job-board monitor that scrapes career pages across 40 tech and
 
 | Source | Companies |
 |--------|-----------|
-| Workday jobs API (`companies/workday.py`) | Adobe, Capital One, Cisco, CVS (Workday), HP, Intel, NVIDIA, Palo Alto Networks, PayPal, Red Hat, Salesforce, Samsung, Yahoo |
-| Greenhouse boards API (`companies/greenhouse.py`) | Databricks, DoorDash, GoDaddy, Pinterest, Reddit, Stripe, Zscaler |
-| Oracle Recruiting Cloud API (`companies/oracle_hcm.py`) | American Express, Dell, Ford, JPMorgan Chase, Oracle |
+| Workday jobs API (`companies/platforms/workday.py`) | Adobe, Capital One, Cisco, CVS (Workday), HP, Intel, NVIDIA, Palo Alto Networks, PayPal, Red Hat, Salesforce, Samsung, Yahoo |
+| Greenhouse boards API (`companies/platforms/greenhouse.py`) | Databricks, DoorDash, GoDaddy, Pinterest, Reddit, Stripe, Zscaler |
+| Oracle Recruiting Cloud API (`companies/platforms/oracle_hcm.py`) | American Express, Dell, Ford, JPMorgan Chase, Oracle |
 | Ashby / Lever / Eightfold | Cerebras, Snowflake / Spotify / Netflix |
-| Company-specific | Amazon (`search.json`), AMD (Jibe API), Atlassian (JSON in its careers page), Disney (Radancy results), Intuit (Radancy results), Apple (embedded JSON), CVS (HTML), Goldman Sachs, Google (`AF_initDataCallback`), IBM (search API), Lyft (CareerPuck API), Meta (GraphQL), Microsoft (Eightfold PCSX), Paramount (SuccessFactors HTML), Uber (in-page API fetch) |
+| Company-specific | Amazon (`search.json`), Atlassian (JSON in its careers page), Disney (Radancy results), Intuit (Radancy results), Apple (embedded JSON), CVS (HTML), Goldman Sachs, Google (`AF_initDataCallback`), IBM (search API), Lyft (CareerPuck API), Meta (GraphQL), Microsoft (Eightfold PCSX), Paramount (SuccessFactors HTML), Uber (in-page API fetch) |
 
-Per-company pages, site-side filters and notes are in [docs/OPERATIONS.md](docs/OPERATIONS.md#companies-44).
+Per-company pages, site-side filters and notes are in [docs/OPERATIONS.md](docs/OPERATIONS.md#companies-43).
 
 ## How It Works
 
 ```text
-cron-job.org → workflow_dispatch (every 90 min)
+cron-job.org → workflow_dispatch (every hour)
   │
   └─► python scraper.py --company <slugs>
         │
@@ -44,7 +44,7 @@ cron-job.org → workflow_dispatch (every 90 min)
         │   ├─ Parse & normalise job records  ──► { title, team, location, posted, url, job_id }
         │   ├─ Compare with seen_jobs/<slug>.json → jobs not seen before
         │   ├─ Apply title / US / age filters
-        │   ├─ Open each new job's page for pay, experience, work type (details.py)
+        │   ├─ Open each new job's page for pay, experience, work type (core/details.py)
         │   └─ Add new jobs to the digest queue (seen_jobs/_digest.json)
         ├─ First run to finish at/after 9 AM, 3 PM, 6 PM, 9 PM: send the digest  ──► 📬 Telegram
         └─ Commit updated seen_jobs/ back to repo (push retried)
@@ -75,7 +75,7 @@ cp .env.example .env   # fill in TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID
 1. Fork / push to your own repository.
 2. Add two repository secrets: `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
 3. Nothing to seed: each company's first run saves its current jobs without alerts.
-4. Point an external scheduler (this fork uses cron-job.org) at the `scrape.yml` `workflow_dispatch` endpoint every 90 minutes. GitHub's own `schedule:` trigger fired too rarely to rely on. See [docs/OPERATIONS.md](docs/OPERATIONS.md#external-trigger-cron-joborg).
+4. Point an external scheduler (this fork uses cron-job.org) at the `scrape.yml` `workflow_dispatch` endpoint every hour. GitHub's own `schedule:` trigger fired too rarely to rely on. See [docs/OPERATIONS.md](docs/OPERATIONS.md#external-trigger-cron-joborg).
 
 ## Usage
 
@@ -92,8 +92,11 @@ python tools/check_companies.py
 python tools/check_companies.py --company meta --show 5
 
 # Seed seen_jobs/ by hand without sending alerts (optional; first runs do this automatically)
-python full_scrape.py
-python full_scrape.py --company amazon,uber
+python tools/full_scrape.py
+python tools/full_scrape.py --company amazon,uber
+
+# Check the live bot end to end: schedule, runs, companies, links, titles, digest, Telegram
+python tools/check_bot.py
 ```
 
 ## Environment Variables
@@ -105,7 +108,7 @@ python full_scrape.py --company amazon,uber
 | `PAGE_LOAD_TIMEOUT` | No | `30000` | Playwright page load timeout (ms) |
 | `JOB_CARD_TIMEOUT` | No | `8000` | Selector wait timeout (ms) |
 | `MAX_SEEN_JOBS` | No | `5000` | Saved jobs per company; above it, the oldest ones no longer listed are dropped |
-| `COMPANIES` | No | `apple` | Comma-separated slugs (the workflows pass all 44) |
+| `COMPANIES` | No | `apple` | Comma-separated slugs (the workflows pass all 43) |
 | `ALERT_TIMEZONE` | No | `America/Phoenix` | Time zone for the digest hour |
 | `DIGEST_HOURS` | No | `9,15,18,21` | Hours (0–23, comma-separated) after which a digest is sent |
 | `HEALTH_FAILURE_THRESHOLD` | No | `3` | Consecutive failures before a company is listed as broken in the digest |
@@ -122,25 +125,33 @@ Full checklist: [docs/OPERATIONS.md](docs/OPERATIONS.md#add-a-company).
 ## Project Structure
 
 ```
-faang-jobs-notifier/
-├── companies/          # One adapter file per company + shared base + registry
-├── seen_jobs/          # Persisted job-ID state, one JSON file per company
-├── docs/OPERATIONS.md  # Status, configuration and runbooks
-├── scraper.py          # Entry point: full-list scrape, queue new jobs, send digest
-├── digest.py           # Digest queue (seen_jobs/_digest.json)
-├── workday_schedule.py # Turns between Workday companies (seen_jobs/_workday.json)
-├── full_scrape.py      # Entry point: seed seen_jobs by hand without alerts
-├── tests/              # pytest suite (filters, state, run behaviour, messages)
-├── tools/check_companies.py # Compares extracted jobs with what each live site reports
-├── tools/filter_audit.py # Lists stored jobs each filter rule drops
-├── send_recent.py      # Entry point: re-send jobs posted on a given day
-├── details.py          # Pay range / experience / work type from job pages
-├── health.py           # Broken / recovered tracking
-├── runner.py           # Playwright page loading & pagination loop
-├── state.py            # Deduplication, filtering, and state persistence
-├── notifier.py         # Telegram message formatting and delivery
-├── config.py           # Runtime configuration and env-var loading
-└── .github/workflows/  # scrape.yml, full-scrape.yml, send-recent.yml
+company-job-notifier/
+├── scraper.py            # Start here: one run (read every company, queue new jobs, send the digest)
+├── core/                 # The engine
+│   ├── filters.py        #   Which job titles you get (edit the lists at the top)
+│   ├── config.py         #   Settings and environment variables
+│   ├── runner.py         #   Opens pages and walks through a company's list
+│   ├── state.py          #   Saved jobs (seen_jobs/) and title matching
+│   ├── digest.py         #   Digest queue and when to send it
+│   ├── notifier.py       #   Telegram messages
+│   ├── details.py        #   Pay, experience and work type from job pages
+│   ├── health.py         #   Broken / recovered companies
+│   └── workday_schedule.py # Turns between Workday companies
+├── companies/            # One file per company, plus:
+│   ├── registry.py       #   The list of companies
+│   ├── base.py           #   What a company file defines
+│   ├── platforms/        #   Shared readers: Workday, Greenhouse, Lever, Ashby, Eightfold, Oracle, JSON APIs
+│   └── parsers/          #   HTML parsers for sites read as web pages
+├── tools/                # Run by hand
+│   ├── check_bot.py      #   End-to-end check of the live bot
+│   ├── check_companies.py #  Compares extracted jobs with what each live site reports
+│   ├── filter_audit.py   #   Lists saved jobs each filter rule drops
+│   ├── full_scrape.py    #   Seed seen_jobs/ without alerts
+│   └── send_recent.py    #   Re-send jobs posted on a given day
+├── tests/                # pytest suite
+├── seen_jobs/            # Saved state, committed by the bot after every run
+├── docs/OPERATIONS.md    # Status, configuration and runbooks
+└── .github/workflows/    # scrape.yml (hourly), full-scrape.yml, send-recent.yml, tests.yml
 ```
 
 ## Tech Stack

@@ -27,10 +27,10 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from playwright.async_api import async_playwright  # noqa: E402
 
-import config  # noqa: E402
+from core import config  # noqa: E402
 from companies import list_companies  # noqa: E402
-from runner import LAST_ERRORS, LAST_STATS, ReadStats, collect_jobs  # noqa: E402
-from state import job_key, load_seen_jobs, passes_title_filters  # noqa: E402
+from core.runner import LAST_ERRORS, LAST_STATS, ReadStats, collect_jobs  # noqa: E402
+from core.state import job_key, load_seen_jobs, passes_title_filters  # noqa: E402
 
 TIMEOUT_SECONDS = 600
 # Sites change while they are read, so a few jobs may go missing between pages.

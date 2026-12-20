@@ -6,12 +6,12 @@ from datetime import date, timedelta
 
 import pytest
 
-import config
-import digest
+from core import config
+from core import digest
 import scraper
-import workday_schedule
-from health import load_health
-from state import load_seen_jobs
+from core import workday_schedule
+from core.health import load_health
+from core.state import load_seen_jobs
 
 
 @pytest.fixture
@@ -99,7 +99,7 @@ def test_new_job_anywhere_in_the_listing_is_found(fake_run):
 
 def test_same_title_openings_are_all_sent(fake_run):
     fake_run({"capitalone": [job("0")]})
-    sent = fake_run({"capitalone": [job("0"), job("a", "Lead Data Engineer"), job("b", "Lead Data Engineer")]})
+    sent = fake_run({"capitalone": [job("0"), job("a", "Backend Engineer"), job("b", "Backend Engineer")]})
     assert len(sent["Capital One"]) == 2
 
 
@@ -230,3 +230,15 @@ def test_a_company_that_keeps_being_refused_does_not_block_the_others(fake_run, 
         monkeypatch.setattr(scraper.GATE, "refused", False)
         fake_run({"nvidia": [], "hp": [], "cisco": []})
     assert set(tried) == {"nvidia", "hp", "cisco"}
+
+
+def test_waiting_clock_is_not_a_read(seen_dir):
+    assert not workday_schedule.waited_too_long("nvidia")
+    entry = workday_schedule._load()["nvidia"]
+    assert "waiting_since" in entry and "last_read" not in entry
+    entry["waiting_since"] = "2000-01-01T00:00:00+00:00"
+    with open(workday_schedule._file(), "w", encoding="utf-8") as handle:
+        json.dump({"nvidia": entry}, handle)
+    assert workday_schedule.waited_too_long("nvidia")
+    workday_schedule.record_read("nvidia")
+    assert not workday_schedule.waited_too_long("nvidia")

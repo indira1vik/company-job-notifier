@@ -1,11 +1,11 @@
 """Adapter for Ashby job boards via the public posting API (all jobs in one request)."""
 
-from companies import json_api
+from companies.platforms import json_api
 from companies.base import CompanyDefinition
-from companies.filters import (
+from core.filters import (
     EXCLUDED_LEVEL_KEYWORDS,
     DEFAULT_EXCLUDED_TITLE_PHRASES,
-    ENGINEERING_TITLE_KEYWORDS,
+    WANTED_TITLE_KEYWORDS,
 )
 
 
@@ -69,5 +69,5 @@ def ashby_company(*, slug: str, display_name: str, board: str) -> CompanyDefinit
         fetch_page_html=fetch_page_html,
         excluded_role_keywords=EXCLUDED_LEVEL_KEYWORDS,
         excluded_title_phrases=DEFAULT_EXCLUDED_TITLE_PHRASES,
-        included_title_keywords=ENGINEERING_TITLE_KEYWORDS,
+        included_title_keywords=WANTED_TITLE_KEYWORDS,
     )

@@ -1,12 +1,12 @@
 import asyncio
 
 from companies.base import CompanyDefinition
-from companies.filters import (
+from core.filters import (
     EXCLUDED_LEVEL_KEYWORDS,
     DEFAULT_EXCLUDED_TITLE_PHRASES,
-    ENGINEERING_TITLE_KEYWORDS,
+    WANTED_TITLE_KEYWORDS,
 )
-from meta_parser import META_RESULT_KEYS, get_total_pages, get_total_results, parse_jobs
+from companies.parsers.meta import META_RESULT_KEYS, get_total_pages, get_total_results, parse_jobs
 
 META_SEARCH_URL = (
     "https://www.metacareers.com/jobsearch/"
@@ -111,5 +111,5 @@ COMPANY = CompanyDefinition(
     fetch_page_html=fetch_page_html,
     excluded_role_keywords=EXCLUDED_ROLE_KEYWORDS,
     excluded_title_phrases=EXCLUDED_TITLE_PHRASES,
-    included_title_keywords=ENGINEERING_TITLE_KEYWORDS,
+    included_title_keywords=WANTED_TITLE_KEYWORDS,
 )

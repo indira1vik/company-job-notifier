@@ -1,6 +1,6 @@
 from dataclasses import replace
 
-from companies.workday import workday_company
+from companies.platforms.workday import workday_company
 
 COMPANY = replace(
     workday_company(

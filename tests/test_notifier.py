@@ -1,6 +1,6 @@
 import asyncio
 
-import notifier
+from core import notifier
 
 
 def test_large_run_is_split_and_only_delivered_parts_are_marked(monkeypatch):

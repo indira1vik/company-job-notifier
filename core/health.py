@@ -13,7 +13,7 @@ import os
 from datetime import datetime, timezone
 from typing import Any
 
-import config
+from core import config
 
 FAILURE_THRESHOLD = int(os.getenv("HEALTH_FAILURE_THRESHOLD", "3"))
 HEALTH_FILE = os.path.join(config.SEEN_JOBS_DIR, "_health.json")

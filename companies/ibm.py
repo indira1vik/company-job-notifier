@@ -3,12 +3,12 @@
 import json
 import re
 
-from companies import json_api
+from companies.platforms import json_api
 from companies.base import CompanyDefinition
-from companies.filters import (
+from core.filters import (
     EXCLUDED_LEVEL_KEYWORDS,
     DEFAULT_EXCLUDED_TITLE_PHRASES,
-    ENGINEERING_TITLE_KEYWORDS,
+    WANTED_TITLE_KEYWORDS,
 )
 
 IBM_API_URL = "https://www-api.ibm.com/search/api/v2"
@@ -88,6 +88,6 @@ COMPANY = CompanyDefinition(
     fetch_page_html=fetch_page_html,
     excluded_role_keywords=EXCLUDED_LEVEL_KEYWORDS,
     excluded_title_phrases=DEFAULT_EXCLUDED_TITLE_PHRASES,
-    included_title_keywords=ENGINEERING_TITLE_KEYWORDS,
+    included_title_keywords=WANTED_TITLE_KEYWORDS,
     page_concurrency=4,
 )

@@ -2,7 +2,7 @@
 """
 Multi-company jobs notifier.
 Scrapes configured careers pages every run, queues newly seen jobs, and sends them
-to Telegram in a few digests a day (see digest.py).
+to Telegram in a few digests a day (see core/digest.py).
 """
 
 import argparse
@@ -14,15 +14,15 @@ from zoneinfo import ZoneInfo
 
 from playwright.async_api import async_playwright
 
-import config
-import workday_schedule
-from companies.workday import GATE
-from details import add_job_details
-from digest import queue_issue, queue_jobs, send_digest_if_due
-from health import BROKEN, load_health, record_result, save_health
-from notifier import verify_bot
-from runner import KNOWN_PAGES_TO_STOP, LAST_ERRORS, LAST_STATS, ReadStats, collect_jobs
-from state import (
+from core import config
+from core import workday_schedule
+from companies.platforms.workday import GATE
+from core.details import add_job_details
+from core.digest import queue_issue, queue_jobs, send_digest_if_due
+from core.health import BROKEN, load_health, record_result, save_health
+from core.notifier import verify_bot
+from core.runner import KNOWN_PAGES_TO_STOP, LAST_ERRORS, LAST_STATS, ReadStats, collect_jobs
+from core.state import (
     filter_new_jobs,
     is_seen_elsewhere,
     load_seen_jobs,

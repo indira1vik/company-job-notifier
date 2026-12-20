@@ -6,9 +6,9 @@ from zoneinfo import ZoneInfo
 
 import pytest
 
-import config
-import digest
-import notifier
+from core import config
+from core import digest
+from core import notifier
 
 
 @pytest.fixture

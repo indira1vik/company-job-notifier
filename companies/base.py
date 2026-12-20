@@ -38,7 +38,7 @@ class CompanyDefinition:
     # fetch_page_html makes independent API requests (not page navigation).
     page_concurrency: int = 1
     # Results are sorted newest first, so a quick read can stop once it reaches pages
-    # that hold only saved jobs (see workday_schedule.py).
+    # that hold only saved jobs (see core/workday_schedule.py).
     newest_first: bool = False
     # The host allows only a few requests per machine (Workday behind Cloudflare):
     # these companies take turns for a full read instead of all being read in full.

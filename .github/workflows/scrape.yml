@@ -1,14 +1,14 @@
 name: Multi-Company Jobs Notifier
 
 # Triggered by an external cron-job.org job via workflow_dispatch. A run takes about 15
-# minutes and is started every 90 minutes (runs never overlap; see concurrency).
+# minutes and is started every hour (runs never overlap; see concurrency).
 on:
   workflow_dispatch:
     inputs:
       companies:
         description: Comma-separated company slugs to scrape
         required: false
-        default: apple,amazon,cvs,cvs_wd,goldman-sachs,google,lyft,meta,salesforce,uber,nvidia,hp,samsung,cisco,jpmc,dell,doordash,ibm,disney,paramount,ford,paypal,intel,amd,yahoo,reddit,redhat,capitalone,amex,stripe,netflix,microsoft,databricks,zscaler,snowflake,godaddy,spotify,pinterest,paloalto,adobe,oracle,cerebras,atlassian,intuit
+        default: apple,amazon,cvs,cvs_wd,goldman-sachs,google,lyft,meta,salesforce,uber,nvidia,hp,samsung,cisco,jpmc,dell,doordash,ibm,disney,paramount,ford,paypal,intel,yahoo,reddit,redhat,capitalone,amex,stripe,netflix,microsoft,databricks,zscaler,snowflake,godaddy,spotify,pinterest,paloalto,adobe,oracle,cerebras,atlassian,intuit
 
 permissions:
   contents: write
@@ -57,7 +57,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          COMPANIES: ${{ inputs.companies || 'apple,amazon,cvs,cvs_wd,goldman-sachs,google,lyft,meta,salesforce,uber,nvidia,hp,samsung,cisco,jpmc,dell,doordash,ibm,disney,paramount,ford,paypal,intel,amd,yahoo,reddit,redhat,capitalone,amex,stripe,netflix,microsoft,databricks,zscaler,snowflake,godaddy,spotify,pinterest,paloalto,adobe,oracle,cerebras,atlassian,intuit' }}
+          COMPANIES: ${{ inputs.companies || 'apple,amazon,cvs,cvs_wd,goldman-sachs,google,lyft,meta,salesforce,uber,nvidia,hp,samsung,cisco,jpmc,dell,doordash,ibm,disney,paramount,ford,paypal,intel,yahoo,reddit,redhat,capitalone,amex,stripe,netflix,microsoft,databricks,zscaler,snowflake,godaddy,spotify,pinterest,paloalto,adobe,oracle,cerebras,atlassian,intuit' }}
         run: python scraper.py
 
       - name: Upload scraper diagnostics

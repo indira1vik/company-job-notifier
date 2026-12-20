@@ -4,8 +4,8 @@ from pathlib import Path
 
 from playwright.async_api import TimeoutError as PlaywrightTimeout
 
-import config
-from companies.json_api import SiteRefused
+from core import config
+from companies.platforms.json_api import SiteRefused
 
 BROWSER_USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "

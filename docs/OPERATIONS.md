@@ -1,29 +1,30 @@
 # Job Notifier: Status, Configuration and Runbook
 
-Last updated: 2026-12-20. Repo: `nishalcr/Job_Notifier` (fork of `rohitdanti/FAANG-Job-Notifier`).
-
-> The clone has two remotes (`origin` = the fork, `upstream` = rohitdanti). Always pass
-> `-R nishalcr/Job_Notifier` to `gh`, or it acts on upstream.
+Last updated: 2026-12-20. Repo: `indira1vik/company-job-notifier` (started 2026-12-20 from `nishalcr/Job_Notifier`,
+a fork of `rohitdanti/FAANG-Job-Notifier`).
 
 ## Current status
 
-- **Changed 2026-12-20, not yet run on GitHub Actions.** Companies run one at a time, digests go out at
-  9 AM, 3 PM, 6 PM and 9 PM Arizona time, and Workday reads were cut down (see "Workday limits" below).
-  A run takes about 9 minutes plus the Workday companies (measured locally).
-- **AMD is unreachable** since 2026-12-17: its careers host (iCIMS/Jibe) does not accept connections from
-  GitHub or from a home connection, and neither do jibe.com and careers.icims.com. Nothing to fix in the
-  adapter; it recovers by itself when the host does.
+- **Running on GitHub since 2026-12-20,** started every hour by cron-job.org. A run takes about 9 minutes.
+  Digests go out at 9 AM, 3 PM, 6 PM and 9 PM Arizona time.
+- **Workday (11 companies) refused the first request in both first runs of this repo.** A new repo has no saved
+  Workday jobs, so a first read needs every page, which is what Cloudflare refuses. Their saved jobs from the old
+  repo (Dec 18 to 20) let a run read only the newest pages; from the old repo Workday was read most of the time.
+  Capital One and Salesforce (Workday wd12) are not affected.
+- **AMD was removed** on 2026-12-20: its careers host (iCIMS/Jibe) had not answered since 2026-12-17, from GitHub
+  or a home connection.
 - **Spotify lists no jobs** (checked 2026-12-20 on its Lever board). The adapter accepts that only while the
   board itself says so.
-- Tests: `.venv/bin/python -m pytest -q` (also run by `.github/workflows/tests.yml` on every code push).
+- **Check everything:** `python tools/check_bot.py` (see "Check that the bot works" below).
+- Tests: `python -m pytest -q` (also run by `.github/workflows/tests.yml` on every code push).
 
 ## How a run works
 
 1. **Trigger.** A cron-job.org job (the user's account) POSTs a `workflow_dispatch` to
-   `.github/workflows/scrape.yml` every 90 minutes, using a fine-grained GitHub token.
+   `.github/workflows/scrape.yml` every hour, using a fine-grained GitHub token.
    GitHub's own `schedule:` trigger is not used: it fired too rarely.
 2. **Scrape.** `scraper.py` reads every company's **complete** current US listing, one company at a time.
-   Sites that serve listings as data (Oracle, Eightfold, Microsoft, Amazon, Apple, AMD, IBM, Intuit, Workday wd12)
+   Sites that serve listings as data (Oracle, Eightfold, Microsoft, Amazon, Apple, IBM, Intuit, Workday wd12)
    fetch 4 pages of that company at a time (`page_concurrency`). Brief server errors (429/5xx) are retried.
    A company taking over 10 minutes is stopped and counted as failed (`COMPANY_TIMEOUT_SECONDS`). One read only
    in part keeps its new jobs but also counts as failed. The other Workday companies are the exception to
@@ -39,9 +40,9 @@ Last updated: 2026-12-20. Repo: `nishalcr/Job_Notifier` (fork of `rohitdanti/FAA
    - **First run for a company** (no saved state): its current jobs are saved without alerts.
    - **Flood guard:** if 50+ jobs look new while under 10% of the saved jobs are still listed, the site most
      likely changed its job IDs. Everything is saved without alerts and a warning goes in the digest.
-4. **Details.** After each company, every job about to be alerted has its page opened once (`details.py`) to read
+4. **Details.** After each company, every job about to be alerted has its page opened once (`core/details.py`) to read
    the pay range, years of experience and Remote/Hybrid/Onsite. The cap is 40 jobs and 150 s per company.
-5. **Queue.** New jobs are added to `seen_jobs/_digest.json` and marked seen (`digest.py`).
+5. **Queue.** New jobs are added to `seen_jobs/_digest.json` and marked seen (`core/digest.py`).
    Nothing is sent to Telegram during the day.
 6. **Digest.** The first run to finish at or after each of `DIGEST_HOURS` (9, 15, 18, 21, `ALERT_TIMEZONE`) sends
    everything queued as one digest, grouped by company, split into numbered parts over 3800 characters. A
@@ -65,7 +66,7 @@ Snowflake · 1
 ```
 
 Missing details are left out. Pay is found on roughly two thirds of postings. Amazon, Google, Meta,
-Apple, NVIDIA, JPMC, Dell, IBM and AMD often show no readable range. Work type is a best guess
+Apple, NVIDIA, JPMC, Dell and IBM often show no readable range. Work type is a best guess
 from the page text.
 
 Issues message (after the jobs, only if there were any):
@@ -87,42 +88,50 @@ To get a digest early (e.g. testing), lower `last_sent` in `seen_jobs/_digest.js
 | Job times out before saving | Scraper step timeout (50 min) < job timeout (60 min), so the save step always runs |
 | Telegram reply lost after posting | Read timeout counts as sent; only connect errors are retried |
 | Queued run uses stale state | Checkout uses `ref: ${{ github.ref_name }}` (branch tip); concurrency group `seen-jobs-state` |
-| Seeding during an outage wipes state | `full_scrape.py` merges into the store and skips companies that return 0 jobs |
+| Seeding during an outage wipes state | `tools/full_scrape.py` merges into the store and skips companies that return 0 jobs |
 | Old entries pruned then re-seen | Only jobs no longer listed are dropped, and only after a complete read (`MAX_SEEN_JOBS` = 5000) |
 | Site changes its job IDs | Flood guard: saved without alerts, one warning in the digest |
 | Same job on both CVS feeds in one run | Companies run one at a time, and the second feed checks the first one's saved jobs |
 
 In the week before these fixes, 1 duplicate was found in 958 alerts; it was caused by a failed push.
 
-## Filters (`companies/filters.py`)
+## Filters (`core/filters.py`)
 
-Target: about 5 years of experience, **US only**, **SWE, data, ML and AI roles at every level**, individual contributors.
+Target: **US only**, **early-career software engineering and IT support roles**, individual contributors.
+To change what you get, edit the two lists at the top of `core/filters.py`.
 
-- **Title must contain** (whole word, plurals count) a word from `ENGINEERING_TITLE_KEYWORDS`:
-  - engineer, developer, programmer, software, SDE, SDET, SWE, SRE, DevOps, full stack/FullStack, MLE;
-  - machine learning, ML, deep learning, scientist, researcher, data analyst, business/product analyst, analytics, BI, quantitative;
-  - architect, technical staff, Salesforce MTS levels.
+- **Title must contain** (whole words, any case, plurals count) one of `WANTED_TITLE_KEYWORDS`:
+  - new grad, new graduate, junior, jr;
+  - software engineer/engineering, software developer, software development engineer, SDE, SWE;
+  - full stack (also full-stack, fullstack), frontend/front end, backend/back end, Android;
+  - IT help desk, help desk, helpdesk, IT support.
   - Common typos ("Enginner") and joined levels ("SWE2") are normalized first.
+- **Levels:** a title naming one of `EXCLUDED_LEVEL_KEYWORDS` (senior, sr, staff, principal, lead, distinguished,
+  fellow, vice president, SMTS/LMTS/PMTS) is dropped, unless it also names an early-career level
+  (`TARGET_LEVEL_KEYWORDS`, e.g. "Software Engineer, New Grad / Senior"). Remove "senior" and "sr" to get senior jobs too.
 - **Dropped:**
-  - Managers, directors ("Dir,"), supervisors, TPMs, "head of", leaders, interns and co-ops. Cisco's "Technical Leader" is an individual-contributor title and is kept.
-  - VP and vice president, except at Goldman, where VP is an individual-contributor level.
+  - Managers, directors ("Dir,"), supervisors, TPMs, "head of", leaders, interns and co-ops.
+  - Executives, including VP (at Goldman too, where it is a level above Associate).
   - Customer-facing roles: sales, pre-sales, solutions, customer, field, support, partner, consulting and technical-marketing engineers; solutions architects, consultants, developer advocates, account executives.
   - Specialists, recruiters, contractors, administrative and business-partner roles.
-  - UX, user, design and market researchers.
-  - Hardware, chip, fab, data-center, automotive and audio/visual engineering. These are kept if the title also says software, firmware, ML, SRE, DevOps, data engineer or full stack.
-- **Core-role override:** a title naming a core role (`CORE_ROLE_PHRASES`: software engineer, SDE, data engineer/scientist, ML engineer/scientist, research/applied scientist, full stack, SRE, platform engineer, BI engineer) is kept despite any non-software or hardware phrase, e.g. "Software Engineer III – AI Enablement", "Senior Data Scientist, GTM". Manager, intern and executive phrases still drop it.
-- **Audit tool:** `.venv/bin/python tools/filter_audit.py --show 20` lists every stored job the filters drop, grouped by the rule that dropped it. Run it after any filter change to spot real roles being filtered out.
-- **Levels:**
-  - `EXCLUDED_LEVEL_KEYWORDS = ()`, so all levels are kept.
-  - To drop staff/principal again, set it to `ABOVE_SENIOR_LEVEL_KEYWORDS`.
+  - Hardware, chip, fab, data-center, automotive and audio/visual engineering, unless the title also says software.
+- **Core-role override:** a title naming a core role (`CORE_ROLE_PHRASES`: software engineer/developer, SDE, SWE,
+  full stack, frontend/backend engineer or developer, Android engineer/developer, IT support, help desk) is kept despite
+  a non-software or hardware phrase, e.g. "IT Support Specialist", "Help Desk Technician",
+  "Software Engineer III – AI Enablement". Manager, intern and executive phrases still drop it.
+- **Site-side searches:** some companies only ask their site for engineering jobs (Apple software teams, Uber
+  Engineer and Science, CVS "software development engineer", Amazon categories). IT support jobs at those companies
+  are not seen at all.
+- **Audit tool:** `python tools/filter_audit.py --show 20` lists every stored job the filters drop, grouped by the rule that dropped it.
+
 - **US check:**
-  - API country filters where the site has them; otherwise location text (`companies/json_api.is_us_location`) or Workday job paths (`companies/workday.is_us_posting`).
+  - API country filters where the site has them; otherwise location text (`companies/platforms/json_api.is_us_location`) or Workday job paths (`companies/platforms/workday.is_us_posting`).
   - "Toronto, ON, CA" is treated as Canada.
 
 Widening a filter does not resend old jobs: every listed job is already saved as seen, matching or not. It
 applies to new postings from then on. To also get recent jobs the old filter dropped, see "Widen filters" below.
 
-## Companies (44)
+## Companies (43)
 
 Every run reads each company's full listing; the page limits in each company file only need to exceed the site's page count.
 
@@ -156,7 +165,6 @@ Every run reads each company's full listing; the page limits in each company fil
 | `amex` | American Express | Oracle Recruiting Cloud | 2 / 40 | US, newest |
 | `oracle` | Oracle | Oracle Recruiting Cloud `CX_45001` | 4 / 90 | US, newest |
 | `ibm` | IBM | ibm.com search API | 3 / 20 | US, Entry Level + Professional |
-| `amd` | AMD | iCIMS Jibe API | 6 / 60 | US, newest |
 | `paramount` | Paramount | SuccessFactors HTML | 2 / 10 | US (client-side), newest |
 | `netflix` | Netflix | Eightfold API | 3 / 40 | US, newest |
 | `microsoft` | Microsoft | Eightfold PCSX (in-page fetch) | 8 / 60 | US, individual contributor, full-time, newest |
@@ -184,12 +192,13 @@ Every run reads each company's full listing; the page limits in each company fil
 
 Workday's wd1/wd3/wd5 hosts sit behind Cloudflare, which counts requests per machine across all Workday companies
 and answers 429 with a bot check (`cf-mitigated: challenge`) when there are too many. Full reads of all of them need
-about 300 requests. The bot does not try to get past the check; it asks for less (`companies/workday.py`, `workday_schedule.py`):
+about 300 requests. The bot does not try to get past the check; it asks for less (`companies/platforms/workday.py`, `core/workday_schedule.py`):
 - one request at a time, 3 seconds apart;
 - each run reads a company's newest pages and stops after 2 pages in a row of saved jobs (Adobe is not sorted, so it is always read in full);
 - at the end of a run one company, in turn, is read in full, to catch jobs that went live with an old post date;
 - after the first refusal no more Workday requests are sent in that run, and the next run starts with the companies tried longest ago;
-- a refused company is reported as failing only after 24 hours without a successful read.
+- a refused company is reported as failing only after 24 hours without a successful read (`waiting_since` marks
+  when its wait began; `last_read` is only set by a real read).
 
 Turns are saved in `seen_jobs/_workday.json`. wd12 (Capital One, Salesforce) has shown no limit and is read in full.
 
@@ -200,16 +209,16 @@ Turns are saved in `seen_jobs/_workday.json`. wd12 (Capital One, Salesforce) has
 - `TELEGRAM_CHAT_ID`: target chat.
 
 ### External trigger (cron-job.org)
-- **Job:** every 90 minutes. This takes two cron jobs (time zone America/Phoenix): `0 */3 * * *` and `30 1-23/3 * * *`. The digest hours are multiples of 3, so a run starts exactly at each of them. Each one: `POST https://api.github.com/repos/nishalcr/Job_Notifier/actions/workflows/scrape.yml/dispatches` with body `{"ref":"main"}`.
+- **Job:** every hour: one cron job, `0 * * * *`, time zone America/Phoenix. It sends `POST https://api.github.com/repos/indira1vik/company-job-notifier/actions/workflows/scrape.yml/dispatches` with body `{"ref":"main"}`.
 - **Headers:** `Authorization: Bearer <fine-grained PAT>`, `Accept: application/vnd.github+json`.
 - **Token:** the PAT needs Actions read/write on this repo only. Note its expiry date and renew it before then.
 
-### Environment variables (`config.py`, `health.py`)
+### Environment variables (`core/config.py`, `core/health.py`)
 
 | Variable | Default | Meaning |
 |---|---|---|
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | — | Telegram destination (required) |
-| `COMPANIES` | `apple` locally; all 44 in the workflows | Comma-separated slugs to scrape |
+| `COMPANIES` | `apple` locally; all 43 in the workflows | Comma-separated slugs to scrape |
 | `ALERT_TIMEZONE` | `America/Phoenix` | Time zone for the digest hour and dates |
 | `DIGEST_HOURS` | `9,15,18,21` | Hours (0–23) after which a digest is sent |
 | `MAX_SEEN_JOBS` | `5000` | Saved jobs per company. Above it, the oldest jobs no longer listed are dropped after a complete read; listed jobs are never dropped (JPMorgan alone lists about 4,700) |
@@ -220,16 +229,16 @@ Turns are saved in `seen_jobs/_workday.json`. wd12 (Capital One, Salesforce) has
 
 Tunables in code:
 - `scraper.py`: `COMPANY_TIMEOUT_SECONDS = 600`, `MAX_ALERT_AGE_DAYS = 30`, `FLOOD_KNOWN_SHARE = 0.1`, `FLOOD_MIN_JOBS = 50`.
-- `companies/workday.py`: `MIN_INTERVAL_SECONDS = 3.0`; `runner.py`: `KNOWN_PAGES_TO_STOP = 2`; `workday_schedule.py`: `MAX_WAIT` = 24 hours.
-- `notifier.py`: `MAX_MESSAGE_CHARS = 3800`.
-- `details.py`: `TIME_BUDGET_SECONDS = 150`, `MAX_JOBS_PER_RUN = 40`.
+- `companies/platforms/workday.py`: `MIN_INTERVAL_SECONDS = 3.0`; `core/runner.py`: `KNOWN_PAGES_TO_STOP = 2`; `core/workday_schedule.py`: `MAX_WAIT` = 24 hours.
+- `core/notifier.py`: `MAX_MESSAGE_CHARS = 3800`.
+- `core/details.py`: `TIME_BUDGET_SECONDS = 150`, `MAX_JOBS_PER_RUN = 40`.
 - Each company file sets its pages per run with `default_max_pages`.
 
 ### Workflows
 
 | File | Purpose | Trigger | Timeout |
 |---|---|---|---|
-| `scrape.yml` | Regular run: queue new jobs, send the digest when due, commit `seen_jobs/` | cron-job.org every 90 min | 60 min (scraper step 50) |
+| `scrape.yml` | Regular run: queue new jobs, send the digest when due, commit `seen_jobs/` | cron-job.org every hour | 60 min (scraper step 50) |
 | `full-scrape.yml` | Seed `seen_jobs/` without alerts | manual | 90 min |
 | `send-recent.yml` | Send matching jobs posted on a given day, even if already seen | manual (`companies`, `posted_on`) | 15 min |
 
@@ -238,18 +247,24 @@ When adding a company, update the slug list in **both** `scrape.yml` places (inp
 ## Runbooks
 
 ### Local setup
-```bash
-cd ~/Documents/Projects/Job_Notifier
-python -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/python -m playwright install chromium
+```powershell
+python -m venv .venv
+.venv\Scripts\pip install -r requirements-dev.txt
+.venv\Scripts\python -m playwright install chromium
 ```
-Use `.venv/bin/python`; the system Python has no Playwright.
+Run the commands below with `.venv\Scripts\python` (Windows) or `.venv/bin/python` (macOS, Linux). Python 3.10 or newer.
+For Telegram locally, put `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` in a `.env` file (it is git-ignored).
 
-### Check status
+### Check that the bot works
 ```bash
-gh run list -R nishalcr/Job_Notifier -w scrape.yml -L 10
-git pull && cat seen_jobs/_health.json        # {} means every company is healthy
+python tools/check_bot.py              # about 20 seconds; reads only
+python tools/check_bot.py --send-test  # also sends a test message to Telegram (needs .env)
 ```
+It checks, from what the bot did on GitHub: the hourly schedule (gaps between runs), recent runs, which companies
+failed, Workday turns, that the newest saved job of every company still opens, how many saved jobs match your
+titles, that the last digest went out on time, and (with a `.env`) the Telegram token and chat. OK, WARN or FAIL
+per line; it exits with 1 on any FAIL. Pass `--every 90` if the cron interval changes.
+
 Don't bulk-download hundreds of run logs. That trips GitHub's API rate limit for about an hour, which also blocks cron-job.org's trigger (same account).
 
 ### Check that jobs are extracted properly
@@ -272,8 +287,8 @@ and still return a few jobs, as Meta did (10 of 865).
 5. Add the slug to `scrape.yml` and `full-scrape.yml` and push. Its first run saves the current jobs silently; new jobs go into the digest from the run after.
 
 ### Widen filters or search scope
-1. Change `companies/filters.py` (or the company's site filter), add the titles to `tests/test_filters.py`, and run the tests.
-2. Run `.venv/bin/python tools/filter_audit.py --show 20` to check nothing real is still dropped.
+1. Change `core/filters.py` (or the company's site filter), add the titles to `tests/test_filters.py`, and run the tests.
+2. Run `python tools/filter_audit.py --show 20` to check nothing real is still dropped.
 3. Push. New postings that match are queued for the digest from the next run.
 4. Optional: recent jobs the old filter dropped are already saved as seen and will not be sent. To get them,
    remove those keys from `seen_jobs/<slug>.json` (jobs first seen in the last few days that now pass the filter)
@@ -284,12 +299,12 @@ queues those posted within 30 days and saves older ones quietly. If many jobs ap
 still listed, that is a real catch-up, not a flood.
 
 ### Catch up on jobs a fix now matches
-`send_recent.py --unseen --company <slugs>` reads deeper than a regular run and sends every matching job not in the seen store, then marks it seen. It needs `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`, and you must commit `seen_jobs/` afterwards. It sends right away (not via the digest). Regular runs already queue unseen jobs posted in the last 30 days, so this is rarely needed.
+`tools/send_recent.py --unseen --company <slugs>` reads deeper than a regular run and sends every matching job not in the seen store, then marks it seen. It needs `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`, and you must commit `seen_jobs/` afterwards. It sends right away (not via the digest). Regular runs already queue unseen jobs posted in the last 30 days, so this is rarely needed.
 
 ### Catch up on jobs that were seeded without alerts
 Run **Send Jobs Posted On A Day** (`send-recent.yml`) with the companies and a date, or locally:
 ```bash
-.venv/bin/python send_recent.py --company microsoft --posted-on 2026-10-23
+python tools/send_recent.py --company microsoft --posted-on 2026-10-23
 ```
 
 ### No morning digest, or runs stopped
@@ -298,14 +313,19 @@ Run **Send Jobs Posted On A Day** (`send-recent.yml`) with the companies and a d
 1. Check `gh run list`. If nothing has run in the last hour, the trigger is the problem.
 2. Check the cron-job.org execution history for the job, and whether the job was auto-disabled after failures.
 3. Check the PAT expiry date. A 401 means the token expired; a 403 rate limit usually clears within an hour.
-4. Start a run by hand: `gh workflow run scrape.yml -R nishalcr/Job_Notifier`.
+4. Start a run by hand: GitHub → Actions → Multi-Company Jobs Notifier → Run workflow.
 
 ### The digest lists a company as "broken"
 1. Look at `last_error` in `seen_jobs/_health.json` and the run's `scraper-diagnostics` artifact.
-2. Test the company locally: `.venv/bin/python scraper.py --company <slug>`. With no `.env`, this skips Telegram but still updates local seen state, so don't commit those files.
-3. If it is AMD, or a Workday maintenance redirect, wait. It recovers on its own.
+2. Test the company locally: `python scraper.py --company <slug>`. With no `.env`, this skips Telegram but still updates local seen state, so don't commit those files.
+3. If it is a Workday refusal or maintenance redirect, wait. It recovers on its own.
 
 ## Change history (this fork)
+- **2026-12-20 (new repo):**
+  - Moved to `indira1vik/company-job-notifier`; cron-job.org starts a run every hour.
+  - AMD removed. Titles narrowed to early-career software engineering and IT support (`core/filters.py`).
+  - Folders: `core/` (engine), `companies/platforms/`, `companies/parsers/`, `tools/`; the unused `parser.py` removed.
+  - Added `tools/check_bot.py`. Workday's waiting clock no longer pretends to be a read (`waiting_since`).
 - **2026-12-20:**
   - Companies run one at a time, 10 minutes each; results are saved after every company.
   - Workday: far fewer requests, read in turns, stops when refused.

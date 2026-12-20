@@ -5,10 +5,11 @@ import json
 
 import pytest
 
-import config
-import meta_parser
-import runner
-from companies import atlassian, disney, json_api, workday
+from core import config
+from companies.parsers import meta as meta_parser
+from core import runner
+from companies import atlassian, disney
+from companies.platforms import json_api, workday
 from companies.registry import COMPANIES
 
 

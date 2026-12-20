@@ -15,7 +15,7 @@ import json
 import os
 from datetime import datetime, timedelta, timezone
 
-import config
+from core import config
 
 # A company refused for longer than this counts as failing; before that it only waits its turn.
 MAX_WAIT = timedelta(hours=24)
@@ -70,9 +70,11 @@ def record_read(slug: str) -> None:
 
 
 def waited_too_long(slug: str) -> bool:
-    last_read = _load().get(slug, {}).get("last_read")
-    if not last_read:
-        # Never read yet: start the clock now.
-        record_read(slug)
+    """True if a refused company has gone MAX_WAIT without a read (counted from its first refusal)."""
+    entry = _load().get(slug, {})
+    since = entry.get("last_read") or entry.get("waiting_since")
+    if not since:
+        # Never read yet: start the clock now. Kept apart from last_read, which means a real read.
+        _record(slug, "waiting_since")
         return False
-    return datetime.now(timezone.utc) - datetime.fromisoformat(last_read) > MAX_WAIT
+    return datetime.now(timezone.utc) - datetime.fromisoformat(since) > MAX_WAIT

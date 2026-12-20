@@ -1,4 +1,4 @@
-from companies.workday import workday_company
+from companies.platforms.workday import workday_company
 
 COMPANY = workday_company(
     slug="yahoo",

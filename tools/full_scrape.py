@@ -5,15 +5,19 @@ Run this locally once if you want future notifier runs to alert only on newly po
 """
 
 import argparse
+import os
 import asyncio
 import sys
 import time
 
 from playwright.async_api import async_playwright
 
-import config
-from runner import collect_jobs
-from state import passes_title_filters, seed_seen_jobs
+# Run from the project folder: python tools/full_scrape.py
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from core import config
+from core.runner import collect_jobs
+from core.state import passes_title_filters, seed_seen_jobs
 
 
 def parse_args() -> argparse.Namespace:

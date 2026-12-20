@@ -2,7 +2,7 @@
 """
 List stored jobs the title filters drop, grouped by the rule that dropped them.
 
-Use after changing companies/filters.py to spot real roles being filtered out:
+Use after changing core/filters.py to spot real roles being filtered out:
     .venv/bin/python tools/filter_audit.py            # counts per rule
     .venv/bin/python tools/filter_audit.py --show 20  # plus up to 20 titles each
 """
@@ -16,9 +16,9 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-import config  # noqa: E402
-from companies.filters import HARDWARE_DOMAIN_PHRASES, NON_SOFTWARE_TITLE_PHRASES, SOFTWARE_TITLE_KEYWORDS  # noqa: E402
-from state import CORE_ROLE_PHRASES, _contains_term, _normalize_title, passes_title_filters  # noqa: E402
+from core import config  # noqa: E402
+from core.filters import HARDWARE_DOMAIN_PHRASES, NON_SOFTWARE_TITLE_PHRASES, SOFTWARE_TITLE_KEYWORDS  # noqa: E402
+from core.state import CORE_ROLE_PHRASES, _contains_term, _normalize_title, passes_title_filters  # noqa: E402
 
 
 def drop_reason(title: str, runtime_config) -> str:

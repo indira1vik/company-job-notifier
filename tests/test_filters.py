@@ -1,57 +1,63 @@
-"""Title filter regressions, from real titles found in filter audits."""
+"""Title filters: the wanted titles in core/filters.py, real titles from the job sites."""
 
 import pytest
 
-import config
-from state import passes_title_filters
+from core import config
+from core.state import passes_title_filters
 
 KEEP = [
-    "Senior Software Engineer",
-    "Software Engineers II / Senior Software Engineers (Commerce Platforms)",
-    "Software Engineer III- Python / AWS / AI Enablement",
-    "Senior Data Scientist, GTM Data Science",
-    "Sr Embedded SDE III, Hardware Engineering Services",
-    "Computer Scientist",
-    "Applied Researcher 4 (AI Foundations)",
-    "Scientist II - Marketplace (Multiple Teams)",
-    "Sr. Technical Staff",
+    "Software Engineer",
+    "Software Engineer II",
+    "Software Engineer, New Grad",
+    "New Grad 2027 - Software Engineer",
+    "Software Engineer, New Grad / Senior",
+    "Junior Frontend Developer",
+    "Jr. Software Developer",
+    "Front-End Engineer",
+    "Backend Engineer (Python)",
+    "Full-Stack Developer",
+    "Full Stack AI Engineer",
+    "FullStack - Mid Market",
+    "Android Engineer",
+    "SDE I",
     "SWE2: AI Builder",
-    "Senior MLE, CreativeFlux, AI Studios",
-    "Senior FullStack - Mid Market",
-    "Principal Software Enginner - Parameters & Experimentation",
-    "Software Engineering Technical Leader",
-    "Quantitative Research [Multiple Positions Available]",
-    "Machine Learning Scientist 5 - Sales, Ads DSE",
-    "Business Intelligence Engineer, North America Network Sales and Operations planning",
-    "Principal Backend Developer – Clinical Applications",
-    "Staff Site Reliability Engineer (Hybrid)",
-    "Data Engineer II, DSP Analytics",
-    "Lead Member of Technical Staff",
+    "Software Development Engineer, AWS",
+    "Associate - Software Engineering",
+    "Software Engineer III- Python / AWS / AI Enablement",
+    "Software Enginner - Parameters & Experimentation",
+    "IT Help Desk Technician",
+    "IT Support Specialist",
+    "Help Desk Analyst",
+    "Member of Technical Staff, Software Engineer",
 ]
 
 DROP = [
+    # Levels above early career
+    "Senior Software Engineer",
+    "Sr. Software Engineer",
+    "Sr Embedded SDE III, Hardware Engineering Services",
+    "Staff Software Engineer",
+    "Principal Backend Developer \u2013 Clinical Applications",
+    "Lead Android Engineer",
+    "Software Engineering Technical Leader",
+    "Senior Member of Technical Staff, Software Engineer",
+    # Roles not in the wanted list
+    "Data Scientist",
+    "Machine Learning Engineer",
+    "Data Engineer II, DSP Analytics",
+    "Staff Site Reliability Engineer (Hybrid)",
+    "Product Manager, Data Platform",
+    "Technical Support Engineer",
+    # Managers, interns, executives, sales, hardware
     "Software Engineering Manager",
-    "Managers, Software Engineering",
+    "IT Support Manager",
     "Director, Software Engineering",
-    "Dir, Software Development",
-    "Leader, Software Engineering",
-    "Data Science Supervisor",
     "Software Engineering Intern",
     "NVIDIA 2027 Internships: Software Engineering",
     "Vice President, Product and Software Security",
-    "Sales Engineer",
-    "Customer Engineer, Cloud AI, Google Cloud",
-    "Specialist Solutions Architect - AI/ML",
-    "Consulting Engineer",
-    "Oracle NetSuite - Account Executive - Corporate - Software West",
     "OD Software Sales Representative- Federal Civilian",
-    "US Equity Research - Large Cap Software - Associate",
-    "UX Researcher",
-    "Senior UX Quantitative Researcher, Agentic AI",
     "Hardware Engineer, AI Accelerator Module Design",
     "Data Center Technician",
-    "Product Manager, Data Platform",
-    "Administrative Business Partner I - Engineering, Product and Design",
 ]
 
 
@@ -70,6 +76,7 @@ def test_drops_other_roles(runtime_config, title):
     assert not passes_title_filters(title, runtime_config)
 
 
-def test_goldman_vice_president_is_an_ic_level():
+def test_goldman_levels():
     goldman = config.get_company_runtime("goldman-sachs")
-    assert passes_title_filters("Software Engineer, Vice President", goldman)
+    assert passes_title_filters("Associate - Software Engineering", goldman)
+    assert not passes_title_filters("Software Engineer, Vice President", goldman)

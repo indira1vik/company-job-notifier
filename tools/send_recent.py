@@ -11,17 +11,22 @@ than a regular run's first pages). Sent jobs are marked seen, so they never repe
 """
 
 import argparse
+import os
 import asyncio
+import sys
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
 from playwright.async_api import async_playwright
 
-import config
-from notifier import send_run_summary
-from runner import collect_jobs
-from details import add_job_details
-from state import is_seen_elsewhere, job_key, load_seen_jobs, mark_jobs_seen, passes_title_filters, posted_date
+# Run from the project folder: python tools/send_recent.py
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from core import config
+from core.notifier import send_run_summary
+from core.runner import collect_jobs
+from core.details import add_job_details
+from core.state import is_seen_elsewhere, job_key, load_seen_jobs, mark_jobs_seen, passes_title_filters, posted_date
 
 
 

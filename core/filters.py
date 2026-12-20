@@ -1,119 +1,104 @@
-"""Shared title filters: SWE, data, ML and AI roles at every level (managers and interns excluded).
+"""Which job titles you get alerts for.
 
-All terms match whole words, case-insensitively (see state.passes_title_filters).
+To change what you are alerted about, edit the first two lists below:
+WANTED_TITLE_KEYWORDS and EXCLUDED_LEVEL_KEYWORDS. The lists further down drop
+roles you never want (managers, interns, sales, hardware and so on).
+
+Matching ignores case and works on whole words; plurals count too. So
+"engineer" also matches "Engineers", but "sr" does not match "SRE".
+A change applies to jobs found from then on: jobs the bot has already seen are not sent again.
 """
 
-# A title must contain at least one of these to be kept: software engineering,
-# data (engineer, scientist, analyst), ML and AI roles.
-ENGINEERING_TITLE_KEYWORDS = (
-    "engineer",
-    "engineering",
-    "developer",
-    "programmer",
+# 1. WANTED TITLES. A job is alerted only if its title contains at least one of these.
+WANTED_TITLE_KEYWORDS = (
+    # Early-career levels
+    "new grad",
+    "new graduate",
+    "junior",
+    "jr",
+    # Software engineering
+    "software engineer",
+    "software engineering",
+    "software developer",
+    "software development engineer",
     "sde",
-    "sdet",
     "swe",
-    "sre",
-    "devops",
-    "machine learning",
-    "ml",
-    "applied scientist",
-    "research scientist",
-    "data scientist",
-    "data science",
-    "ml scientist",
-    "machine learning scientist",
-    "ai scientist",
-    "ai researcher",
-    "ai research",
-    "data analyst",
-    "business analyst",
-    "product analyst",
-    "analytics",
-    "business intelligence",
-    "bi analyst",
-    "bi engineer",
-    "architect",
-    "mts",
-    "amts",
+    "full stack",
+    "full-stack",
+    "fullstack",
+    "frontend",
+    "front end",
+    "front-end",
+    "backend",
+    "back end",
+    "back-end",
+    "android",
+    # IT support
+    "it help desk",
+    "help desk",
+    "helpdesk",
+    "it support",
+)
+
+# 2. UNWANTED LEVELS. A title naming one of these is dropped, unless it also names an
+# early-career level from TARGET_LEVEL_KEYWORDS (multi-level posts such as
+# "Software Engineer, New Grad / Senior"). To get senior jobs too, remove "senior" and "sr".
+EXCLUDED_LEVEL_KEYWORDS = (
+    "senior",
+    "sr",
+    "staff",
+    "principal",
+    "lead",
+    "distinguished",
+    "fellow",
+    "vice president",
     "smts",
     "lmts",
     "pmts",
-    # Titles that name the work rather than "engineer": Adobe "Computer Scientist",
-    # Capital One "Applied Researcher", Uber "Scientist II", Cerebras "Technical Staff".
-    "software",
-    "scientist",
-    "researcher",
-    "technical staff",
-    "mle",
-    "fullstack",
-    "full stack",
-    "quantitative",
-    "deep learning",
-    "pre-training",
-    "post-training",
 )
 
-# A title naming one of these core roles is kept even when it also contains a
-# non-software or hardware phrase ("Software Engineer, AI Enablement",
-# "Senior Data Scientist, GTM", "Sr Embedded SDE III, Hardware Engineering").
-# Manager, intern and executive titles are still dropped.
+# Early-career levels that keep a multi-level title.
+TARGET_LEVEL_KEYWORDS = (
+    "new grad",
+    "new graduate",
+    "graduate",
+    "college grad",
+    "university grad",
+    "entry level",
+    "early career",
+    "junior",
+    "jr",
+    "associate",
+    "amts",
+    "mts",
+)
+
+# A title naming one of these roles is kept even if it also contains a phrase from the
+# non-software lists below ("Software Engineer, AI Enablement", "IT Support Specialist",
+# "Help Desk Technician"). Manager, intern and executive titles are still dropped.
 CORE_ROLE_PHRASES = (
     "software engineer",
     "software developer",
     "software development engineer",
     "sde",
     "swe",
-    "sdet",
-    "data engineer",
-    "data scientist",
-    "machine learning engineer",
-    "ml engineer",
-    "ai engineer",
-    "mle",
-    "research scientist",
-    "applied scientist",
-    "ai research scientist",
-    "machine learning scientist",
-    "ml scientist",
-    "business intelligence engineer",
     "full stack",
+    "full-stack",
     "fullstack",
-    "backend engineer",
     "frontend engineer",
+    "frontend developer",
     "front end engineer",
-    "site reliability",
-    "devops engineer",
-    "platform engineer",
-)
-
-# Levels above senior. Dropped unless the title also names a target level
-# (multi-level postings like "Senior / Lead / Principal Software Engineer").
-ABOVE_SENIOR_LEVEL_KEYWORDS = (
-    "staff",
-    "principal",
-    "distinguished",
-    "fellow",
-    "lmts",
-    "pmts",
-)
-
-# Levels that are in range: new grad through senior.
-TARGET_LEVEL_KEYWORDS = (
-    "senior",
-    "sr",
-    "junior",
-    "jr",
-    "new grad",
-    "graduate",
-    "college grad",
-    "entry level",
-    "early career",
-    "associate",
-    "analyst",
-    "mts",
-    "amts",
-    "smts",
+    "front end developer",
+    "backend engineer",
+    "backend developer",
+    "back end engineer",
+    "back end developer",
+    "android engineer",
+    "android developer",
+    "it support",
+    "it help desk",
+    "help desk",
+    "helpdesk",
 )
 
 # People managers and internships. Any match drops the title.
@@ -321,9 +306,4 @@ SOFTWARE_TITLE_KEYWORDS = (
 
 NON_SOFTWARE_TITLE_PHRASES = NON_SOFTWARE_ROLE_PHRASES + HARDWARE_DOMAIN_PHRASES
 
-# Active filters (since 2026-10-01): SWE, data, ML and AI roles at every level.
-# Managers, executives, interns, recruiting and non-software (hardware, customer-facing)
-# roles are dropped. To drop levels above senior again, set
-# EXCLUDED_LEVEL_KEYWORDS = ABOVE_SENIOR_LEVEL_KEYWORDS.
-EXCLUDED_LEVEL_KEYWORDS: tuple[str, ...] = ()
 DEFAULT_EXCLUDED_TITLE_PHRASES = NON_IC_TITLE_PHRASES + EXECUTIVE_TITLE_PHRASES + NON_SOFTWARE_TITLE_PHRASES
