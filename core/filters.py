@@ -9,13 +9,9 @@ Matching ignores case and works on whole words; plurals count too. So
 A change applies to jobs found from then on: jobs the bot has already seen are not sent again.
 """
 
-# 1. WANTED TITLES. A job is alerted only if its title contains at least one of these.
+# 1. WANTED TITLES. A job is alerted if its title contains one of these
+# (unless its level or role is dropped by the lists below).
 WANTED_TITLE_KEYWORDS = (
-    # Early-career levels
-    "new grad",
-    "new graduate",
-    "junior",
-    "jr",
     # Software engineering
     "software engineer",
     "software engineering",
@@ -32,17 +28,96 @@ WANTED_TITLE_KEYWORDS = (
     "backend",
     "back end",
     "back-end",
+    # Mobile
     "android",
-    # IT support
+    "mobile developer",
+    "mobile engineer",
+    "ios developer",
+    "ios engineer",
+    # Forward deployed engineering
+    "forward deployed engineer",
+    "forward deployed engineering",
+    "forward deployed software engineer",
+    "forward deployment engineer",
+    "fde",
+    # AI and ML roles. Plain "AI" is not here: it also matches HR, legal and design jobs.
+    "ai engineer",
+    "ai engineering",
+    "ai developer",
+    "ai software",
+    "ai research",
+    "ai researcher",
+    "ai scientist",
+    "applied ai",
+    "ai/ml",
+    "agentic",
+    "ai agent",
+    "llm",
+    "genai",
+    "gen ai",
+    "generative ai",
+    "machine learning",
+    "ml engineer",
+    "mle",
+    "deep learning",
+    "applied scientist",
+    # IT and technical support
     "it help desk",
     "help desk",
     "helpdesk",
     "it support",
+    "technical support",
+    "tech support",
 )
 
-# 2. UNWANTED LEVELS. A title naming one of these is dropped, unless it also names an
-# early-career level from TARGET_LEVEL_KEYWORDS (multi-level posts such as
-# "Software Engineer, New Grad / Senior"). To get senior jobs too, remove "senior" and "sr".
+# 2. EARLY-CAREER TITLES. A title naming an early-career level is also alerted when it names
+# tech work from EARLY_CAREER_ROLE_KEYWORDS: "Junior Data Analyst", "Data Engineer I",
+# "Associate, Data Scientist", "Security Engineer - New Grad 2027". Without tech work
+# ("Junior Territory Sales Executive", "Food Retail Host (Entry Level)") it is not.
+# "Engineer I" and "Analyst 1" count as entry level; "Senior Associate" does not.
+EARLY_CAREER_KEYWORDS = (
+    "new grad",
+    "new graduate",
+    "graduate",
+    "college grad",
+    "university grad",
+    "entry level",
+    "entry-level",
+    "early career",
+    "junior",
+    "jr",
+    "associate",
+    "level one",  # "Engineer I", "Analyst 1" (see core/state.py)
+)
+# Plain "engineer" is not here, so "Quality Engineer 1" or "Thermal Engineer - Early Career" are not sent.
+EARLY_CAREER_ROLE_KEYWORDS = (
+    "software",
+    "developer",
+    "programmer",
+    "sde",
+    "swe",
+    "data",
+    "analytics",
+    "business intelligence",
+    "business analyst",
+    "systems analyst",
+    "ai",
+    "ml",
+    "machine learning",
+    "deep learning",
+    "it",
+    "cyber",
+    "cybersecurity",
+    "security engineer",
+    "cloud",
+    "devops",
+    "site reliability",
+    "sre",
+)
+
+# 3. UNWANTED LEVELS. A title naming one of these is dropped, unless it also names an
+# early-career level (multi-level posts such as "Software Engineer, New Grad / Senior").
+# To get senior jobs too, remove "senior" and "sr".
 EXCLUDED_LEVEL_KEYWORDS = (
     "senior",
     "sr",
@@ -57,25 +132,16 @@ EXCLUDED_LEVEL_KEYWORDS = (
     "pmts",
 )
 
-# Early-career levels that keep a multi-level title.
-TARGET_LEVEL_KEYWORDS = (
-    "new grad",
-    "new graduate",
-    "graduate",
-    "college grad",
-    "university grad",
-    "entry level",
-    "early career",
-    "junior",
-    "jr",
-    "associate",
-    "amts",
-    "mts",
-)
+# Levels that keep a multi-level title ("New Grad / Senior"). Not "associate" or "level one":
+# "Senior Associate" and "Sr AI Engineer I" are senior.
+TARGET_LEVEL_KEYWORDS = tuple(
+    level for level in EARLY_CAREER_KEYWORDS if level not in ("associate", "level one")
+) + ("amts", "mts")
 
 # A title naming one of these roles is kept even if it also contains a phrase from the
 # non-software lists below ("Software Engineer, AI Enablement", "IT Support Specialist",
-# "Help Desk Technician"). Manager, intern and executive titles are still dropped.
+# "Technical Support Engineer", "Forward Deployed Engineer, Customer Solutions").
+# Manager, intern and executive titles are still dropped.
 CORE_ROLE_PHRASES = (
     "software engineer",
     "software developer",
@@ -95,10 +161,19 @@ CORE_ROLE_PHRASES = (
     "back end developer",
     "android engineer",
     "android developer",
+    "mobile engineer",
+    "mobile developer",
+    "ios engineer",
+    "ios developer",
+    "forward deployed engineer",
+    "forward deployed software engineer",
+    "forward deployment engineer",
     "it support",
     "it help desk",
     "help desk",
     "helpdesk",
+    "technical support",
+    "tech support",
 )
 
 # People managers and internships. Any match drops the title.

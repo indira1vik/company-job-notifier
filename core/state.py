@@ -10,6 +10,8 @@ from typing import Any, Sequence
 from core import config
 from core.filters import (
     CORE_ROLE_PHRASES,
+    EARLY_CAREER_KEYWORDS,
+    EARLY_CAREER_ROLE_KEYWORDS,
     HARDWARE_DOMAIN_PHRASES,
     NON_SOFTWARE_TITLE_PHRASES,
     SOFTWARE_TITLE_KEYWORDS,
@@ -24,6 +26,12 @@ _NON_SOFTWARE_PHRASES = frozenset(NON_SOFTWARE_TITLE_PHRASES)
 # Rewrites applied before matching. "Senior Staff" is still staff level, and
 # Salesforce spells out its levels as "... Member of Technical Staff".
 _TITLE_NORMALIZATIONS = (
+    # Capital One and JPMorgan: "Senior Associate" and "Principal Associate" are not entry level.
+    ("senior associate", "senior"),
+    ("sr. associate", "senior"),
+    ("sr associate", "senior"),
+    ("associate senior", "senior"),
+    ("principal associate", "principal"),
     ("senior staff", "staff"),
     ("sr. staff", "staff"),
     ("sr staff", "staff"),
@@ -47,6 +55,8 @@ _TITLE_NORMALIZATIONS = (
 _TITLE_REGEX_NORMALIZATIONS = (
     (re.compile(r"\b(?:enginner|engineeer|enigneer|engneer|enginer)(s?)\b"), r"engineer\1"),
     (re.compile(r"\b(swe|sde|mle)(\d)\b"), r"\1 \2"),
+    # Level one: "Data Engineer I", "Business Analyst 1", "Software Engineer I/II".
+    (re.compile(r"\b(engineer|developer|scientist|analyst|programmer|sde|swe)(s?) (?:i|1)(?![\w&])"), r"\1\2 level one"),
 )
 
 
@@ -155,14 +165,22 @@ def is_excluded_role(title: str, excluded_role_keywords: Sequence[str]) -> bool:
     return not any(_contains_term(text, keyword) for keyword in TARGET_LEVEL_KEYWORDS)
 
 
+def matches_wanted_title(text: str, included: Sequence[str]) -> bool:
+    """A wanted role, or an early-career level together with tech work (see core/filters.py)."""
+    if not included or any(_contains_term(text, keyword) for keyword in included):
+        return True
+    return any(_contains_term(text, word) for word in EARLY_CAREER_KEYWORDS) and any(
+        _contains_term(text, word) for word in EARLY_CAREER_ROLE_KEYWORDS
+    )
+
+
 def passes_title_filters(title: str, runtime_config: CompanyRuntimeConfig) -> bool:
     """Return True if a job title should be kept (and alerted on)."""
     text = _normalize_title(title)
     if not text:
         return False
 
-    included = runtime_config.definition.included_title_keywords
-    if included and not any(_contains_term(text, keyword) for keyword in included):
+    if not matches_wanted_title(text, runtime_config.definition.included_title_keywords):
         return False
 
     is_software = any(_contains_term(text, keyword) for keyword in SOFTWARE_TITLE_KEYWORDS)

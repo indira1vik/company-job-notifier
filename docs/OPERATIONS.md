@@ -97,18 +97,27 @@ In the week before these fixes, 1 duplicate was found in 958 alerts; it was caus
 
 ## Filters (`core/filters.py`)
 
-Target: **US only**, **early-career software engineering and IT support roles**, individual contributors.
-To change what you get, edit the two lists at the top of `core/filters.py`.
+Target: **US only**, **early-career software, mobile, FDE, AI/ML and support roles, plus junior data roles**,
+individual contributors. To change what you get, edit the lists at the top of `core/filters.py`.
 
-- **Title must contain** (whole words, any case, plurals count) one of `WANTED_TITLE_KEYWORDS`:
-  - new grad, new graduate, junior, jr;
-  - software engineer/engineering, software developer, software development engineer, SDE, SWE;
-  - full stack (also full-stack, fullstack), frontend/front end, backend/back end, Android;
-  - IT help desk, help desk, helpdesk, IT support.
+- **Wanted titles** (whole words, any case, plurals count), `WANTED_TITLE_KEYWORDS`:
+  - software engineer/engineering, software developer, software development engineer, SDE, SWE, full stack, frontend, backend;
+  - mobile: Android, mobile developer/engineer, iOS developer/engineer;
+  - forward deployed engineer/engineering, FDE;
+  - AI and ML: AI engineer/developer/software/research/researcher/scientist, applied AI, AI/ML, agentic, AI agent, LLM,
+    GenAI, generative AI, machine learning, ML engineer, MLE, deep learning, applied scientist. Plain "AI" is not
+    used: it also matched HR, legal and design jobs (about 200 such titles in the saved jobs);
+  - IT help desk, helpdesk, IT support, technical support, tech support.
   - Common typos ("Enginner") and joined levels ("SWE2") are normalized first.
+- **Early-career titles** (`EARLY_CAREER_KEYWORDS` + `EARLY_CAREER_ROLE_KEYWORDS`): a title with new grad, graduate,
+  entry level, early career, junior, jr, associate or level one ("Engineer I", "Analyst 1") is also kept when it names
+  tech work (software, developer, data, analytics, BI, business/systems analyst, AI, ML, IT, cyber, security engineer,
+  cloud, DevOps, SRE). This covers junior data roles ("Junior Data Analyst", "Data Engineer I", "Associate, Data
+  Scientist"). Early-career titles without tech work ("Junior Territory Sales Executive", "Quality Engineer 1") are not.
 - **Levels:** a title naming one of `EXCLUDED_LEVEL_KEYWORDS` (senior, sr, staff, principal, lead, distinguished,
   fellow, vice president, SMTS/LMTS/PMTS) is dropped, unless it also names an early-career level
-  (`TARGET_LEVEL_KEYWORDS`, e.g. "Software Engineer, New Grad / Senior"). Remove "senior" and "sr" to get senior jobs too.
+  (`TARGET_LEVEL_KEYWORDS`, e.g. "Software Engineer, New Grad / Senior"). "Senior Associate" and "Principal Associate"
+  (Capital One, JPMorgan) count as senior. Remove "senior" and "sr" to get senior jobs too.
 - **Dropped:**
   - Managers, directors ("Dir,"), supervisors, TPMs, "head of", leaders, interns and co-ops.
   - Executives, including VP (at Goldman too, where it is a level above Associate).
@@ -116,7 +125,8 @@ To change what you get, edit the two lists at the top of `core/filters.py`.
   - Specialists, recruiters, contractors, administrative and business-partner roles.
   - Hardware, chip, fab, data-center, automotive and audio/visual engineering, unless the title also says software.
 - **Core-role override:** a title naming a core role (`CORE_ROLE_PHRASES`: software engineer/developer, SDE, SWE,
-  full stack, frontend/backend engineer or developer, Android engineer/developer, IT support, help desk) is kept despite
+  full stack, frontend/backend, Android/mobile/iOS engineer or developer, forward deployed engineer, IT support,
+  help desk, technical support) is kept despite
   a non-software or hardware phrase, e.g. "IT Support Specialist", "Help Desk Technician",
   "Software Engineer III – AI Enablement". Manager, intern and executive phrases still drop it.
 - **Site-side searches:** some companies only ask their site for engineering jobs (Apple software teams, Uber

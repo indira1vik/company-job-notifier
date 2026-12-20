@@ -18,13 +18,12 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from core import config  # noqa: E402
 from core.filters import HARDWARE_DOMAIN_PHRASES, NON_SOFTWARE_TITLE_PHRASES, SOFTWARE_TITLE_KEYWORDS  # noqa: E402
-from core.state import CORE_ROLE_PHRASES, _contains_term, _normalize_title, passes_title_filters  # noqa: E402
+from core.state import CORE_ROLE_PHRASES, _contains_term, _normalize_title, matches_wanted_title, passes_title_filters  # noqa: E402
 
 
 def drop_reason(title: str, runtime_config) -> str:
     text = _normalize_title(title)
-    included = runtime_config.definition.included_title_keywords
-    if included and not any(_contains_term(text, keyword) for keyword in included):
+    if not matches_wanted_title(text, runtime_config.definition.included_title_keywords):
         return "no role keyword"
     is_software = any(_contains_term(text, keyword) for keyword in SOFTWARE_TITLE_KEYWORDS)
     is_core = any(_contains_term(text, phrase) for phrase in CORE_ROLE_PHRASES)

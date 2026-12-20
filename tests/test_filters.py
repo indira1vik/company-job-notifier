@@ -29,6 +29,25 @@ KEEP = [
     "IT Support Specialist",
     "Help Desk Analyst",
     "Member of Technical Staff, Software Engineer",
+    # Mobile, FDE, AI and support
+    "Mobile Engineer 4 (Android, Kotlin, JetPack Compose)",
+    "iOS Engineer, WhatsApp",
+    "Forward Deployed Engineer - Finance",
+    "Forward Deployed Engineer (FDE) - Public Sector",
+    "AI Engineer - GenAI",
+    "Machine Learning Engineer II - AV Labs",
+    "Software Development Engineer, AWS Agentic AI",
+    "Applied Scientist, RL post-training, AWS",
+    "Technical Support Engineer",
+    "IT Helpdesk Specialist II",
+    # Early-career tech and junior data roles
+    "Junior Data Analyst",
+    "Data Engineer I",
+    "Engineer I, Data Engineering",
+    "Associate, Data Scientist",
+    "2027 University Graduate - Data Engineer",
+    "Entry Level Back End Developer 2026",
+    "Security Engineer, 2027 Graduate U.S.",
 ]
 
 DROP = [
@@ -43,11 +62,9 @@ DROP = [
     "Senior Member of Technical Staff, Software Engineer",
     # Roles not in the wanted list
     "Data Scientist",
-    "Machine Learning Engineer",
     "Data Engineer II, DSP Analytics",
     "Staff Site Reliability Engineer (Hybrid)",
     "Product Manager, Data Platform",
-    "Technical Support Engineer",
     # Managers, interns, executives, sales, hardware
     "Software Engineering Manager",
     "IT Support Manager",
@@ -58,6 +75,22 @@ DROP = [
     "OD Software Sales Representative- Federal Civilian",
     "Hardware Engineer, AI Accelerator Module Design",
     "Data Center Technician",
+    # Senior despite a junior-looking word
+    "Sr AI Engineer I - Enterprise Architecture",
+    "Senior Associate, Data Scientist -  Consumer Credit Risk Models and Data",
+    "Principal Associate, Data Scientist - LLM Customization Team",
+    "Senior Technology Vendor Associate - IT Labor",
+    # Early career, but not tech work
+    "Junior Territory Sales Executive",
+    "Food Retail Host/Hostess (Entry Level) - Full Time, $29.15/Hour",
+    "Business Development Associate (Early Career)",
+    "J.P. Morgan Wealth Management \u2013 Private Client Advisor - Seattle, WA (Martin Luther King Jr)",
+    "Quality Engineer 1",
+    "Thermal Firmware Integration Engineer - Early Career Program, Advanced EV",
+    # "AI" alone is not enough
+    "HRBP, Ads Ranking AI Relevance",
+    "Commercial Counsel, AI Content Acquisition",
+    "S8 - C Zone Advisory AI Data Specialist (FDE Unit)",
 ]
 
 
