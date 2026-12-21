@@ -6,7 +6,7 @@
     "status": "broken"
   },
   "apple": {
-    "consecutive_failures": 1,
-    "last_error": "Only part of the list was read. Error on page 30: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&team=apps-and-frameworks-SFTWR-AF+cloud-and-infrastructure-SFTWR-CLD+core-operating-systems-SFTWR-COS+devops-and-site-"
+    "consecutive_failures": 2,
+    "last_error": "Only part of the list was read. Error on page 2: APIRequestContext.get: read ETIMEDOUT\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&team=apps-and-frameworks-SFTWR-AF+cloud-and-infrastructure-SFTWR-CLD+core-operating-systems-SFTWR-COS+devops-and-site-reliability-"
   }
 }
