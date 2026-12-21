@@ -1,0 +1,1254 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "capitalg"
+  },
+  "jobs": {
+    "gusto-zenpayroll:8477517": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Risk Operations Specialist, SMB Banking",
+      "job_id": "8477517",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8477517"
+    },
+    "orca-security:6297253004": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Account Executive",
+      "job_id": "6297253004",
+      "url": "https://orca.security/about/careers/6297253004?gh_jid=6297253004"
+    },
+    "ninjaone:4560850009": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Public Sector Marketing Manager, SLED West",
+      "job_id": "4560850009",
+      "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4560850009"
+    },
+    "alphasense:8967996002": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Sales Manager, Corporate Strategics",
+      "job_id": "8967996002",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8967996002"
+    },
+    "k2-space:5444719008": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Principal Ground Software Engineer",
+      "job_id": "5444719008",
+      "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5444719008"
+    },
+    "new-relic:5513890008": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Director, Marketing Operations",
+      "job_id": "5513890008",
+      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5513890008"
+    },
+    "databricks:8992199002": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Solutions Architect - Financial Services (Insurance)",
+      "job_id": "8992199002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002"
+    },
+    "collibra:8501147": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Staff Customer Engineer (1802)",
+      "job_id": "8501147",
+      "url": "https://www.collibra.com/us/en/company/careers/job-listing/?gh_jid=8501147"
+    },
+    "grafana-labs:6298184004": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Deal Manager, Commercialization & Pricing | United States | Remote",
+      "job_id": "6298184004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6298184004"
+    },
+    "thumbtack:60a23d36-7d5e-477a-9db3-2d2872da9f4c": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Software Engineer, Design Systems",
+      "job_id": "60a23d36-7d5e-477a-9db3-2d2872da9f4c",
+      "url": "https://jobs.ashbyhq.com/thumbtack/60a23d36-7d5e-477a-9db3-2d2872da9f4c"
+    },
+    "chief:768dac5c-a5fd-4315-9eb1-4fcbec686ed4": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Product Manager",
+      "job_id": "768dac5c-a5fd-4315-9eb1-4fcbec686ed4",
+      "url": "https://jobs.ashbyhq.com/Chief/768dac5c-a5fd-4315-9eb1-4fcbec686ed4"
+    },
+    "abridge:b7534183-776f-40c6-a396-96e4b4432dec": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Member of Product Staff, Growth",
+      "job_id": "b7534183-776f-40c6-a396-96e4b4432dec",
+      "url": "https://jobs.ashbyhq.com/Abridge/b7534183-776f-40c6-a396-96e4b4432dec"
+    },
+    "verkada:5330512007": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Associate Recruiter - Marketing",
+      "job_id": "5330512007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5330512007"
+    },
+    "ping-identity:8970050002": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Staff Site Reliability Engineer",
+      "job_id": "8970050002",
+      "url": "https://job-boards.greenhouse.io/pingidentity/jobs/8970050002"
+    },
+    "coupa-software:a6229478-7055-45f2-a0c8-807b59e46856": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Staff Accountant - 12007",
+      "job_id": "a6229478-7055-45f2-a0c8-807b59e46856",
+      "url": "https://jobs.lever.co/coupa/a6229478-7055-45f2-a0c8-807b59e46856"
+    },
+    "unqork:8986832002": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Security Operations Analyst",
+      "job_id": "8986832002",
+      "url": "https://www.unqork.com/career-details/?gh_jid=8986832002"
+    },
+    "strive-health:4736649006": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Manager, Compliance Program",
+      "job_id": "4736649006",
+      "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4736649006"
+    },
+    "stripe:8502393": {
+      "first_seen": 0,
+      "posted": "2026-12-20",
+      "title": "Global Product, Licensing & Expansion Manager",
+      "job_id": "8502393",
+      "url": "https://stripe.com/jobs/search?gh_jid=8502393"
+    },
+    "rippling:ea8c1cd2-2e30-4759-a03e-24a2d3792077": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Account Executive, Mid Market (Partnerships)",
+      "job_id": "ea8c1cd2-2e30-4759-a03e-24a2d3792077",
+      "url": "https://ats.rippling.com/rippling/jobs/ea8c1cd2-2e30-4759-a03e-24a2d3792077"
+    },
+    "baseten:e84d10d4-239e-4024-9ef3-e9a38c452c75": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Head of Employee Experience & Programs",
+      "job_id": "e84d10d4-239e-4024-9ef3-e9a38c452c75",
+      "url": "https://jobs.ashbyhq.com/baseten/e84d10d4-239e-4024-9ef3-e9a38c452c75"
+    },
+    "whatnot:2103b19e-8c6b-4cef-b81c-65e4360e405a": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior IOS Engineer, Video",
+      "job_id": "2103b19e-8c6b-4cef-b81c-65e4360e405a",
+      "url": "https://jobs.ashbyhq.com/whatnot/2103b19e-8c6b-4cef-b81c-65e4360e405a"
+    },
+    "langchain:e4fc356c-e018-4356-8691-5e273d3b6208": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Frontend Engineer, Enterprise Readiness & Identity",
+      "job_id": "e4fc356c-e018-4356-8691-5e273d3b6208",
+      "url": "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208"
+    },
+    "newfold-digital:a962e09a033a10017933ea0dcc600000": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Executive Assistant to the Chief Technology Officer (CTO)",
+      "job_id": "a962e09a033a10017933ea0dcc600000",
+      "url": "https://web.wd1.myworkdayjobs.com/ExternalCareerSite/job/Herndon-VA/Executive-Assistant-to-the-Chief-Technology-Officer--CTO-_R15628"
+    },
+    "base-power-company:cd6723a7-3ef1-4669-8b68-5eb19de908a2": {
+      "first_seen": 0,
+      "posted": "2026-12-20",
+      "title": "Hardware Technical Program Management Lead",
+      "job_id": "cd6723a7-3ef1-4669-8b68-5eb19de908a2",
+      "url": "https://jobs.ashbyhq.com/base-power/cd6723a7-3ef1-4669-8b68-5eb19de908a2"
+    },
+    "clio:6b70b1c46e2c1001a5deb5a202c00000": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Project Manager",
+      "job_id": "6b70b1c46e2c1001a5deb5a202c00000",
+      "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/New-York/Senior-Project-Manager_REQ-5224"
+    },
+    "waymo:8485548": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Category Manager, Indirect Procurement",
+      "job_id": "8485548",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8485548"
+    },
+    "dataiku:6293377004": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sales Engineer - West",
+      "job_id": "6293377004",
+      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6293377004"
+    },
+    "dtex-systems:job_20261218222755_EGMRRIF4UFUII47P": {
+      "first_seen": 0,
+      "posted": "2026-12-19",
+      "title": "i3 Insider Risk Analyst, EMEA",
+      "job_id": "job_20261218222755_EGMRRIF4UFUII47P",
+      "url": "https://dtexsystems.applytojob.com/apply/Y4FdGBFPQw/I3-Insider-Risk-Analyst-EMEA"
+    },
+    "hadrian:1f431197-de61-46c2-a479-7514e700636f": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Federal Portfolio Manager",
+      "job_id": "1f431197-de61-46c2-a479-7514e700636f",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation/1f431197-de61-46c2-a479-7514e700636f"
+    },
+    "clay:57ebabbe-ea96-4a32-9a36-3c65b1941230": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Head of Partner Program & Experience",
+      "job_id": "57ebabbe-ea96-4a32-9a36-3c65b1941230",
+      "url": "https://jobs.ashbyhq.com/claylabs/57ebabbe-ea96-4a32-9a36-3c65b1941230"
+    },
+    "bedrock-robotics:899993a6-5bf4-409c-9fbb-ca4985a1e5d6": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Product Labeling Operations Specialist",
+      "job_id": "899993a6-5bf4-409c-9fbb-ca4985a1e5d6",
+      "url": "https://jobs.ashbyhq.com/bedrock-robotics/899993a6-5bf4-409c-9fbb-ca4985a1e5d6"
+    },
+    "openrouter:a43b779a-2609-44d7-b1e9-5b5cd5a707bc": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Director, Product Growth",
+      "job_id": "a43b779a-2609-44d7-b1e9-5b5cd5a707bc",
+      "url": "https://jobs.ashbyhq.com/openrouter/a43b779a-2609-44d7-b1e9-5b5cd5a707bc"
+    },
+    "fireblocks:4735159006": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sales Engineer",
+      "job_id": "4735159006",
+      "url": "https://www.fireblocks.com/careers/position?gh_jid=4735159006"
+    },
+    "salt-security:5329028007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Enterprise Account Executive - North Texas, OK, KS",
+      "job_id": "5329028007",
+      "url": "https://salt.security/job-board?gh_jid=5329028007"
+    },
+    "isomorphic-labs:6286831004": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Drug Discovery Process Chemistry Lead, Cambridge, MA",
+      "job_id": "6286831004",
+      "url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6286831004"
+    },
+    "constant-contact:8457195": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Future Account Executive Opportunities",
+      "job_id": "8457195",
+      "url": "https://job-boards.greenhouse.io/constantcontact/jobs/8457195"
+    },
+    "broadcast-music:2160": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr. Analyst, Treasury and Corporate Finance",
+      "job_id": "2160",
+      "url": "https://jobs.dayforcehcm.com/en-US/bmi/CANDIDATEPORTAL/jobs/2160"
+    },
+    "gusto-zenpayroll:8417572": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Staff Software Engineer, Gustie Assist",
+      "job_id": "8417572",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417572"
+    },
+    "gusto-zenpayroll:8477513": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Credit Operations Analyst",
+      "job_id": "8477513",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8477513"
+    },
+    "gusto-zenpayroll:8473736": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Re-enablement & Recovery Specialist",
+      "job_id": "8473736",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8473736"
+    },
+    "gusto-zenpayroll:8499063": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Social Community Manager",
+      "job_id": "8499063",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8499063"
+    },
+    "gusto-zenpayroll:8499055": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Social & Influencer Lead, Accountants",
+      "job_id": "8499055",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8499055"
+    },
+    "collibra:8501027": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Financial Manager, Adaptive Planning (1801)",
+      "job_id": "8501027",
+      "url": "https://www.collibra.com/us/en/company/careers/job-listing/?gh_jid=8501027"
+    },
+    "gusto-zenpayroll:8325629": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "GPro Expansion Sales Manager",
+      "job_id": "8325629",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8325629"
+    },
+    "alphasense:8991025002": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Manager of Accounting",
+      "job_id": "8991025002",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8991025002"
+    },
+    "gusto-zenpayroll:8499059": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Executive Communications Lead",
+      "job_id": "8499059",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8499059"
+    },
+    "ninjaone:4559299009": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director of Global Security Operations",
+      "job_id": "4559299009",
+      "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4559299009"
+    },
+    "ninjaone:4559320009": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Software Engineer- AI Enablement",
+      "job_id": "4559320009",
+      "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4559320009"
+    },
+    "gusto-zenpayroll:8193619": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Client Platform Engineer",
+      "job_id": "8193619",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8193619"
+    },
+    "alphasense:8991472002": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Associate, Channel and Customer Research",
+      "job_id": "8991472002",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8991472002"
+    },
+    "ninjaone:4558692009": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Software Engineer C++ - Patching",
+      "job_id": "4558692009",
+      "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4558692009"
+    },
+    "alphasense:8980257002": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Product Marketing Manager - AI",
+      "job_id": "8980257002",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8980257002"
+    },
+    "verkada:5328608007": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director of Sales - SLC SLED",
+      "job_id": "5328608007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5328608007"
+    },
+    "strive-health:4736642006": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Sr. Associate, Network Analytics & Performance",
+      "job_id": "4736642006",
+      "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4736642006"
+    },
+    "databricks:8989061002": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Enterprise Account Executive, State and Local (PA/NJ)",
+      "job_id": "8989061002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8989061002"
+    },
+    "abridge:d2433946-9f2e-46d7-8a8e-28158c6c9dcf": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior IT Engineer",
+      "job_id": "d2433946-9f2e-46d7-8a8e-28158c6c9dcf",
+      "url": "https://jobs.ashbyhq.com/Abridge/d2433946-9f2e-46d7-8a8e-28158c6c9dcf"
+    },
+    "whatnot:4b5b8982-be2b-4645-b145-279da1f57094": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Engineering Manager, Applied AI",
+      "job_id": "4b5b8982-be2b-4645-b145-279da1f57094",
+      "url": "https://jobs.ashbyhq.com/whatnot/4b5b8982-be2b-4645-b145-279da1f57094"
+    },
+    "abridge:663c43e1-d860-47d7-8fda-f03ed2ff2bcb": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Revenue Cycle Solutions & Strategy Director",
+      "job_id": "663c43e1-d860-47d7-8fda-f03ed2ff2bcb",
+      "url": "https://jobs.ashbyhq.com/Abridge/663c43e1-d860-47d7-8fda-f03ed2ff2bcb"
+    },
+    "verkada:5329463007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Enterprise Solutions Engineer, Muni",
+      "job_id": "5329463007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329463007"
+    },
+    "verkada:5329513007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Regional Field Marketing Manager, Central",
+      "job_id": "5329513007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329513007"
+    },
+    "databricks:8980040002": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Staff Business System Analyst, FP&A",
+      "job_id": "8980040002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980040002"
+    },
+    "verkada:5329495007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Regional Field Marketing Manager, East",
+      "job_id": "5329495007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329495007"
+    },
+    "verkada:5329499007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Regional Field Marketing Manager, East",
+      "job_id": "5329499007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329499007"
+    },
+    "verkada:5329485007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Regional Field Marketing Manager, East",
+      "job_id": "5329485007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329485007"
+    },
+    "verkada:5329502007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Regional Field Marketing Manager, East",
+      "job_id": "5329502007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329502007"
+    },
+    "verkada:5329492007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Regional Field Marketing Manager, East",
+      "job_id": "5329492007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329492007"
+    },
+    "verkada:5329515007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Regional Field Marketing Manager, Central",
+      "job_id": "5329515007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329515007"
+    },
+    "k2-space:5514539008": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Crypto Architect (TS/SCI)",
+      "job_id": "5514539008",
+      "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5514539008"
+    },
+    "waymo:8487535": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Staff Systems Engineer, Vehicle Controls (Autonomous Driving & Active Safety)",
+      "job_id": "8487535",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8487535"
+    },
+    "databricks:8987604002": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Technical Insider Risk Investigator",
+      "job_id": "8987604002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8987604002"
+    },
+    "dataiku:6292106004": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Enterprise Account Executive",
+      "job_id": "6292106004",
+      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6292106004"
+    },
+    "dataiku:6292103004": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Strategic Account Executive",
+      "job_id": "6292103004",
+      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6292103004"
+    },
+    "ninjaone:4556697009": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Software Engineer, Java | Content",
+      "job_id": "4556697009",
+      "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4556697009"
+    },
+    "gusto-zenpayroll:8417522": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Security Engineer, Endpoint & IT Security",
+      "job_id": "8417522",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417522"
+    },
+    "verkada:5315181007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Enterprise Account Executive (San Francisco Bay Area)",
+      "job_id": "5315181007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5315181007"
+    },
+    "waymo:8495382": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Staff Machine Learning Engineer, Special Vehicle Compliance",
+      "job_id": "8495382",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8495382"
+    },
+    "k2-space:5512701008": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Production Manager, Solar",
+      "job_id": "5512701008",
+      "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5512701008"
+    },
+    "unqork:8986763002": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Security Risk and Compliance Analyst",
+      "job_id": "8986763002",
+      "url": "https://www.unqork.com/career-details/?gh_jid=8986763002"
+    },
+    "k2-space:5514535008": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Crypto Engineer (TS/SCI)",
+      "job_id": "5514535008",
+      "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5514535008"
+    },
+    "thumbtack:bd68d5d7-5e96-47bd-81e5-0887ad4c7b9c": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Lead Pro Success Specialist, Pro Tools",
+      "job_id": "bd68d5d7-5e96-47bd-81e5-0887ad4c7b9c",
+      "url": "https://jobs.ashbyhq.com/thumbtack/bd68d5d7-5e96-47bd-81e5-0887ad4c7b9c"
+    },
+    "base-power-company:3e9b39f4-120b-4a5c-81c4-ce0cb95c019f": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Accounts Payable",
+      "job_id": "3e9b39f4-120b-4a5c-81c4-ce0cb95c019f",
+      "url": "https://jobs.ashbyhq.com/base-power/3e9b39f4-120b-4a5c-81c4-ce0cb95c019f"
+    },
+    "abridge:83ffb9e3-f806-4be0-ad80-72b0ed0f093c": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Member of Design Staff, New Bets",
+      "job_id": "83ffb9e3-f806-4be0-ad80-72b0ed0f093c",
+      "url": "https://jobs.ashbyhq.com/Abridge/83ffb9e3-f806-4be0-ad80-72b0ed0f093c"
+    },
+    "abridge:94aa7df1-9e56-430a-8690-475538b7ff1c": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Lead GTM Recruiter",
+      "job_id": "94aa7df1-9e56-430a-8690-475538b7ff1c",
+      "url": "https://jobs.ashbyhq.com/Abridge/94aa7df1-9e56-430a-8690-475538b7ff1c"
+    },
+    "verkada:5327549007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Enterprise Sales Development Manager",
+      "job_id": "5327549007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5327549007"
+    },
+    "strive-health:4736662006": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Data Analyst",
+      "job_id": "4736662006",
+      "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4736662006"
+    },
+    "databricks:8984921002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Forward Deployed Engineer",
+      "job_id": "8984921002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002"
+    },
+    "k2-space:5512228008": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Mechanisms Engineer",
+      "job_id": "5512228008",
+      "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5512228008"
+    },
+    "grafana-labs:6265846004": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Strategic Account Executive, Growth | Central | Remote",
+      "job_id": "6265846004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6265846004"
+    },
+    "databricks:8979814002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr. Forward Deployed Engineer (Financial Services)",
+      "job_id": "8979814002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002"
+    },
+    "gusto-zenpayroll:8417534": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Software Engineer, AI Security (Enterprise Security)",
+      "job_id": "8417534",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417534"
+    },
+    "databricks:8972941002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr. Partner Marketing Communications Manager",
+      "job_id": "8972941002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8972941002"
+    },
+    "ping-identity:8981367002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Technical Support Engineer",
+      "job_id": "8981367002",
+      "url": "https://job-boards.greenhouse.io/pingidentity/jobs/8981367002"
+    },
+    "ninjaone:4560524009": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "SDR Manager",
+      "job_id": "4560524009",
+      "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4560524009"
+    },
+    "stripe:8465988": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Specialist Solutions Architect, Payments (OCS)",
+      "job_id": "8465988",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465988"
+    },
+    "gusto-zenpayroll:8407344": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Product Counsel, AI",
+      "job_id": "8407344",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8407344"
+    },
+    "stripe:8477061": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Product Lead, Terminal Hardware",
+      "job_id": "8477061",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477061"
+    },
+    "stripe:8467511": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Head of Specialist Solutions Architecture, Revenue Suite (Billing)",
+      "job_id": "8467511",
+      "url": "https://stripe.com/jobs/search?gh_jid=8467511"
+    },
+    "ninjaone:4554732009": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior UI Software Engineer",
+      "job_id": "4554732009",
+      "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4554732009"
+    },
+    "alphasense:8986285002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Director, Product Marketing - Trust & Security",
+      "job_id": "8986285002",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8986285002"
+    },
+    "stripe:8501550": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Customer Success Manager, Issuing",
+      "job_id": "8501550",
+      "url": "https://stripe.com/jobs/search?gh_jid=8501550"
+    },
+    "stripe:8501360": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Staff Software Engineer, Transactional Databases",
+      "job_id": "8501360",
+      "url": "https://stripe.com/jobs/search?gh_jid=8501360"
+    },
+    "ping-identity:8975266002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Technical Trainer",
+      "job_id": "8975266002",
+      "url": "https://job-boards.greenhouse.io/pingidentity/jobs/8975266002"
+    },
+    "verkada:5326620007": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Product Design Mechanical Engineer (Summer Co-op)",
+      "job_id": "5326620007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007"
+    },
+    "gusto-zenpayroll:8473728": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "GTM Platform Builder - GTM Systems & Tooling",
+      "job_id": "8473728",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8473728"
+    },
+    "waymo:8495497": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Strategic Partnerships Development Manager - International Ride Hailing Operations",
+      "job_id": "8495497",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8495497"
+    },
+    "grafana-labs:6265755004": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Strategic Account Executive, Growth | Bay Area | Remote |",
+      "job_id": "6265755004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6265755004"
+    },
+    "grafana-labs:6265747004": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Commercial Account Executive, Acquisition | CA | Remote",
+      "job_id": "6265747004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6265747004"
+    },
+    "stripe:8498667": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Head of AMER Deal Strategy",
+      "job_id": "8498667",
+      "url": "https://stripe.com/jobs/search?gh_jid=8498667"
+    },
+    "alphasense:8829741002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Director of Engineering, Excel/Plugins",
+      "job_id": "8829741002",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8829741002"
+    },
+    "alphasense:8923844002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Director of Application Security",
+      "job_id": "8923844002",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8923844002"
+    },
+    "alphasense:8980230002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Accounting Manager, Internal Reporting",
+      "job_id": "8980230002",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8980230002"
+    },
+    "ping-identity:8949041002": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Director, Sales",
+      "job_id": "8949041002",
+      "url": "https://job-boards.greenhouse.io/pingidentity/jobs/8949041002"
+    },
+    "hadrian:683e1f76-6e78-46ba-a0fe-5899868531bf": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "CAM Programmer, Execution",
+      "job_id": "683e1f76-6e78-46ba-a0fe-5899868531bf",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation/683e1f76-6e78-46ba-a0fe-5899868531bf"
+    },
+    "hadrian:37ae55aa-b950-4374-8db7-191fbe2fae63": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Director, Cost Accounting",
+      "job_id": "37ae55aa-b950-4374-8db7-191fbe2fae63",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation/37ae55aa-b950-4374-8db7-191fbe2fae63"
+    },
+    "thumbtack:f3aedb04-9eb3-4daf-8c22-8bc074e7e6b7": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr. HRIS Analyst",
+      "job_id": "f3aedb04-9eb3-4daf-8c22-8bc074e7e6b7",
+      "url": "https://jobs.ashbyhq.com/thumbtack/f3aedb04-9eb3-4daf-8c22-8bc074e7e6b7"
+    },
+    "langchain:13c1f3e8-2fb9-4b50-8785-82aaae799af9": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Product Marketing, Agent Runtime and Infrastructure",
+      "job_id": "13c1f3e8-2fb9-4b50-8785-82aaae799af9",
+      "url": "https://jobs.ashbyhq.com/langchain/13c1f3e8-2fb9-4b50-8785-82aaae799af9"
+    },
+    "hadrian:7af98498-0396-46b2-9d22-dc4acd54e8c7": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Director of Product, Factory Operations",
+      "job_id": "7af98498-0396-46b2-9d22-dc4acd54e8c7",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation/7af98498-0396-46b2-9d22-dc4acd54e8c7"
+    },
+    "databricks:8969719002": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Director, CustomerLake Ecosystem GTM",
+      "job_id": "8969719002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969719002"
+    },
+    "base-power-company:92479dae-3389-4d64-a74a-fab4efaf5b84": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Retail Energy Associate (Houston)",
+      "job_id": "92479dae-3389-4d64-a74a-fab4efaf5b84",
+      "url": "https://jobs.ashbyhq.com/base-power/92479dae-3389-4d64-a74a-fab4efaf5b84"
+    },
+    "base-power-company:5a9dbe1e-ef88-4dfe-8813-17a900f6e069": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Retail Energy Associate (Austin)",
+      "job_id": "5a9dbe1e-ef88-4dfe-8813-17a900f6e069",
+      "url": "https://jobs.ashbyhq.com/base-power/5a9dbe1e-ef88-4dfe-8813-17a900f6e069"
+    },
+    "waymo:8470588": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Staff Integrated Hardware Systems Engineer",
+      "job_id": "8470588",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8470588"
+    },
+    "verkada:5326397007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Manager, Pricing & Commercial Operations",
+      "job_id": "5326397007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326397007"
+    },
+    "verkada:5326396007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Manager, Pricing & Commercial Operations",
+      "job_id": "5326396007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326396007"
+    },
+    "gusto-zenpayroll:8477588": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "I&O Partner, GTM Central",
+      "job_id": "8477588",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8477588"
+    },
+    "databricks:8976821002": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Manager, Field Engineering - Retail",
+      "job_id": "8976821002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8976821002"
+    },
+    "databricks:8410762002": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
+      "job_id": "8410762002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002"
+    },
+    "alphasense:8975718002": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Program Manager, Content Innovation and Strategy",
+      "job_id": "8975718002",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8975718002"
+    },
+    "strive-health:4735911006": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "VP, Operations Strategy & Performance",
+      "job_id": "4735911006",
+      "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4735911006"
+    },
+    "strive-health:4735919006": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Director, Operations Performance Management",
+      "job_id": "4735919006",
+      "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4735919006"
+    },
+    "strive-health:4735917006": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Director, Operations Workforce Planning",
+      "job_id": "4735917006",
+      "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4735917006"
+    },
+    "strive-health:4735923006": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Manager, Partner Performance",
+      "job_id": "4735923006",
+      "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4735923006"
+    },
+    "ninjaone:4519324009": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Software Engineer, C++ | NMS",
+      "job_id": "4519324009",
+      "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4519324009"
+    },
+    "gusto-zenpayroll:8407340": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Privacy Attorney",
+      "job_id": "8407340",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8407340"
+    },
+    "stripe:8499408": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "AI Transformation Lead, Marketing",
+      "job_id": "8499408",
+      "url": "https://stripe.com/jobs/search?gh_jid=8499408"
+    },
+    "stripe:8325189": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Finance & Strategy Analyst Rotational Program",
+      "job_id": "8325189",
+      "url": "https://stripe.com/jobs/search?gh_jid=8325189"
+    },
+    "grafana-labs:6283996004": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Regional Sales Director, Enterprise Acquisition | Mid Atlantic | Remote",
+      "job_id": "6283996004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6283996004"
+    },
+    "verkada:5317720007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Creative Producer",
+      "job_id": "5317720007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5317720007"
+    },
+    "stripe:8496305": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Finance & Strategy Intern",
+      "job_id": "8496305",
+      "url": "https://stripe.com/jobs/search?gh_jid=8496305"
+    },
+    "ninjaone:4546956009": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Staff Software Engineer, Java | Architecture Team",
+      "job_id": "4546956009",
+      "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4546956009"
+    },
+    "ping-identity:8975140002": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Marketing Orchestration Manager",
+      "job_id": "8975140002",
+      "url": "https://job-boards.greenhouse.io/pingidentity/jobs/8975140002"
+    },
+    "gusto-zenpayroll:8473732": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Head of Indirect GTM Operations",
+      "job_id": "8473732",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8473732"
+    },
+    "ninjaone:4482877009": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Enterprise Account Executive- PACNW",
+      "job_id": "4482877009",
+      "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4482877009"
+    },
+    "fireblocks:4735330006": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Salesforce Administrator",
+      "job_id": "4735330006",
+      "url": "https://www.fireblocks.com/careers/position?gh_jid=4735330006"
+    },
+    "fireblocks:4735161006": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sales Engineer",
+      "job_id": "4735161006",
+      "url": "https://www.fireblocks.com/careers/position?gh_jid=4735161006"
+    },
+    "databricks:8969901002": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Sr. Solutions Engineer",
+      "job_id": "8969901002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002"
+    },
+    "fireblocks:4736191006": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "AMER Regional Marketing Manager",
+      "job_id": "4736191006",
+      "url": "https://www.fireblocks.com/careers/position?gh_jid=4736191006"
+    },
+    "stripe:8488861": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Staff Program Manager, Security Business Enablement",
+      "job_id": "8488861",
+      "url": "https://stripe.com/jobs/search?gh_jid=8488861"
+    },
+    "base-power-company:f33658cf-b8a8-4d3b-8bd1-419f18056c74": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Field Sales Supervisor, Retail",
+      "job_id": "f33658cf-b8a8-4d3b-8bd1-419f18056c74",
+      "url": "https://jobs.ashbyhq.com/base-power/f33658cf-b8a8-4d3b-8bd1-419f18056c74"
+    },
+    "base-power-company:049804e8-f9b9-440a-b911-e466e6fa2ace": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Retail Energy Associate (Dallas)",
+      "job_id": "049804e8-f9b9-440a-b911-e466e6fa2ace",
+      "url": "https://jobs.ashbyhq.com/base-power/049804e8-f9b9-440a-b911-e466e6fa2ace"
+    },
+    "rippling:ca0e0fad-019c-4a52-850d-2e6588aa5ff8": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Forward Deployed Engineer",
+      "job_id": "ca0e0fad-019c-4a52-850d-2e6588aa5ff8",
+      "url": "https://ats.rippling.com/rippling/jobs/ca0e0fad-019c-4a52-850d-2e6588aa5ff8"
+    },
+    "stripe:8486956": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "GTM Business Operations, Manager",
+      "job_id": "8486956",
+      "url": "https://stripe.com/jobs/search?gh_jid=8486956"
+    },
+    "stripe:8336057": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Executive, Enterprise Platforms, Grower",
+      "job_id": "8336057",
+      "url": "https://stripe.com/jobs/search?gh_jid=8336057"
+    },
+    "verkada:5323762007": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "People Partner, Builders (EPD)",
+      "job_id": "5323762007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5323762007"
+    },
+    "stripe:8387814": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Deal Strategist",
+      "job_id": "8387814",
+      "url": "https://stripe.com/jobs/search?gh_jid=8387814"
+    },
+    "stripe:8485545": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Product Designer, Revenue",
+      "job_id": "8485545",
+      "url": "https://stripe.com/jobs/search?gh_jid=8485545"
+    },
+    "base-power-company:91f85cc8-67c2-4f04-ab68-417dbf6170a6": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Global Supply Manager, Manufacturing CapEx",
+      "job_id": "91f85cc8-67c2-4f04-ab68-417dbf6170a6",
+      "url": "https://jobs.ashbyhq.com/base-power/91f85cc8-67c2-4f04-ab68-417dbf6170a6"
+    },
+    "base-power-company:157e9d28-9b10-4927-bc12-2808ff2e8b0d": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Utility Partnerships",
+      "job_id": "157e9d28-9b10-4927-bc12-2808ff2e8b0d",
+      "url": "https://jobs.ashbyhq.com/base-power/157e9d28-9b10-4927-bc12-2808ff2e8b0d"
+    },
+    "rippling:fe4adea7-049e-4f57-8e76-4c683a84bdeb": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Manager, Technical Account Management, Key Accounts",
+      "job_id": "fe4adea7-049e-4f57-8e76-4c683a84bdeb",
+      "url": "https://ats.rippling.com/rippling/jobs/fe4adea7-049e-4f57-8e76-4c683a84bdeb"
+    },
+    "rippling:80a41ad1-3e73-4c7a-af2c-e60eeeccb351": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Head of Financial Data Analytics & Transformation",
+      "job_id": "80a41ad1-3e73-4c7a-af2c-e60eeeccb351",
+      "url": "https://ats.rippling.com/rippling/jobs/80a41ad1-3e73-4c7a-af2c-e60eeeccb351"
+    },
+    "stripe:8470912": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Executive, Enterprise (Grower)",
+      "job_id": "8470912",
+      "url": "https://stripe.com/jobs/search?gh_jid=8470912"
+    },
+    "stripe:8467496": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Specialist Solutions Architect, Money Management",
+      "job_id": "8467496",
+      "url": "https://stripe.com/jobs/search?gh_jid=8467496"
+    },
+    "stripe:8486684": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Security GRC, Staff Program Manager",
+      "job_id": "8486684",
+      "url": "https://stripe.com/jobs/search?gh_jid=8486684"
+    },
+    "hadrian:ccffd001-09f3-4838-b272-d487794841a2": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Quality Specialist",
+      "job_id": "ccffd001-09f3-4838-b272-d487794841a2",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation/ccffd001-09f3-4838-b272-d487794841a2"
+    },
+    "base-power-company:4882ea56-dfc4-436e-9890-cb9d2e5258b4": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "GTM Strategy & Ops",
+      "job_id": "4882ea56-dfc4-436e-9890-cb9d2e5258b4",
+      "url": "https://jobs.ashbyhq.com/base-power/4882ea56-dfc4-436e-9890-cb9d2e5258b4"
+    },
+    "bedrock-robotics:67b940d7-9c93-419f-8242-dca7593049b5": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Workplace Operations Specialist",
+      "job_id": "67b940d7-9c93-419f-8242-dca7593049b5",
+      "url": "https://jobs.ashbyhq.com/bedrock-robotics/67b940d7-9c93-419f-8242-dca7593049b5"
+    },
+    "duck-creek-technologies:6c0f758ae37d1000ff80d733a5760000": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Manager - Agile Delivery",
+      "job_id": "6c0f758ae37d1000ff80d733a5760000",
+      "url": "https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Manager---Agile-Delivery_REQID55300-1"
+    },
+    "stripe:8024026": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Global Head of Specialist Solutions Architecture, Money Management",
+      "job_id": "8024026",
+      "url": "https://stripe.com/jobs/search?gh_jid=8024026"
+    },
+    "stripe:8445138": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "OpenRouter Startup Partnerships Lead",
+      "job_id": "8445138",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445138"
+    },
+    "stripe:8465119": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Program Manager, Solutions Architecture (Product Interlock)",
+      "job_id": "8465119",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465119"
+    },
+    "stripe:8477964": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Finance & Strategy Analyst, Crypto",
+      "job_id": "8477964",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477964"
+    },
+    "ninjaone:4549164009": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Field Marketing Coordinator",
+      "job_id": "4549164009",
+      "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4549164009"
+    },
+    "rippling:d70097f4-6917-4f0c-bf6a-bc10ff8e4c41": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sales Compensation System Administrator",
+      "job_id": "d70097f4-6917-4f0c-bf6a-bc10ff8e4c41",
+      "url": "https://ats.rippling.com/rippling/jobs/d70097f4-6917-4f0c-bf6a-bc10ff8e4c41"
+    },
+    "rippling:9c8c014a-0679-43e3-8fdc-643c58508e0c": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Data Engineer - Growth Engineering",
+      "job_id": "9c8c014a-0679-43e3-8fdc-643c58508e0c",
+      "url": "https://ats.rippling.com/rippling/jobs/9c8c014a-0679-43e3-8fdc-643c58508e0c"
+    },
+    "stripe:8445166": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "OpenRouter Enterprise Product Marketing Manager",
+      "job_id": "8445166",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445166"
+    },
+    "verkada:5326318007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Office Coordinator, Atlanta (Fixed-Term/ Part-Time)",
+      "job_id": "5326318007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326318007"
+    },
+    "verkada:5326322007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Office Coordinator, Chicago (Fixed-Term/ Part-Time)",
+      "job_id": "5326322007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326322007"
+    },
+    "stripe:8445145": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "OpenRouter Developer Product Marketing Manager",
+      "job_id": "8445145",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445145"
+    },
+    "canva:6000000001651351": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sales Manager, SMB",
+      "job_id": "6000000001651351",
+      "url": "https://jobs.smartrecruiters.com/Canva/6000000001651351-sales-manager-smb"
+    }
+  }
+}

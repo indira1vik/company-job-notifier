@@ -1,0 +1,141 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "gitlab"
+  },
+  "jobs": {
+    "8853843002": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Director of Engineering, Database Excellence",
+      "job_id": "8853843002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8853843002"
+    },
+    "8940703002": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Executive Assistant, Office of the CTO",
+      "job_id": "8940703002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940703002"
+    },
+    "8952867002": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Intermediate Backend Engineer",
+      "job_id": "8952867002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002"
+    },
+    "8973357002": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+      "job_id": "8973357002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002"
+    },
+    "8922249002": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Intermediate Fullstack Engineer, Subscription Lifecycle",
+      "job_id": "8922249002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922249002"
+    },
+    "8710061002": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Migration Engineer - GitLab Dedicated",
+      "job_id": "8710061002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8710061002"
+    },
+    "8895468002": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Principal Engineer, Monetization Engineering",
+      "job_id": "8895468002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8895468002"
+    },
+    "8693068002": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Principal Technical Program Manager",
+      "job_id": "8693068002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8693068002"
+    },
+    "8952874002": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Backend Engineer",
+      "job_id": "8952874002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002"
+    },
+    "8687958002": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Senior Backend Engineer, Core DevOps: Artifact Central",
+      "job_id": "8687958002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002"
+    },
+    "8750842002": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Senior Backend Engineer, Platform Enablement",
+      "job_id": "8750842002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8750842002"
+    },
+    "8965446002": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Engineering Manager, GitLab Delivery",
+      "job_id": "8965446002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965446002"
+    },
+    "8738179002": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Senior Software Engineer, Security Factory: Code Security",
+      "job_id": "8738179002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8738179002"
+    },
+    "8932489002": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+      "job_id": "8932489002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8932489002"
+    },
+    "8646544002": {
+      "first_seen": 0,
+      "posted": "2026-08-05",
+      "title": "Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity",
+      "job_id": "8646544002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8646544002"
+    },
+    "8689236002": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)",
+      "job_id": "8689236002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8689236002"
+    },
+    "8770702002": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Staff Backend Engineer, Database Automation (Go)",
+      "job_id": "8770702002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8770702002"
+    },
+    "8980011002": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "job_id": "8980011002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980011002"
+    },
+    "8965449002": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Staff Backend Engineer, Unified Search and Query API",
+      "job_id": "8965449002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965449002"
+    }
+  }
+}

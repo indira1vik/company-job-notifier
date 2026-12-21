@@ -1,0 +1,414 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "grafana"
+  },
+  "jobs": {
+    "6115634004": {
+      "first_seen": 0,
+      "posted": "2026-07-15",
+      "title": "Analyst Relations Manager | United States | Remote",
+      "job_id": "6115634004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6115634004"
+    },
+    "6298409004": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Deal Manager, Commercialization & Pricing | Canada | Remote",
+      "job_id": "6298409004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6298409004"
+    },
+    "6298184004": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Deal Manager, Commercialization & Pricing | United States | Remote",
+      "job_id": "6298184004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6298184004"
+    },
+    "6256271004": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Director, Observability Architects (Americas) | USA | Remote",
+      "job_id": "6256271004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256271004"
+    },
+    "6267139004": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Engineering Manager - Grafana Infrastructure | Canada | Remote",
+      "job_id": "6267139004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267139004"
+    },
+    "6267134004": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Engineering Manager - Grafana Infrastructure | USA | Remote",
+      "job_id": "6267134004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267134004"
+    },
+    "6220802004": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Enterprise Account Executive, Acquisition | DMV | Remote",
+      "job_id": "6220802004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6220802004"
+    },
+    "6240857004": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Enterprise Account Executive, Acquisition | New York | Remote",
+      "job_id": "6240857004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6240857004"
+    },
+    "6250878004": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Manager, Solutions Architecture | East Coast | Remote",
+      "job_id": "6250878004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6250878004"
+    },
+    "6238286004": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Manager, Solutions Engineering | West Coast | Remote",
+      "job_id": "6238286004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6238286004"
+    },
+    "6230241004": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Netsuite Systems Manager | EST Canada | Remote",
+      "job_id": "6230241004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6230241004"
+    },
+    "6230160004": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Netsuite Systems Manager | EST United States | Remote",
+      "job_id": "6230160004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6230160004"
+    },
+    "6230145004": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Regional Marketing Associate | East or Central US | Remote",
+      "job_id": "6230145004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6230145004"
+    },
+    "6283996004": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Regional Sales Director, Enterprise Acquisition | Mid Atlantic | Remote",
+      "job_id": "6283996004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6283996004"
+    },
+    "6242367004": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Revenue Accounting Manager | United States | Remote",
+      "job_id": "6242367004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6242367004"
+    },
+    "6209461004": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Senior Backend Engineer - Databases - Analytics | Canada | Remote",
+      "job_id": "6209461004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6209461004"
+    },
+    "6206556004": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Senior Backend Engineer - Databases - Analytics | US | Remote",
+      "job_id": "6206556004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6206556004"
+    },
+    "6223410004": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Senior Backend Engineer - Databases Tempo | Canada | Remote",
+      "job_id": "6223410004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6223410004"
+    },
+    "6223411004": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Senior Backend Engineer - Databases Tempo | US | Remote",
+      "job_id": "6223411004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6223411004"
+    },
+    "6265747004": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Commercial Account Executive, Acquisition | CA | Remote",
+      "job_id": "6265747004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6265747004"
+    },
+    "6265775004": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Commercial Account Executive, Acquisition | CA | Remote",
+      "job_id": "6265775004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6265775004"
+    },
+    "6187434004": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Senior Commercial Account Executive, Acquisition | North East | Remote",
+      "job_id": "6187434004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6187434004"
+    },
+    "6265848004": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Commercial Account Executive, Growth | CA | Remote",
+      "job_id": "6265848004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6265848004"
+    },
+    "6234231004": {
+      "first_seen": 0,
+      "posted": "2026-10-25",
+      "title": "Senior Director, Corporate FP&A | United States | Remote",
+      "job_id": "6234231004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6234231004"
+    },
+    "6266531004": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Engineering Manager, Grafana Data Visualization | Canada | Remote",
+      "job_id": "6266531004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6266531004"
+    },
+    "6266529004": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Engineering Manager, Grafana Data Visualization | USA | Remote",
+      "job_id": "6266529004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6266529004"
+    },
+    "6143324004": {
+      "first_seen": 0,
+      "posted": "2026-08-13",
+      "title": "Senior Enterprise Account Executive, Growth | Central | Remote",
+      "job_id": "6143324004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6143324004"
+    },
+    "6226998004": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Senior FullStack Engineer - Grafana Catalog | Canada| Remote",
+      "job_id": "6226998004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6226998004"
+    },
+    "6226999004": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Senior FullStack Engineer - Grafana Catalog | US | Remote",
+      "job_id": "6226999004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6226999004"
+    },
+    "6223972004": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Senior Fullstack Engineer - Grafana Data Source Plugins | Canada | Remote",
+      "job_id": "6223972004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6223972004"
+    },
+    "6223924004": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Senior Fullstack Engineer - Grafana Data Source Plugins | USA | Remote",
+      "job_id": "6223924004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6223924004"
+    },
+    "6253291004": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Product Manager, App o11y | Canada | Remote",
+      "job_id": "6253291004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6253291004"
+    },
+    "6253295004": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Product Manager, App o11y | Germany  | Remote",
+      "job_id": "6253295004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6253295004"
+    },
+    "6253293004": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Product Manager, App o11y | Ireland | Remote",
+      "job_id": "6253293004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6253293004"
+    },
+    "6253294004": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Product Manager, App o11y | Spain | Remote",
+      "job_id": "6253294004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6253294004"
+    },
+    "6253297004": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Product Manager, App o11y | Sweden | Remote",
+      "job_id": "6253297004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6253297004"
+    },
+    "6253296004": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Product Manager, App o11y | UK | Remote",
+      "job_id": "6253296004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6253296004"
+    },
+    "6253290004": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Product Manager, App o11y | US | Remote",
+      "job_id": "6253290004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6253290004"
+    },
+    "6233355004": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Senior Product Marketing Manager  | Germany | Remote",
+      "job_id": "6233355004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6233355004"
+    },
+    "6233356004": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Senior Product Marketing Manager  | Ireland | Remote",
+      "job_id": "6233356004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6233356004"
+    },
+    "6233353004": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Senior Product Marketing Manager  | Spain | Remote",
+      "job_id": "6233353004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6233353004"
+    },
+    "6233354004": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Senior Product Marketing Manager  | Sweden | Remote",
+      "job_id": "6233354004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6233354004"
+    },
+    "6233351004": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Senior Product Marketing Manager  | UK | Remote",
+      "job_id": "6233351004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6233351004"
+    },
+    "6233350004": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Senior Product Marketing Manager  | US | Remote",
+      "job_id": "6233350004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6233350004"
+    },
+    "6265447004": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Senior Product Partnership Manager | United States | Remote",
+      "job_id": "6265447004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6265447004"
+    },
+    "6239644004": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Senior Solutions Engineer, Acquisition | Central | Remote",
+      "job_id": "6239644004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239644004"
+    },
+    "6239632004": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Senior Solutions Engineer, Acquisition | East Coast | Remote",
+      "job_id": "6239632004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239632004"
+    },
+    "6239639004": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Solutions Engineer, Acquisition | Mid Atlantic or Southeast | Remote",
+      "job_id": "6239639004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239639004"
+    },
+    "6267334004": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Solutions Engineer, Acquisition | West Coast | Remote",
+      "job_id": "6267334004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267334004"
+    },
+    "6239535004": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Solutions Engineer | East Coast | Remote",
+      "job_id": "6239535004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239535004"
+    },
+    "6267173004": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Staff Field Engineer | Canada | Remote",
+      "job_id": "6267173004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267173004"
+    },
+    "6261289004": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Staff Field Engineer | US | Remote",
+      "job_id": "6261289004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6261289004"
+    },
+    "6259843004": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Staff Mobile Engineer - Session Replay | Canada | Remote",
+      "job_id": "6259843004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6259843004"
+    },
+    "6259844004": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Staff Mobile Engineer - Session Replay | US | Remote",
+      "job_id": "6259844004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6259844004"
+    },
+    "6265755004": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Strategic Account Executive, Growth | Bay Area | Remote |",
+      "job_id": "6265755004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6265755004"
+    },
+    "6265846004": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Strategic Account Executive, Growth | Central | Remote",
+      "job_id": "6265846004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6265846004"
+    },
+    "6231148004": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Strategic Channel Manager | Remote | West Coast US",
+      "job_id": "6231148004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6231148004"
+    },
+    "6284180004": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Strategic Channel Manager, Southeast | Remote | US",
+      "job_id": "6284180004",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6284180004"
+    }
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "tailscale"
+  },
+  "jobs": {
+    "4740934005": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Billing Engineer",
+      "job_id": "4740934005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4740934005"
+    },
+    "4740935005": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Billing Engineer",
+      "job_id": "4740935005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4740935005"
+    },
+    "4735278005": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Commercial Legal Counsel",
+      "job_id": "4735278005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4735278005"
+    },
+    "4734427005": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Commercial Legal Counsel",
+      "job_id": "4734427005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4734427005"
+    },
+    "4766093005": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Curriculum Developer",
+      "job_id": "4766093005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766093005"
+    },
+    "4766096005": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Curriculum Developer",
+      "job_id": "4766096005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766096005"
+    },
+    "4715160005": {
+      "first_seen": 0,
+      "posted": "2026-07-14",
+      "title": "Customer Reliability Engineer",
+      "job_id": "4715160005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4715160005"
+    },
+    "4715148005": {
+      "first_seen": 0,
+      "posted": "2026-07-14",
+      "title": "Customer Reliability Engineer",
+      "job_id": "4715148005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4715148005"
+    },
+    "4754059005": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Developer Relations Engineer",
+      "job_id": "4754059005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754059005"
+    },
+    "4754085005": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Developer Relations Engineer",
+      "job_id": "4754085005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754085005"
+    },
+    "4754084005": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Developer Relations Engineer",
+      "job_id": "4754084005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754084005"
+    },
+    "4760473005": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Director, People Platforms & Operations",
+      "job_id": "4760473005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4760473005"
+    },
+    "4760478005": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Director, People Platforms & Operations",
+      "job_id": "4760478005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4760478005"
+    },
+    "4762892005": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Director, Production Engineering",
+      "job_id": "4762892005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4762892005"
+    },
+    "4762896005": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Director, Production Engineering",
+      "job_id": "4762896005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4762896005"
+    },
+    "4756274005": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Director, Revenue Enablement",
+      "job_id": "4756274005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4756274005"
+    },
+    "4756270005": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Director, Revenue Enablement",
+      "job_id": "4756270005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4756270005"
+    },
+    "4750580005": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Documentation Platform Engineer",
+      "job_id": "4750580005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4750580005"
+    },
+    "4750594005": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Documentation Platform Engineer",
+      "job_id": "4750594005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4750594005"
+    },
+    "4738200005": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Enterprise Account Executive",
+      "job_id": "4738200005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4738200005"
+    },
+    "4738677005": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Enterprise Account Executive",
+      "job_id": "4738677005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4738677005"
+    },
+    "4724897005": {
+      "first_seen": 0,
+      "posted": "2026-08-17",
+      "title": "Forward Deployed Engineer",
+      "job_id": "4724897005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4724897005"
+    },
+    "4724854005": {
+      "first_seen": 0,
+      "posted": "2026-08-17",
+      "title": "Forward Deployed Engineer",
+      "job_id": "4724854005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4724854005"
+    },
+    "4761034005": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Global Benefits Specialist",
+      "job_id": "4761034005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761034005"
+    },
+    "4760259005": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Global Benefits Specialist",
+      "job_id": "4760259005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4760259005"
+    },
+    "4765278005": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Group Product Manager, On-Prem",
+      "job_id": "4765278005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4765278005"
+    },
+    "4765266005": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Group Product Manager, On-Prem",
+      "job_id": "4765266005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4765266005"
+    },
+    "4761527005": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "GTM Engineer",
+      "job_id": "4761527005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761527005"
+    },
+    "4746917005": {
+      "first_seen": 0,
+      "posted": "2026-10-24",
+      "title": "Head of Communications",
+      "job_id": "4746917005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4746917005"
+    },
+    "4746913005": {
+      "first_seen": 0,
+      "posted": "2026-10-24",
+      "title": "Head of Communications",
+      "job_id": "4746913005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4746913005"
+    },
+    "4735072005": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Head of Legal",
+      "job_id": "4735072005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4735072005"
+    },
+    "4734399005": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Head of Legal",
+      "job_id": "4734399005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4734399005"
+    },
+    "4757134005": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Manager, Support Engineering",
+      "job_id": "4757134005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757134005"
+    },
+    "4757135005": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Manager, Support Engineering",
+      "job_id": "4757135005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757135005"
+    },
+    "4764869005": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Partner Development Specialist",
+      "job_id": "4764869005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764869005"
+    },
+    "4764854005": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Partner Development Specialist",
+      "job_id": "4764854005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764854005"
+    },
+    "4764861005": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Partner Development Specialist",
+      "job_id": "4764861005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764861005"
+    },
+    "4764867005": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Partner Development Specialist",
+      "job_id": "4764867005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764867005"
+    },
+    "4758791005": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "People Services Partner, Operations & Compliance",
+      "job_id": "4758791005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4758791005"
+    },
+    "4761031005": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "People Services Partner, Operations & Compliance",
+      "job_id": "4761031005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761031005"
+    },
+    "4758793005": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "People Services Partner, Operations & Enablement",
+      "job_id": "4758793005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4758793005"
+    },
+    "4761029005": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "People Services Partner, Operations & Enablement",
+      "job_id": "4761029005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761029005"
+    },
+    "4764509005": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "PMM - Events & Integrated Campaigns",
+      "job_id": "4764509005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764509005"
+    },
+    "4764527005": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "PMM - Events & Integrated Campaigns",
+      "job_id": "4764527005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764527005"
+    },
+    "4764951005": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Product Designer, Aperture",
+      "job_id": "4764951005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764951005"
+    },
+    "4764947005": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Product Designer, Aperture",
+      "job_id": "4764947005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764947005"
+    },
+    "4757456005": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Product Designer, Docs & Learning",
+      "job_id": "4757456005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757456005"
+    },
+    "4757463005": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Product Designer, Docs & Learning",
+      "job_id": "4757463005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757463005"
+    },
+    "4765258005": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Product Design Manager: Networking & Console",
+      "job_id": "4765258005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4765258005"
+    },
+    "4765249005": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Product Design Manager: Networking & Console",
+      "job_id": "4765249005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4765249005"
+    },
+    "4755042005": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Product Growth Engineer",
+      "job_id": "4755042005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4755042005"
+    },
+    "4755138005": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Product Growth Engineer",
+      "job_id": "4755138005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4755138005"
+    },
+    "4751753005": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Product Manager, Identity",
+      "job_id": "4751753005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4751753005"
+    },
+    "4751755005": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Product Manager, Identity",
+      "job_id": "4751755005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4751755005"
+    },
+    "4751728005": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Product Manager, Networking Features",
+      "job_id": "4751728005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4751728005"
+    },
+    "4751722005": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Product Manager, Networking Features",
+      "job_id": "4751722005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4751722005"
+    },
+    "4751952005": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Product Manager, Workload Connectivity",
+      "job_id": "4751952005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4751952005"
+    },
+    "4751923005": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Product Manager, Workload Connectivity",
+      "job_id": "4751923005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4751923005"
+    },
+    "4764384005": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Security Operations Engineer",
+      "job_id": "4764384005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764384005"
+    },
+    "4764382005": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Security Operations Engineer",
+      "job_id": "4764382005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764382005"
+    },
+    "4733115005": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Security Software Engineer",
+      "job_id": "4733115005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4733115005"
+    },
+    "4733116005": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Security Software Engineer",
+      "job_id": "4733116005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4733116005"
+    },
+    "4752040005": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Senior Analyst Relations Manager",
+      "job_id": "4752040005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4752040005"
+    },
+    "4752037005": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Senior Analyst Relations Manager",
+      "job_id": "4752037005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4752037005"
+    },
+    "4761033005": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Compensation Analyst",
+      "job_id": "4761033005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761033005"
+    },
+    "4758795005": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Senior Compensation Analyst",
+      "job_id": "4758795005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4758795005"
+    },
+    "4763147005": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Forward-Deployed Engineer, Digital & AI Sovereignty",
+      "job_id": "4763147005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4763147005"
+    },
+    "4741470005": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Senior Solutions Engineer, Enterprise",
+      "job_id": "4741470005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4741470005"
+    },
+    "4732897005": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Software Engineer, Networking (Dataplane)",
+      "job_id": "4732897005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4732897005"
+    },
+    "4732874005": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Software Engineer, Networking (Dataplane)",
+      "job_id": "4732874005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4732874005"
+    },
+    "4721714005": {
+      "first_seen": 0,
+      "posted": "2026-08-05",
+      "title": "Software Engineer, Strategic Projects",
+      "job_id": "4721714005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4721714005"
+    },
+    "4721713005": {
+      "first_seen": 0,
+      "posted": "2026-08-05",
+      "title": "Software Engineer, Strategic Projects",
+      "job_id": "4721713005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4721713005"
+    },
+    "4715835005": {
+      "first_seen": 0,
+      "posted": "2026-07-28",
+      "title": "Solutions Engineer - Commercial (Expansion Sales)",
+      "job_id": "4715835005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4715835005"
+    },
+    "4715836005": {
+      "first_seen": 0,
+      "posted": "2026-07-28",
+      "title": "Solutions Engineer - Commercial (Expansion Sales)",
+      "job_id": "4715836005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4715836005"
+    },
+    "4722326005": {
+      "first_seen": 0,
+      "posted": "2026-08-07",
+      "title": "Solutions Engineer - Commercial (New Business)",
+      "job_id": "4722326005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4722326005"
+    },
+    "4722325005": {
+      "first_seen": 0,
+      "posted": "2026-08-07",
+      "title": "Solutions Engineer - Commercial (New Business)",
+      "job_id": "4722325005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4722325005"
+    },
+    "4744879005": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Strategic Enterprise Account Executive",
+      "job_id": "4744879005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4744879005"
+    },
+    "4764781005": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Technical Writer",
+      "job_id": "4764781005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764781005"
+    },
+    "4763214005": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Technical Writer",
+      "job_id": "4763214005",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4763214005"
+    }
+  }
+}

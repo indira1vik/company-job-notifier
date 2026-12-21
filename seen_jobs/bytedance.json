@@ -1,0 +1,981 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "bytedance"
+  },
+  "jobs": {
+    "7716613823698241797": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - Graduate (Video and Edge, Multimedia Lab) - 2027 Start (PhD)",
+      "job_id": "A49059",
+      "url": "https://joinbytedance.com/search/7716613823698241797"
+    },
+    "7709968441256888629": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)",
+      "job_id": "A185036",
+      "url": "https://joinbytedance.com/search/7709968441256888629"
+    },
+    "7668862426676775173": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD)",
+      "job_id": "A146390B",
+      "url": "https://joinbytedance.com/search/7668862426676775173"
+    },
+    "7668365756950137141": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD)",
+      "job_id": "A158053A",
+      "url": "https://joinbytedance.com/search/7668365756950137141"
+    },
+    "7673268418623293749": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Engineer Graduate - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start",
+      "job_id": "A219146B",
+      "url": "https://joinbytedance.com/search/7673268418623293749"
+    },
+    "7717152533458979125": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start",
+      "job_id": "A116074",
+      "url": "https://joinbytedance.com/search/7717152533458979125"
+    },
+    "7623550778255165701": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD)",
+      "job_id": "A224405",
+      "url": "https://joinbytedance.com/search/7623550778255165701"
+    },
+    "7698902624389482757": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model-Alignment&Preparedness) - 2027 Start (PhD)",
+      "job_id": "A59867",
+      "url": "https://joinbytedance.com/search/7698902624389482757"
+    },
+    "7686732729746950405": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (AI Compute) - 2027 Start (PhD)",
+      "job_id": "A134438",
+      "url": "https://joinbytedance.com/search/7686732729746950405"
+    },
+    "7670285027366291717": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Network Engineer Graduate (Physical Network Infra) - 2027 Start",
+      "job_id": "A143938",
+      "url": "https://joinbytedance.com/search/7670285027366291717"
+    },
+    "7714218114375764277": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer - Graduate (CIS) - 2027 Start",
+      "job_id": "A78159A",
+      "url": "https://joinbytedance.com/search/7714218114375764277"
+    },
+    "7714979794139597109": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)",
+      "job_id": "A206280",
+      "url": "https://joinbytedance.com/search/7714979794139597109"
+    },
+    "7714132455716948277": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (Infrastructure Distributed Storage) - 2027 Start",
+      "job_id": "A27684A",
+      "url": "https://joinbytedance.com/search/7714132455716948277"
+    },
+    "7717151597931776309": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start",
+      "job_id": "A87112",
+      "url": "https://joinbytedance.com/search/7717151597931776309"
+    },
+    "7629789975396124981": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist, AI Factory - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A190405",
+      "url": "https://joinbytedance.com/search/7629789975396124981"
+    },
+    "7673264681083898165": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD)",
+      "job_id": "A30447",
+      "url": "https://joinbytedance.com/search/7673264681083898165"
+    },
+    "7670285492619266309": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Network Engineer Graduate (Physical Network Infra) - 2027 Start",
+      "job_id": "A91577",
+      "url": "https://joinbytedance.com/search/7670285492619266309"
+    },
+    "7665849950984194309": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (Traffic Infrastructure)- 2027 Start",
+      "job_id": "A197656B",
+      "url": "https://joinbytedance.com/search/7665849950984194309"
+    },
+    "7668473918173284661": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "GPU Application Platform Engineer Graduate (Server Research and Development) - 2027 Start (PhD)",
+      "job_id": "A166392",
+      "url": "https://joinbytedance.com/search/7668473918173284661"
+    },
+    "7670773781477394741": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "LLM/AI Ops Development Engineer Graduate (Data Center Networking) - 2027 Start",
+      "job_id": "A56673A",
+      "url": "https://joinbytedance.com/search/7670773781477394741"
+    },
+    "7704089625815468293": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Video/Image AI/ML Software Engineer - Graduate (Video and Edge, Multimedia Lab) - 2027 Start (PhD)",
+      "job_id": "A167473",
+      "url": "https://joinbytedance.com/search/7704089625815468293"
+    },
+    "7698902624003229957": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model-Alignment&Preparedness) - 2027 Start",
+      "job_id": "A36668",
+      "url": "https://joinbytedance.com/search/7698902624003229957"
+    },
+    "7670374385110599989": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - Graduate (Video and Edge, Multimedia Lab) - 2027 Start (PhD)",
+      "job_id": "A88122",
+      "url": "https://joinbytedance.com/search/7670374385110599989"
+    },
+    "7672389696568510773": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (AML-Engine-Orchestration) - 2027 Start (PhD)",
+      "job_id": "A61494",
+      "url": "https://joinbytedance.com/search/7672389696568510773"
+    },
+    "7623525222555961605": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - LLM) - 2027 Start (PhD)",
+      "job_id": "A211879",
+      "url": "https://joinbytedance.com/search/7623525222555961605"
+    },
+    "7675473897004861749": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer Graduate (E-Commerce Risk Control) - 2027 Start (PhD)",
+      "job_id": "A147336",
+      "url": "https://joinbytedance.com/search/7675473897004861749"
+    },
+    "7667334521286035765": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Engineer Graduate (AI Infra Compute) - 2027 Start (PhD)",
+      "job_id": "A16363A",
+      "url": "https://joinbytedance.com/search/7667334521286035765"
+    },
+    "7675472998912051461": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start (PhD)",
+      "job_id": "A185756",
+      "url": "https://joinbytedance.com/search/7675472998912051461"
+    },
+    "7671160649137588485": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (AML-Engine-Orchestration) - 2027 Start (PhD)",
+      "job_id": "A87961",
+      "url": "https://joinbytedance.com/search/7671160649137588485"
+    },
+    "7672392998192154885": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)",
+      "job_id": "A133625",
+      "url": "https://joinbytedance.com/search/7672392998192154885"
+    },
+    "7629847495073597749": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - Model Capability Boundary Exploration and AI Data Flywheel System Development - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A04845",
+      "url": "https://joinbytedance.com/search/7629847495073597749"
+    },
+    "7623552015124154629": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduates - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start",
+      "job_id": "A238983",
+      "url": "https://joinbytedance.com/search/7623552015124154629"
+    },
+    "7675477660855781637": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer Graduate (E-Commerce Risk Control) - 2027 Start",
+      "job_id": "A186434",
+      "url": "https://joinbytedance.com/search/7675477660855781637"
+    },
+    "7669789046777940229": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Backend Inference Runtime Engineer Graduate (AML Inference) - 2027 Start",
+      "job_id": "A152051",
+      "url": "https://joinbytedance.com/search/7669789046777940229"
+    },
+    "7667619321477515573": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Production System Engineer Graduate (Server Management) - 2027 Start",
+      "job_id": "A89346",
+      "url": "https://joinbytedance.com/search/7667619321477515573"
+    },
+    "7670354624860703029": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Video/Image AI/ML Software Engineer Graduate (Multimedia) - 2027 Start (PhD)",
+      "job_id": "A44172",
+      "url": "https://joinbytedance.com/search/7670354624860703029"
+    },
+    "7668461589331642677": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start",
+      "job_id": "A184053A",
+      "url": "https://joinbytedance.com/search/7668461589331642677"
+    },
+    "7675477254315428149": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start",
+      "job_id": "A24747",
+      "url": "https://joinbytedance.com/search/7675477254315428149"
+    },
+    "7671103763276663045": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)",
+      "job_id": "A123608",
+      "url": "https://joinbytedance.com/search/7671103763276663045"
+    },
+    "7623536303630469381": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - LLM) - 2027 Start",
+      "job_id": "A53513",
+      "url": "https://joinbytedance.com/search/7623536303630469381"
+    },
+    "7629126608919382277": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - Compute AI Infra - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A45808",
+      "url": "https://joinbytedance.com/search/7629126608919382277"
+    },
+    "7671026650366183685": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - Multimodal Interaction & World Model) - 2026 Start (PhD)",
+      "job_id": "A219576A",
+      "url": "https://joinbytedance.com/search/7671026650366183685"
+    },
+    "7672383576726276405": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer Graduate (AML-Engine-Orchestration) - 2027 Start",
+      "job_id": "A98258",
+      "url": "https://joinbytedance.com/search/7672383576726276405"
+    },
+    "7667645514462480645": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - ByteBrain - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A121421",
+      "url": "https://joinbytedance.com/search/7667645514462480645"
+    },
+    "7686733097398290693": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (AI Compute) - 2027 Start (PhD)",
+      "job_id": "A215790A",
+      "url": "https://joinbytedance.com/search/7686733097398290693"
+    },
+    "7668208806895831349": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Intelligent Creation) - 2027 Start (PhD)",
+      "job_id": "A191379A",
+      "url": "https://joinbytedance.com/search/7668208806895831349"
+    },
+    "7671095905295075637": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Agent Evaluation & Evolution Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)",
+      "job_id": "A138602B",
+      "url": "https://joinbytedance.com/search/7671095905295075637"
+    },
+    "7671032227920431413": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - Speech - Interaction & Learning) - 2026 Start (PhD)",
+      "job_id": "A47929",
+      "url": "https://joinbytedance.com/search/7671032227920431413"
+    },
+    "7673941558289205509": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (DPU & AI Infra) - 2027 Start (PhD)",
+      "job_id": "A118753B",
+      "url": "https://joinbytedance.com/search/7673941558289205509"
+    },
+    "7633537809438689541": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - AI Compute & DPU - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A88248",
+      "url": "https://joinbytedance.com/search/7633537809438689541"
+    },
+    "7671030761623177477": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - Vision - Generative AI) - 2026 Start (PhD)",
+      "job_id": "A208517",
+      "url": "https://joinbytedance.com/search/7671030761623177477"
+    },
+    "7673946040656267573": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (DPU & AI Infra) - 2027 Start (PhD)",
+      "job_id": "A175456C",
+      "url": "https://joinbytedance.com/search/7673946040656267573"
+    },
+    "7689561253011097909": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (Data-Infrastructure-Network-Application Network-Global Traffic Architecture) - 2027 Start",
+      "job_id": "A78113A",
+      "url": "https://joinbytedance.com/search/7689561253011097909"
+    },
+    "7672391176102676741": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Agent Evaluation & Evolution Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)",
+      "job_id": "A119577A",
+      "url": "https://joinbytedance.com/search/7672391176102676741"
+    },
+    "7671033602288912645": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - LLM) - 2026 Start (PhD)",
+      "job_id": "A191140A",
+      "url": "https://joinbytedance.com/search/7671033602288912645"
+    },
+    "7675096204766054709": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Site Reliability Graduate (Data Infrastructure) - 2027 Start",
+      "job_id": "A160183",
+      "url": "https://joinbytedance.com/search/7675096204766054709"
+    },
+    "7623543401908848949": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - Multimodal Interaction & World Model) - 2027 Start (PhD)",
+      "job_id": "A206385",
+      "url": "https://joinbytedance.com/search/7623543401908848949"
+    },
+    "7668484998475663621": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Backend Development Engineer Graduate (Infrastructure Platform Delivery) - 2027 Start",
+      "job_id": "A21847B",
+      "url": "https://joinbytedance.com/search/7668484998475663621"
+    },
+    "7667304540048787765": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Engineer Graduate (AI Infra Compute) - 2027 Start (PhD)",
+      "job_id": "A153930",
+      "url": "https://joinbytedance.com/search/7667304540048787765"
+    },
+    "7629158552679188789": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Algorithm Application Scientist - Large Model Applications - Global Frontier Tech Recruitment Program - 2027 Start (PHD)",
+      "job_id": "A241745A",
+      "url": "https://joinbytedance.com/search/7629158552679188789"
+    },
+    "7667291055662811445": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (ByteBrain) - 2027 Start (PhD)",
+      "job_id": "A33701A",
+      "url": "https://joinbytedance.com/search/7667291055662811445"
+    },
+    "7623543228228536581": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - Vision) - 2027 Start",
+      "job_id": "A231509A",
+      "url": "https://joinbytedance.com/search/7623543228228536581"
+    },
+    "7667258325072300341": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Network Acquisition Specialist Graduate (Data Center Development) - 2027 Start",
+      "job_id": "A51084A",
+      "url": "https://joinbytedance.com/search/7667258325072300341"
+    },
+    "7668433722454935861": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Vision Research Engineer Graduate (Pico) - 2027 Start (PhD)",
+      "job_id": "A48976",
+      "url": "https://joinbytedance.com/search/7668433722454935861"
+    },
+    "7671102043532462389": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Visual Generation & Multimodal Evaluation Machine Learning Engineer Graduate (AML-Ark-US) - 2027 Start",
+      "job_id": "A74563B",
+      "url": "https://joinbytedance.com/search/7671102043532462389"
+    },
+    "7623545710681016581": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - Multimodal Interaction & World Model) - 2027 Start",
+      "job_id": "A227158A",
+      "url": "https://joinbytedance.com/search/7623545710681016581"
+    },
+    "7673626147481291061": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Multi-Cloud CDN Scheduling Platform Engineer Graduate (CDN Platform) - 2027 Start",
+      "job_id": "A138198",
+      "url": "https://joinbytedance.com/search/7673626147481291061"
+    },
+    "7669899962768165173": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (Data-Speech-Product RD-Engineering-US) - 2027 Start",
+      "job_id": "A50009A",
+      "url": "https://joinbytedance.com/search/7669899962768165173"
+    },
+    "7667619805899966725": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Production System Engineer Graduate (Server Management) - 2027 Start",
+      "job_id": "A55465",
+      "url": "https://joinbytedance.com/search/7667619805899966725"
+    },
+    "7629855646167091509": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist, Generative AI Graduate (Intelligent Creation) -Global Frontier Tech Recruitment Program -2027 Start (PhD)",
+      "job_id": "A57795A",
+      "url": "https://joinbytedance.com/search/7629855646167091509"
+    },
+    "7671158113903937797": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer Graduate (AML-Engine-Orchestration) - 2027 Start (PhD)",
+      "job_id": "A11019",
+      "url": "https://joinbytedance.com/search/7671158113903937797"
+    },
+    "7665104241446652213": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Multi-modal Agentic Databases) - 2027 Start (PhD)",
+      "job_id": "A108714A",
+      "url": "https://joinbytedance.com/search/7665104241446652213"
+    },
+    "7667976924430633269": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer - AI Agent Infra Graduate (Security Engineering) - 2027 Start",
+      "job_id": "A150302",
+      "url": "https://joinbytedance.com/search/7667976924430633269"
+    },
+    "7671145911004842245": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Development Engineer Graduate (Intent-Based Networking) - 2027 Start",
+      "job_id": "A157462B",
+      "url": "https://joinbytedance.com/search/7671145911004842245"
+    },
+    "7672391016194066693": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Agent Evaluation & Evolution Machine Learning Engineer Graduate (AML-Ark-US) - 2027 Start",
+      "job_id": "A192218A",
+      "url": "https://joinbytedance.com/search/7672391016194066693"
+    },
+    "7665108869591140613": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Multi-modal Agentic Databases) - 2027 Start (PhD)",
+      "job_id": "A200579",
+      "url": "https://joinbytedance.com/search/7665108869591140613"
+    },
+    "7688391015880083717": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Organizational Effectiveness Graduate (RD Mid-Platform) - 2027 Start",
+      "job_id": "A204245B",
+      "url": "https://joinbytedance.com/search/7688391015880083717"
+    },
+    "7667685712993650997": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Large Language Model Training System Engineer Graduate (Applied Machine Learning) - 2027 Start",
+      "job_id": "A231925",
+      "url": "https://joinbytedance.com/search/7667685712993650997"
+    },
+    "7667334059728341253": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (AI Infra Compute) - 2027 Start",
+      "job_id": "A219466A",
+      "url": "https://joinbytedance.com/search/7667334059728341253"
+    },
+    "7671141679848933685": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Engineer Graduate (AML-Engine-Orchestration) - 2027 Start",
+      "job_id": "A149688A",
+      "url": "https://joinbytedance.com/search/7671141679848933685"
+    },
+    "7671148355447343365": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (AML-Engine-Orchestration) - 2027 Start",
+      "job_id": "A28131A",
+      "url": "https://joinbytedance.com/search/7671148355447343365"
+    },
+    "7629488401364060469": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applied Scientist - LLM Training System as a Service - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A19814A",
+      "url": "https://joinbytedance.com/search/7629488401364060469"
+    },
+    "7667726338627356933": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Large Language Model Inference System Engineer Graduate (Applied Machine Learning) - 2027 Start",
+      "job_id": "A250339A",
+      "url": "https://joinbytedance.com/search/7667726338627356933"
+    },
+    "7672389697767377205": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (AML-Engine-Orchestration) - 2027 Start",
+      "job_id": "A211188",
+      "url": "https://joinbytedance.com/search/7672389697767377205"
+    },
+    "7669791940490168629": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning Backend Engineer Graduate (AML MLDev) - 2027 Start",
+      "job_id": "A155204",
+      "url": "https://joinbytedance.com/search/7669791940490168629"
+    },
+    "7629136672475040053": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Video Quality Analysis & Coding Strategy) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A22804B",
+      "url": "https://joinbytedance.com/search/7629136672475040053"
+    },
+    "7670932427485186309": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Agent Evaluation & Evolution Machine Learning Engineer Graduate (AML-Ark-US) - 2027 Start",
+      "job_id": "A244211",
+      "url": "https://joinbytedance.com/search/7670932427485186309"
+    },
+    "7665836153219959093": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Computational Imaging Graduate (Pico) - 2027 Start (PhD) - Graduate (PICO Lab) - 2027 Start (PhD)",
+      "job_id": "A57168B",
+      "url": "https://joinbytedance.com/search/7665836153219959093"
+    },
+    "7629847900210399493": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - Driven Agent Self-Evolution - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A204608",
+      "url": "https://joinbytedance.com/search/7629847900210399493"
+    },
+    "7623540885834107189": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - Vision) - 2027 Start (PhD)",
+      "job_id": "A141534B",
+      "url": "https://joinbytedance.com/search/7623540885834107189"
+    },
+    "7667901772678302005": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Dev AI Software Engineer Graduate (Dev Infra US) - 2027 Start",
+      "job_id": "A132958",
+      "url": "https://joinbytedance.com/search/7667901772678302005"
+    },
+    "7670850283815160069": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (ML Recommendation Systems) - 2027 Start",
+      "job_id": "A201561A",
+      "url": "https://joinbytedance.com/search/7670850283815160069"
+    },
+    "7673632479987992837": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start",
+      "job_id": "A68533",
+      "url": "https://joinbytedance.com/search/7673632479987992837"
+    },
+    "7668507242945825077": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Talent Acquisition Specialist Graduate (Data) - 2027 Start",
+      "job_id": "A214973",
+      "url": "https://joinbytedance.com/search/7668507242945825077"
+    },
+    "7623548379708197125": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - Speech) - 2027 Start",
+      "job_id": "A189494",
+      "url": "https://joinbytedance.com/search/7623548379708197125"
+    },
+    "7629126645119650101": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - AI Agent Memory Infrastructure - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A163944",
+      "url": "https://joinbytedance.com/search/7629126645119650101"
+    },
+    "7670355647603984693": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start",
+      "job_id": "A09872A",
+      "url": "https://joinbytedance.com/search/7670355647603984693"
+    },
+    "7667727006294214965": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Machine Learning System Scheduling Engineer Graduate (Applied Machine Learning) - 2027 Start",
+      "job_id": "A49989",
+      "url": "https://joinbytedance.com/search/7667727006294214965"
+    },
+    "7673630747427719429": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start",
+      "job_id": "A06227A",
+      "url": "https://joinbytedance.com/search/7673630747427719429"
+    },
+    "7668799019359357237": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (AI Infrastructure \u2014 Compute Efficiency & Scheduling) - 2027 Start",
+      "job_id": "A169512B",
+      "url": "https://joinbytedance.com/search/7668799019359357237"
+    },
+    "7670355689064646917": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Multi-Cloud CDN Scheduling Platform Engineer Graduate (CDN Platform) - 2027 Start",
+      "job_id": "A181379",
+      "url": "https://joinbytedance.com/search/7670355689064646917"
+    },
+    "7673626856724023557": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Multi-Cloud CDN Scheduling Platform Engineer Graduate (CDN Platform) - 2027 Start",
+      "job_id": "A44937",
+      "url": "https://joinbytedance.com/search/7673626856724023557"
+    },
+    "7667926830305528117": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "3D Graphics Innovation Engineer Graduate (PICO Foundation-Developer Technology) - 2027 Start",
+      "job_id": "A258688",
+      "url": "https://joinbytedance.com/search/7667926830305528117"
+    },
+    "7667274521334335797": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sourcing Specialist Graduate (Supply Chain Management) - 2027 Start",
+      "job_id": "A152597A",
+      "url": "https://joinbytedance.com/search/7667274521334335797"
+    },
+    "7668508118561868037": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Talent Acquisition Specialist Graduate (Data) - 2027 Start",
+      "job_id": "A14348B",
+      "url": "https://joinbytedance.com/search/7668508118561868037"
+    },
+    "7667730992538585349": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "LLM Backend Engineer Graduate (Applied Machine Learning) - 2027 Start",
+      "job_id": "A113406",
+      "url": "https://joinbytedance.com/search/7667730992538585349"
+    },
+    "7664894974764828981": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Test Software Engineer Graduate (Douyin Research and Development Middle Platform) - 2027 Start",
+      "job_id": "A16337A",
+      "url": "https://joinbytedance.com/search/7664894974764828981"
+    },
+    "7672392998189959429": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Visual Generation & Multimodal Evaluation Machine Learning Engineer Graduate (AML-Ark-US) - 2027 Start",
+      "job_id": "A198350B",
+      "url": "https://joinbytedance.com/search/7672392998189959429"
+    },
+    "7668636404159858997": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Product Security Engineer Graduate (Security BP) - 2027 Start",
+      "job_id": "A18027",
+      "url": "https://joinbytedance.com/search/7668636404159858997"
+    },
+    "7629483617265289525": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - LLM Training System as a Service - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A45950B",
+      "url": "https://joinbytedance.com/search/7629483617265289525"
+    },
+    "7667259987255560453": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Center Site Acquisition Specialist Graduate (Data Center Development) - 2027 Start",
+      "job_id": "A225860B",
+      "url": "https://joinbytedance.com/search/7667259987255560453"
+    },
+    "7665402536010680629": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "XR Camera and Machine Vision Engineer Graduate (PICO) - 2027 Start (PhD)",
+      "job_id": "A221408B",
+      "url": "https://joinbytedance.com/search/7665402536010680629"
+    },
+    "7667258493428271365": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Network Acquisition Specialist Graduate (Data Center Development) - 2027 Start",
+      "job_id": "A29466",
+      "url": "https://joinbytedance.com/search/7667258493428271365"
+    },
+    "7667894766036322565": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Backend and Infra Software Engineer Graduate (Dev Infra US) - 2027 Start",
+      "job_id": "A167554",
+      "url": "https://joinbytedance.com/search/7667894766036322565"
+    },
+    "7667303429264115973": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (AI Infra Compute) - 2027 Start",
+      "job_id": "A214669A",
+      "url": "https://joinbytedance.com/search/7667303429264115973"
+    },
+    "7668799020705679669": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (AI Infrastructure-Compute Efficiency & Scheduling) - 2027 Start",
+      "job_id": "A43934B",
+      "url": "https://joinbytedance.com/search/7668799020705679669"
+    },
+    "7669670735275526453": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Backend Inference Framework Engineer Graduate (AML Inference) - 2027 Start",
+      "job_id": "A44739B",
+      "url": "https://joinbytedance.com/search/7669670735275526453"
+    },
+    "7629124511380654341": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - Technologies of Data Management, LLM and AI Agents - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A205089B",
+      "url": "https://joinbytedance.com/search/7629124511380654341"
+    },
+    "7668614787018393909": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Agent Security Software Engineer Graduate (Security Engineering) - 2027 Start",
+      "job_id": "A61751C",
+      "url": "https://joinbytedance.com/search/7668614787018393909"
+    },
+    "7673306902554102069": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer Graduate (AML-Engine-Forge Platform) - 2027 Start",
+      "job_id": "A179467",
+      "url": "https://joinbytedance.com/search/7673306902554102069"
+    },
+    "7669854602477684997": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Infrastructure Delivery Engineer Graduate (Server Delivery) - 2027 Start",
+      "job_id": "A05264",
+      "url": "https://joinbytedance.com/search/7669854602477684997"
+    },
+    "7668487570285496581": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Hardware UX Designer Graduate (PICO-Edge AI & Spatial Computing) - 2027 Start",
+      "job_id": "A98705",
+      "url": "https://joinbytedance.com/search/7668487570285496581"
+    },
+    "7667265475348924725": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Center Site Acquisition Specialist Graduate (Data Center Development) - 2027 Start",
+      "job_id": "A184129A",
+      "url": "https://joinbytedance.com/search/7667265475348924725"
+    },
+    "7670331401866692917": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start",
+      "job_id": "A48224",
+      "url": "https://joinbytedance.com/search/7670331401866692917"
+    },
+    "7673667614757374213": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start",
+      "job_id": "A178830",
+      "url": "https://joinbytedance.com/search/7673667614757374213"
+    },
+    "7623545981743286533": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Seed Model - Speech) - 2027 Start (PhD)",
+      "job_id": "A39241A",
+      "url": "https://joinbytedance.com/search/7623545981743286533"
+    },
+    "7629215845797218613": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Development Engineer-AI/LLM Network-Global Frontier Tech Research Program-2027 Start",
+      "job_id": "A74270",
+      "url": "https://joinbytedance.com/search/7629215845797218613"
+    },
+    "7631317232770500869": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - Recommendation Modeling & Large-scale Computing Infrastructure - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A185326",
+      "url": "https://joinbytedance.com/search/7631317232770500869"
+    },
+    "7629137778379557173": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Multimedia Standards) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A27141",
+      "url": "https://joinbytedance.com/search/7629137778379557173"
+    },
+    "7629845140207061253": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - Model Capability Boundary Exploration and AI Data Flywheel System Development - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A06565",
+      "url": "https://joinbytedance.com/search/7629845140207061253"
+    },
+    "7629850132083542325": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - Driven Agent Self-Evolution - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A244605A",
+      "url": "https://joinbytedance.com/search/7629850132083542325"
+    },
+    "7714980060436498741": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)",
+      "job_id": "A234320B",
+      "url": "https://joinbytedance.com/search/7714980060436498741"
+    },
+    "7670355132899526965": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Multi-Cloud CDN Scheduling Platform Engineer Graduate (CDN Platform) - 2027 Start",
+      "job_id": "A206999A",
+      "url": "https://joinbytedance.com/search/7670355132899526965"
+    },
+    "7668855566150732037": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD)",
+      "job_id": "A213226",
+      "url": "https://joinbytedance.com/search/7668855566150732037"
+    },
+    "7668365143156721973": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD)",
+      "job_id": "A248828",
+      "url": "https://joinbytedance.com/search/7668365143156721973"
+    },
+    "7633538176269306117": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - AI Compute & DPU - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A162806C",
+      "url": "https://joinbytedance.com/search/7633538176269306117"
+    },
+    "7631372899367340293": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Development Engineer-AI/LLM Network-Global Frontier Tech Research Program-2027 Start (PhD)",
+      "job_id": "A167460",
+      "url": "https://joinbytedance.com/search/7631372899367340293"
+    },
+    "7629125488116451637": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - Compute AI Infra - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A83553B",
+      "url": "https://joinbytedance.com/search/7629125488116451637"
+    },
+    "7629123702995290421": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Research Scientist - Technologies of Data Management, LLM and AI Agents - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
+      "job_id": "A220261",
+      "url": "https://joinbytedance.com/search/7629123702995290421"
+    }
+  }
+}

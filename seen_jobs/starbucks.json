@@ -1,0 +1,428 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "starbucks"
+  },
+  "jobs": {
+    "481082338156": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "principal, digital product manager, Global Digital Commerce",
+      "job_id": "260099468",
+      "url": "https://apply.starbucks.com/careers/job/481082338156"
+    },
+    "481081820258": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "senior business analyst, Global Digital Commerce",
+      "job_id": "260088791",
+      "url": "https://apply.starbucks.com/careers/job/481081820258"
+    },
+    "481082338162": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "engineer sr \u2014 Unified Commerce Platform (UCP)- ST, Seattle, WA",
+      "job_id": "260099461",
+      "url": "https://apply.starbucks.com/careers/job/481082338162"
+    },
+    "481079965467": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "engineer principal, Edge Foundation Services - ST (Seattle, WA)",
+      "job_id": "260059058",
+      "url": "https://apply.starbucks.com/careers/job/481079965467"
+    },
+    "481082204240": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Manager, Data Governance (Seattle, WA)",
+      "job_id": "260094547",
+      "url": "https://apply.starbucks.com/careers/job/481082204240"
+    },
+    "481081944561": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "program manager, Starbucks Technology  (Seattle, WA)",
+      "job_id": "260089834",
+      "url": "https://apply.starbucks.com/careers/job/481081944561"
+    },
+    "481082427820": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "senior engineer, Cloud Platform (Seattle, WA)",
+      "job_id": "260102348",
+      "url": "https://apply.starbucks.com/careers/job/481082427820"
+    },
+    "481080548222": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "program manager, Transformation and Process Excellence (Seattle, WA or Nashville, TN)",
+      "job_id": "260063003",
+      "url": "https://apply.starbucks.com/careers/job/481080548222"
+    },
+    "481081431610": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "systems analyst senior, LAC Technology Operations",
+      "job_id": "260086026",
+      "url": "https://apply.starbucks.com/careers/job/481081431610"
+    },
+    "481082389728": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "engineer II - ST, Nashville TN",
+      "job_id": "260100436",
+      "url": "https://apply.starbucks.com/careers/job/481082389728"
+    },
+    "481082442827": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "senior technical product manager- AI",
+      "job_id": "260102383",
+      "url": "https://apply.starbucks.com/careers/job/481082442827"
+    },
+    "481082389730": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "systems analyst II - ST (Chicago Roastery)",
+      "job_id": "260100435",
+      "url": "https://apply.starbucks.com/careers/job/481082389730"
+    },
+    "481082442826": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "cybersecurity engineer senior - GRC, PCI compliance (Nashville, TN or Seattle, WA)",
+      "job_id": "260102382",
+      "url": "https://apply.starbucks.com/careers/job/481082442826"
+    },
+    "481079189629": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "engineer lead, Front End iOS (Nashville, TN, U.S.)",
+      "job_id": "260052516",
+      "url": "https://apply.starbucks.com/careers/job/481079189629"
+    },
+    "481079208473": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "SDET sr - Nashville, TN, U.S.",
+      "job_id": "260052666",
+      "url": "https://apply.starbucks.com/careers/job/481079208473"
+    },
+    "481082288698": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "program manager, Enterprise Capabilities & Enablement",
+      "job_id": "260098001",
+      "url": "https://apply.starbucks.com/careers/job/481082288698"
+    },
+    "481082379352": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "systems analyst II - Infrastructure & Engineering Operations",
+      "job_id": "260099564",
+      "url": "https://apply.starbucks.com/careers/job/481082379352"
+    },
+    "481082419962": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "data engineer II,  Starbucks Technology (Nashville, TN)",
+      "job_id": "260102271",
+      "url": "https://apply.starbucks.com/careers/job/481082419962"
+    },
+    "481082338157": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "senior engineer, AI Engineering (Seattle, WA)",
+      "job_id": "260099462",
+      "url": "https://apply.starbucks.com/careers/job/481082338157"
+    },
+    "481082387682": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "senior project manager, Workplace Solutions (Nashville, TN - U.S.)",
+      "job_id": "260100410",
+      "url": "https://apply.starbucks.com/careers/job/481082387682"
+    },
+    "481082310995": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "engineer II (Java)- ST; Seattle, WA",
+      "job_id": "260098537",
+      "url": "https://apply.starbucks.com/careers/job/481082310995"
+    },
+    "481082338160": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "program manager, Data, AI & Cloud (Seattle, WA)",
+      "job_id": "260099467",
+      "url": "https://apply.starbucks.com/careers/job/481082338160"
+    },
+    "481080977547": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "senior engineer AI (Nashville, TN",
+      "job_id": "260079235",
+      "url": "https://apply.starbucks.com/careers/job/481080977547"
+    },
+    "481081617605": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "senior application developer",
+      "job_id": "260087207",
+      "url": "https://apply.starbucks.com/careers/job/481081617605"
+    },
+    "481082324439": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "manager, engineering- Agentic AI and Model Optimization (Seattle, WA)",
+      "job_id": "260098545",
+      "url": "https://apply.starbucks.com/careers/job/481082324439"
+    },
+    "481082288696": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "program manager, Global Experience Technology - ST (Seattle, WA)",
+      "job_id": "260098009",
+      "url": "https://apply.starbucks.com/careers/job/481082288696"
+    },
+    "481078190223": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "senior technical product manager, Supply Chain Planning (Seattle, WA)",
+      "job_id": "260033177",
+      "url": "https://apply.starbucks.com/careers/job/481078190223"
+    },
+    "481082287190": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "software quality assurance analyst II (Web & Mobile) - Nashville, TN",
+      "job_id": "260097985",
+      "url": "https://apply.starbucks.com/careers/job/481082287190"
+    },
+    "481082289880": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "manager, cybersecurity - security architecture",
+      "job_id": "260098367",
+      "url": "https://apply.starbucks.com/careers/job/481082289880"
+    },
+    "481081263904": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "site reliability engineer lead,  - ST; Nashville, TN",
+      "job_id": "260084227",
+      "url": "https://apply.starbucks.com/careers/job/481081263904"
+    },
+    "481082287179": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "cybersecurity analyst senior, security architecture",
+      "job_id": "260097986",
+      "url": "https://apply.starbucks.com/careers/job/481082287179"
+    },
+    "481080281791": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "engineer principal- Data Platform and Services,  - ST (Seattle, WA)",
+      "job_id": "260061429",
+      "url": "https://apply.starbucks.com/careers/job/481080281791"
+    },
+    "481082286974": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "engineer lead, Fraud Prevention - ST; Seattle, WA",
+      "job_id": "260097983",
+      "url": "https://apply.starbucks.com/careers/job/481082286974"
+    },
+    "481082051145": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "sr. engineer- Legal Technology",
+      "job_id": "260090534",
+      "url": "https://apply.starbucks.com/careers/job/481082051145"
+    },
+    "481080822567": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "senior cybersecurity incident response engineer (Remote, US)",
+      "job_id": "260075537",
+      "url": "https://apply.starbucks.com/careers/job/481080822567"
+    },
+    "481081919043": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "manager, release management (Global Experience Technology) Seattle, WA",
+      "job_id": "260089628",
+      "url": "https://apply.starbucks.com/careers/job/481081919043"
+    },
+    "481082160668": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "principal product designer, Design Systems",
+      "job_id": "260092986",
+      "url": "https://apply.starbucks.com/careers/job/481082160668"
+    },
+    "481082160663": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "design manager, Design Systems",
+      "job_id": "260092985",
+      "url": "https://apply.starbucks.com/careers/job/481082160663"
+    },
+    "481080882295": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "lead application developer - Digital Partner Experience - iOS (Nashville, TN - U.S.)",
+      "job_id": "260077110",
+      "url": "https://apply.starbucks.com/careers/job/481080882295"
+    },
+    "481082209483": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "lead engineer -AI experiences",
+      "job_id": "260095510",
+      "url": "https://apply.starbucks.com/careers/job/481082209483"
+    },
+    "481081586990": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "systems analyst II -Recruiting & Onboarding",
+      "job_id": "260087044",
+      "url": "https://apply.starbucks.com/careers/job/481081586990"
+    },
+    "481082135844": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "IoT engineer II - ST, Seattle, WA",
+      "job_id": "260092104",
+      "url": "https://apply.starbucks.com/careers/job/481082135844"
+    },
+    "481081567176": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "manager, cybersecurity - application security (Nashville, TN)",
+      "job_id": "260087002",
+      "url": "https://apply.starbucks.com/careers/job/481081567176"
+    },
+    "481081943835": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "cybersecurity analyst senior - vulnerability management",
+      "job_id": "260089833",
+      "url": "https://apply.starbucks.com/careers/job/481081943835"
+    },
+    "481081897315": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "director, cybersecurity - data protection (Nashville, TN)",
+      "job_id": "260089432",
+      "url": "https://apply.starbucks.com/careers/job/481081897315"
+    },
+    "481081854836": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "senior security architect (Nashville, TN)",
+      "job_id": "260088974",
+      "url": "https://apply.starbucks.com/careers/job/481081854836"
+    },
+    "481081420156": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Sr. data engineer",
+      "job_id": "260085931",
+      "url": "https://apply.starbucks.com/careers/job/481081420156"
+    },
+    "481081829065": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "director, cybersecurity - strategy, portfolio, and awareness",
+      "job_id": "260088793",
+      "url": "https://apply.starbucks.com/careers/job/481081829065"
+    },
+    "481081713012": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "systems analyst lead, Store Tech Operations- ST (Nashville, TN)",
+      "job_id": "260087929",
+      "url": "https://apply.starbucks.com/careers/job/481081713012"
+    },
+    "481079208504": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "systems analyst lead, Site Reliability - ST (Nashville, TN)",
+      "job_id": "260052698",
+      "url": "https://apply.starbucks.com/careers/job/481079208504"
+    },
+    "481081816688": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "senior cybersecurity incident response engineer (Seattle, WA)",
+      "job_id": "260088753",
+      "url": "https://apply.starbucks.com/careers/job/481081816688"
+    },
+    "481081695817": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "engineer II -Store Dev, Sustainability and Coffee Tech",
+      "job_id": "260087808",
+      "url": "https://apply.starbucks.com/careers/job/481081695817"
+    },
+    "481081713018": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "sr. technical product manager- Collaboration Engineering & Enterprise Ai",
+      "job_id": "260087940",
+      "url": "https://apply.starbucks.com/careers/job/481081713018"
+    },
+    "481081713021": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "systems analyst II -Collaboration Engineering",
+      "job_id": "260087939",
+      "url": "https://apply.starbucks.com/careers/job/481081713021"
+    },
+    "481081711055": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "sr. systems analyst - Core HR, Compensation, and Security",
+      "job_id": "260087918",
+      "url": "https://apply.starbucks.com/careers/job/481081711055"
+    },
+    "481081616934": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "sr. systems analyst- Microsoft365",
+      "job_id": "260087204",
+      "url": "https://apply.starbucks.com/careers/job/481081616934"
+    },
+    "481077893688": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "application developer lead, salesforce cloud developer (Nashville)",
+      "job_id": "260031219",
+      "url": "https://apply.starbucks.com/careers/job/481077893688"
+    },
+    "481081497336": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "application security engineer senior (Nashville, TN)",
+      "job_id": "260086732",
+      "url": "https://apply.starbucks.com/careers/job/481081497336"
+    },
+    "481080971197": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "data engineer lead - Nashville",
+      "job_id": "260079204",
+      "url": "https://apply.starbucks.com/careers/job/481080971197"
+    },
+    "481080971051": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "engineer lead - ST; Nashville",
+      "job_id": "260079197",
+      "url": "https://apply.starbucks.com/careers/job/481080971051"
+    }
+  }
+}

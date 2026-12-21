@@ -1,0 +1,778 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "mastercard"
+  },
+  "jobs": {
+    "R-278831": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Principal Software Engineer",
+      "job_id": "R-278831",
+      "url": "https://careers.mastercard.com/us/en/job/R-278831/Principal-Software-Engineer"
+    },
+    "R-281568": {
+      "first_seen": 0,
+      "posted": "2026-11-29",
+      "title": "Director, North American B2B Secular Shift \u2013 Construction & Trades",
+      "job_id": "R-281568",
+      "url": "https://careers.mastercard.com/us/en/job/R-281568/Director-North-American-B2B-Secular-Shift-Construction-Trades"
+    },
+    "R-281569": {
+      "first_seen": 0,
+      "posted": "2026-11-29",
+      "title": "Director, North American B2B Secular Shift \u2013 B2C Retail & Restaurants",
+      "job_id": "R-281569",
+      "url": "https://careers.mastercard.com/us/en/job/R-281569/Director-North-American-B2B-Secular-Shift-B2C-Retail-Restaurants"
+    },
+    "R-282015": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Technical Program Manager",
+      "job_id": "R-282015",
+      "url": "https://careers.mastercard.com/us/en/job/R-282015/Senior-Technical-Program-Manager"
+    },
+    "R-289569": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Director, Mastercard Commerce Media Sales - Publisher Solutions, North America",
+      "job_id": "R-289569",
+      "url": "https://careers.mastercard.com/us/en/job/R-289569/Director-Mastercard-Commerce-Media-Sales-Publisher-Solutions-North-America"
+    },
+    "R-290125": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Software Engineer - Blockchain",
+      "job_id": "R-290125",
+      "url": "https://careers.mastercard.com/us/en/job/R-290125/Senior-Software-Engineer-Blockchain"
+    },
+    "R-290740": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Software Engineer II - Blockchain",
+      "job_id": "R-290740",
+      "url": "https://careers.mastercard.com/us/en/job/R-290740/Software-Engineer-II-Blockchain"
+    },
+    "R-290899": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Manager, Economic Modeling",
+      "job_id": "R-290899",
+      "url": "https://careers.mastercard.com/us/en/job/R-290899/Manager-Economic-Modeling"
+    },
+    "R-294191": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Manager - Product Management",
+      "job_id": "R-294191",
+      "url": "https://careers.mastercard.com/us/en/job/R-294191/Manager-Product-Management"
+    },
+    "R-292402": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Sales Manager, Public Sector and Healthcare Services",
+      "job_id": "R-292402",
+      "url": "https://careers.mastercard.com/us/en/job/R-292402/Sales-Manager-Public-Sector-and-Healthcare-Services"
+    },
+    "R-294526": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Managing Consultant, Services Business Development - US Financial Institutions",
+      "job_id": "R-294526",
+      "url": "https://careers.mastercard.com/us/en/job/R-294526/Managing-Consultant-Services-Business-Development-US-Financial-Institutions"
+    },
+    "R-279185": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Managing Consultant \u2013 Strategy & Transformation \u2013 P&L Optimization SME",
+      "job_id": "R-279185",
+      "url": "https://careers.mastercard.com/us/en/job/R-279185/Senior-Managing-Consultant-Strategy-Transformation-P-L-Optimization-SME"
+    },
+    "R-295497": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Manager, Forward-Deployed AI Engineer \u2014 AI Mobilization & Transformation",
+      "job_id": "R-295497",
+      "url": "https://careers.mastercard.com/us/en/job/R-295497/Manager-Forward-Deployed-AI-Engineer-AI-Mobilization-Transformation"
+    },
+    "R-291378": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Director, AI Engineering, Transformation Team",
+      "job_id": "R-291378",
+      "url": "https://careers.mastercard.com/us/en/job/R-291378/Director-AI-Engineering-Transformation-Team"
+    },
+    "R-296234": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Sales Manager\u2013 Issuer Processors",
+      "job_id": "R-296234",
+      "url": "https://careers.mastercard.com/us/en/job/R-296234/Sales-Manager-Issuer-Processors"
+    },
+    "R-296258": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Consultant, Advisors & Consulting Services, Business Experimentation",
+      "job_id": "R-296258",
+      "url": "https://careers.mastercard.com/us/en/job/R-296258/Consultant-Advisors-Consulting-Services-Business-Experimentation"
+    },
+    "R-295260": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Lead AI Engineer",
+      "job_id": "R-295260",
+      "url": "https://careers.mastercard.com/us/en/job/R-295260/Lead-AI-Engineer"
+    },
+    "R-294529": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Director, Services Business Development - Community Institutions, USFI",
+      "job_id": "R-294529",
+      "url": "https://careers.mastercard.com/us/en/job/R-294529/Director-Services-Business-Development-Community-Institutions-USFI"
+    },
+    "R-296300": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Account Executive - High Growth Vertical, Sports Gaming",
+      "job_id": "R-296300",
+      "url": "https://careers.mastercard.com/us/en/job/R-296300/Account-Executive-High-Growth-Vertical-Sports-Gaming"
+    },
+    "R-296231": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Managing Consultant, Services Business Development - Cobrand",
+      "job_id": "R-296231",
+      "url": "https://careers.mastercard.com/us/en/job/R-296231/Senior-Managing-Consultant-Services-Business-Development-Cobrand"
+    },
+    "R-292773": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Lead Data Engineer",
+      "job_id": "R-292773",
+      "url": "https://careers.mastercard.com/us/en/job/R-292773/Lead-Data-Engineer"
+    },
+    "R-295471": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Account Executive - Grocery / Retail",
+      "job_id": "R-295471",
+      "url": "https://careers.mastercard.com/us/en/job/R-295471/Account-Executive-Grocery-Retail"
+    },
+    "R-292104": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Principal AI Engineer, Transformation Team",
+      "job_id": "R-292104",
+      "url": "https://careers.mastercard.com/us/en/job/R-292104/Principal-AI-Engineer-Transformation-Team"
+    },
+    "R-282392": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Vice President, Product Management, Data and Analytics",
+      "job_id": "R-282392",
+      "url": "https://careers.mastercard.com/us/en/job/R-282392/Vice-President-Product-Management-Data-and-Analytics"
+    },
+    "R-295922": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "VP, Marketing & Media Solutions Sales, North America",
+      "job_id": "R-295922",
+      "url": "https://careers.mastercard.com/us/en/job/R-295922/VP-Marketing-Media-Solutions-Sales-North-America"
+    },
+    "R-296629": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director, Business Development (International Institutions)",
+      "job_id": "R-296629",
+      "url": "https://careers.mastercard.com/us/en/job/R-296629/Director-Business-Development-International-Institutions"
+    },
+    "R-296920": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Account Executive - Services, Business Development (Travel, Sports, and Entertainment)",
+      "job_id": "R-296920",
+      "url": "https://careers.mastercard.com/us/en/job/R-296920/Account-Executive-Services-Business-Development-Travel-Sports-and-Entertainment"
+    },
+    "R-293374": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Director, Center for Inclusive Growth - Tech for Good",
+      "job_id": "R-293374",
+      "url": "https://careers.mastercard.com/us/en/job/R-293374/Director-Center-for-Inclusive-Growth-Tech-for-Good"
+    },
+    "R-281567": {
+      "first_seen": 0,
+      "posted": "2026-11-29",
+      "title": "Director, North American B2B Secular Shift \u2013 Property & Casualty Insurance",
+      "job_id": "R-281567",
+      "url": "https://careers.mastercard.com/us/en/job/R-281567/Director-North-American-B2B-Secular-Shift-Property-Casualty-Insurance"
+    },
+    "R-290779": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Vice President, Software Engineering",
+      "job_id": "R-290779",
+      "url": "https://careers.mastercard.com/us/en/job/R-290779/Vice-President-Software-Engineering"
+    },
+    "R-291272": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Director Product Management - Technical",
+      "job_id": "R-291272",
+      "url": "https://careers.mastercard.com/us/en/job/R-291272/Director-Product-Management-Technical"
+    },
+    "R-291359": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Manager, Corporate Treasury",
+      "job_id": "R-291359",
+      "url": "https://careers.mastercard.com/us/en/job/R-291359/Manager-Corporate-Treasury"
+    },
+    "R-293261": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Director, Product Management - Tokenized Deposits",
+      "job_id": "R-293261",
+      "url": "https://careers.mastercard.com/us/en/job/R-293261/Director-Product-Management-Tokenized-Deposits"
+    },
+    "R-294343": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Manager, Digital Assets Sales & Commercialization, North America",
+      "job_id": "R-294343",
+      "url": "https://careers.mastercard.com/us/en/job/R-294343/Manager-Digital-Assets-Sales-Commercialization-North-America"
+    },
+    "R-294527": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Director of Advertising Sales, Mastercard Commerce Media",
+      "job_id": "R-294527",
+      "url": "https://careers.mastercard.com/us/en/job/R-294527/Director-of-Advertising-Sales-Mastercard-Commerce-Media"
+    },
+    "R-288721": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Manager, Regulatory Compliance - Payments & Digital Assets",
+      "job_id": "R-288721",
+      "url": "https://careers.mastercard.com/us/en/job/R-288721/Manager-Regulatory-Compliance-Payments-Digital-Assets"
+    },
+    "R-290770": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Manager, Account Management",
+      "job_id": "R-290770",
+      "url": "https://careers.mastercard.com/us/en/job/R-290770/Manager-Account-Management"
+    },
+    "R-294264": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Lead Software Engineer (Java)",
+      "job_id": "R-294264",
+      "url": "https://careers.mastercard.com/us/en/job/R-294264/Lead-Software-Engineer-Java"
+    },
+    "R-296168": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Vice President, Regional Product Management, Cybersecurity (North America)",
+      "job_id": "R-296168",
+      "url": "https://careers.mastercard.com/us/en/job/R-296168/Vice-President-Regional-Product-Management-Cybersecurity-North-America"
+    },
+    "R-296692": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Specialist, Product Development & Management, Payment Optimization",
+      "job_id": "R-296692",
+      "url": "https://careers.mastercard.com/us/en/job/R-296692/Specialist-Product-Development-Management-Payment-Optimization"
+    },
+    "R-296690": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Manager, Product Development & Management, Payment Optimization",
+      "job_id": "R-296690",
+      "url": "https://careers.mastercard.com/us/en/job/R-296690/Manager-Product-Development-Management-Payment-Optimization"
+    },
+    "R-296578": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Director, Product Commercialization",
+      "job_id": "R-296578",
+      "url": "https://careers.mastercard.com/us/en/job/R-296578/Director-Product-Commercialization"
+    },
+    "R-276130": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director, Regional Product Management - Sponsorships Sales Enablement",
+      "job_id": "R-276130",
+      "url": "https://careers.mastercard.com/us/en/job/R-276130/Director-Regional-Product-Management-Sponsorships-Sales-Enablement"
+    },
+    "R-286317": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Vice President, Global Public Sector, Tolling and Parking",
+      "job_id": "R-286317",
+      "url": "https://careers.mastercard.com/us/en/job/R-286317/Vice-President-Global-Public-Sector-Tolling-and-Parking"
+    },
+    "R-278697": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Director, Employee Relations",
+      "job_id": "R-278697",
+      "url": "https://careers.mastercard.com/us/en/job/R-278697/Director-Employee-Relations"
+    },
+    "R-280154": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Director, Customer Success",
+      "job_id": "R-280154",
+      "url": "https://careers.mastercard.com/us/en/job/R-280154/Director-Customer-Success"
+    },
+    "R-291974": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Director, Finance Business Partner",
+      "job_id": "R-291974",
+      "url": "https://careers.mastercard.com/us/en/job/R-291974/Director-Finance-Business-Partner"
+    },
+    "R-290952": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Vice President, Digital Partnerships, Fintechs & Enablers- Global Money Movement & Digital Assets",
+      "job_id": "R-290952",
+      "url": "https://careers.mastercard.com/us/en/job/R-290952/Vice-President-Digital-Partnerships-Fintechs-Enablers-Global-Money-Movement-Digital-Assets"
+    },
+    "R-291800": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Manager, Global Mobility Compliance",
+      "job_id": "R-291800",
+      "url": "https://careers.mastercard.com/us/en/job/R-291800/Manager-Global-Mobility-Compliance"
+    },
+    "R-292322": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Manager, Legal Services (Corporate Governance, M&A Integration)",
+      "job_id": "R-292322",
+      "url": "https://careers.mastercard.com/us/en/job/R-292322/Manager-Legal-Services-Corporate-Governance-M-A-Integration"
+    },
+    "R-292621": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Vice President, Total Rewards, Executive Compensation",
+      "job_id": "R-292621",
+      "url": "https://careers.mastercard.com/us/en/job/R-292621/Vice-President-Total-Rewards-Executive-Compensation"
+    },
+    "R-292801": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Director, AI & Data Strategy",
+      "job_id": "R-292801",
+      "url": "https://careers.mastercard.com/us/en/job/R-292801/Director-AI-Data-Strategy"
+    },
+    "R-293585": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Vice President, Process Excellence & Standardization",
+      "job_id": "R-293585",
+      "url": "https://careers.mastercard.com/us/en/job/R-293585/Vice-President-Process-Excellence-Standardization"
+    },
+    "R-293954": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Manager, Enterprise Strategy",
+      "job_id": "R-293954",
+      "url": "https://careers.mastercard.com/us/en/job/R-293954/Manager-Enterprise-Strategy"
+    },
+    "R-293838": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Manager, Meeting & Travel Services",
+      "job_id": "R-293838",
+      "url": "https://careers.mastercard.com/us/en/job/R-293838/Manager-Meeting-Travel-Services"
+    },
+    "R-292808": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Manager, Treasury Controllership, Digital Assets",
+      "job_id": "R-292808",
+      "url": "https://careers.mastercard.com/us/en/job/R-292808/Manager-Treasury-Controllership-Digital-Assets"
+    },
+    "R-294716": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Manager, North American Business Development, Commercial Acceptance",
+      "job_id": "R-294716",
+      "url": "https://careers.mastercard.com/us/en/job/R-294716/Manager-North-American-Business-Development-Commercial-Acceptance"
+    },
+    "R-295140": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Vice President, Financial Planning & Analysis",
+      "job_id": "R-295140",
+      "url": "https://careers.mastercard.com/us/en/job/R-295140/Vice-President-Financial-Planning-Analysis"
+    },
+    "R-293606": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "R-293606 Manager, Insurance Product Management & Innovation",
+      "job_id": "R-293606",
+      "url": "https://careers.mastercard.com/us/en/job/R-293606/R-293606-Manager-Insurance-Product-Management-Innovation"
+    },
+    "R-292886": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Manager, Franchise Growth & Enablement team",
+      "job_id": "R-292886",
+      "url": "https://careers.mastercard.com/us/en/job/R-292886/Manager-Franchise-Growth-Enablement-team"
+    },
+    "R-294015": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Director, Business FP&A CNPF",
+      "job_id": "R-294015",
+      "url": "https://careers.mastercard.com/us/en/job/R-294015/Director-Business-FP-A-CNPF"
+    },
+    "R-291778": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Manager, Business Development (Global Small Business Ecosystem Activation)",
+      "job_id": "R-291778",
+      "url": "https://careers.mastercard.com/us/en/job/R-291778/Manager-Business-Development-Global-Small-Business-Ecosystem-Activation"
+    },
+    "R-295473": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Vice President, Controller - Services and Marketing",
+      "job_id": "R-295473",
+      "url": "https://careers.mastercard.com/us/en/job/R-295473/Vice-President-Controller-Services-and-Marketing"
+    },
+    "R-294650": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "VP, Senior Managing Counsel, Global Competition Law, Compliance and Policy",
+      "job_id": "R-294650",
+      "url": "https://careers.mastercard.com/us/en/job/R-294650/VP-Senior-Managing-Counsel-Global-Competition-Law-Compliance-and-Policy"
+    },
+    "R-278823": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Director, Product Sales - Mastercard Move",
+      "job_id": "R-278823",
+      "url": "https://careers.mastercard.com/us/en/job/R-278823/Director-Product-Sales-Mastercard-Move"
+    },
+    "R-295604": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Product Development Manager - Digital Assets & Money Movement",
+      "job_id": "R-295604",
+      "url": "https://careers.mastercard.com/us/en/job/R-295604/Product-Development-Manager-Digital-Assets-Money-Movement"
+    },
+    "R-295593": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Counsel, Blockchain & Digital Assets",
+      "job_id": "R-295593",
+      "url": "https://careers.mastercard.com/us/en/job/R-295593/Senior-Counsel-Blockchain-Digital-Assets"
+    },
+    "R-293257": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Counsel, Employment Law",
+      "job_id": "R-293257",
+      "url": "https://careers.mastercard.com/us/en/job/R-293257/Senior-Counsel-Employment-Law"
+    },
+    "R-289788": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Analyst, Workday Reporting & P&C Core HR Services Analytics",
+      "job_id": "R-289788",
+      "url": "https://careers.mastercard.com/us/en/job/R-289788/Senior-Analyst-Workday-Reporting-P-C-Core-HR-Services-Analytics"
+    },
+    "R-280197": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Principal Software Engineer",
+      "job_id": "R-280197",
+      "url": "https://careers.mastercard.com/us/en/job/R-280197/Principal-Software-Engineer"
+    },
+    "R-290879": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Manager, Partner Success",
+      "job_id": "R-290879",
+      "url": "https://careers.mastercard.com/us/en/job/R-290879/Manager-Partner-Success"
+    },
+    "R-282820": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sales Manager, Data & AI Sales, Ecommerce",
+      "job_id": "R-282820",
+      "url": "https://careers.mastercard.com/us/en/job/R-282820/Sales-Manager-Data-AI-Sales-Ecommerce"
+    },
+    "R-294604": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sales Engineer",
+      "job_id": "R-294604",
+      "url": "https://careers.mastercard.com/us/en/job/R-294604/Sales-Engineer"
+    },
+    "R-296357": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sales Manager, Data & AI Sales, Retail & Grocery",
+      "job_id": "R-296357",
+      "url": "https://careers.mastercard.com/us/en/job/R-296357/Sales-Manager-Data-AI-Sales-Retail-Grocery"
+    },
+    "R-277889": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Site Reliability Engineer",
+      "job_id": "R-277889",
+      "url": "https://careers.mastercard.com/us/en/job/R-277889/Senior-Site-Reliability-Engineer"
+    },
+    "R-287829": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Software Engineer",
+      "job_id": "R-287829",
+      "url": "https://careers.mastercard.com/us/en/job/R-287829/Senior-Software-Engineer"
+    },
+    "R-277842": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Vice President Platform Engineering",
+      "job_id": "R-277842",
+      "url": "https://careers.mastercard.com/us/en/job/R-277842/Vice-President-Platform-Engineering"
+    },
+    "R-291932": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Data Engineer",
+      "job_id": "R-291932",
+      "url": "https://careers.mastercard.com/us/en/job/R-291932/Senior-Data-Engineer"
+    },
+    "R-291931": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Data Engineer",
+      "job_id": "R-291931",
+      "url": "https://careers.mastercard.com/us/en/job/R-291931/Senior-Data-Engineer"
+    },
+    "R-289407": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Principal Software Engineer",
+      "job_id": "R-289407",
+      "url": "https://careers.mastercard.com/us/en/job/R-289407/Principal-Software-Engineer"
+    },
+    "R-291795": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Platform Engineer",
+      "job_id": "R-291795",
+      "url": "https://careers.mastercard.com/us/en/job/R-291795/Senior-Platform-Engineer"
+    },
+    "R-289827": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Database Platform Engineer (Oracle)",
+      "job_id": "R-289827",
+      "url": "https://careers.mastercard.com/us/en/job/R-289827/Senior-Database-Platform-Engineer-Oracle"
+    },
+    "R-290006": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Director, Mainframe Software Engineering",
+      "job_id": "R-290006",
+      "url": "https://careers.mastercard.com/us/en/job/R-290006/Director-Mainframe-Software-Engineering"
+    },
+    "R-289668": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Lead Software Engineer",
+      "job_id": "R-289668",
+      "url": "https://careers.mastercard.com/us/en/job/R-289668/Lead-Software-Engineer"
+    },
+    "R-288490": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Business Analyst",
+      "job_id": "R-288490",
+      "url": "https://careers.mastercard.com/us/en/job/R-288490/Senior-Business-Analyst"
+    },
+    "R-291417": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Principal Engineer (Architecture)",
+      "job_id": "R-291417",
+      "url": "https://careers.mastercard.com/us/en/job/R-291417/Principal-Engineer-Architecture"
+    },
+    "R-292793": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Software Engineer",
+      "job_id": "R-292793",
+      "url": "https://careers.mastercard.com/us/en/job/R-292793/Senior-Software-Engineer"
+    },
+    "R-294024": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Manager, Product Management \u2013 Operational Reports",
+      "job_id": "R-294024",
+      "url": "https://careers.mastercard.com/us/en/job/R-294024/Manager-Product-Management-Operational-Reports"
+    },
+    "R-292802": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Software Engineer",
+      "job_id": "R-292802",
+      "url": "https://careers.mastercard.com/us/en/job/R-292802/Senior-Software-Engineer"
+    },
+    "R-293141": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Software Engineer",
+      "job_id": "R-293141",
+      "url": "https://careers.mastercard.com/us/en/job/R-293141/Senior-Software-Engineer"
+    },
+    "R-290657": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Software Engineer II",
+      "job_id": "R-290657",
+      "url": "https://careers.mastercard.com/us/en/job/R-290657/Software-Engineer-II"
+    },
+    "R-294721": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Principal Software Engineer",
+      "job_id": "R-294721",
+      "url": "https://careers.mastercard.com/us/en/job/R-294721/Principal-Software-Engineer"
+    },
+    "R-293997": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Lead Site Reliability Engineer",
+      "job_id": "R-293997",
+      "url": "https://careers.mastercard.com/us/en/job/R-293997/Lead-Site-Reliability-Engineer"
+    },
+    "R-294518": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Software Engineer",
+      "job_id": "R-294518",
+      "url": "https://careers.mastercard.com/us/en/job/R-294518/Senior-Software-Engineer"
+    },
+    "R-293394": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Lead Software Engineer (Architecture)",
+      "job_id": "R-293394",
+      "url": "https://careers.mastercard.com/us/en/job/R-293394/Lead-Software-Engineer-Architecture"
+    },
+    "R-289666": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer",
+      "job_id": "R-289666",
+      "url": "https://careers.mastercard.com/us/en/job/R-289666/Senior-Software-Engineer"
+    },
+    "R-291937": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Manager, Legal Compliance",
+      "job_id": "R-291937",
+      "url": "https://careers.mastercard.com/us/en/job/R-291937/Manager-Legal-Compliance"
+    },
+    "R-294747": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Manager, Controller, Technology",
+      "job_id": "R-294747",
+      "url": "https://careers.mastercard.com/us/en/job/R-294747/Manager-Controller-Technology"
+    },
+    "R-294917": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior DevOps/Platform Engineer",
+      "job_id": "R-294917",
+      "url": "https://careers.mastercard.com/us/en/job/R-294917/Senior-DevOps-Platform-Engineer"
+    },
+    "R-291902": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Manager, Implementation",
+      "job_id": "R-291902",
+      "url": "https://careers.mastercard.com/us/en/job/R-291902/Manager-Implementation"
+    },
+    "R-293051": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Principal Technical Program Manager",
+      "job_id": "R-293051",
+      "url": "https://careers.mastercard.com/us/en/job/R-293051/Principal-Technical-Program-Manager"
+    },
+    "R-282017": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Manager, Software Engineering",
+      "job_id": "R-282017",
+      "url": "https://careers.mastercard.com/us/en/job/R-282017/Manager-Software-Engineering"
+    },
+    "R-296307": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Manager, Business Integration",
+      "job_id": "R-296307",
+      "url": "https://careers.mastercard.com/us/en/job/R-296307/Manager-Business-Integration"
+    },
+    "R-296681": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Director, Accounting",
+      "job_id": "R-296681",
+      "url": "https://careers.mastercard.com/us/en/job/R-296681/Director-Accounting"
+    },
+    "R-289170": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Principal Software Engineer",
+      "job_id": "R-289170",
+      "url": "https://careers.mastercard.com/us/en/job/R-289170/Principal-Software-Engineer"
+    },
+    "R-296725": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Software Engineer I",
+      "job_id": "R-296725",
+      "url": "https://careers.mastercard.com/us/en/job/R-296725/Software-Engineer-I"
+    },
+    "R-293700": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Manager, Corporate Communications (LAC)",
+      "job_id": "R-293700",
+      "url": "https://careers.mastercard.com/us/en/job/R-293700/Manager-Corporate-Communications-LAC"
+    },
+    "R-296479": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Country Manager Puerto Rico",
+      "job_id": "R-296479",
+      "url": "https://careers.mastercard.com/us/en/job/R-296479/Country-Manager-Puerto-Rico"
+    },
+    "R-294053": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Director, Business Development",
+      "job_id": "R-294053",
+      "url": "https://careers.mastercard.com/us/en/job/R-294053/Director-Business-Development"
+    },
+    "R-294031": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Vice President, Product Development, Digital Commerce Services",
+      "job_id": "R-294031",
+      "url": "https://careers.mastercard.com/us/en/job/R-294031/Vice-President-Product-Development-Digital-Commerce-Services"
+    }
+  }
+}

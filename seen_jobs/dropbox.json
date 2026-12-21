@@ -1,0 +1,477 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "dropbox"
+  },
+  "jobs": {
+    "8487913": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Account Executive, Growth",
+      "job_id": "8487913",
+      "url": "https://jobs.dropbox.com/listing/8487913?gh_jid=8487913"
+    },
+    "8328516": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Application Security Engineer",
+      "job_id": "8328516",
+      "url": "https://jobs.dropbox.com/listing/8328516?gh_jid=8328516"
+    },
+    "8328511": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Application Security Engineer",
+      "job_id": "8328511",
+      "url": "https://jobs.dropbox.com/listing/8328511?gh_jid=8328511"
+    },
+    "8415561": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Backend Product Software Engineer, Product Trust",
+      "job_id": "8415561",
+      "url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561"
+    },
+    "8457829": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Business Development Representative, DBX Agent Cloud",
+      "job_id": "8457829",
+      "url": "https://jobs.dropbox.com/listing/8457829?gh_jid=8457829"
+    },
+    "8457830": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Business Development Representative, DBX Agent Cloud",
+      "job_id": "8457830",
+      "url": "https://jobs.dropbox.com/listing/8457830?gh_jid=8457830"
+    },
+    "8465427": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Chief of Staff to CTO",
+      "job_id": "8465427",
+      "url": "https://jobs.dropbox.com/listing/8465427?gh_jid=8465427"
+    },
+    "8465428": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Chief of Staff to CTO",
+      "job_id": "8465428",
+      "url": "https://jobs.dropbox.com/listing/8465428?gh_jid=8465428"
+    },
+    "8431856": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Compliance Program Manager",
+      "job_id": "8431856",
+      "url": "https://jobs.dropbox.com/listing/8431856?gh_jid=8431856"
+    },
+    "8427990": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Developer Marketing Manager, Campaigns & Ecosystem",
+      "job_id": "8427990",
+      "url": "https://jobs.dropbox.com/listing/8427990?gh_jid=8427990"
+    },
+    "8427989": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Developer Marketing Manager, Campaigns & Ecosystem",
+      "job_id": "8427989",
+      "url": "https://jobs.dropbox.com/listing/8427989?gh_jid=8427989"
+    },
+    "8275002": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Director of Pricing and Packaging",
+      "job_id": "8275002",
+      "url": "https://jobs.dropbox.com/listing/8275002?gh_jid=8275002"
+    },
+    "8417461": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Director of Product Design",
+      "job_id": "8417461",
+      "url": "https://jobs.dropbox.com/listing/8417461?gh_jid=8417461"
+    },
+    "8417464": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Director of Product Design",
+      "job_id": "8417464",
+      "url": "https://jobs.dropbox.com/listing/8417464?gh_jid=8417464"
+    },
+    "8048844": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Director, Strategic AI Partnerships",
+      "job_id": "8048844",
+      "url": "https://jobs.dropbox.com/listing/8048844?gh_jid=8048844"
+    },
+    "8328489": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "FDE & AI Platform Engineering Manager, Corp IT",
+      "job_id": "8328489",
+      "url": "https://jobs.dropbox.com/listing/8328489?gh_jid=8328489"
+    },
+    "8328491": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "FDE & AI Platform Engineering Manager, Corp IT",
+      "job_id": "8328491",
+      "url": "https://jobs.dropbox.com/listing/8328491?gh_jid=8328491"
+    },
+    "8328492": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "FDE & AI Platform Engineering Manager, Corp IT",
+      "job_id": "8328492",
+      "url": "https://jobs.dropbox.com/listing/8328492?gh_jid=8328492"
+    },
+    "8381092": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+      "job_id": "8381092",
+      "url": "https://jobs.dropbox.com/listing/8381092?gh_jid=8381092"
+    },
+    "8381093": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+      "job_id": "8381093",
+      "url": "https://jobs.dropbox.com/listing/8381093?gh_jid=8381093"
+    },
+    "8386763": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Finance Transformation Project Manager, Order to Cash",
+      "job_id": "8386763",
+      "url": "https://jobs.dropbox.com/listing/8386763?gh_jid=8386763"
+    },
+    "8386762": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Finance Transformation Project Manager, Order to Cash",
+      "job_id": "8386762",
+      "url": "https://jobs.dropbox.com/listing/8386762?gh_jid=8386762"
+    },
+    "8381085": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Finsys Record to Report Functional Lead",
+      "job_id": "8381085",
+      "url": "https://jobs.dropbox.com/listing/8381085?gh_jid=8381085"
+    },
+    "8381086": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Finsys Record to Report Functional Lead",
+      "job_id": "8381086",
+      "url": "https://jobs.dropbox.com/listing/8381086?gh_jid=8381086"
+    },
+    "8366661": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Marketing Analytics Manager, Revenue Operations",
+      "job_id": "8366661",
+      "url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661"
+    },
+    "8366660": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Marketing Analytics Manager, Revenue Operations",
+      "job_id": "8366660",
+      "url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660"
+    },
+    "8433775": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Partner Sales Manager - LATAM",
+      "job_id": "8433775",
+      "url": "https://jobs.dropbox.com/listing/8433775?gh_jid=8433775"
+    },
+    "8469734": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Principal Product Manager, Tigris Agent Cloud",
+      "job_id": "8469734",
+      "url": "https://jobs.dropbox.com/listing/8469734?gh_jid=8469734"
+    },
+    "8469729": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Principal Product Manager, Tigris Agent Cloud",
+      "job_id": "8469729",
+      "url": "https://jobs.dropbox.com/listing/8469729?gh_jid=8469729"
+    },
+    "8430038": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Product Support Representative - DBX Agent Cloud",
+      "job_id": "8430038",
+      "url": "https://jobs.dropbox.com/listing/8430038?gh_jid=8430038"
+    },
+    "8328568": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Security Engineer, Offensive Security",
+      "job_id": "8328568",
+      "url": "https://jobs.dropbox.com/listing/8328568?gh_jid=8328568"
+    },
+    "8328573": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Security Engineer, Offensive Security",
+      "job_id": "8328573",
+      "url": "https://jobs.dropbox.com/listing/8328573?gh_jid=8328573"
+    },
+    "8301490": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+      "job_id": "8301490",
+      "url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
+    },
+    "8301489": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+      "job_id": "8301489",
+      "url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
+    },
+    "8328529": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+      "job_id": "8328529",
+      "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529"
+    },
+    "8328530": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+      "job_id": "8328530",
+      "url": "https://jobs.dropbox.com/listing/8328530?gh_jid=8328530"
+    },
+    "8430013": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Business Development Manager",
+      "job_id": "8430013",
+      "url": "https://jobs.dropbox.com/listing/8430013?gh_jid=8430013"
+    },
+    "8356941": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+      "job_id": "8356941",
+      "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941"
+    },
+    "8356939": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+      "job_id": "8356939",
+      "url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939"
+    },
+    "8356942": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+      "job_id": "8356942",
+      "url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942"
+    },
+    "8280093": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+      "job_id": "8280093",
+      "url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093"
+    },
+    "8280094": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+      "job_id": "8280094",
+      "url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094"
+    },
+    "8430026": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Developer Support Engineer, Object Storage",
+      "job_id": "8430026",
+      "url": "https://jobs.dropbox.com/listing/8430026?gh_jid=8430026"
+    },
+    "8430025": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Developer Support Engineer, Object Storage",
+      "job_id": "8430025",
+      "url": "https://jobs.dropbox.com/listing/8430025?gh_jid=8430025"
+    },
+    "8411745": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Field Event Marketing Manager",
+      "job_id": "8411745",
+      "url": "https://jobs.dropbox.com/listing/8411745?gh_jid=8411745"
+    },
+    "8411746": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Field Event Marketing Manager",
+      "job_id": "8411746",
+      "url": "https://jobs.dropbox.com/listing/8411746?gh_jid=8411746"
+    },
+    "8430062": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Product Manager, Web Experience",
+      "job_id": "8430062",
+      "url": "https://jobs.dropbox.com/listing/8430062?gh_jid=8430062"
+    },
+    "8430063": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Product Manager, Web Experience",
+      "job_id": "8430063",
+      "url": "https://jobs.dropbox.com/listing/8430063?gh_jid=8430063"
+    },
+    "8405839": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Program Manager, Talent Acquisition Strategy",
+      "job_id": "8405839",
+      "url": "https://jobs.dropbox.com/listing/8405839?gh_jid=8405839"
+    },
+    "8405840": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Program Manager, Talent Acquisition Strategy",
+      "job_id": "8405840",
+      "url": "https://jobs.dropbox.com/listing/8405840?gh_jid=8405840"
+    },
+    "8328549": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Senior Security Engineer, AI Security",
+      "job_id": "8328549",
+      "url": "https://jobs.dropbox.com/listing/8328549?gh_jid=8328549"
+    },
+    "8328546": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Senior Security Engineer, AI Security",
+      "job_id": "8328546",
+      "url": "https://jobs.dropbox.com/listing/8328546?gh_jid=8328546"
+    },
+    "8328556": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Senior Security Engineer, Offensive Security",
+      "job_id": "8328556",
+      "url": "https://jobs.dropbox.com/listing/8328556?gh_jid=8328556"
+    },
+    "8328561": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Senior Security Engineer, Offensive Security",
+      "job_id": "8328561",
+      "url": "https://jobs.dropbox.com/listing/8328561?gh_jid=8328561"
+    },
+    "8411560": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Solutions Engineer, DBX Agent Cloud",
+      "job_id": "8411560",
+      "url": "https://jobs.dropbox.com/listing/8411560?gh_jid=8411560"
+    },
+    "8430006": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Venture Capital & Private Equity Partnerships Manager",
+      "job_id": "8430006",
+      "url": "https://jobs.dropbox.com/listing/8430006?gh_jid=8430006"
+    },
+    "8443107": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
+      "job_id": "8443107",
+      "url": "https://jobs.dropbox.com/listing/8443107?gh_jid=8443107"
+    },
+    "8443111": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
+      "job_id": "8443111",
+      "url": "https://jobs.dropbox.com/listing/8443111?gh_jid=8443111"
+    },
+    "8469714": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+      "job_id": "8469714",
+      "url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714"
+    },
+    "8469718": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+      "job_id": "8469718",
+      "url": "https://jobs.dropbox.com/listing/8469718?gh_jid=8469718"
+    },
+    "8412493": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Staff Product Marketing Manager, Dropbox Agent Cloud",
+      "job_id": "8412493",
+      "url": "https://jobs.dropbox.com/listing/8412493?gh_jid=8412493"
+    },
+    "8412492": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Staff Product Marketing Manager, Dropbox Agent Cloud",
+      "job_id": "8412492",
+      "url": "https://jobs.dropbox.com/listing/8412492?gh_jid=8412492"
+    },
+    "8430106": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Strategic Account Executive, DBX Agent Cloud",
+      "job_id": "8430106",
+      "url": "https://jobs.dropbox.com/listing/8430106?gh_jid=8430106"
+    },
+    "8430521": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Strategic Program Manager, GTM Growth",
+      "job_id": "8430521",
+      "url": "https://jobs.dropbox.com/listing/8430521?gh_jid=8430521"
+    },
+    "8430522": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Strategic Program Manager, GTM Growth",
+      "job_id": "8430522",
+      "url": "https://jobs.dropbox.com/listing/8430522?gh_jid=8430522"
+    },
+    "8411607": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Technical Account Manager, Tigris Agent Cloud",
+      "job_id": "8411607",
+      "url": "https://jobs.dropbox.com/listing/8411607?gh_jid=8411607"
+    },
+    "8411611": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Technical Account Manager, Tigris Agent Cloud",
+      "job_id": "8411611",
+      "url": "https://jobs.dropbox.com/listing/8411611?gh_jid=8411611"
+    }
+  }
+}

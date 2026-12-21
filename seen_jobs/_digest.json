@@ -54,6 +54,1156 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701400-3956",
+        "key": "200701400-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "team": "Machine Learning and AI",
+        "title": "Machine Learning Systems Engineer \u2013 Video Computer Vision",
+        "url": "https://jobs.apple.com/en-us/details/200701400-3956/machine-learning-systems-engineer-video-computer-vision?team=MLAI",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701684-0836",
+        "key": "200701684-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "team": "Hardware",
+        "title": "Applied AI Engineer - Health",
+        "url": "https://jobs.apple.com/en-us/details/200701684-0836/applied-ai-engineer-health?team=HRDWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699654-3956",
+        "key": "200699654-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "team": "Hardware",
+        "title": "macOS/iOS Software Engineer, Sensing Software",
+        "url": "https://jobs.apple.com/en-us/details/200699654-3956/macos-ios-software-engineer-sensing-software?team=HRDWR",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701872-0836",
+        "key": "200701872-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "team": "Hardware",
+        "title": "Embedded Software Engineer - Firmware",
+        "url": "https://jobs.apple.com/en-us/details/200701872-0836/embedded-software-engineer-firmware?team=HRDWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200692246-0836",
+        "key": "200692246-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "team": "Hardware",
+        "title": "Software Development Engineer - Cellular (Instrument Engineering)",
+        "url": "https://jobs.apple.com/en-us/details/200692246-0836/software-development-engineer-cellular-instrument-engineering?team=HRDWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200700499-3543",
+        "key": "200700499-3543",
+        "location": "San Diego",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "team": "Hardware",
+        "title": "Systems Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200700499-3543/systems-software-engineer?team=HRDWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701285-0836",
+        "key": "200701285-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "team": "Hardware",
+        "title": "Camera Embedded Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200701285-0836/camera-embedded-software-engineer?team=HRDWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200666843-0836",
+        "key": "200666843-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "team": "Machine Learning and AI",
+        "title": "AIML - Machine Learning Research",
+        "url": "https://jobs.apple.com/en-us/details/200666843-0836/aiml-machine-learning-research?team=MLAI",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200666843-2459",
+        "key": "200666843-2459",
+        "location": "New York City",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "team": "Machine Learning and AI",
+        "title": "AIML - Machine Learning Research",
+        "url": "https://jobs.apple.com/en-us/details/200666843-2459/aiml-machine-learning-research?team=MLAI",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200700410-3577",
+        "key": "200700410-3577",
+        "location": "San Francisco",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "team": "Machine Learning and AI",
+        "title": "AIML Resident - Machine Learning Research",
+        "url": "https://jobs.apple.com/en-us/details/200700410-3577/aiml-resident-machine-learning-research?team=MLAI",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200700397-2926",
+        "key": "200700397-2926",
+        "location": "Pittsburgh",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "team": "Machine Learning and AI",
+        "title": "AIML Resident - Human Centered Machine Learning",
+        "url": "https://jobs.apple.com/en-us/details/200700397-2926/aiml-resident-human-centered-machine-learning?team=MLAI",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200677912-0157",
+        "key": "200677912-0157",
+        "location": "Austin",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Corporate Functions",
+        "title": "Machine Learning Engineer - Strategic Data Solutions",
+        "url": "https://jobs.apple.com/en-us/details/200677912-0157/machine-learning-engineer-strategic-data-solutions?team=CORSV",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699391-0836",
+        "key": "200699391-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Hardware",
+        "title": "Camera Embedded Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200699391-0836/camera-embedded-software-engineer?team=HRDWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699584-0157",
+        "key": "200699584-0157",
+        "location": "Austin",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Corporate Functions",
+        "title": "Finance Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200699584-0157/finance-software-engineer?team=CORSV",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699584-0836",
+        "key": "200699584-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Corporate Functions",
+        "title": "Finance Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200699584-0836/finance-software-engineer?team=CORSV",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699339-3956",
+        "key": "200699339-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Hardware",
+        "title": "Software Developer, AI Development Workflows",
+        "url": "https://jobs.apple.com/en-us/details/200699339-3956/software-developer-ai-development-workflows?team=HRDWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699340-0836",
+        "key": "200699340-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Hardware",
+        "title": "Camera Embedded Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200699340-0836/camera-embedded-software-engineer?team=HRDWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699328-3956",
+        "key": "200699328-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Hardware",
+        "title": "Software Developer, AI Development Workflows",
+        "url": "https://jobs.apple.com/en-us/details/200699328-3956/software-developer-ai-development-workflows?team=HRDWR",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699190-0836",
+        "key": "200699190-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Hardware",
+        "title": "Camera Embedded Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200699190-0836/camera-embedded-software-engineer?team=HRDWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698338-3956",
+        "key": "200698338-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Corporate Functions",
+        "title": "AI/ML Engineering, Retail & Marcom Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200698338-3956/ai-ml-engineering-retail-marcom-engineering?team=CORSV",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699315-0836",
+        "key": "200699315-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Hardware",
+        "title": "Devices HW Tools and AI Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200699315-0836/devices-hw-tools-and-ai-engineer?team=HRDWR",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699194-0836",
+        "key": "200699194-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Machine Learning and AI",
+        "title": "AIML - Machine Learning Researcher, Mid-Training for Foundation Models",
+        "url": "https://jobs.apple.com/en-us/details/200699194-0836/aiml-machine-learning-researcher-mid-training-for-foundation-models?team=MLAI",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200608388-0836",
+        "key": "200608388-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Machine Learning and AI",
+        "title": "AIML - Machine Learning Researcher, MLR",
+        "url": "https://jobs.apple.com/en-us/details/200608388-0836/aiml-machine-learning-researcher-mlr?team=MLAI",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200608388-3337",
+        "key": "200608388-3337",
+        "location": "Seattle",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Machine Learning and AI",
+        "title": "AIML - Machine Learning Researcher, MLR",
+        "url": "https://jobs.apple.com/en-us/details/200608388-3337/aiml-machine-learning-researcher-mlr?team=MLAI",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698021-3956",
+        "key": "200698021-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Machine Learning and AI",
+        "title": "Machine Learning Engineer - Advanced Analytics, Sales & Ops Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200698021-3956/machine-learning-engineer-advanced-analytics-sales-ops-engineering?team=MLAI",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200688638-3956",
+        "key": "200688638-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Hardware",
+        "title": "Software Development Engineer - Test",
+        "url": "https://jobs.apple.com/en-us/details/200688638-3956/software-development-engineer-test?team=HRDWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698555-3956",
+        "key": "200698555-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Hardware",
+        "title": "Cellular RF Systems Architect - Transceiver and Front-End Architecture",
+        "url": "https://jobs.apple.com/en-us/details/200698555-3956/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698555-6205",
+        "key": "200698555-6205",
+        "location": "Waltham",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Hardware",
+        "title": "Cellular RF Systems Architect - Transceiver and Front-End Architecture",
+        "url": "https://jobs.apple.com/en-us/details/200698555-6205/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200689245-0836",
+        "key": "200689245-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Hardware",
+        "title": "Machine Learning Algorithm Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200689245-0836/machine-learning-algorithm-engineer?team=HRDWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698377-0836",
+        "key": "200698377-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Machine Learning and AI",
+        "title": "Machine Learning Engineer - Proactive",
+        "url": "https://jobs.apple.com/en-us/details/200698377-0836/machine-learning-engineer-proactive?team=MLAI",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200686466-0836",
+        "key": "200686466-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Machine Learning and AI",
+        "title": "Machine Learning Engineer - Proactive",
+        "url": "https://jobs.apple.com/en-us/details/200686466-0836/machine-learning-engineer-proactive?team=MLAI",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200693630-0157",
+        "key": "200693630-0157",
+        "location": "Austin",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Corporate Functions",
+        "title": "Software Engineer, AI Tools - Retail & Marcom Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200693630-0157/software-engineer-ai-tools-retail-marcom-engineering?team=CORSV",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697725-0836",
+        "key": "200697725-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "team": "Software and Services",
+        "title": "Web UI Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200697725-0836/web-ui-software-engineer?team=SFTWR",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697321-0836",
+        "key": "200697321-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Hardware",
+        "title": "Machine Learning Video Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200697321-0836/machine-learning-video-engineer?team=HRDWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200694948-0836",
+        "key": "200694948-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "team": "Operations and Supply Chain",
+        "title": "Machine Learning Engineer- Gen AI",
+        "url": "https://jobs.apple.com/en-us/details/200694948-0836/machine-learning-engineer-gen-ai?team=OPMFG",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200696251-0836",
+        "key": "200696251-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-11-21",
+        "team": "Hardware",
+        "title": "Software Engineer, Embedded Software",
+        "url": "https://jobs.apple.com/en-us/details/200696251-0836/software-engineer-embedded-software?team=HRDWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632587",
+        "key": "10632587",
+        "location": "Broomfield, Colorado",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Clearable Network Infrastructure Engineer I, Amazon Dedicated Cloud (NIDD)",
+        "url": "https://www.amazon.jobs/en/jobs/10632587/clearable-network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631297",
+        "key": "10631297",
+        "location": "Austin, Texas",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Applied Scientist II - AMZ10369695",
+        "url": "https://www.amazon.jobs/en/jobs/10631297/applied-scientist-ii-amz10369695",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630338",
+        "key": "10630338",
+        "location": "New York, New York",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Front-End Engineer II - AMZ28573.1",
+        "url": "https://www.amazon.jobs/en/jobs/10630338/front-end-engineer-ii-amz28573-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630337",
+        "key": "10630337",
+        "location": "New York, New York",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Front-End Engineer II - AMZ26802.2",
+        "url": "https://www.amazon.jobs/en/jobs/10630337/front-end-engineer-ii-amz26802-2",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629505",
+        "key": "10629505",
+        "location": "New York, New York",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Applied Scientist III - AMZ10361264",
+        "url": "https://www.amazon.jobs/en/jobs/10629505/applied-scientist-iii-amz10361264",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628254",
+        "key": "10628254",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Front-End Engineer II - AMZ10646224",
+        "url": "https://www.amazon.jobs/en/jobs/10628254/front-end-engineer-ii-amz10646224",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626878",
+        "key": "10626878",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Applied Scientist III - AMZ10593808",
+        "url": "https://www.amazon.jobs/en/jobs/10626878/applied-scientist-iii-amz10593808",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624933",
+        "key": "10624933",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Front-End Engineer II - AMZ10587263",
+        "url": "https://www.amazon.jobs/en/jobs/10624933/front-end-engineer-ii-amz10587263",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631504",
+        "key": "10631504",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Applied Scientist, WWOS Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10631504/applied-scientist-wwos-tech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623401",
+        "key": "10623401",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Front-End Engineer III - AMZ10587299",
+        "url": "https://www.amazon.jobs/en/jobs/10623401/front-end-engineer-iii-amz10587299",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621416",
+        "key": "10621416",
+        "location": "Culpeper, Virginia",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Network Infrastructure Engineer I, Amazon Dedicated Cloud (NIDD)",
+        "url": "https://www.amazon.jobs/en/jobs/10621416/network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620894",
+        "key": "10620894",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Applied Scientist III - AMZ9898360",
+        "url": "https://www.amazon.jobs/en/jobs/10620894/applied-scientist-iii-amz9898360",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620449",
+        "key": "10620449",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Front-End Engineer III - AMZ10563831",
+        "url": "https://www.amazon.jobs/en/jobs/10620449/front-end-engineer-iii-amz10563831",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620454",
+        "key": "10620454",
+        "location": "Irving, Texas",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Front-End Engineer III - AMZ10563917",
+        "url": "https://www.amazon.jobs/en/jobs/10620454/front-end-engineer-iii-amz10563917",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619546",
+        "key": "10619546",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Applied Scientist, Reinforcement Learning, AGI",
+        "url": "https://www.amazon.jobs/en/jobs/10619546/applied-scientist-reinforcement-learning-agi",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618909",
+        "key": "10618909",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "$164K\u2013$193K",
+        "source_posted": "December 2, 2026",
+        "title": "Applied Scientist II (AMZ1513176)",
+        "url": "https://www.amazon.jobs/en/jobs/10618909/applied-scientist-ii-amz1513176",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618952",
+        "key": "10618952",
+        "location": "New York, New York",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Front-End Engineer III - AMZ10563979",
+        "url": "https://www.amazon.jobs/en/jobs/10618952/front-end-engineer-iii-amz10563979",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10614195",
+        "key": "10614195",
+        "location": "Austin, Texas",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "November 25, 2026",
+        "title": "ASIC AI/ML Engineer, Annapurna Labs, MLA SOC, Methodology & Infrastructure",
+        "url": "https://www.amazon.jobs/en/jobs/10614195/asic-ai-ml-engineer-annapurna-labs-mla-soc-methodology-infrastructure",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10616493",
+        "key": "10616493",
+        "location": "Fort Myers, Florida",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "IT Support Associate II",
+        "url": "https://www.amazon.jobs/en/jobs/10616493/it-support-associate-ii",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10612942",
+        "key": "10612942",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "November 24, 2026",
+        "title": "Front-End Engineer II - AMZ10590895",
+        "url": "https://www.amazon.jobs/en/jobs/10612942/front-end-engineer-ii-amz10590895",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10612297",
+        "key": "10612297",
+        "location": "New York, New York",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "November 24, 2026",
+        "title": "Applied Scientist II - AMZ18496.14",
+        "url": "https://www.amazon.jobs/en/jobs/10612297/applied-scientist-ii-amz18496-14",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10616956",
+        "key": "10616956",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Business Developer (Sales) - Early Career - 2027, Amazon Shipping",
+        "url": "https://www.amazon.jobs/en/jobs/10616956/business-developer-sales-early-career-2027-amazon-shipping",
+        "work_type": "Onsite",
+        "years": "18+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10613194",
+        "key": "10613194",
+        "location": "Mountain View, California",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "November 24, 2026",
+        "title": "Applied Scientist II - AMZ10587308",
+        "url": "https://www.amazon.jobs/en/jobs/10613194/applied-scientist-ii-amz10587308",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10611932",
+        "key": "10611932",
+        "location": "East Palo Alto, California",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "November 23, 2026",
+        "title": "Applied Scientist III - AMZ10495951",
+        "url": "https://www.amazon.jobs/en/jobs/10611932/applied-scientist-iii-amz10495951",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10611668",
+        "key": "10611668",
+        "location": "Mountain View, California",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "November 23, 2026",
+        "title": "Front-End Engineer II - AMZ10590748",
+        "url": "https://www.amazon.jobs/en/jobs/10611668/front-end-engineer-ii-amz10590748",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622147",
+        "key": "10622147",
+        "location": "Austin, Texas",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Embedded Software Development Engineer II, AWS Hardware Engineering Services",
+        "url": "https://www.amazon.jobs/en/jobs/10622147/embedded-software-development-engineer-ii-aws-hardware-engineering-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633637",
+        "key": "10633637",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Applied Scientist, Artificial General Intelligence, Frontier AI",
+        "url": "https://www.amazon.jobs/en/jobs/10633637/applied-scientist-artificial-general-intelligence-frontier-ai",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "186499",
+        "key": "186499",
+        "location": "Richardson, United States",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Marcus by Goldman Sachs, Tech Support & Provisioning Specialist | Richardson, Tx.",
+        "title": "Marcus by Goldman Sachs, Tech Support & Provisioning Specialist | Richardson, Tx.",
+        "url": "https://higher.gs.com/roles/186499",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "goldman-sachs"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "186492",
+        "key": "186492",
+        "location": "New York, United States",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "VP Applied AI - Deep Learning",
+        "title": "VP Applied AI - Deep Learning",
+        "url": "https://higher.gs.com/roles/186492",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "goldman-sachs"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "93546764220408518",
+        "key": "93546764220408518",
+        "location": "Kirkland, WA, USA; +1 more",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Google Cloud Compute Infrastructure",
+        "title": "Software Engineer III, AI/ML, Google Cloud Compute Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/93546764220408518",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "119701946821944006",
+        "key": "119701946821944006",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Semantic Understanding / Search Ads Personalization",
+        "title": "Software Engineer, Semantic Understanding, Search Ads Personalization",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/119701946821944006",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR42454",
+        "key": "790318358916",
+        "location": "Vancouver,Canada",
+        "posted": "2026-12-21",
+        "salary": "$162K\u2013$256K",
+        "source_posted": "",
+        "team": "Feature Animation",
+        "title": "Front-End Developer - Netflix Animation Studios",
+        "url": "https://explore.jobs.netflix.net/careers/job/790318358916",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR39977",
+        "key": "790315363829",
+        "location": "Vancouver,Canada",
+        "posted": "2026-12-21",
+        "salary": "$124K\u2013$179K",
+        "source_posted": "",
+        "team": "Feature Animation",
+        "title": "Software Engineer Rendering - Netflix Animation Studios",
+        "url": "https://explore.jobs.netflix.net/careers/job/790315363829",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-12-20T21"

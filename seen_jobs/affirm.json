@@ -1,0 +1,715 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "affirm"
+  },
+  "jobs": {
+    "8202736003": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Affirm Bank Accounting Lead",
+      "job_id": "8202736003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8202736003"
+    },
+    "8234753003": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Affirm Bank Enterprise Risk Management Manager",
+      "job_id": "8234753003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8234753003"
+    },
+    "8202709003": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Affirm Bank Strategic Finance Lead",
+      "job_id": "8202709003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8202709003"
+    },
+    "8202705003": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Affirm Bank Treasury Manager",
+      "job_id": "8202705003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8202705003"
+    },
+    "8039471003": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Analyst, Early Career (Full Stack)",
+      "job_id": "8039471003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003"
+    },
+    "8011130003": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Analytics Lead, Full Stack",
+      "job_id": "8011130003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011130003"
+    },
+    "8223054003": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
+      "job_id": "8223054003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223054003"
+    },
+    "8039111003": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Analytics Manager, Full Stack",
+      "job_id": "8039111003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8039111003"
+    },
+    "8219408003": {
+      "first_seen": 0,
+      "posted": "2026-12-05",
+      "title": "BSA Compliance Manager - Affirm Bank",
+      "job_id": "8219408003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8219408003"
+    },
+    "8205833003": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Capital Markets Specialist I, Early Career",
+      "job_id": "8205833003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8205833003"
+    },
+    "7808142003": {
+      "first_seen": 0,
+      "posted": "2026-07-23",
+      "title": "Chief of Staff Director, Product",
+      "job_id": "7808142003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7808142003"
+    },
+    "8219403003": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Client Success Support Specialist II",
+      "job_id": "8219403003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8219403003"
+    },
+    "8200669003": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Compensation Analyst I, Early Career",
+      "job_id": "8200669003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8200669003"
+    },
+    "8207850003": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Compliance Analyst II, Fair Lending",
+      "job_id": "8207850003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8207850003"
+    },
+    "7979495003": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Compliance Manager, Card",
+      "job_id": "7979495003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7979495003"
+    },
+    "8037635003": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Contract Management Specialist II",
+      "job_id": "8037635003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8037635003"
+    },
+    "8199642003": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Counsel II, Commercial",
+      "job_id": "8199642003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8199642003"
+    },
+    "8038196003": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Counsel II, Vendor",
+      "job_id": "8038196003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8038196003"
+    },
+    "8221726003": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Customer Advocacy Associate II",
+      "job_id": "8221726003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221726003"
+    },
+    "8182238003": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Director, Accounts Management",
+      "job_id": "8182238003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8182238003"
+    },
+    "8003795003": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Director, Platform Sales",
+      "job_id": "8003795003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8003795003"
+    },
+    "8045293003": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Director, Policy & Communications Campaigns",
+      "job_id": "8045293003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8045293003"
+    },
+    "8044715003": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Director, Product Management (Consumer)",
+      "job_id": "8044715003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8044715003"
+    },
+    "8004995003": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Group Product Marketing Manager",
+      "job_id": "8004995003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8004995003"
+    },
+    "8222341003": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "GTM Enablement Lead",
+      "job_id": "8222341003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8222341003"
+    },
+    "8206173003": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Internal Auditor I, Early Career",
+      "job_id": "8206173003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8206173003"
+    },
+    "8011375003": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "IT Engineer Intern (Summer 2027), Early Career",
+      "job_id": "8011375003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003"
+    },
+    "8075412003": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "IT Product Manager",
+      "job_id": "8075412003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8075412003"
+    },
+    "8195963003": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Licensing Lead",
+      "job_id": "8195963003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8195963003"
+    },
+    "8215380003": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Licensing Specialist I",
+      "job_id": "8215380003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8215380003"
+    },
+    "8237191003": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Loan Funding & Servicing Operations Lead",
+      "job_id": "8237191003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8237191003"
+    },
+    "7821076003": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Manager, Fraud Operations",
+      "job_id": "7821076003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7821076003"
+    },
+    "8045391003": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Manager, Sales Engineering",
+      "job_id": "8045391003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8045391003"
+    },
+    "8197742003": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Manager, Software Engineering (Code Standards)",
+      "job_id": "8197742003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197742003"
+    },
+    "7860703003": {
+      "first_seen": 0,
+      "posted": "2026-08-24",
+      "title": "Operations Enablement Lead",
+      "job_id": "7860703003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7860703003"
+    },
+    "8009629003": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Operations Enablement Manager",
+      "job_id": "8009629003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8009629003"
+    },
+    "8182228003": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Partner Management Manager",
+      "job_id": "8182228003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8182228003"
+    },
+    "8012914003": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Platform Marketing Lead",
+      "job_id": "8012914003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8012914003"
+    },
+    "8233107003": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Resolutions Associate II",
+      "job_id": "8233107003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8233107003"
+    },
+    "8233606003": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Revenue Operations Lead (Compensation)",
+      "job_id": "8233606003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8233606003"
+    },
+    "7718808003": {
+      "first_seen": 0,
+      "posted": "2026-06-05",
+      "title": "Security Risk Management Lead",
+      "job_id": "7718808003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7718808003"
+    },
+    "8227076003": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Security Risk Management Lead (Security Risk & Compliance)",
+      "job_id": "8227076003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8227076003"
+    },
+    "8209365003": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Security Risk Management Operations Lead, Third Party Program",
+      "job_id": "8209365003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8209365003"
+    },
+    "7906836003": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Senior Accounts Management Manager",
+      "job_id": "7906836003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7906836003"
+    },
+    "7804953003": {
+      "first_seen": 0,
+      "posted": "2026-07-20",
+      "title": "Senior Analyst",
+      "job_id": "7804953003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7804953003"
+    },
+    "8207048003": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Senior Counsel Marketing",
+      "job_id": "8207048003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8207048003"
+    },
+    "7999793003": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Senior Director, Product Management (Financial Platforms)",
+      "job_id": "7999793003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7999793003"
+    },
+    "8238129003": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Director, Revenue Enablement",
+      "job_id": "8238129003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8238129003"
+    },
+    "8043259003": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Senior Manager, Narrative Intelligence",
+      "job_id": "8043259003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8043259003"
+    },
+    "8001621003": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Senior Manager, Programs - Global Expansion and New Initiatives",
+      "job_id": "8001621003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8001621003"
+    },
+    "8045376003": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Senior Manager, Security Incident Response",
+      "job_id": "8045376003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8045376003"
+    },
+    "7818068003": {
+      "first_seen": 0,
+      "posted": "2026-08-10",
+      "title": "Senior Product Manager, 1: Many Merchant Growth",
+      "job_id": "7818068003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7818068003"
+    },
+    "8009663003": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Senior Product Manager, Consumer Payments",
+      "job_id": "8009663003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8009663003"
+    },
+    "7773691003": {
+      "first_seen": 0,
+      "posted": "2026-06-29",
+      "title": "Senior Product Manager, Credit & Pricing",
+      "job_id": "7773691003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7773691003"
+    },
+    "8013442003": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Senior Software Engineer",
+      "job_id": "8013442003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8013442003"
+    },
+    "8197334003": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Software Engineer, Backend",
+      "job_id": "8197334003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197334003"
+    },
+    "7785812003": {
+      "first_seen": 0,
+      "posted": "2026-08-05",
+      "title": "Senior Software Engineer, Backend (Batch Infra)",
+      "job_id": "7785812003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7785812003"
+    },
+    "8230078003": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Software Engineer, Backend (Code Standards)",
+      "job_id": "8230078003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230078003"
+    },
+    "8181191003": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Senior Software Engineer, Backend (Continuous Delivery)",
+      "job_id": "8181191003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8181191003"
+    },
+    "8199419003": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Software Engineer, Backend (ML Feature Platform)",
+      "job_id": "8199419003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8199419003"
+    },
+    "8201463003": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Software Engineer, Backend (ML Training and Serving)",
+      "job_id": "8201463003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8201463003"
+    },
+    "8009366003": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Senior Software Engineer, Backend (Online Storage)",
+      "job_id": "8009366003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8009366003"
+    },
+    "8040404003": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Software Engineer, Backend (PBA - Core)",
+      "job_id": "8040404003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040404003"
+    },
+    "8199161003": {
+      "first_seen": 0,
+      "posted": "2026-11-27",
+      "title": "Senior Software Engineer, Backend (Trust Infra)",
+      "job_id": "8199161003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8199161003"
+    },
+    "8017284003": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Senior Software Engineer, Backend (Workload Safety)",
+      "job_id": "8017284003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8017284003"
+    },
+    "7663434003": {
+      "first_seen": 0,
+      "posted": "2026-03-18",
+      "title": "Senior Software Engineer, Frontend (Consumer Engineering)",
+      "job_id": "7663434003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7663434003"
+    },
+    "8208580003": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Software Engineer, Fullstack (Capital Orchestration)",
+      "job_id": "8208580003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8208580003"
+    },
+    "8015279003": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Senior Staff Software Engineer, Backend (Cards)",
+      "job_id": "8015279003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8015279003"
+    },
+    "8057948003": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Senior Staff Software Engineer, Backend (Compute Platform)",
+      "job_id": "8057948003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8057948003"
+    },
+    "8233602003": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Small Business Account Executive II",
+      "job_id": "8233602003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8233602003"
+    },
+    "8228810003": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Social Media Specialist - Community, Early Career (SF)",
+      "job_id": "8228810003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003"
+    },
+    "8008649003": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Software Engineer, Early Career (NYC)",
+      "job_id": "8008649003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8008649003"
+    },
+    "8010617003": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Software Engineer, Early Career (SF)",
+      "job_id": "8010617003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8010617003"
+    },
+    "8222697003": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Software Engineer I, Backend",
+      "job_id": "8222697003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
+    },
+    "8196112003": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Software Engineer II, Backend",
+      "job_id": "8196112003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8196112003"
+    },
+    "8040751003": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Software Engineer II - CIAM",
+      "job_id": "8040751003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040751003"
+    },
+    "7819445003": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Software Engineer II, Fullstack (App Experience)",
+      "job_id": "7819445003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
+    },
+    "7749755003": {
+      "first_seen": 0,
+      "posted": "2026-06-02",
+      "title": "Software Engineer II, Fullstack (Capital Orchestration)",
+      "job_id": "7749755003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7749755003"
+    },
+    "8032173003": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Software Engineer II, Full Stack (Card Acquisition)",
+      "job_id": "8032173003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8032173003"
+    },
+    "8207833003": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+      "job_id": "8207833003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
+    },
+    "8011590003": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Software Engineer Intern (Summer 2027), Early Career",
+      "job_id": "8011590003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003"
+    },
+    "8215882003": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Staff Product Designer, Loyalty Buyer Protection",
+      "job_id": "8215882003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8215882003"
+    },
+    "8011038003": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Staff Product Manager, Consumer Growth Loyalty",
+      "job_id": "8011038003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011038003"
+    },
+    "8237469003": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Staff Product Manager, Open Banking",
+      "job_id": "8237469003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8237469003"
+    },
+    "7994553003": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Staff Security Engineer, Enterprise AI",
+      "job_id": "7994553003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7994553003"
+    },
+    "7813107003": {
+      "first_seen": 0,
+      "posted": "2026-08-06",
+      "title": "Staff Software Engineer, Affirm Bank",
+      "job_id": "7813107003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7813107003"
+    },
+    "8223487003": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Staff Software Engineer, Backend (AI Enablement)",
+      "job_id": "8223487003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003"
+    },
+    "7995359003": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Staff Software Engineer, Backend (Fraud Decisioning)",
+      "job_id": "7995359003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7995359003"
+    },
+    "8003799003": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Staff Software Engineer, Backend (Identity Decisioning)",
+      "job_id": "8003799003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8003799003"
+    },
+    "7800317003": {
+      "first_seen": 0,
+      "posted": "2026-07-20",
+      "title": "Staff Software Engineer, Backend (Ledger Engineering)",
+      "job_id": "7800317003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7800317003"
+    },
+    "8040396003": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Staff Software Engineer, Backend (Observability)",
+      "job_id": "8040396003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040396003"
+    },
+    "7833950003": {
+      "first_seen": 0,
+      "posted": "2026-08-10",
+      "title": "Staff Software Engineer, Backend (Online Storage)",
+      "job_id": "7833950003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7833950003"
+    },
+    "7819704003": {
+      "first_seen": 0,
+      "posted": "2026-08-10",
+      "title": "Staff Software Engineer, Backend (Order Platform)",
+      "job_id": "7819704003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7819704003"
+    },
+    "7719647003": {
+      "first_seen": 0,
+      "posted": "2026-05-07",
+      "title": "Staff Software Engineer, Backend (Resilience)",
+      "job_id": "7719647003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7719647003"
+    },
+    "8034825003": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Staff Software Engineer, Frontend (Decisions Orchestration)",
+      "job_id": "8034825003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8034825003"
+    },
+    "8162556003": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Staff Software Engineer, Fullstack (Account Management)",
+      "job_id": "8162556003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8162556003"
+    },
+    "8216745003": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Staff Software Engineer, Full Stack (App Experience)",
+      "job_id": "8216745003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216745003"
+    },
+    "7829427003": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Staff Software Engineer, Mobile (App Infrastructure)",
+      "job_id": "7829427003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7829427003"
+    },
+    "8040271003": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Staff Software Engineer, Mobile (Card Experiences)",
+      "job_id": "8040271003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040271003"
+    },
+    "8232056003": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Staff Technical Account Manager",
+      "job_id": "8232056003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8232056003"
+    },
+    "8194342003": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Vice President, Deputy General Counsel, Product, Regulatory & Litigation",
+      "job_id": "8194342003",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8194342003"
+    }
+  }
+}

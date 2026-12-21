@@ -1,0 +1,351 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "accenture"
+  },
+  "jobs": {
+    "R00373101": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Mid Market Lead Qualification Senior Analyst",
+      "job_id": "R00373101",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00373101_en&title=Mid+Market+Lead+Qualification+Senior+Analyst"
+    },
+    "R00373103": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Mid Market Lead Qualification Analyst",
+      "job_id": "R00373103",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00373103_en&title=Mid+Market+Lead+Qualification+Analyst"
+    },
+    "R00372645": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Entry Level Advisory Development Program - Full-Time Analyst- NAELFY27",
+      "job_id": "R00372645",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00372645_en&title=Entry+Level+Advisory+Development+Program+-+Full-Time+Analyst-+NAELFY27"
+    },
+    "R00358796": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "ServiceMax Application Support Engineer",
+      "job_id": "R00358796",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00358796_en&title=ServiceMax+Application+Support+Engineer"
+    },
+    "R00371922": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Workday Integration Senior Analyst",
+      "job_id": "R00371922",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00371922_en&title=Workday+Integration+Senior+Analyst"
+    },
+    "R00331671": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "MuleSoft Developer",
+      "job_id": "R00331671",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00331671_en&title=MuleSoft+Developer"
+    },
+    "R00331987": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Salesforce Developer (CPQ)",
+      "job_id": "R00331987",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00331987_en&title=Salesforce+Developer+%28CPQ%29"
+    },
+    "14814288": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Assistant Producer",
+      "job_id": "14814288",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=14814288_en&title=Assistant+Producer"
+    },
+    "R00382011": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Inside Sales Account Rep Analyst",
+      "job_id": "R00382011",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00382011_en&title=Inside+Sales+Account+Rep+Analyst"
+    },
+    "R00372691": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Entry Level Technology Development Program - Full-Time AI Native Analyst - NAELFY27",
+      "job_id": "R00372691",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00372691_en&title=Entry+Level+Technology+Development+Program+-+Full-Time+AI+Native+Analyst+-+NAELFY27"
+    },
+    "14639020": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Payroll Tax Senior Analyst",
+      "job_id": "14639020",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=14639020_en&title=Payroll+Tax+Senior+Analyst"
+    },
+    "14948859": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Tech Support Analyst - Los Angeles - 6618927",
+      "job_id": "14948859",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=14948859_en&title=Tech+Support+Analyst+-+Los+Angeles+-+6618927"
+    },
+    "14985070": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Grantmaking Support Analyst",
+      "job_id": "14985070",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=14985070_en&title=Grantmaking+Support+Analyst"
+    },
+    "R00371336": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Epic Certified Resolute Hospital Billing Claims Senior Analyst",
+      "job_id": "R00371336",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00371336_en&title=Epic+Certified+Resolute+Hospital+Billing+Claims+Senior+Analyst"
+    },
+    "14948945": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Tech Support Analyst - Atlanta - 931333-69099",
+      "job_id": "14948945",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=14948945_en&title=Tech+Support+Analyst+-+Atlanta+-+931333-69099"
+    },
+    "R00358194": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Tech Support Senior Analyst - San Francisco",
+      "job_id": "R00358194",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00358194_en&title=Tech+Support+Senior+Analyst+-+San+Francisco"
+    },
+    "R00361495": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "AV Tech Support Analyst - NYC",
+      "job_id": "R00361495",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00361495_en&title=AV+Tech+Support+Analyst+-+NYC"
+    },
+    "R00333803": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Tech Support Analyst - NYC (onsite)",
+      "job_id": "R00333803",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00333803_en&title=Tech+Support+Analyst+-+NYC+%28onsite%29"
+    },
+    "R00367592": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Digital Forensics & Incident Response Specialist",
+      "job_id": "R00367592",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00367592_en&title=Digital+Forensics+%26+Incident+Response+Specialist"
+    },
+    "R00375976": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Workday Certified CLM/WSS Senior Analyst",
+      "job_id": "R00375976",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00375976_en&title=Workday+Certified+CLM%2FWSS+Senior+Analyst"
+    },
+    "R00380487": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "(Clinysis) Sunquest Information System Analyst",
+      "job_id": "R00380487",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00380487_en&title=%28Clinysis%29+Sunquest+Information+System+Analyst"
+    },
+    "R00381788": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Epic Certified Optime Anesthesia Senior Analyst",
+      "job_id": "R00381788",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00381788_en&title=Epic+Certified+Optime+Anesthesia+Senior+Analyst"
+    },
+    "14927442": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Inside Sales Opportunity Representative Sr Analyst",
+      "job_id": "14927442",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=14927442_en&title=Inside+Sales+Opportunity+Representative+Sr+Analyst"
+    },
+    "R00381833": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sales Data Analyst",
+      "job_id": "R00381833",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00381833_en&title=Sales+Data+Analyst"
+    },
+    "R00357966": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Client Transaction Services Summer Analyst - Dallas - NAELFY27",
+      "job_id": "R00357966",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00357966_en&title=Client+Transaction+Services+Summer+Analyst+-+Dallas+-+NAELFY27"
+    },
+    "R00380716": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "SAP Manufacturing & Operations Senior Analyst",
+      "job_id": "R00380716",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00380716_en&title=SAP+Manufacturing+%26+Operations+Senior+Analyst"
+    },
+    "R00373252": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Marketing Program Manager",
+      "job_id": "R00373252",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00373252_en&title=Marketing+Program+Manager"
+    },
+    "14985062": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Global Commodity Management (GCM) Project Analyst",
+      "job_id": "14985062",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=14985062_en&title=Global+Commodity+Management+%28GCM%29+Project+Analyst"
+    },
+    "R00373254": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "UX Designer",
+      "job_id": "R00373254",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00373254_en&title=UX+Designer"
+    },
+    "R00378100": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Technology Apprentice - SAP Associate - Nashville - NAELFY27",
+      "job_id": "R00378100",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00378100_en&title=Technology+Apprentice+-+SAP+Associate+-+Nashville+-+NAELFY27"
+    },
+    "R00378107": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Technology Apprentice - SAP Associate - Houston - NAELFY27",
+      "job_id": "R00378107",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00378107_en&title=Technology+Apprentice+-+SAP+Associate+-+Houston+-+NAELFY27"
+    },
+    "R00380461": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Inside Sales Opportunity Representative Analyst",
+      "job_id": "R00380461",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00380461_en&title=Inside+Sales+Opportunity+Representative+Analyst"
+    },
+    "R00377311": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "HR Service Delivery Analyst",
+      "job_id": "R00377311",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00377311_en&title=HR+Service+Delivery+Analyst"
+    },
+    "R00361731": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Designer",
+      "job_id": "R00361731",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00361731_en&title=Designer"
+    },
+    "R00367854": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Project Senior Analyst",
+      "job_id": "R00367854",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00367854_en&title=Project+Senior+Analyst"
+    },
+    "R00373836": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Technology Apprentice - Workday Associate - Nashville - NAELFY27",
+      "job_id": "R00373836",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00373836_en&title=Technology+Apprentice+-+Workday+Associate+-+Nashville+-+NAELFY27"
+    },
+    "R00374047": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Ad Sales Representative \u2013 Direct Advertiser Partner Manager",
+      "job_id": "R00374047",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00374047_en&title=Ad+Sales+Representative+%E2%80%93+Direct+Advertiser+Partner+Manager"
+    },
+    "R00374187": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Ad Sales Representative Associate - Ad Agency Partner Manager",
+      "job_id": "R00374187",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00374187_en&title=Ad+Sales+Representative+Associate+-+Ad+Agency+Partner+Manager"
+    },
+    "R00372284": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Sales Development Rep Analyst",
+      "job_id": "R00372284",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00372284_en&title=Sales+Development+Rep+Analyst"
+    },
+    "R00374926": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Advertising Account Manager",
+      "job_id": "R00374926",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00374926_en&title=Advertising+Account+Manager"
+    },
+    "R00374453": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Senior Advertising Account Manager",
+      "job_id": "R00374453",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00374453_en&title=Senior+Advertising+Account+Manager"
+    },
+    "R00374449": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Advertising Account Manager",
+      "job_id": "R00374449",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00374449_en&title=Advertising+Account+Manager"
+    },
+    "R00374456": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Senior Advertising Account Manager",
+      "job_id": "R00374456",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00374456_en&title=Senior+Advertising+Account+Manager"
+    },
+    "R00374458": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Advertising Account Manager",
+      "job_id": "R00374458",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00374458_en&title=Advertising+Account+Manager"
+    },
+    "R00374120": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Sales Development Rep Associate",
+      "job_id": "R00374120",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00374120_en&title=Sales+Development+Rep+Associate"
+    },
+    "R00366323": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Advertising Sales Representative Associate - Direct Advertiser Account Manager",
+      "job_id": "R00366323",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00366323_en&title=Advertising+Sales+Representative+Associate+-+Direct+Advertiser+Account+Manager"
+    },
+    "R00360179": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Workday Extend Senior Analyst",
+      "job_id": "R00360179",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00360179_en&title=Workday+Extend+Senior+Analyst"
+    },
+    "R00368990": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Inside Sales Account Rep Analyst",
+      "job_id": "R00368990",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00368990_en&title=Inside+Sales+Account+Rep+Analyst"
+    },
+    "R00349886": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "AI/ML Computational Science Engineer",
+      "job_id": "R00349886",
+      "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00349886_en&title=AI%2FML+Computational+Science+Engineer"
+    }
+  }
+}

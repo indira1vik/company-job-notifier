@@ -1,0 +1,1975 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "verkada"
+  },
+  "jobs": {
+    "4248001007": {
+      "first_seen": 0,
+      "posted": "2025-02-21",
+      "title": "Account Executive, Select, Austin",
+      "job_id": "4248001007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4248001007"
+    },
+    "4248006007": {
+      "first_seen": 0,
+      "posted": "2026-07-28",
+      "title": "Account Executive, Select, New York City (Mid-Market)",
+      "job_id": "4248006007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4248006007"
+    },
+    "4247993007": {
+      "first_seen": 0,
+      "posted": "2026-03-31",
+      "title": "Account Executive, Select, Phoenix",
+      "job_id": "4247993007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4247993007"
+    },
+    "4247996007": {
+      "first_seen": 0,
+      "posted": "2025-09-23",
+      "title": "Account Executive, Select, Salt Lake City (Mid-Market)",
+      "job_id": "4247996007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4247996007"
+    },
+    "4388198007": {
+      "first_seen": 0,
+      "posted": "2024-06-07",
+      "title": "Account Executive, Select, San Mateo",
+      "job_id": "4388198007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4388198007"
+    },
+    "5041521007": {
+      "first_seen": 0,
+      "posted": "2026-02-03",
+      "title": "Account Executive, Territory, Chicago",
+      "job_id": "5041521007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5041521007"
+    },
+    "5170485007": {
+      "first_seen": 0,
+      "posted": "2026-07-01",
+      "title": "Account Executive, Territory (Mid-Market)",
+      "job_id": "5170485007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5170485007"
+    },
+    "4087046007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Account Executive, Territory (Mid-Market)",
+      "job_id": "4087046007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4087046007"
+    },
+    "4135236007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Account Executive, Territory (Mid-Market)",
+      "job_id": "4135236007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4135236007"
+    },
+    "4087051007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Account Executive, Territory (Mid-Market)",
+      "job_id": "4087051007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4087051007"
+    },
+    "4134175007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Account Executive, Territory (Mid-Market)",
+      "job_id": "4134175007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4134175007"
+    },
+    "5026955007": {
+      "first_seen": 0,
+      "posted": "2026-01-22",
+      "title": "Account Executive, Territory (Mid-Market)",
+      "job_id": "5026955007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5026955007"
+    },
+    "5027198007": {
+      "first_seen": 0,
+      "posted": "2026-01-22",
+      "title": "Account Executive, Territory (Mid-Market)",
+      "job_id": "5027198007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5027198007"
+    },
+    "4103493007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Account Executive, Territory (Mid-Market)",
+      "job_id": "4103493007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4103493007"
+    },
+    "4103490007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Account Executive, Territory (Mid-Market)",
+      "job_id": "4103490007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4103490007"
+    },
+    "5320894007": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Associate Recruiter",
+      "job_id": "5320894007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5320894007"
+    },
+    "5330512007": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Associate Recruiter - Marketing",
+      "job_id": "5330512007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5330512007"
+    },
+    "4595354007": {
+      "first_seen": 0,
+      "posted": "2024-12-03",
+      "title": "Associate Solutions Engineering Program Manager",
+      "job_id": "4595354007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4595354007"
+    },
+    "5296748007": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Backend Engineer - Connectivity",
+      "job_id": "5296748007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5296748007"
+    },
+    "5210813007": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Backend Software Engineering Intern 2027",
+      "job_id": "5210813007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007"
+    },
+    "5280545007": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Backend Software Engineer - University Graduate 2027",
+      "job_id": "5280545007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007"
+    },
+    "5313409007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Business Recruiter, R4R",
+      "job_id": "5313409007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5313409007"
+    },
+    "5173135007": {
+      "first_seen": 0,
+      "posted": "2026-06-24",
+      "title": "Business Systems - Product Manager",
+      "job_id": "5173135007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5173135007"
+    },
+    "5294459007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Channel Development Manager, State Government - East",
+      "job_id": "5294459007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5294459007"
+    },
+    "5280624007": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Channel Marketing Associate",
+      "job_id": "5280624007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5280624007"
+    },
+    "5278618007": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Channel Sales Manager, Los Angeles",
+      "job_id": "5278618007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5278618007"
+    },
+    "5106588007": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Channel Sales Manager, Ohio Valley",
+      "job_id": "5106588007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5106588007"
+    },
+    "5106586007": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Channel Sales Manager, Ohio Valley",
+      "job_id": "5106586007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5106586007"
+    },
+    "5271745007": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Channel Solutions Engineer",
+      "job_id": "5271745007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5271745007"
+    },
+    "5271734007": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Channel Solutions Engineer",
+      "job_id": "5271734007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5271734007"
+    },
+    "5272647007": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Channel Solutions Engineer",
+      "job_id": "5272647007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5272647007"
+    },
+    "5188795007": {
+      "first_seen": 0,
+      "posted": "2026-08-04",
+      "title": "Channel Solutions Engineer",
+      "job_id": "5188795007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5188795007"
+    },
+    "5271742007": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Channel Solutions Engineer",
+      "job_id": "5271742007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5271742007"
+    },
+    "5142130007": {
+      "first_seen": 0,
+      "posted": "2026-05-19",
+      "title": "Communications Manager",
+      "job_id": "5142130007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5142130007"
+    },
+    "5317720007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Creative Producer",
+      "job_id": "5317720007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5317720007"
+    },
+    "5219108007": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Customer Operations & Logistics Coordinator, Salt Lake City",
+      "job_id": "5219108007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5219108007"
+    },
+    "5191759007": {
+      "first_seen": 0,
+      "posted": "2026-07-21",
+      "title": "Customer Operations & Logistics Coordinator, Tampa",
+      "job_id": "5191759007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5191759007"
+    },
+    "5317243007": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Customer Success Manager \u2013 Federal Executive Protection and Residential Security",
+      "job_id": "5317243007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5317243007"
+    },
+    "5226746007": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Dec 2026 Grads: Sales Development Representative (AAE), Salt Lake City",
+      "job_id": "5226746007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5226746007"
+    },
+    "5138265007": {
+      "first_seen": 0,
+      "posted": "2026-05-14",
+      "title": "Director, Global Enterprise Accounts",
+      "job_id": "5138265007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5138265007"
+    },
+    "5081188007": {
+      "first_seen": 0,
+      "posted": "2026-03-20",
+      "title": "Director of Firmware Engineering, Cameras",
+      "job_id": "5081188007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5081188007"
+    },
+    "5221556007": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Director of Sales - NYC",
+      "job_id": "5221556007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5221556007"
+    },
+    "5328608007": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director of Sales - SLC SLED",
+      "job_id": "5328608007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5328608007"
+    },
+    "5279827007": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Director/Senior Manager, Government Affairs",
+      "job_id": "5279827007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5279827007"
+    },
+    "5242253007": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Embedded Engineering Manager - Storage Systems",
+      "job_id": "5242253007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5242253007"
+    },
+    "5230322007": {
+      "first_seen": 0,
+      "posted": "2026-09-03",
+      "title": "Embedded Engineer - Streaming",
+      "job_id": "5230322007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5230322007"
+    },
+    "4129347007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Embedded Linux Security Engineer",
+      "job_id": "4129347007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4129347007"
+    },
+    "5319199007": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Embedded Software Engineer - Access Control",
+      "job_id": "5319199007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5319199007"
+    },
+    "5194716007": {
+      "first_seen": 0,
+      "posted": "2026-07-23",
+      "title": "Embedded Software Engineer, Access Control",
+      "job_id": "5194716007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5194716007"
+    },
+    "5211595007": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Embedded Software Engineering Intern 2027",
+      "job_id": "5211595007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007"
+    },
+    "5298961007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Embedded Software Engineer - University Graduate 2027",
+      "job_id": "5298961007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007"
+    },
+    "5233101007": {
+      "first_seen": 0,
+      "posted": "2026-09-08",
+      "title": "Embedded UI Engineer",
+      "job_id": "5233101007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5233101007"
+    },
+    "5302614007": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Engineering Manager, Access Control",
+      "job_id": "5302614007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5302614007"
+    },
+    "5279815007": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Engineering Manager \u2013 Camera Firmware Platform",
+      "job_id": "5279815007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5279815007"
+    },
+    "5322111007": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Engineering Manager, Core Licensing & Devices",
+      "job_id": "5322111007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5322111007"
+    },
+    "5313915007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Engineering Manager, Maps",
+      "job_id": "5313915007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5313915007"
+    },
+    "5302573007": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Engineering Manager, Mobile Platform",
+      "job_id": "5302573007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5302573007"
+    },
+    "5145739007": {
+      "first_seen": 0,
+      "posted": "2026-05-22",
+      "title": "Engineering Manager - Storage Systems",
+      "job_id": "5145739007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5145739007"
+    },
+    "5309874007": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Enterprise Account Executive (Dallas/Austin - Higher Education)",
+      "job_id": "5309874007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5309874007"
+    },
+    "5282307007": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Enterprise Account Executive (Dallas-Fort Worth - Education)",
+      "job_id": "5282307007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5282307007"
+    },
+    "5309878007": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Enterprise Account Executive (Houston - Higher Education)",
+      "job_id": "5309878007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5309878007"
+    },
+    "5283736007": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Enterprise Account Executive (Houston - Local Government)",
+      "job_id": "5283736007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5283736007"
+    },
+    "5170725007": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Enterprise Account Executive (New Jersey - Muni)",
+      "job_id": "5170725007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5170725007"
+    },
+    "5156789007": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Enterprise Account Executive (New York City - Muni)",
+      "job_id": "5156789007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5156789007"
+    },
+    "5283729007": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Enterprise Account Executive (Northern CA - Local Government)",
+      "job_id": "5283729007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5283729007"
+    },
+    "5245706007": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Enterprise Account Executive (PA - LED)",
+      "job_id": "5245706007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5245706007"
+    },
+    "5312102007": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Enterprise Account Executive (Phoenix - LED)",
+      "job_id": "5312102007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5312102007"
+    },
+    "5309868007": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Enterprise Account Executive (Rio Grande Valley - LED)",
+      "job_id": "5309868007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5309868007"
+    },
+    "5315181007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Enterprise Account Executive (San Francisco Bay Area)",
+      "job_id": "5315181007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5315181007"
+    },
+    "5309862007": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Enterprise Account Executive (Southern California - Higher Education)",
+      "job_id": "5309862007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5309862007"
+    },
+    "5199658007": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Enterprise Account Executive (St. Louis - Corporate)",
+      "job_id": "5199658007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5199658007"
+    },
+    "5210779007": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Enterprise Account Executive (Virginia - ED)",
+      "job_id": "5210779007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5210779007"
+    },
+    "4140679007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Enterprise Development Representative",
+      "job_id": "4140679007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4140679007"
+    },
+    "5226332007": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Enterprise Development Representative (December 2026 Grads)",
+      "job_id": "5226332007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5226332007"
+    },
+    "5029695007": {
+      "first_seen": 0,
+      "posted": "2026-01-23",
+      "title": "Enterprise Sales Account Executive,  State - VA, WV, NC",
+      "job_id": "5029695007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5029695007"
+    },
+    "5327549007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Enterprise Sales Development Manager",
+      "job_id": "5327549007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5327549007"
+    },
+    "5035168007": {
+      "first_seen": 0,
+      "posted": "2026-01-27",
+      "title": "Enterprise Sales Enablement Manager",
+      "job_id": "5035168007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5035168007"
+    },
+    "4733685007": {
+      "first_seen": 0,
+      "posted": "2025-05-14",
+      "title": "Enterprise Sales Enablement Manager",
+      "job_id": "4733685007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4733685007"
+    },
+    "4669998007": {
+      "first_seen": 0,
+      "posted": "2026-03-26",
+      "title": "Enterprise Solutions Engineer, Central Corp",
+      "job_id": "4669998007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4669998007"
+    },
+    "5213832007": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Enterprise Solutions Engineering Manager, US East",
+      "job_id": "5213832007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5213832007"
+    },
+    "5329463007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Enterprise Solutions Engineer, Muni",
+      "job_id": "5329463007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329463007"
+    },
+    "5271481007": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Enterprise Solutions Engineer, State/Local",
+      "job_id": "5271481007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5271481007"
+    },
+    "5270698007": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Enterprise Solutions Engineer, State/Local",
+      "job_id": "5270698007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5270698007"
+    },
+    "5268529007": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Executive Assistant, NYC",
+      "job_id": "5268529007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5268529007"
+    },
+    "5198695007": {
+      "first_seen": 0,
+      "posted": "2026-07-29",
+      "title": "Federal Enterprise Account Executive",
+      "job_id": "5198695007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5198695007"
+    },
+    "5259049007": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Federal Enterprise Account Executive (U.S. Navy)",
+      "job_id": "5259049007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5259049007"
+    },
+    "5259963007": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Federal Enterprise Account Executive  (Veteran Affairs)",
+      "job_id": "5259963007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5259963007"
+    },
+    "5275655007": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Federal Solutions Engineer, West Coast",
+      "job_id": "5275655007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5275655007"
+    },
+    "5273877007": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Firmware Release & Test Automation Engineer",
+      "job_id": "5273877007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5273877007"
+    },
+    "5210942007": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Frontend Software Engineering Intern 2027",
+      "job_id": "5210942007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007"
+    },
+    "5101666007": {
+      "first_seen": 0,
+      "posted": "2026-04-08",
+      "title": "Full Stack Engineer, Business Systems",
+      "job_id": "5101666007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5101666007"
+    },
+    "4128860007": {
+      "first_seen": 0,
+      "posted": "2023-11-03",
+      "title": "Global Enterprise Account Executive",
+      "job_id": "4128860007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4128860007"
+    },
+    "4140713007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Global Solutions Engineer",
+      "job_id": "4140713007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4140713007"
+    },
+    "5293617007": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Global Sourcing Manager",
+      "job_id": "5293617007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5293617007"
+    },
+    "4128344007": {
+      "first_seen": 0,
+      "posted": "2023-11-12",
+      "title": "Global Sourcing - Masters Program",
+      "job_id": "4128344007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4128344007"
+    },
+    "5316547007": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "GRC Engineer",
+      "job_id": "5316547007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5316547007"
+    },
+    "5268917007": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Group Product Manager, Video Platform",
+      "job_id": "5268917007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5268917007"
+    },
+    "5068617007": {
+      "first_seen": 0,
+      "posted": "2026-03-03",
+      "title": "Growth Manager",
+      "job_id": "5068617007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5068617007"
+    },
+    "5255690007": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Growth Marketing Manager, Organic & Conversion",
+      "job_id": "5255690007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5255690007"
+    },
+    "5255724007": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Growth Marketing Manager, Upper Funnel",
+      "job_id": "5255724007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5255724007"
+    },
+    "5321096007": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Hardware Engineer",
+      "job_id": "5321096007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5321096007"
+    },
+    "4207342007": {
+      "first_seen": 0,
+      "posted": "2024-01-19",
+      "title": "Hardware Engineering Program Manager",
+      "job_id": "4207342007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4207342007"
+    },
+    "5018852007": {
+      "first_seen": 0,
+      "posted": "2026-01-21",
+      "title": "Head of Marketing Operations",
+      "job_id": "5018852007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5018852007"
+    },
+    "5275159007": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "IT Engineer",
+      "job_id": "5275159007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5275159007"
+    },
+    "5177232007": {
+      "first_seen": 0,
+      "posted": "2026-06-30",
+      "title": "Lead Embedded Linux Engineer - Intercom",
+      "job_id": "5177232007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5177232007"
+    },
+    "5146680007": {
+      "first_seen": 0,
+      "posted": "2026-06-08",
+      "title": "Lead Identity Engineer",
+      "job_id": "5146680007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5146680007"
+    },
+    "5114867007": {
+      "first_seen": 0,
+      "posted": "2026-04-20",
+      "title": "Lead Product Designer",
+      "job_id": "5114867007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5114867007"
+    },
+    "5222017007": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Lead Product Manager, Access Management",
+      "job_id": "5222017007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5222017007"
+    },
+    "5252633007": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Lead Product Manager, Connectivity / Gateways",
+      "job_id": "5252633007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5252633007"
+    },
+    "5273995007": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Lead Product Manager, Intercom Calling",
+      "job_id": "5273995007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5273995007"
+    },
+    "4987436007": {
+      "first_seen": 0,
+      "posted": "2025-12-03",
+      "title": "Lead Product Manager, New Alarms Product",
+      "job_id": "4987436007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4987436007"
+    },
+    "5205130007": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Lead Product Manager, Perimeter & Intrusion Security",
+      "job_id": "5205130007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5205130007"
+    },
+    "5255988007": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Lead Product Manager, Security Trailers",
+      "job_id": "5255988007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5255988007"
+    },
+    "5176478007": {
+      "first_seen": 0,
+      "posted": "2026-10-11",
+      "title": "Lead Product Manager, Users & Permissions",
+      "job_id": "5176478007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5176478007"
+    },
+    "5268914007": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Lead Product Manager, Video Platform",
+      "job_id": "5268914007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5268914007"
+    },
+    "5304249007": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Litigation Paralegal",
+      "job_id": "5304249007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5304249007"
+    },
+    "5224027007": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Localization Manager",
+      "job_id": "5224027007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5224027007"
+    },
+    "5319191007": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Manager, Finance Operations",
+      "job_id": "5319191007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5319191007"
+    },
+    "5326396007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Manager, Pricing & Commercial Operations",
+      "job_id": "5326396007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326396007"
+    },
+    "5326397007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Manager, Pricing & Commercial Operations",
+      "job_id": "5326397007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326397007"
+    },
+    "4144772007": {
+      "first_seen": 0,
+      "posted": "2023-11-15",
+      "title": "Marketing (Sales) Development Representative",
+      "job_id": "4144772007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4144772007"
+    },
+    "5275090007": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "MBA Full-Time Hire - Product",
+      "job_id": "5275090007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5275090007"
+    },
+    "5275094007": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "MBA Full-Time Hire - Product Marketing",
+      "job_id": "5275094007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5275094007"
+    },
+    "5275057007": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "MBA Full-Time Hire - Sales Strategy & Operations",
+      "job_id": "5275057007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5275057007"
+    },
+    "5275085007": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "MBA Full-Time Hire - Strategic Finance & Business Operations",
+      "job_id": "5275085007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5275085007"
+    },
+    "5219131007": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Mobile Software Engineering Intern 2027",
+      "job_id": "5219131007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007"
+    },
+    "5326318007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Office Coordinator, Atlanta (Fixed-Term/ Part-Time)",
+      "job_id": "5326318007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326318007"
+    },
+    "5326322007": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Office Coordinator, Chicago (Fixed-Term/ Part-Time)",
+      "job_id": "5326322007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326322007"
+    },
+    "5323762007": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "People Partner, Builders (EPD)",
+      "job_id": "5323762007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5323762007"
+    },
+    "5292895007": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Physical Security Operations, Senior Manager",
+      "job_id": "5292895007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5292895007"
+    },
+    "5193888007": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Product Designer",
+      "job_id": "5193888007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5193888007"
+    },
+    "5230236007": {
+      "first_seen": 0,
+      "posted": "2026-09-03",
+      "title": "Product Design Mechanical Engineer",
+      "job_id": "5230236007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5230236007"
+    },
+    "5326620007": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Product Design Mechanical Engineer (Summer Co-op)",
+      "job_id": "5326620007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007"
+    },
+    "5235933007": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Product Growth Manager, Access Control",
+      "job_id": "5235933007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5235933007"
+    },
+    "5228832007": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Product Manager, Partner Commerce & Ecosystem",
+      "job_id": "5228832007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5228832007"
+    },
+    "5255097007": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Product Marketing Manager, Solutions",
+      "job_id": "5255097007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5255097007"
+    },
+    "5233774007": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Product Marketing Manager, Workplace",
+      "job_id": "5233774007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5233774007"
+    },
+    "4949035007": {
+      "first_seen": 0,
+      "posted": "2025-10-17",
+      "title": "Project Architect, Global Services",
+      "job_id": "4949035007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4949035007"
+    },
+    "5287753007": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Recruiter",
+      "job_id": "5287753007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5287753007"
+    },
+    "5294939007": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Recruiting Program Coordinator",
+      "job_id": "5294939007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5294939007"
+    },
+    "5329515007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Regional Field Marketing Manager, Central",
+      "job_id": "5329515007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329515007"
+    },
+    "5315245007": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Regional Field Marketing Manager, Central",
+      "job_id": "5315245007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5315245007"
+    },
+    "5329492007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Regional Field Marketing Manager, East",
+      "job_id": "5329492007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329492007"
+    },
+    "5329495007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Regional Field Marketing Manager, East",
+      "job_id": "5329495007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329495007"
+    },
+    "5329502007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Regional Field Marketing Manager, East",
+      "job_id": "5329502007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329502007"
+    },
+    "5329499007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Regional Field Marketing Manager, East",
+      "job_id": "5329499007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329499007"
+    },
+    "5281762007": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Regional Sales Director, Enterprise - Muni",
+      "job_id": "5281762007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5281762007"
+    },
+    "5299023007": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Regional Sales Director (Southern California - Education)",
+      "job_id": "5299023007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5299023007"
+    },
+    "5226852007": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Regional Sales Manager, Mid-Market, Atlanta",
+      "job_id": "5226852007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5226852007"
+    },
+    "5226851007": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Regional Sales Manager, Mid-Market, Austin",
+      "job_id": "5226851007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5226851007"
+    },
+    "5298284007": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Regional Sales Manager, Mid-Market, Philadelphia",
+      "job_id": "5298284007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5298284007"
+    },
+    "5277555007": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Regional Sales Manager, Mid-Market, Tampa",
+      "job_id": "5277555007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5277555007"
+    },
+    "5287286007": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Regional Vice President,  Central - Education",
+      "job_id": "5287286007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5287286007"
+    },
+    "5300741007": {
+      "first_seen": 0,
+      "posted": "2026-11-21",
+      "title": "Reliability Engineering and Quality Manager",
+      "job_id": "5300741007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5300741007"
+    },
+    "5267002007": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Researcher, Customer Experience",
+      "job_id": "5267002007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5267002007"
+    },
+    "5140198007": {
+      "first_seen": 0,
+      "posted": "2026-05-18",
+      "title": "Sales Compensation Manager",
+      "job_id": "5140198007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5140198007"
+    },
+    "5313274007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Sales Data Associate",
+      "job_id": "5313274007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5313274007"
+    },
+    "4086535007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Sales Development Representative (AAE), Bay Area",
+      "job_id": "4086535007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4086535007"
+    },
+    "4135267007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Sales Development Representative (AAE), Phoenix",
+      "job_id": "4135267007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4135267007"
+    },
+    "4087170007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Sales Development Representative (AAE), Salt Lake City",
+      "job_id": "4087170007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4087170007"
+    },
+    "4086576007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Sales Strategy and Operations Associate",
+      "job_id": "4086576007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4086576007"
+    },
+    "5291267007": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Sales Strategy and Operations | Channel Programs Specialist",
+      "job_id": "5291267007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5291267007"
+    },
+    "5216322007": {
+      "first_seen": 0,
+      "posted": "2026-08-20",
+      "title": "Sales Strategy and Operations Division Lead",
+      "job_id": "5216322007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5216322007"
+    },
+    "5158264007": {
+      "first_seen": 0,
+      "posted": "2026-06-08",
+      "title": "Sales Strategy & Operations Renewals Associate (Sr)",
+      "job_id": "5158264007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5158264007"
+    },
+    "5267870007": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Sales Strategy & Operations (Sr.) Associate, Enterprise",
+      "job_id": "5267870007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5267870007"
+    },
+    "5213881007": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Security Software Engineering Intern 2027",
+      "job_id": "5213881007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007"
+    },
+    "5254679007": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Senior Android Engineer - Mobile Platform & Systems",
+      "job_id": "5254679007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5254679007"
+    },
+    "5274927007": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Senior Associate, Pricing & Commercial Operations",
+      "job_id": "5274927007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5274927007"
+    },
+    "5265168007": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Senior Associate, Pricing & Commercial Operations",
+      "job_id": "5265168007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5265168007"
+    },
+    "5313912007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Backend Engineer",
+      "job_id": "5313912007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5313912007"
+    },
+    "5273882007": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Senior Backend Engineer - Access Control",
+      "job_id": "5273882007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5273882007"
+    },
+    "4128700007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Senior Backend Engineer - Alerts and Operations",
+      "job_id": "4128700007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4128700007"
+    },
+    "5313907007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Backend Engineer - Device Platform",
+      "job_id": "5313907007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5313907007"
+    },
+    "5313913007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Backend Engineer - Intercom",
+      "job_id": "5313913007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5313913007"
+    },
+    "5119684007": {
+      "first_seen": 0,
+      "posted": "2026-04-23",
+      "title": "Senior Backend Engineer - Virtual Guard",
+      "job_id": "5119684007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5119684007"
+    },
+    "5120808007": {
+      "first_seen": 0,
+      "posted": "2026-04-24",
+      "title": "Senior Backend Software Engineer - Workplace Products",
+      "job_id": "5120808007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5120808007"
+    },
+    "5170948007": {
+      "first_seen": 0,
+      "posted": "2026-07-21",
+      "title": "Senior Director/ VP, People Operations",
+      "job_id": "5170948007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5170948007"
+    },
+    "5029602007": {
+      "first_seen": 0,
+      "posted": "2026-01-28",
+      "title": "Senior Embedded Engineer - Camera Firmware",
+      "job_id": "5029602007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5029602007"
+    },
+    "5242766007": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Senior Embedded Engineer - Camera Platform",
+      "job_id": "5242766007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5242766007"
+    },
+    "4261270007": {
+      "first_seen": 0,
+      "posted": "2024-02-21",
+      "title": "Senior Embedded Engineer - Cameras BSP",
+      "job_id": "4261270007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4261270007"
+    },
+    "5161397007": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Senior Embedded Engineer - Command Connector",
+      "job_id": "5161397007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5161397007"
+    },
+    "5304458007": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Senior Embedded Engineer - Intercom",
+      "job_id": "5304458007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5304458007"
+    },
+    "5149616007": {
+      "first_seen": 0,
+      "posted": "2026-05-29",
+      "title": "Senior Embedded Linux Engineer",
+      "job_id": "5149616007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5149616007"
+    },
+    "5209588007": {
+      "first_seen": 0,
+      "posted": "2026-08-11",
+      "title": "Senior Embedded Software Engineer - Connectivity",
+      "job_id": "5209588007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5209588007"
+    },
+    "5313908007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Frontend Engineer - Access Control",
+      "job_id": "5313908007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5313908007"
+    },
+    "5146916007": {
+      "first_seen": 0,
+      "posted": "2026-05-26",
+      "title": "Senior Frontend Engineer, Business Systems",
+      "job_id": "5146916007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5146916007"
+    },
+    "5287692007": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Frontend Engineer - Fleet Management",
+      "job_id": "5287692007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5287692007"
+    },
+    "5313909007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Frontend Engineer - Web Platform",
+      "job_id": "5313909007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5313909007"
+    },
+    "4204378007": {
+      "first_seen": 0,
+      "posted": "2024-01-17",
+      "title": "Senior Frontend Engineer - Workplace",
+      "job_id": "4204378007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4204378007"
+    },
+    "5262815007": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Senior Growth Manager, New Products",
+      "job_id": "5262815007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5262815007"
+    },
+    "5261383007": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Senior Growth Marketing Manager, Organic and Conversion",
+      "job_id": "5261383007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5261383007"
+    },
+    "5260590007": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Senior Growth Marketing Manager, Upper Funnel",
+      "job_id": "5260590007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5260590007"
+    },
+    "5302088007": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior iOS Engineer",
+      "job_id": "5302088007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5302088007"
+    },
+    "5290383007": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Senior Manager - Imaging Systems",
+      "job_id": "5290383007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5290383007"
+    },
+    "4714156007": {
+      "first_seen": 0,
+      "posted": "2025-04-21",
+      "title": "Senior Marketing Operations Manager",
+      "job_id": "4714156007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4714156007"
+    },
+    "5186731007": {
+      "first_seen": 0,
+      "posted": "2026-07-14",
+      "title": "Senior People Business Partner, Sales",
+      "job_id": "5186731007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5186731007"
+    },
+    "5082756007": {
+      "first_seen": 0,
+      "posted": "2026-03-18",
+      "title": "Senior Product Counsel",
+      "job_id": "5082756007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5082756007"
+    },
+    "5082376007": {
+      "first_seen": 0,
+      "posted": "2026-03-18",
+      "title": "Senior Product Counsel",
+      "job_id": "5082376007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5082376007"
+    },
+    "5193871007": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Senior Product Designer",
+      "job_id": "5193871007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5193871007"
+    },
+    "5222016007": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Senior Product Manager, Access Management",
+      "job_id": "5222016007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5222016007"
+    },
+    "5273993007": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Senior Product Manager, Intercom Calling",
+      "job_id": "5273993007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5273993007"
+    },
+    "5150337007": {
+      "first_seen": 0,
+      "posted": "2026-05-29",
+      "title": "Senior Product Marketing Manager, Privacy and Data Security",
+      "job_id": "5150337007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5150337007"
+    },
+    "5255170007": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Senior Product Marketing Manager, Solutions",
+      "job_id": "5255170007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5255170007"
+    },
+    "5297293007": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Senior Project Engineer, Global Services",
+      "job_id": "5297293007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5297293007"
+    },
+    "4980976007": {
+      "first_seen": 0,
+      "posted": "2025-11-18",
+      "title": "Senior Recruiter",
+      "job_id": "4980976007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4980976007"
+    },
+    "5302824007": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Recruiter - Marketing",
+      "job_id": "5302824007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5302824007"
+    },
+    "5329513007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Regional Field Marketing Manager, Central",
+      "job_id": "5329513007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329513007"
+    },
+    "5315246007": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Regional Field Marketing Manager, Central",
+      "job_id": "5315246007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5315246007"
+    },
+    "5085013007": {
+      "first_seen": 0,
+      "posted": "2026-03-19",
+      "title": "Senior Regional Field Marketing Manager, East",
+      "job_id": "5085013007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5085013007"
+    },
+    "5329485007": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Regional Field Marketing Manager, East",
+      "job_id": "5329485007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329485007"
+    },
+    "5082442007": {
+      "first_seen": 0,
+      "posted": "2026-03-19",
+      "title": "Senior Regional Field Marketing Manager, East",
+      "job_id": "5082442007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5082442007"
+    },
+    "5085014007": {
+      "first_seen": 0,
+      "posted": "2026-03-19",
+      "title": "Senior Regional Field Marketing Manager, East",
+      "job_id": "5085014007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5085014007"
+    },
+    "5281932007": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Sales Recruiter, Early Careers",
+      "job_id": "5281932007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5281932007"
+    },
+    "5119627007": {
+      "first_seen": 0,
+      "posted": "2026-04-23",
+      "title": "Senior Software Engineer - Alarms",
+      "job_id": "5119627007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5119627007"
+    },
+    "5247433007": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Senior Software Engineer, Business Systems",
+      "job_id": "5247433007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5247433007"
+    },
+    "5264711007": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Software Engineer, Business Systems - Data Trust",
+      "job_id": "5264711007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5264711007"
+    },
+    "5264710007": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Senior Software Engineer, Business Systems - GTM",
+      "job_id": "5264710007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5264710007"
+    },
+    "4128752007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Senior Software Engineer - C++",
+      "job_id": "4128752007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4128752007"
+    },
+    "5161396007": {
+      "first_seen": 0,
+      "posted": "2026-06-10",
+      "title": "Senior Software Engineer - Command Connector",
+      "job_id": "5161396007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5161396007"
+    },
+    "5273085007": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Senior Software Engineer - Computer Vision",
+      "job_id": "5273085007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5273085007"
+    },
+    "5215882007": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Senior Software Engineer, Data Platform",
+      "job_id": "5215882007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5215882007"
+    },
+    "4525665007": {
+      "first_seen": 0,
+      "posted": "2024-09-24",
+      "title": "Senior Software Engineer, Growth Engineering (Applied AI)",
+      "job_id": "4525665007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4525665007"
+    },
+    "5083834007": {
+      "first_seen": 0,
+      "posted": "2026-03-19",
+      "title": "Senior Software Engineer in Test (SDET), Cameras",
+      "job_id": "5083834007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5083834007"
+    },
+    "5066093007": {
+      "first_seen": 0,
+      "posted": "2026-03-02",
+      "title": "Senior Software Engineer \u2013 Storage Systems",
+      "job_id": "5066093007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5066093007"
+    },
+    "4403839007": {
+      "first_seen": 0,
+      "posted": "2024-06-10",
+      "title": "Senior Solutions Engineering Recruiter",
+      "job_id": "4403839007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4403839007"
+    },
+    "5270787007": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Senior/Staff Software Engineer, Developer AI",
+      "job_id": "5270787007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5270787007"
+    },
+    "5074111007": {
+      "first_seen": 0,
+      "posted": "2026-03-09",
+      "title": "Senior-Staff Software Engineer, Engineering Productivity",
+      "job_id": "5074111007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5074111007"
+    },
+    "5220950007": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Senior/Staff Software Engineer, Platform Infrastructure",
+      "job_id": "5220950007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5220950007"
+    },
+    "5265619007": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Senior-Staff Software Engineer, Tooling",
+      "job_id": "5265619007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5265619007"
+    },
+    "4128785007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Senior Systems Engineer - Camera Platform",
+      "job_id": "4128785007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4128785007"
+    },
+    "5195862007": {
+      "first_seen": 0,
+      "posted": "2026-07-29",
+      "title": "Senior Systems Engineer - Streaming",
+      "job_id": "5195862007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5195862007"
+    },
+    "5267859007": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Senior Technical Recruiter - Product",
+      "job_id": "5267859007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5267859007"
+    },
+    "4997665007": {
+      "first_seen": 0,
+      "posted": "2025-12-15",
+      "title": "Senior Technical Support Engineer",
+      "job_id": "4997665007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4997665007"
+    },
+    "5082745007": {
+      "first_seen": 0,
+      "posted": "2026-04-23",
+      "title": "Senior Test Engineer \u2013 Alarms",
+      "job_id": "5082745007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5082745007"
+    },
+    "5308765007": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Senior Workplace Operations Manager",
+      "job_id": "5308765007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5308765007"
+    },
+    "5283655007": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Software Engineer, Cloud Infrastructure",
+      "job_id": "5283655007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5283655007"
+    },
+    "4129304007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Software Engineer - Data Platform",
+      "job_id": "4129304007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4129304007"
+    },
+    "4134234007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Software Engineer - Imaging Systems",
+      "job_id": "4134234007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4134234007"
+    },
+    "5209473007": {
+      "first_seen": 0,
+      "posted": "2026-08-11",
+      "title": "Software Engineering Manager - Alarms",
+      "job_id": "5209473007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5209473007"
+    },
+    "5087511007": {
+      "first_seen": 0,
+      "posted": "2026-04-14",
+      "title": "Software Engineering Manager - Intercom",
+      "job_id": "5087511007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5087511007"
+    },
+    "5022552007": {
+      "first_seen": 0,
+      "posted": "2026-04-28",
+      "title": "Software Engineering Manager - Search",
+      "job_id": "5022552007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5022552007"
+    },
+    "4759062007": {
+      "first_seen": 0,
+      "posted": "2025-06-09",
+      "title": "Software Engineer, Platform Infrastructure",
+      "job_id": "4759062007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4759062007"
+    },
+    "4087164007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Solutions Engineer",
+      "job_id": "4087164007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4087164007"
+    },
+    "5253735007": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Solutions Engineering Manager, Select & Territory",
+      "job_id": "5253735007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5253735007"
+    },
+    "5238218007": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Solutions Engineering Manager, Select & Territory",
+      "job_id": "5238218007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5238218007"
+    },
+    "4185105007": {
+      "first_seen": 0,
+      "posted": "2024-03-19",
+      "title": "Solutions Engineering Manager, Select & Territory",
+      "job_id": "4185105007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4185105007"
+    },
+    "5116424007": {
+      "first_seen": 0,
+      "posted": "2026-04-23",
+      "title": "Sr. Analyst Business Systems",
+      "job_id": "5116424007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5116424007"
+    },
+    "5308613007": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "(Sr) Associate / Manager, Corporate Finance - Capital Markets",
+      "job_id": "5308613007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5308613007"
+    },
+    "5231662007": {
+      "first_seen": 0,
+      "posted": "2026-09-08",
+      "title": "(Sr) Associate / Manager, Strategic Finance & Business Operations",
+      "job_id": "5231662007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5231662007"
+    },
+    "5113097007": {
+      "first_seen": 0,
+      "posted": "2026-04-17",
+      "title": "Sr. Channel Enablement Program Manager",
+      "job_id": "5113097007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5113097007"
+    },
+    "5299092007": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Sr. Manager Mid Market Field Enablement",
+      "job_id": "5299092007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5299092007"
+    },
+    "5120893007": {
+      "first_seen": 0,
+      "posted": "2026-04-24",
+      "title": "Sr. Product Marketing Manager / Lead Product Marketing Manager, Alarms",
+      "job_id": "5120893007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5120893007"
+    },
+    "5154370007": {
+      "first_seen": 0,
+      "posted": "2026-06-03",
+      "title": "Staff Backend Engineer - Device Security",
+      "job_id": "5154370007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5154370007"
+    },
+    "5313910007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Staff Backend Engineer - Licensing & Revenue Platform",
+      "job_id": "5313910007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5313910007"
+    },
+    "4128603007": {
+      "first_seen": 0,
+      "posted": "2023-11-10",
+      "title": "Staff Backend Engineer - Streaming",
+      "job_id": "4128603007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4128603007"
+    },
+    "4548335007": {
+      "first_seen": 0,
+      "posted": "2024-10-23",
+      "title": "Staff Embedded Engineer - Intercom",
+      "job_id": "4548335007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4548335007"
+    },
+    "5233100007": {
+      "first_seen": 0,
+      "posted": "2026-09-08",
+      "title": "Staff Frontend Engineer - Design Systems",
+      "job_id": "5233100007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5233100007"
+    },
+    "5313911007": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Staff Frontend Engineer - Mapping & Spatial Platform",
+      "job_id": "5313911007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5313911007"
+    },
+    "5087065007": {
+      "first_seen": 0,
+      "posted": "2026-03-23",
+      "title": "Staff Recruiter",
+      "job_id": "5087065007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5087065007"
+    },
+    "5167601007": {
+      "first_seen": 0,
+      "posted": "2026-06-18",
+      "title": "Staff+ Security Engineer, Core Command",
+      "job_id": "5167601007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5167601007"
+    },
+    "5141647007": {
+      "first_seen": 0,
+      "posted": "2026-05-19",
+      "title": "Staff+ Security Engineer, IT and Corporate Security",
+      "job_id": "5141647007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5141647007"
+    },
+    "5167607007": {
+      "first_seen": 0,
+      "posted": "2026-06-18",
+      "title": "Staff+ Security Engineer, Product Security",
+      "job_id": "5167607007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5167607007"
+    },
+    "5143763007": {
+      "first_seen": 0,
+      "posted": "2026-05-21",
+      "title": "Staff Software Engineer - Data Protection",
+      "job_id": "5143763007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5143763007"
+    },
+    "5143766007": {
+      "first_seen": 0,
+      "posted": "2026-05-21",
+      "title": "Staff Software Engineer - Detection and Response Platform",
+      "job_id": "5143766007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5143766007"
+    },
+    "5227954007": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Staff Software Engineer, Identity & Access Management Platform",
+      "job_id": "5227954007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5227954007"
+    },
+    "5226046007": {
+      "first_seen": 0,
+      "posted": "2026-08-30",
+      "title": "Staff+ Software Engineer, Security",
+      "job_id": "5226046007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5226046007"
+    },
+    "5253495007": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Staff Technical Recruiter",
+      "job_id": "5253495007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5253495007"
+    },
+    "5321594007": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Staff Technical Recruiter",
+      "job_id": "5321594007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5321594007"
+    },
+    "5199808007": {
+      "first_seen": 0,
+      "posted": "2026-08-05",
+      "title": "State Enterprise Account Executive - MD, PA, DE",
+      "job_id": "5199808007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5199808007"
+    },
+    "5152703007": {
+      "first_seen": 0,
+      "posted": "2026-06-02",
+      "title": "State Enterprise Account Executive - VA, WV, NC",
+      "job_id": "5152703007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5152703007"
+    },
+    "5140952007": {
+      "first_seen": 0,
+      "posted": "2026-05-19",
+      "title": "Stock Administrator",
+      "job_id": "5140952007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5140952007"
+    },
+    "5277593007": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Strategic Sourcing Manager",
+      "job_id": "5277593007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5277593007"
+    },
+    "5225570007": {
+      "first_seen": 0,
+      "posted": "2026-08-31",
+      "title": "Technical Content Delivery Manager",
+      "job_id": "5225570007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5225570007"
+    },
+    "5063200007": {
+      "first_seen": 0,
+      "posted": "2026-02-26",
+      "title": "Technical Support Engineer",
+      "job_id": "5063200007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5063200007"
+    },
+    "5056164007": {
+      "first_seen": 0,
+      "posted": "2026-09-08",
+      "title": "Technical Support Engineering Intern - Spring 2027",
+      "job_id": "5056164007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5056164007"
+    },
+    "5144834007": {
+      "first_seen": 0,
+      "posted": "2026-05-22",
+      "title": "Technical Support Engineering Manager",
+      "job_id": "5144834007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5144834007"
+    },
+    "4715534007": {
+      "first_seen": 0,
+      "posted": "2025-08-08",
+      "title": "Technical Support Engineer - University Graduate 2026",
+      "job_id": "4715534007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4715534007"
+    },
+    "5121488007": {
+      "first_seen": 0,
+      "posted": "2026-09-08",
+      "title": "Technical Support Engineer - University Graduate 2027",
+      "job_id": "5121488007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5121488007"
+    },
+    "5084056007": {
+      "first_seen": 0,
+      "posted": "2026-03-19",
+      "title": "TPM (Technical Program Manager), Camera Software",
+      "job_id": "5084056007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5084056007"
+    },
+    "5317478007": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Visual Designer",
+      "job_id": "5317478007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5317478007"
+    },
+    "4750600007": {
+      "first_seen": 0,
+      "posted": "2025-07-07",
+      "title": "VU Athlete",
+      "job_id": "4750600007",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4750600007"
+    }
+  }
+}

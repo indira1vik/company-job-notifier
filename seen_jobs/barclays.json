@@ -1,0 +1,568 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "barclays"
+  },
+  "jobs": {
+    "98522053024": {
+      "first_seen": 0,
+      "posted": "17 Dec",
+      "title": "Executive Product Manager - VP",
+      "job_id": "98522053024",
+      "url": "https://search.jobs.barclays/job/whippany/executive-product-manager-vp/13015/98522053024"
+    },
+    "104783496640": {
+      "first_seen": 0,
+      "posted": "17 Dec",
+      "title": "US Credit Client Strategy, VP",
+      "job_id": "104783496640",
+      "url": "https://search.jobs.barclays/job/new-york/us-credit-client-strategy-vp/13015/104783496640"
+    },
+    "100366066064": {
+      "first_seen": 0,
+      "posted": "17 Dec",
+      "title": "Equity Research Biopharmaceuticals VP",
+      "job_id": "100366066064",
+      "url": "https://search.jobs.barclays/job/new-york/equity-research-biopharmaceuticals-vp/13015/100366066064"
+    },
+    "103400882912": {
+      "first_seen": 0,
+      "posted": "16 Dec",
+      "title": "Exotic Rates Trader",
+      "job_id": "103400882912",
+      "url": "https://search.jobs.barclays/job/new-york/exotic-rates-trader/13015/103400882912"
+    },
+    "104741212512": {
+      "first_seen": 0,
+      "posted": "16 Dec",
+      "title": "Digital Product Manager, AVP",
+      "job_id": "104741212512",
+      "url": "https://search.jobs.barclays/job/new-york/digital-product-manager-avp/13015/104741212512"
+    },
+    "104305596480": {
+      "first_seen": 0,
+      "posted": "16 Dec",
+      "title": "IBK Onboarding Support Team, VP",
+      "job_id": "104305596480",
+      "url": "https://search.jobs.barclays/job/new-york/ibk-onboarding-support-team-vp/13015/104305596480"
+    },
+    "103444271984": {
+      "first_seen": 0,
+      "posted": "16 Dec",
+      "title": "High Yield Credit Research, VP",
+      "job_id": "103444271984",
+      "url": "https://search.jobs.barclays/job/new-york/high-yield-credit-research-vp/13015/103444271984"
+    },
+    "97938022992": {
+      "first_seen": 0,
+      "posted": "16 Dec",
+      "title": "Executive Assistant to the Global Group Head of Strategic Policy",
+      "job_id": "97938022992",
+      "url": "https://search.jobs.barclays/job/washington/executive-assistant-to-the-global-group-head-of-strategic-policy/13015/97938022992"
+    },
+    "99869646960": {
+      "first_seen": 0,
+      "posted": "16 Dec",
+      "title": "Operational Risk AVP",
+      "job_id": "99869646960",
+      "url": "https://search.jobs.barclays/job/wilmington/operational-risk-avp/13015/99869646960"
+    },
+    "99689890224": {
+      "first_seen": 0,
+      "posted": "15 Dec",
+      "title": "Senior Blockchain Engineer VP \u2013 Digital Assets",
+      "job_id": "99689890224",
+      "url": "https://search.jobs.barclays/job/whippany/senior-blockchain-engineer-vp-digital-assets/13015/99689890224"
+    },
+    "104403140704": {
+      "first_seen": 0,
+      "posted": "15 Dec",
+      "title": "Investment Banking Leveraged Finance Healthcare VP",
+      "job_id": "104403140704",
+      "url": "https://search.jobs.barclays/job/new-york/investment-banking-leveraged-finance-healthcare-vp/13015/104403140704"
+    },
+    "104448715616": {
+      "first_seen": 0,
+      "posted": "14 Dec",
+      "title": "VP, Records, Privacy and AI Governance",
+      "job_id": "104448715616",
+      "url": "https://search.jobs.barclays/job/new-york/vp-records-privacy-and-ai-governance/13015/104448715616"
+    },
+    "102785736256": {
+      "first_seen": 0,
+      "posted": "14 Dec",
+      "title": "Banking Analyst Summer Internship Program 2028 Houston",
+      "job_id": "102785736256",
+      "url": "https://search.jobs.barclays/job/houston/banking-analyst-summer-internship-program-2028-houston/13015/102785736256"
+    },
+    "100366065072": {
+      "first_seen": 0,
+      "posted": "14 Dec",
+      "title": "Workday Specialist VP",
+      "job_id": "100366065072",
+      "url": "https://search.jobs.barclays/job/whippany/workday-specialist-vp/13015/100366065072"
+    },
+    "95104583024": {
+      "first_seen": 0,
+      "posted": "14 Dec",
+      "title": "Equity Research Aerospace & Defense/Defense Tech, AVP",
+      "job_id": "95104583024",
+      "url": "https://search.jobs.barclays/job/new-york/equity-research-aerospace-and-defense-defense-tech-avp/13015/95104583024"
+    },
+    "104643982768": {
+      "first_seen": 0,
+      "posted": "14 Dec",
+      "title": "Cash Equities VP - Business Oversight Compliance",
+      "job_id": "104643982768",
+      "url": "https://search.jobs.barclays/job/new-york/cash-equities-vp-business-oversight-compliance/13015/104643982768"
+    },
+    "101587812368": {
+      "first_seen": 0,
+      "posted": "13 Dec",
+      "title": "Fraud Detections Analyst",
+      "job_id": "101587812368",
+      "url": "https://search.jobs.barclays/job/henderson/fraud-detections-analyst/13015/101587812368"
+    },
+    "98066360784": {
+      "first_seen": 0,
+      "posted": "13 Dec",
+      "title": "Internal Audit AVP - Treasury and Financial Risk",
+      "job_id": "98066360784",
+      "url": "https://search.jobs.barclays/job/new-york/internal-audit-avp-treasury-and-financial-risk/13015/98066360784"
+    },
+    "104503020432": {
+      "first_seen": 0,
+      "posted": "10 Dec",
+      "title": "Head of Fraud Strategy",
+      "job_id": "104503020432",
+      "url": "https://search.jobs.barclays/job/wilmington/head-of-fraud-strategy/13015/104503020432"
+    },
+    "103136017744": {
+      "first_seen": 0,
+      "posted": "10 Dec",
+      "title": "Reliability Service Engineer - Wholesale Lending",
+      "job_id": "103136017744",
+      "url": "https://search.jobs.barclays/job/whippany/reliability-service-engineer-wholesale-lending/13015/103136017744"
+    },
+    "100949502848": {
+      "first_seen": 0,
+      "posted": "10 Dec",
+      "title": "Senior Risk Analytics Software Engineer - AVP",
+      "job_id": "100949502848",
+      "url": "https://search.jobs.barclays/job/whippany/senior-risk-analytics-software-engineer-avp/13015/100949502848"
+    },
+    "98585712800": {
+      "first_seen": 0,
+      "posted": "10 Dec",
+      "title": "Head of Execution & Oversight for USCB IB Markets CISO",
+      "job_id": "98585712800",
+      "url": "https://search.jobs.barclays/job/wilmington/head-of-execution-and-oversight-for-uscb-ib-markets-ciso/13015/98585712800"
+    },
+    "100411072368": {
+      "first_seen": 0,
+      "posted": "09 Dec",
+      "title": "US Product Development VP - Strategic Transactions Group",
+      "job_id": "100411072368",
+      "url": "https://search.jobs.barclays/job/new-york/us-product-development-vp-strategic-transactions-group/13015/100411072368"
+    },
+    "104434274368": {
+      "first_seen": 0,
+      "posted": "09 Dec",
+      "title": "Market Risk - Senior Support Lead - VP",
+      "job_id": "104434274368",
+      "url": "https://search.jobs.barclays/job/whippany/market-risk-senior-support-lead-vp/13015/104434274368"
+    },
+    "104412799968": {
+      "first_seen": 0,
+      "posted": "08 Dec",
+      "title": "Post Trade Core Services Support Engineer",
+      "job_id": "104412799968",
+      "url": "https://search.jobs.barclays/job/whippany/post-trade-core-services-support-engineer/13015/104412799968"
+    },
+    "104403146288": {
+      "first_seen": 0,
+      "posted": "08 Dec",
+      "title": "Reliability Service Engineer \u2013 Securities Settlements & Asset Servicing",
+      "job_id": "104403146288",
+      "url": "https://search.jobs.barclays/job/whippany/reliability-service-engineer-securities-settlements-and-asset-servicing/13015/104403146288"
+    },
+    "97893687264": {
+      "first_seen": 0,
+      "posted": "08 Dec",
+      "title": "Mortgage Research VP",
+      "job_id": "97893687264",
+      "url": "https://search.jobs.barclays/job/new-york/mortgage-research-vp/13015/97893687264"
+    },
+    "100128634624": {
+      "first_seen": 0,
+      "posted": "07 Dec",
+      "title": "VP - Transaction Banking Product Manager",
+      "job_id": "100128634624",
+      "url": "https://search.jobs.barclays/job/new-york/vp-transaction-banking-product-manager/13015/100128634624"
+    },
+    "100128634608": {
+      "first_seen": 0,
+      "posted": "07 Dec",
+      "title": "VP - ACH Product Manager",
+      "job_id": "100128634608",
+      "url": "https://search.jobs.barclays/job/new-york/vp-ach-product-manager/13015/100128634608"
+    },
+    "104132081696": {
+      "first_seen": 0,
+      "posted": "07 Dec",
+      "title": "Head of International Corporate Bank America (ICBA) Onboarding",
+      "job_id": "104132081696",
+      "url": "https://search.jobs.barclays/job/whippany/head-of-international-corporate-bank-america-icba-onboarding/13015/104132081696"
+    },
+    "104319027616": {
+      "first_seen": 0,
+      "posted": "06 Dec",
+      "title": "Fusion Intelligence Analyst",
+      "job_id": "104319027616",
+      "url": "https://search.jobs.barclays/job/henderson/fusion-intelligence-analyst/13015/104319027616"
+    },
+    "104319027552": {
+      "first_seen": 0,
+      "posted": "06 Dec",
+      "title": "VP, Data Privacy and AI Governance",
+      "job_id": "104319027552",
+      "url": "https://search.jobs.barclays/job/new-york/vp-data-privacy-and-ai-governance/13015/104319027552"
+    },
+    "97938023136": {
+      "first_seen": 0,
+      "posted": "06 Dec",
+      "title": "VP Audit-Global Investment Banking",
+      "job_id": "97938023136",
+      "url": "https://search.jobs.barclays/job/new-york/vp-audit-global-investment-banking/13015/97938023136"
+    },
+    "93156155904": {
+      "first_seen": 0,
+      "posted": "06 Dec",
+      "title": "Engineering Manager - VP",
+      "job_id": "93156155904",
+      "url": "https://search.jobs.barclays/job/new-york/engineering-manager-vp/13015/93156155904"
+    },
+    "94778628720": {
+      "first_seen": 0,
+      "posted": "03 Dec",
+      "title": "Principal Engineer - Director",
+      "job_id": "94778628720",
+      "url": "https://search.jobs.barclays/job/whippany/principal-engineer-director/13015/94778628720"
+    },
+    "104147275136": {
+      "first_seen": 0,
+      "posted": "02 Dec",
+      "title": "Head of Architecture & Modernization \u2013 US Consumer Bank",
+      "job_id": "104147275136",
+      "url": "https://search.jobs.barclays/job/whippany/head-of-architecture-and-modernization-us-consumer-bank/13015/104147275136"
+    },
+    "87257398560": {
+      "first_seen": 0,
+      "posted": "02 Dec",
+      "title": "Securitized Product Business Oversight Compliance - VP",
+      "job_id": "87257398560",
+      "url": "https://search.jobs.barclays/job/new-york/securitized-product-business-oversight-compliance-vp/13015/87257398560"
+    },
+    "98249892240": {
+      "first_seen": 0,
+      "posted": "30 Nov",
+      "title": "Data Privacy Specialist",
+      "job_id": "98249892240",
+      "url": "https://search.jobs.barclays/job/new-york/data-privacy-specialist/13015/98249892240"
+    },
+    "103579167360": {
+      "first_seen": 0,
+      "posted": "23 Nov",
+      "title": "Equity AVP - Restaurants",
+      "job_id": "103579167360",
+      "url": "https://search.jobs.barclays/job/new-york/equity-avp-restaurants/13015/103579167360"
+    },
+    "101448522624": {
+      "first_seen": 0,
+      "posted": "29 Nov",
+      "title": "Employee Relations Specialist VP",
+      "job_id": "101448522624",
+      "url": "https://search.jobs.barclays/job/new-york/employee-relations-specialist-vp/13015/101448522624"
+    },
+    "103680421584": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Markets Quantitative Analyst Summer Internship Program 2028 New York",
+      "job_id": "103680421584",
+      "url": "https://search.jobs.barclays/job/new-york/markets-quantitative-analyst-summer-internship-program-2028-new-york/13015/103680421584"
+    },
+    "103680421376": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Public Finance Analyst Summer Internship Program 2028 New York",
+      "job_id": "103680421376",
+      "url": "https://search.jobs.barclays/job/new-york/public-finance-analyst-summer-internship-program-2028-new-york/13015/103680421376"
+    },
+    "103680420720": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Equity Research Analyst Summer Internship Program 2028 New York",
+      "job_id": "103680420720",
+      "url": "https://search.jobs.barclays/job/new-york/equity-research-analyst-summer-internship-program-2028-new-york/13015/103680420720"
+    },
+    "103680420672": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Credit Research Analyst Summer Internship Program 2028 New York",
+      "job_id": "103680420672",
+      "url": "https://search.jobs.barclays/job/new-york/credit-research-analyst-summer-internship-program-2028-new-york/13015/103680420672"
+    },
+    "103680420608": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Sales, Trading and Structuring Analyst Summer Internship Program 2028 New York",
+      "job_id": "103680420608",
+      "url": "https://search.jobs.barclays/job/new-york/sales-trading-and-structuring-analyst-summer-internship-program-2028-new-york/13015/103680420608"
+    },
+    "103680420464": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Banking Analyst Summer Internship Program 2028 San Francisco",
+      "job_id": "103680420464",
+      "url": "https://search.jobs.barclays/job/san-francisco/banking-analyst-summer-internship-program-2028-san-francisco/13015/103680420464"
+    },
+    "103680420448": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Banking Analyst (Capital Markets) Summer Internship Program 2028 New York City",
+      "job_id": "103680420448",
+      "url": "https://search.jobs.barclays/job/new-york/banking-analyst-capital-markets-summer-internship-program-2028-new-york-city/13015/103680420448"
+    },
+    "103680420416": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Banking Analyst Summer Internship Program 2028 Chicago",
+      "job_id": "103680420416",
+      "url": "https://search.jobs.barclays/job/chicago/banking-analyst-summer-internship-program-2028-chicago/13015/103680420416"
+    },
+    "103680420368": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Banking Analyst (Coverage/M&A) Summer Internship Program 2028 New York City",
+      "job_id": "103680420368",
+      "url": "https://search.jobs.barclays/job/new-york/banking-analyst-coverage-m-and-a-summer-internship-program-2028-new-york-city/13015/103680420368"
+    },
+    "100032499616": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Banking Analyst (Coverage M&A) Graduate Program 2027 New York City",
+      "job_id": "100032499616",
+      "url": "https://search.jobs.barclays/job/new-york/banking-analyst-coverage-m-and-a-graduate-program-2027-new-york-city/13015/100032499616"
+    },
+    "99134701632": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Release Train Engineer - VP",
+      "job_id": "99134701632",
+      "url": "https://search.jobs.barclays/job/wilmington/release-train-engineer-vp/13015/99134701632"
+    },
+    "93930540112": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Securitized Products Trading Floor Support Lead",
+      "job_id": "93930540112",
+      "url": "https://search.jobs.barclays/job/whippany/securitized-products-trading-floor-support-lead/13015/93930540112"
+    },
+    "89658114592": {
+      "first_seen": 0,
+      "posted": "22 Nov",
+      "title": "Lead Platform Engineer",
+      "job_id": "89658114592",
+      "url": "https://search.jobs.barclays/job/new-york/lead-platform-engineer/13015/89658114592"
+    },
+    "103521815248": {
+      "first_seen": 0,
+      "posted": "18 Nov",
+      "title": "VP - Java Sr Developer",
+      "job_id": "103521815248",
+      "url": "https://search.jobs.barclays/job/whippany/vp-java-sr-developer/13015/103521815248"
+    },
+    "103521815232": {
+      "first_seen": 0,
+      "posted": "18 Nov",
+      "title": "Software Engineer AVP",
+      "job_id": "103521815232",
+      "url": "https://search.jobs.barclays/job/whippany/software-engineer-avp/13015/103521815232"
+    },
+    "103501055776": {
+      "first_seen": 0,
+      "posted": "17 Nov",
+      "title": "FX Quant Researcher, Vice President",
+      "job_id": "103501055776",
+      "url": "https://search.jobs.barclays/job/new-york/fx-quant-researcher-vice-president/13015/103501055776"
+    },
+    "103490542576": {
+      "first_seen": 0,
+      "posted": "17 Nov",
+      "title": "IVR Cloud Developer (AVP)",
+      "job_id": "103490542576",
+      "url": "https://search.jobs.barclays/job/wilmington/ivr-cloud-developer-avp/13015/103490542576"
+    },
+    "103490542512": {
+      "first_seen": 0,
+      "posted": "17 Nov",
+      "title": "Mobile Developer AVP",
+      "job_id": "103490542512",
+      "url": "https://search.jobs.barclays/job/whippany/mobile-developer-avp/13015/103490542512"
+    },
+    "103490542464": {
+      "first_seen": 0,
+      "posted": "17 Nov",
+      "title": "Service Engineer - AVP",
+      "job_id": "103490542464",
+      "url": "https://search.jobs.barclays/job/whippany/service-engineer-avp/13015/103490542464"
+    },
+    "103490542368": {
+      "first_seen": 0,
+      "posted": "17 Nov",
+      "title": "US Treasury Trading \u2013 Assistant VP",
+      "job_id": "103490542368",
+      "url": "https://search.jobs.barclays/job/new-york/us-treasury-trading-assistant-vp/13015/103490542368"
+    },
+    "103490542304": {
+      "first_seen": 0,
+      "posted": "17 Nov",
+      "title": "Data Governance AVP",
+      "job_id": "103490542304",
+      "url": "https://search.jobs.barclays/job/whippany/data-governance-avp/13015/103490542304"
+    },
+    "103490542160": {
+      "first_seen": 0,
+      "posted": "17 Nov",
+      "title": "Quantitative Analyst Risk Modeler",
+      "job_id": "103490542160",
+      "url": "https://search.jobs.barclays/job/new-york/quantitative-analyst-risk-modeler/13015/103490542160"
+    },
+    "103444281568": {
+      "first_seen": 0,
+      "posted": "16 Nov",
+      "title": "Director \u2013 Technology",
+      "job_id": "103444281568",
+      "url": "https://search.jobs.barclays/job/whippany/director-technology/13015/103444281568"
+    },
+    "103444281744": {
+      "first_seen": 0,
+      "posted": "16 Nov",
+      "title": "Service Engineer (AVP)",
+      "job_id": "103444281744",
+      "url": "https://search.jobs.barclays/job/whippany/service-engineer-avp/13015/103444281744"
+    },
+    "92383654704": {
+      "first_seen": 0,
+      "posted": "16 Nov",
+      "title": "Cloud Data Senior Developer - Data Control and Delivery AVP",
+      "job_id": "92383654704",
+      "url": "https://search.jobs.barclays/job/whippany/cloud-data-senior-developer-data-control-and-delivery-avp/13015/92383654704"
+    },
+    "103430526064": {
+      "first_seen": 0,
+      "posted": "16 Nov",
+      "title": "Golang Senior Developer Tooling Engineer",
+      "job_id": "103430526064",
+      "url": "https://search.jobs.barclays/job/whippany/golang-senior-developer-tooling-engineer/13015/103430526064"
+    },
+    "95023295184": {
+      "first_seen": 0,
+      "posted": "11 Nov",
+      "title": "Credit Risk Support Lead- SRE",
+      "job_id": "95023295184",
+      "url": "https://search.jobs.barclays/job/whippany/credit-risk-support-lead-sre/13015/95023295184"
+    },
+    "102338237760": {
+      "first_seen": 0,
+      "posted": "22 Oct",
+      "title": "Resilience Ops Recovery Lead - VP",
+      "job_id": "102338237760",
+      "url": "https://search.jobs.barclays/job/whippany/resilience-ops-recovery-lead-vp/13015/102338237760"
+    },
+    "102307893744": {
+      "first_seen": 0,
+      "posted": "21 Oct",
+      "title": "Technical Product Owner, Core Processor - AVP",
+      "job_id": "102307893744",
+      "url": "https://search.jobs.barclays/job/whippany/technical-product-owner-core-processor-avp/13015/102307893744"
+    },
+    "100114102768": {
+      "first_seen": 0,
+      "posted": "13 Oct",
+      "title": "Director - PDS / Agency Clearing",
+      "job_id": "100114102768",
+      "url": "https://search.jobs.barclays/job/new-york/director-pds-agency-clearing/13015/100114102768"
+    },
+    "101070802256": {
+      "first_seen": 0,
+      "posted": "17 Sep",
+      "title": "Red Team Operator - AVP",
+      "job_id": "101070802256",
+      "url": "https://search.jobs.barclays/job/seattle/red-team-operator-avp/13015/101070802256"
+    },
+    "98108907488": {
+      "first_seen": 0,
+      "posted": "13 Sep",
+      "title": "Service Manager - Liquid Financing, VP",
+      "job_id": "98108907488",
+      "url": "https://search.jobs.barclays/job/new-york/service-manager-liquid-financing-vp/13015/98108907488"
+    },
+    "100032499776": {
+      "first_seen": 0,
+      "posted": "02 Sep",
+      "title": "Banking Associate Graduate Program 2027 New York City \u2013 Real Estate, Gaming and Lodging",
+      "job_id": "100032499776",
+      "url": "https://search.jobs.barclays/job/new-york/banking-associate-graduate-program-2027-new-york-city-real-estate-gaming-and-lodging/13015/100032499776"
+    },
+    "100032502192": {
+      "first_seen": 0,
+      "posted": "31 Aug",
+      "title": "Banking Associate Summer Internship Program 2027 San Francisco",
+      "job_id": "100032502192",
+      "url": "https://search.jobs.barclays/job/san-francisco/banking-associate-summer-internship-program-2027-san-francisco/13015/100032502192"
+    },
+    "100032502176": {
+      "first_seen": 0,
+      "posted": "31 Aug",
+      "title": "Banking Associate Summer Internship Program 2027 New York",
+      "job_id": "100032502176",
+      "url": "https://search.jobs.barclays/job/new-york/banking-associate-summer-internship-program-2027-new-york/13015/100032502176"
+    },
+    "100032502144": {
+      "first_seen": 0,
+      "posted": "31 Aug",
+      "title": "Banking Associate Summer Internship Program 2027 Chicago",
+      "job_id": "100032502144",
+      "url": "https://search.jobs.barclays/job/chicago/banking-associate-summer-internship-program-2027-chicago/13015/100032502144"
+    },
+    "99805099120": {
+      "first_seen": 0,
+      "posted": "26 Aug",
+      "title": "Senior Developer \u2013 QIS Technology",
+      "job_id": "99805099120",
+      "url": "https://search.jobs.barclays/job/new-york/senior-developer-qis-technology/13015/99805099120"
+    },
+    "99446591104": {
+      "first_seen": 0,
+      "posted": "23 Aug",
+      "title": "Liquid Financing Data/AI Engineer \u2013 VP",
+      "job_id": "99446591104",
+      "url": "https://search.jobs.barclays/job/new-york/liquid-financing-data-ai-engineer-vp/13015/99446591104"
+    },
+    "98209231408": {
+      "first_seen": 0,
+      "posted": "22 Jul",
+      "title": "Limits & OTC Trading Technology Lead - VP",
+      "job_id": "98209231408",
+      "url": "https://search.jobs.barclays/job/new-york/limits-and-otc-trading-technology-lead-vp/13015/98209231408"
+    },
+    "98108912864": {
+      "first_seen": 0,
+      "posted": "20 Jul",
+      "title": "Senior RAD Developer",
+      "job_id": "98108912864",
+      "url": "https://search.jobs.barclays/job/new-york/senior-rad-developer/13015/98108912864"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "seekout"
+  },
+  "jobs": {
+    "5388236003": {
+      "first_seen": 0,
+      "posted": "2022-11-02",
+      "title": "Join Our Talent Community!",
+      "job_id": "5388236003",
+      "url": "https://www.seekout.com/company/careers/roles?gh_jid=5388236003"
+    },
+    "8205889003": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Senior Product Marketing Manager",
+      "job_id": "8205889003",
+      "url": "https://www.seekout.com/company/careers/roles?gh_jid=8205889003"
+    }
+  }
+}

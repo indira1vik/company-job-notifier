@@ -1,0 +1,3984 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "comcast"
+  },
+  "jobs": {
+    "102569617200": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102569617200",
+      "url": "https://jobs.comcast.com/job/rockford/residential-installation-and-service-technician/45483/102569617200"
+    },
+    "102811155504": {
+      "first_seen": 0,
+      "posted": "11/14/2026",
+      "title": "Residential Installation & Service Technician (EGPC)",
+      "job_id": "102811155504",
+      "url": "https://jobs.comcast.com/job/minneapolis-st-paul-bloomington/residential-installation-and-service-technician-egpc/45483/102811155504"
+    },
+    "102233256336": {
+      "first_seen": 0,
+      "posted": "11/13/2026",
+      "title": "Sr. Measurement Science Lead",
+      "job_id": "102233256336",
+      "url": "https://jobs.comcast.com/job/new-york/sr-measurement-science-lead/45483/102233256336"
+    },
+    "103218408752": {
+      "first_seen": 0,
+      "posted": "11/12/2026",
+      "title": "Lead Data Scientist, Marketplace Intelligence & Optimization",
+      "job_id": "103218408752",
+      "url": "https://jobs.comcast.com/job/new-york/lead-data-scientist-marketplace-intelligence-and-optimization/45483/103218408752"
+    },
+    "101400279920": {
+      "first_seen": 0,
+      "posted": "12/19/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "101400279920",
+      "url": "https://jobs.comcast.com/job/brunswick/residential-installation-and-service-technician/45483/101400279920"
+    },
+    "102774661408": {
+      "first_seen": 0,
+      "posted": "12/19/2026",
+      "title": "Mobile Retail Service Associate",
+      "job_id": "102774661408",
+      "url": "https://jobs.comcast.com/job/knoxville/mobile-retail-service-associate/45483/102774661408"
+    },
+    "104740060848": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Manager 1, Installation & Service",
+      "job_id": "104740060848",
+      "url": "https://jobs.comcast.com/job/carpentersville/manager-1-installation-and-service/45483/104740060848"
+    },
+    "104773171840": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Supervisor, Installation & Service",
+      "job_id": "104773171840",
+      "url": "https://jobs.comcast.com/job/libertyville/supervisor-installation-and-service/45483/104773171840"
+    },
+    "104740060688": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Supervisor, Installation & Service",
+      "job_id": "104740060688",
+      "url": "https://jobs.comcast.com/job/chicago/supervisor-installation-and-service/45483/104740060688"
+    },
+    "104487831072": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Executive Director, Platform Engineering",
+      "job_id": "104487831072",
+      "url": "https://jobs.comcast.com/job/philadelphia/executive-director-platform-engineering/45483/104487831072"
+    },
+    "104740047472": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Residential Revenue - Sr. Analyst, Revenue Ops and Compliance",
+      "job_id": "104740047472",
+      "url": "https://jobs.comcast.com/job/philadelphia/residential-revenue-sr-analyst-revenue-ops-and-compliance/45483/104740047472"
+    },
+    "103209650800": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103209650800",
+      "url": "https://jobs.comcast.com/job/granger/xfinity-retail-sales-consultant/45483/103209650800"
+    },
+    "104402068736": {
+      "first_seen": 0,
+      "posted": "12/09/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104402068736",
+      "url": "https://jobs.comcast.com/job/fort-collins/xfinity-retail-sales-consultant/45483/104402068736"
+    },
+    "104782472400": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "104782472400",
+      "url": "https://jobs.comcast.com/job/claremont/residential-installation-and-service-technician/45483/104782472400"
+    },
+    "104740078368": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "104740078368",
+      "url": "https://jobs.comcast.com/job/crystal-lake/xfinity-mobile-retail-service-associate/45483/104740078368"
+    },
+    "104782468240": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104782468240",
+      "url": "https://jobs.comcast.com/job/pittsburgh/xfinity-retail-sales-consultant/45483/104782468240"
+    },
+    "104782459888": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "104782459888",
+      "url": "https://jobs.comcast.com/job/brunswick/residential-installation-and-service-technician/45483/104782459888"
+    },
+    "102932143072": {
+      "first_seen": 0,
+      "posted": "11/06/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102932143072",
+      "url": "https://jobs.comcast.com/job/nantucket/xfinity-retail-sales-consultant/45483/102932143072"
+    },
+    "104782452288": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Sr. Accountant, Accounting",
+      "job_id": "104782452288",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-accountant-accounting/45483/104782452288"
+    },
+    "104782450048": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Sr. Specialist, AI & Operations",
+      "job_id": "104782450048",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-specialist-ai-and-operations/45483/104782450048"
+    },
+    "104610284560": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Machine Learning Engineer-Xumo",
+      "job_id": "104610284560",
+      "url": "https://jobs.comcast.com/job/irvine/machine-learning-engineer-xumo/45483/104610284560"
+    },
+    "104778284496": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Auditor, Technology",
+      "job_id": "104778284496",
+      "url": "https://jobs.comcast.com/job/philadelphia/auditor-technology/45483/104778284496"
+    },
+    "104778274336": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Sr. Manager, Human Resources",
+      "job_id": "104778274336",
+      "url": "https://jobs.comcast.com/job/spokane/sr-manager-human-resources/45483/104778274336"
+    },
+    "104351108912": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Retail Assistant Store Manager",
+      "job_id": "104351108912",
+      "url": "https://jobs.comcast.com/job/baytown/retail-assistant-store-manager/45483/104351108912"
+    },
+    "104773196992": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104773196992",
+      "url": "https://jobs.comcast.com/job/clackamas/xfinity-retail-sales-consultant/45483/104773196992"
+    },
+    "104610283824": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Xfinity Retail Assistant Manager",
+      "job_id": "104610283824",
+      "url": "https://jobs.comcast.com/job/olive-branch/xfinity-retail-assistant-manager/45483/104610283824"
+    },
+    "103996042352": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103996042352",
+      "url": "https://jobs.comcast.com/job/savannah/xfinity-retail-sales-consultant/45483/103996042352"
+    },
+    "102624480624": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102624480624",
+      "url": "https://jobs.comcast.com/job/rome/residential-installation-and-service-technician/45483/102624480624"
+    },
+    "104773174768": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Xfinity Field Sales Representative",
+      "job_id": "104773174768",
+      "url": "https://jobs.comcast.com/job/colorado-springs/xfinity-field-sales-representative/45483/104773174768"
+    },
+    "102624472832": {
+      "first_seen": 0,
+      "posted": "11/14/2026",
+      "title": "Residential Installation & Service Technician (EGPC)",
+      "job_id": "102624472832",
+      "url": "https://jobs.comcast.com/job/canton/residential-installation-and-service-technician-egpc/45483/102624472832"
+    },
+    "104363752832": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Xfinity Retail Store Manager Santa Maria, CA",
+      "job_id": "104363752832",
+      "url": "https://jobs.comcast.com/job/santa-maria/xfinity-retail-store-manager-santa-maria-ca/45483/104363752832"
+    },
+    "104397750640": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Software Engineer 2 - Platform Engineer - AI-SDLC - Freewheel",
+      "job_id": "104397750640",
+      "url": "https://jobs.comcast.com/job/new-york/software-engineer-2-platform-engineer-ai-sdlc-freewheel/45483/104397750640"
+    },
+    "103352500944": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103352500944",
+      "url": "https://jobs.comcast.com/job/fishersville/residential-installation-and-service-technician/45483/103352500944"
+    },
+    "103476631472": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Xfinity Retail Store Manager",
+      "job_id": "103476631472",
+      "url": "https://jobs.comcast.com/job/arlington-heights/xfinity-retail-store-manager/45483/103476631472"
+    },
+    "95136878272": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Principal AI & Automation Engineer",
+      "job_id": "95136878272",
+      "url": "https://jobs.comcast.com/job/philadelphia/principal-ai-and-automation-engineer/45483/95136878272"
+    },
+    "101956690192": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Account Executive 4, Advertising Sales",
+      "job_id": "101956690192",
+      "url": "https://jobs.comcast.com/job/new-york/account-executive-4-advertising-sales/45483/101956690192"
+    },
+    "104491886992": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104491886992",
+      "url": "https://jobs.comcast.com/job/algonquin/xfinity-retail-sales-consultant/45483/104491886992"
+    },
+    "103722281456": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103722281456",
+      "url": "https://jobs.comcast.com/job/folsom/xfinity-retail-sales-consultant/45483/103722281456"
+    },
+    "104002738976": {
+      "first_seen": 0,
+      "posted": "12/18/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104002738976",
+      "url": "https://jobs.comcast.com/job/santa-rosa/xfinity-retail-sales-consultant/45483/104002738976"
+    },
+    "104614647232": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Director, Creative Strategy",
+      "job_id": "104614647232",
+      "url": "https://jobs.comcast.com/job/new-york/director-creative-strategy/45483/104614647232"
+    },
+    "102822529952": {
+      "first_seen": 0,
+      "posted": "11/03/2026",
+      "title": "Dedicated Support Engineer",
+      "job_id": "102822529952",
+      "url": "https://jobs.comcast.com/job/centennial/dedicated-support-engineer/45483/102822529952"
+    },
+    "104318024736": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Sr. Manager, Human Resources",
+      "job_id": "104318024736",
+      "url": "https://jobs.comcast.com/job/savannah/sr-manager-human-resources/45483/104318024736"
+    },
+    "102320999536": {
+      "first_seen": 0,
+      "posted": "10/23/2026",
+      "title": "Sr. Manager, Human Resources",
+      "job_id": "102320999536",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-manager-human-resources/45483/102320999536"
+    },
+    "102298890672": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Lead, Performance Management",
+      "job_id": "102298890672",
+      "url": "https://jobs.comcast.com/job/philadelphia/lead-performance-management/45483/102298890672"
+    },
+    "97876016544": {
+      "first_seen": 0,
+      "posted": "10/27/2026",
+      "title": "Sr. Software Engineer - Cloud Security",
+      "job_id": "97876016544",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-software-engineer-cloud-security/45483/97876016544"
+    },
+    "104318016816": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Sr. Manager, Human Resources",
+      "job_id": "104318016816",
+      "url": "https://jobs.comcast.com/job/shreveport/sr-manager-human-resources/45483/104318016816"
+    },
+    "104044719088": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Sr. Manager, Human Resources",
+      "job_id": "104044719088",
+      "url": "https://jobs.comcast.com/job/silver-spring/sr-manager-human-resources/45483/104044719088"
+    },
+    "102302224096": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Sr. Lead, Talent Management - TM",
+      "job_id": "102302224096",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-lead-talent-management-tm/45483/102302224096"
+    },
+    "102302224032": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Sr. Lead, Talent Management - Succession",
+      "job_id": "102302224032",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-lead-talent-management-succession/45483/102302224032"
+    },
+    "102827070544": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Sr. Analyst, Compensation",
+      "job_id": "102827070544",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-analyst-compensation/45483/102827070544"
+    },
+    "104044715888": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Sr. Manager, Human Resources",
+      "job_id": "104044715888",
+      "url": "https://jobs.comcast.com/job/pittsburgh/sr-manager-human-resources/45483/104044715888"
+    },
+    "102827070208": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Lead Analyst, Compensation",
+      "job_id": "102827070208",
+      "url": "https://jobs.comcast.com/job/philadelphia/lead-analyst-compensation/45483/102827070208"
+    },
+    "104044715376": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Sr. Manager, Human Resources",
+      "job_id": "104044715376",
+      "url": "https://jobs.comcast.com/job/trevose/sr-manager-human-resources/45483/104044715376"
+    },
+    "102861322064": {
+      "first_seen": 0,
+      "posted": "11/04/2026",
+      "title": "Sr. Manager, Human Resources",
+      "job_id": "102861322064",
+      "url": "https://jobs.comcast.com/job/tucson/sr-manager-human-resources/45483/102861322064"
+    },
+    "104610268336": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Sr Lead, Program Manager - Accelerated Development (T&P Programs)",
+      "job_id": "104610268336",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-lead-program-manager-accelerated-development-t-and-p-programs/45483/104610268336"
+    },
+    "104318002256": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Director, Human Resources",
+      "job_id": "104318002256",
+      "url": "https://jobs.comcast.com/job/nashville/director-human-resources/45483/104318002256"
+    },
+    "102302215120": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Senior Director, US Medical & Pharmacy",
+      "job_id": "102302215120",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-director-us-medical-and-pharmacy/45483/102302215120"
+    },
+    "102298878112": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Sr. Specialist, Performance Management",
+      "job_id": "102298878112",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-specialist-performance-management/45483/102298878112"
+    },
+    "102298877968": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Sr. Specialist, Talent Management - Succession",
+      "job_id": "102298877968",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-specialist-talent-management-succession/45483/102298877968"
+    },
+    "104181975664": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Project Management",
+      "job_id": "104181975664",
+      "url": "https://jobs.comcast.com/job/berlin/project-management/45483/104181975664"
+    },
+    "104097749808": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Senior Manager of Regional Operations Employee Communications",
+      "job_id": "104097749808",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-manager-of-regional-operations-employee-communications/45483/104097749808"
+    },
+    "104605229344": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Director, Academy",
+      "job_id": "104605229344",
+      "url": "https://jobs.comcast.com/job/philadelphia/director-academy/45483/104605229344"
+    },
+    "104181971136": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Analyst, Finance",
+      "job_id": "104181971136",
+      "url": "https://jobs.comcast.com/job/berlin/analyst-finance/45483/104181971136"
+    },
+    "104392609392": {
+      "first_seen": 0,
+      "posted": "12/09/2026",
+      "title": "Specialist, Offers and Pricing",
+      "job_id": "104392609392",
+      "url": "https://jobs.comcast.com/job/philadelphia/specialist-offers-and-pricing/45483/104392609392"
+    },
+    "103732994240": {
+      "first_seen": 0,
+      "posted": "11/24/2026",
+      "title": "Product Manager, Cybersecurity",
+      "job_id": "103732994240",
+      "url": "https://jobs.comcast.com/job/philadelphia/product-manager-cybersecurity/45483/103732994240"
+    },
+    "104438583632": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Program Manager 4, Program Management",
+      "job_id": "104438583632",
+      "url": "https://jobs.comcast.com/job/philadelphia/program-manager-4-program-management/45483/104438583632"
+    },
+    "103530104496": {
+      "first_seen": 0,
+      "posted": "11/19/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103530104496",
+      "url": "https://jobs.comcast.com/job/lynnwood/xfinity-retail-sales-consultant/45483/103530104496"
+    },
+    "104491877984": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "104491877984",
+      "url": "https://jobs.comcast.com/job/bloomingdale/xfinity-mobile-retail-service-associate/45483/104491877984"
+    },
+    "104743231328": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "104743231328",
+      "url": "https://jobs.comcast.com/job/seattle/xfinity-mobile-retail-service-associate/45483/104743231328"
+    },
+    "104050085504": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104050085504",
+      "url": "https://jobs.comcast.com/job/somerville/xfinity-retail-sales-consultant/45483/104050085504"
+    },
+    "102871305296": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102871305296",
+      "url": "https://jobs.comcast.com/job/chicago/residential-installation-and-service-technician/45483/102871305296"
+    },
+    "104605254000": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104605254000",
+      "url": "https://jobs.comcast.com/job/dover/xfinity-outside-sales-professional/45483/104605254000"
+    },
+    "104740081136": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Creative Manager, Brand Marketing & Creative",
+      "job_id": "104740081136",
+      "url": "https://jobs.comcast.com/job/new-york/creative-manager-brand-marketing-and-creative/45483/104740081136"
+    },
+    "104605251040": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104605251040",
+      "url": "https://jobs.comcast.com/job/frederick/xfinity-outside-sales-professional/45483/104605251040"
+    },
+    "102098259184": {
+      "first_seen": 0,
+      "posted": "10/17/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102098259184",
+      "url": "https://jobs.comcast.com/job/naples/residential-installation-and-service-technician/45483/102098259184"
+    },
+    "104682918000": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104682918000",
+      "url": "https://jobs.comcast.com/job/cherry-hill/xfinity-outside-sales-professional/45483/104682918000"
+    },
+    "104605246480": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104605246480",
+      "url": "https://jobs.comcast.com/job/silver-spring/xfinity-outside-sales-professional/45483/104605246480"
+    },
+    "103016622848": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103016622848",
+      "url": "https://jobs.comcast.com/job/north-charleston/residential-installation-and-service-technician/45483/103016622848"
+    },
+    "104351082768": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Retail Sales Consultant - Bilingual Spanish",
+      "job_id": "104351082768",
+      "url": "https://jobs.comcast.com/job/miami/xfinity-retail-sales-consultant-bilingual-spanish/45483/104351082768"
+    },
+    "103426592384": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103426592384",
+      "url": "https://jobs.comcast.com/job/reston/xfinity-retail-sales-consultant/45483/103426592384"
+    },
+    "104181975200": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Manager, Facilities",
+      "job_id": "104181975200",
+      "url": "https://jobs.comcast.com/job/west-palm-beach/manager-facilities/45483/104181975200"
+    },
+    "104735610048": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Manager 1, Enterprise Direct Sales, Comcast Business",
+      "job_id": "104735610048",
+      "url": "https://jobs.comcast.com/job/indianapolis/manager-1-enterprise-direct-sales-comcast-business/45483/104735610048"
+    },
+    "101314325136": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Operator 3, Master Control",
+      "job_id": "101314325136",
+      "url": "https://jobs.comcast.com/job/centennial/operator-3-master-control/45483/101314325136"
+    },
+    "104495194240": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Principal Full Stack Developer",
+      "job_id": "104495194240",
+      "url": "https://jobs.comcast.com/job/philadelphia/principal-full-stack-developer/45483/104495194240"
+    },
+    "104308540368": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104308540368",
+      "url": "https://jobs.comcast.com/job/tupelo/xfinity-retail-sales-consultant/45483/104308540368"
+    },
+    "104732215296": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Sr. Analyst, Audience Design & Delivery",
+      "job_id": "104732215296",
+      "url": "https://jobs.comcast.com/job/manchester/sr-analyst-audience-design-and-delivery/45483/104732215296"
+    },
+    "104092569136": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104092569136",
+      "url": "https://jobs.comcast.com/job/humble/xfinity-retail-sales-consultant/45483/104092569136"
+    },
+    "102866659632": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102866659632",
+      "url": "https://jobs.comcast.com/job/stuart/residential-installation-and-service-technician/45483/102866659632"
+    },
+    "104730672352": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Xfinity Retail Assistant Store Manager",
+      "job_id": "104730672352",
+      "url": "https://jobs.comcast.com/job/saint-augustine/xfinity-retail-assistant-store-manager/45483/104730672352"
+    },
+    "104385903552": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Sr. Dir. Membership Partnerships",
+      "job_id": "104385903552",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-dir-membership-partnerships/45483/104385903552"
+    },
+    "104730665952": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Installer 2 Solar",
+      "job_id": "104730665952",
+      "url": "https://jobs.comcast.com/job/laurel/installer-2-solar/45483/104730665952"
+    },
+    "104002745952": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104002745952",
+      "url": "https://jobs.comcast.com/job/benton-harbor/xfinity-retail-sales-consultant/45483/104002745952"
+    },
+    "104730662608": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Representative 2, Credit & Collections",
+      "job_id": "104730662608",
+      "url": "https://jobs.comcast.com/job/tennessee/representative-2-credit-and-collections/45483/104730662608"
+    },
+    "104730645200": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Representative 2, Credit & Collections",
+      "job_id": "104730645200",
+      "url": "https://jobs.comcast.com/job/florida/representative-2-credit-and-collections/45483/104730645200"
+    },
+    "104730636336": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104730636336",
+      "url": "https://jobs.comcast.com/job/kokomo/xfinity-retail-sales-consultant/45483/104730636336"
+    },
+    "102871253360": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102871253360",
+      "url": "https://jobs.comcast.com/job/carpentersville/residential-installation-and-service-technician/45483/102871253360"
+    },
+    "104447610560": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Regional Account Executive - Virtual Must Reside in DC Metro Area",
+      "job_id": "104447610560",
+      "url": "https://jobs.comcast.com/job/north-bethesda/regional-account-executive-virtual-must-reside-in-dc-metro-area/45483/104447610560"
+    },
+    "102569642928": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102569642928",
+      "url": "https://jobs.comcast.com/job/springfield/residential-installation-and-service-technician/45483/102569642928"
+    },
+    "103788117344": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103788117344",
+      "url": "https://jobs.comcast.com/job/mount-laurel/xfinity-retail-sales-consultant/45483/103788117344"
+    },
+    "96515483968": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Staff Accountant, Cash & AR Accounting",
+      "job_id": "96515483968",
+      "url": "https://jobs.comcast.com/job/philadelphia/staff-accountant-cash-and-ar-accounting/45483/96515483968"
+    },
+    "102590263616": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102590263616",
+      "url": "https://jobs.comcast.com/job/chicago/residential-installation-and-service-technician/45483/102590263616"
+    },
+    "104394164752": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "104394164752",
+      "url": "https://jobs.comcast.com/job/beaver-falls/xfinity-outside-sales-representative/45483/104394164752"
+    },
+    "104652218640": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Xfinity Event Field Sales Representative",
+      "job_id": "104652218640",
+      "url": "https://jobs.comcast.com/job/champaign/xfinity-event-field-sales-representative/45483/104652218640"
+    },
+    "103082018192": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Xfinity Sales Professional",
+      "job_id": "103082018192",
+      "url": "https://jobs.comcast.com/job/harrisburg/xfinity-sales-professional/45483/103082018192"
+    },
+    "103479168720": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "103479168720",
+      "url": "https://jobs.comcast.com/job/york/xfinity-outside-sales-representative/45483/103479168720"
+    },
+    "103125198320": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "103125198320",
+      "url": "https://jobs.comcast.com/job/union-city/xfinity-outside-sales-professional/45483/103125198320"
+    },
+    "103272064224": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103272064224",
+      "url": "https://jobs.comcast.com/job/dickson-city/xfinity-retail-sales-consultant/45483/103272064224"
+    },
+    "103689487840": {
+      "first_seen": 0,
+      "posted": "12/17/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "103689487840",
+      "url": "https://jobs.comcast.com/job/aston-mills/xfinity-outside-sales-representative/45483/103689487840"
+    },
+    "104397750960": {
+      "first_seen": 0,
+      "posted": "12/09/2026",
+      "title": "Principal Enterprise Architect, Data Platforms",
+      "job_id": "104397750960",
+      "url": "https://jobs.comcast.com/job/reston/principal-enterprise-architect-data-platforms/45483/104397750960"
+    },
+    "102910791696": {
+      "first_seen": 0,
+      "posted": "11/05/2026",
+      "title": "Account Director - Performance Advertising",
+      "job_id": "102910791696",
+      "url": "https://jobs.comcast.com/job/new-york/account-director-performance-advertising/45483/102910791696"
+    },
+    "104443187632": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Media Planner",
+      "job_id": "104443187632",
+      "url": "https://jobs.comcast.com/job/pennsylvania/media-planner/45483/104443187632"
+    },
+    "104329607152": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Principal Architect, Generative & Agentic AI",
+      "job_id": "104329607152",
+      "url": "https://jobs.comcast.com/job/pennsylvania/principal-architect-generative-and-agentic-ai/45483/104329607152"
+    },
+    "104308556128": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Big Data Engineer - NYC - Freewheel",
+      "job_id": "104308556128",
+      "url": "https://jobs.comcast.com/job/new-york/big-data-engineer-nyc-freewheel/45483/104308556128"
+    },
+    "104038179712": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Solutions Engineer, Advertisers - FreeWheel - NYC",
+      "job_id": "104038179712",
+      "url": "https://jobs.comcast.com/job/new-york/solutions-engineer-advertisers-freewheel-nyc/45483/104038179712"
+    },
+    "104652221760": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Senior Director, Enterprise Direct Sales",
+      "job_id": "104652221760",
+      "url": "https://jobs.comcast.com/job/trevose/senior-director-enterprise-direct-sales/45483/104652221760"
+    },
+    "104360563696": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Advertising Account Executive",
+      "job_id": "104360563696",
+      "url": "https://jobs.comcast.com/job/pennsylvania/advertising-account-executive/45483/104360563696"
+    },
+    "104660087344": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Technician 3, Field Operations - Audit",
+      "job_id": "104660087344",
+      "url": "https://jobs.comcast.com/job/woodbury/technician-3-field-operations-audit/45483/104660087344"
+    },
+    "100133693568": {
+      "first_seen": 0,
+      "posted": "09/03/2026",
+      "title": "Senior Auditor, Financial Operations (Cable)",
+      "job_id": "100133693568",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-auditor-financial-operations-cable/45483/100133693568"
+    },
+    "102247996336": {
+      "first_seen": 0,
+      "posted": "10/21/2026",
+      "title": "Principal Engineer, Xfinity Mobile Systems & Software Architecture",
+      "job_id": "102247996336",
+      "url": "https://jobs.comcast.com/job/philadelphia/principal-engineer-xfinity-mobile-systems-and-software-architecture/45483/102247996336"
+    },
+    "104385906880": {
+      "first_seen": 0,
+      "posted": "12/09/2026",
+      "title": "Senior Auditor, Financial Operations (NBCU)",
+      "job_id": "104385906880",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-auditor-financial-operations-nbcu/45483/104385906880"
+    },
+    "104356230896": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Community Account Representative 2",
+      "job_id": "104356230896",
+      "url": "https://jobs.comcast.com/job/richmond/community-account-representative-2/45483/104356230896"
+    },
+    "104610283968": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Xfinity Retail Assistant Store Manager",
+      "job_id": "104610283968",
+      "url": "https://jobs.comcast.com/job/jacksonville/xfinity-retail-assistant-store-manager/45483/104610283968"
+    },
+    "103209658256": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Sr. Analyst, Strategic Planning",
+      "job_id": "103209658256",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-analyst-strategic-planning/45483/103209658256"
+    },
+    "99850757616": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Critical Facilities Engineer",
+      "job_id": "99850757616",
+      "url": "https://jobs.comcast.com/job/centennial/critical-facilities-engineer/45483/99850757616"
+    },
+    "101717056112": {
+      "first_seen": 0,
+      "posted": "10/08/2026",
+      "title": "Advertising Account Executive, Market Retail",
+      "job_id": "101717056112",
+      "url": "https://jobs.comcast.com/job/englewood/advertising-account-executive-market-retail/45483/101717056112"
+    },
+    "103733006048": {
+      "first_seen": 0,
+      "posted": "11/24/2026",
+      "title": "Advertising Account Executive - Virtual Must reside in Grand Rapids/ Lansing areas",
+      "job_id": "103733006048",
+      "url": "https://jobs.comcast.com/job/pennsylvania/advertising-account-executive-virtual-must-reside-in-grand-rapids-lansing-areas/45483/103733006048"
+    },
+    "96871287456": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Lead Data Site Reliability Engineer (SRE) | Big Data, Kafka, Kubernetes, Cloud | FreeWheel",
+      "job_id": "96871287456",
+      "url": "https://jobs.comcast.com/job/reston/lead-data-site-reliability-engineer-sre-big-data-kafka-kubernetes-cloud-freewheel/45483/96871287456"
+    },
+    "102302232688": {
+      "first_seen": 0,
+      "posted": "11/12/2026",
+      "title": "Xfinity Retail Assistant Store Manager",
+      "job_id": "102302232688",
+      "url": "https://jobs.comcast.com/job/baltimore/xfinity-retail-assistant-store-manager/45483/102302232688"
+    },
+    "102036254720": {
+      "first_seen": 0,
+      "posted": "10/16/2026",
+      "title": "Senior WiFi Architect",
+      "job_id": "102036254720",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-wifi-architect/45483/102036254720"
+    },
+    "103569827728": {
+      "first_seen": 0,
+      "posted": "11/20/2026",
+      "title": "C/C++ Systems Engineer",
+      "job_id": "103569827728",
+      "url": "https://jobs.comcast.com/job/philadelphia/c-c-systems-engineer/45483/103569827728"
+    },
+    "104610277952": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Data Engineer 3 - Reston, VA - Hybrid - Freewheel",
+      "job_id": "104610277952",
+      "url": "https://jobs.comcast.com/job/reston/data-engineer-3-reston-va-hybrid-freewheel/45483/104610277952"
+    },
+    "98895957936": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Communications Technician 4, Network Maintenance (DOT)",
+      "job_id": "98895957936",
+      "url": "https://jobs.comcast.com/job/tuscaloosa/communications-technician-4-network-maintenance-dot/45483/98895957936"
+    },
+    "103749607456": {
+      "first_seen": 0,
+      "posted": "11/24/2026",
+      "title": "Backend C++ Software Engineer - 2 Days ONSITE - Chicago, IL - FreeWheel",
+      "job_id": "103749607456",
+      "url": "https://jobs.comcast.com/job/chicago/backend-c-software-engineer-2-days-onsite-chicago-il-freewheel/45483/103749607456"
+    },
+    "104134899856": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Local Account Executive",
+      "job_id": "104134899856",
+      "url": "https://jobs.comcast.com/job/nashville/local-account-executive/45483/104134899856"
+    },
+    "104491877664": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Editor 3, Content Delivery",
+      "job_id": "104491877664",
+      "url": "https://jobs.comcast.com/job/philadelphia/editor-3-content-delivery/45483/104491877664"
+    },
+    "104689589344": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "MDU Field Sales Manager",
+      "job_id": "104689589344",
+      "url": "https://jobs.comcast.com/job/boston/mdu-field-sales-manager/45483/104689589344"
+    },
+    "102768469616": {
+      "first_seen": 0,
+      "posted": "11/16/2026",
+      "title": "Xfinity Retail Assistant Store Manager, Naples, FL",
+      "job_id": "102768469616",
+      "url": "https://jobs.comcast.com/job/naples/xfinity-retail-assistant-store-manager-naples-fl/45483/102768469616"
+    },
+    "104002739504": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Senior Auditor, Technology",
+      "job_id": "104002739504",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-auditor-technology/45483/104002739504"
+    },
+    "101878918672": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Sr. Solutions Engineer - FreeWheel",
+      "job_id": "101878918672",
+      "url": "https://jobs.comcast.com/job/colorado/sr-solutions-engineer-freewheel/45483/101878918672"
+    },
+    "96789472160": {
+      "first_seen": 0,
+      "posted": "06/23/2026",
+      "title": "Principal Enterprise Architect - Platform and Infrastructure - Freewheel",
+      "job_id": "96789472160",
+      "url": "https://jobs.comcast.com/job/reston/principal-enterprise-architect-platform-and-infrastructure-freewheel/45483/96789472160"
+    },
+    "104044718640": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Senior Backend Engineer (Python) - New York - ONSITE 4X Week",
+      "job_id": "104044718640",
+      "url": "https://jobs.comcast.com/job/new-york/senior-backend-engineer-python-new-york-onsite-4x-week/45483/104044718640"
+    },
+    "104614629232": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Community Account Representative 2 (Bilingual)",
+      "job_id": "104614629232",
+      "url": "https://jobs.comcast.com/job/hialeah/community-account-representative-2-bilingual/45483/104614629232"
+    },
+    "103504520080": {
+      "first_seen": 0,
+      "posted": "11/19/2026",
+      "title": "Product Marketing Manager - Audience, Identity, and Measurement",
+      "job_id": "103504520080",
+      "url": "https://jobs.comcast.com/job/new-york/product-marketing-manager-audience-identity-and-measurement/45483/103504520080"
+    },
+    "102827070720": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Sr. Analyst, Compensation",
+      "job_id": "102827070720",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-analyst-compensation/45483/102827070720"
+    },
+    "102827069904": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Sr. Analyst, Compensation",
+      "job_id": "102827069904",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-analyst-compensation/45483/102827069904"
+    },
+    "100133655472": {
+      "first_seen": 0,
+      "posted": "11/19/2026",
+      "title": "Principal Software Engineer - New York, NY - FreeWheel",
+      "job_id": "100133655472",
+      "url": "https://jobs.comcast.com/job/new-york/principal-software-engineer-new-york-ny-freewheel/45483/100133655472"
+    },
+    "103568272896": {
+      "first_seen": 0,
+      "posted": "11/20/2026",
+      "title": "Sr. Product Marketing Manager",
+      "job_id": "103568272896",
+      "url": "https://jobs.comcast.com/job/new-york/sr-product-marketing-manager/45483/103568272896"
+    },
+    "102822509152": {
+      "first_seen": 0,
+      "posted": "11/03/2026",
+      "title": "Senior Optical Transport Network Engineer",
+      "job_id": "102822509152",
+      "url": "https://jobs.comcast.com/job/englewood/senior-optical-transport-network-engineer/45483/102822509152"
+    },
+    "104598707696": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Advisory Services Lead Consultant - FreeWheel - NYC",
+      "job_id": "104598707696",
+      "url": "https://jobs.comcast.com/job/new-york/advisory-services-lead-consultant-freewheel-nyc/45483/104598707696"
+    },
+    "104437010160": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Principal Product Development Engineer",
+      "job_id": "104437010160",
+      "url": "https://jobs.comcast.com/job/mount-laurel/principal-product-development-engineer/45483/104437010160"
+    },
+    "103091576640": {
+      "first_seen": 0,
+      "posted": "11/09/2026",
+      "title": "Principal Product Development Engineer",
+      "job_id": "103091576640",
+      "url": "https://jobs.comcast.com/job/mount-laurel/principal-product-development-engineer/45483/103091576640"
+    },
+    "104360534976": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Retail Store Manager",
+      "job_id": "104360534976",
+      "url": "https://jobs.comcast.com/job/hyde-park/xfinity-retail-store-manager/45483/104360534976"
+    },
+    "97484408496": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Community Account Professional",
+      "job_id": "97484408496",
+      "url": "https://jobs.comcast.com/job/seattle/community-account-professional/45483/97484408496"
+    },
+    "102475789760": {
+      "first_seen": 0,
+      "posted": "10/26/2026",
+      "title": "Senior Optical Transport Network Engineer",
+      "job_id": "102475789760",
+      "url": "https://jobs.comcast.com/job/englewood/senior-optical-transport-network-engineer/45483/102475789760"
+    },
+    "101093572816": {
+      "first_seen": 0,
+      "posted": "10/28/2026",
+      "title": "Sr. Sales Director - Performance Advertising",
+      "job_id": "101093572816",
+      "url": "https://jobs.comcast.com/job/new-york/sr-sales-director-performance-advertising/45483/101093572816"
+    },
+    "100731524144": {
+      "first_seen": 0,
+      "posted": "10/28/2026",
+      "title": "Director, Innovation & Business Development-Xumo",
+      "job_id": "100731524144",
+      "url": "https://jobs.comcast.com/job/irvine/director-innovation-and-business-development-xumo/45483/100731524144"
+    },
+    "102861312160": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Retail Assistant Store Manager",
+      "job_id": "102861312160",
+      "url": "https://jobs.comcast.com/job/jessup/xfinity-retail-assistant-store-manager/45483/102861312160"
+    },
+    "102043109008": {
+      "first_seen": 0,
+      "posted": "11/27/2026",
+      "title": "Lead Data Scientist - Freewheel",
+      "job_id": "102043109008",
+      "url": "https://jobs.comcast.com/job/new-york/lead-data-scientist-freewheel/45483/102043109008"
+    },
+    "103732997952": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Spring 2027 Accounting Intern",
+      "job_id": "103732997952",
+      "url": "https://jobs.comcast.com/job/philadelphia/spring-2027-accounting-intern/45483/103732997952"
+    },
+    "104397715568": {
+      "first_seen": 0,
+      "posted": "12/09/2026",
+      "title": "Sr. Analyst, Financial Planning & Analysis",
+      "job_id": "104397715568",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-analyst-financial-planning-and-analysis/45483/104397715568"
+    },
+    "104344545136": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Director, PMO Tools & Tech",
+      "job_id": "104344545136",
+      "url": "https://jobs.comcast.com/job/philadelphia/director-pmo-tools-and-tech/45483/104344545136"
+    },
+    "102559612384": {
+      "first_seen": 0,
+      "posted": "10/28/2026",
+      "title": "Solutions Architect - FreeWheel - (AdTech) - NYC",
+      "job_id": "102559612384",
+      "url": "https://jobs.comcast.com/job/new-york/solutions-architect-freewheel-adtech-nyc/45483/102559612384"
+    },
+    "104136470192": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Xfinity Retail Assistant Store Manager",
+      "job_id": "104136470192",
+      "url": "https://jobs.comcast.com/job/crystal-lake/xfinity-retail-assistant-store-manager/45483/104136470192"
+    },
+    "103749579264": {
+      "first_seen": 0,
+      "posted": "11/24/2026",
+      "title": "C++ Software Engineer - 2 Days ONSITE - Chicago, IL or Reston, VA - FreeWheel",
+      "job_id": "103749579264",
+      "url": "https://jobs.comcast.com/job/reston/c-software-engineer-2-days-onsite-chicago-il-or-reston-va-freewheel/45483/103749579264"
+    },
+    "103216872384": {
+      "first_seen": 0,
+      "posted": "11/16/2026",
+      "title": "Machine Learning Engineer 2 - Freewheel",
+      "job_id": "103216872384",
+      "url": "https://jobs.comcast.com/job/sunnyvale/machine-learning-engineer-2-freewheel/45483/103216872384"
+    },
+    "103193507568": {
+      "first_seen": 0,
+      "posted": "11/12/2026",
+      "title": "Principal Analyst (Prof 5), Operational Process Analytics & Agentic AI Strategy",
+      "job_id": "103193507568",
+      "url": "https://jobs.comcast.com/job/new-york/principal-analyst-prof-5-operational-process-analytics-and-agentic-ai-strategy/45483/103193507568"
+    },
+    "104128156448": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Project Manager, Project Management",
+      "job_id": "104128156448",
+      "url": "https://jobs.comcast.com/job/philadelphia/project-manager-project-management/45483/104128156448"
+    },
+    "103226787792": {
+      "first_seen": 0,
+      "posted": "11/12/2026",
+      "title": "Backend Developer",
+      "job_id": "103226787792",
+      "url": "https://jobs.comcast.com/job/philadelphia/backend-developer/45483/103226787792"
+    },
+    "104438631920": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104438631920",
+      "url": "https://jobs.comcast.com/job/hermitage-hills/xfinity-retail-sales-consultant/45483/104438631920"
+    },
+    "104415071504": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "104415071504",
+      "url": "https://jobs.comcast.com/job/branford/residential-installation-and-service-technician/45483/104415071504"
+    },
+    "104351114832": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Event Field Sales Professional",
+      "job_id": "104351114832",
+      "url": "https://jobs.comcast.com/job/west-palm-beach/xfinity-event-field-sales-professional/45483/104351114832"
+    },
+    "104438630048": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Retail Service Associate",
+      "job_id": "104438630048",
+      "url": "https://jobs.comcast.com/job/augusta/xfinity-retail-service-associate/45483/104438630048"
+    },
+    "104308556832": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104308556832",
+      "url": "https://jobs.comcast.com/job/farmington/xfinity-retail-sales-consultant/45483/104308556832"
+    },
+    "104437042880": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104437042880",
+      "url": "https://jobs.comcast.com/job/brunswick/xfinity-retail-sales-consultant/45483/104437042880"
+    },
+    "104050085264": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104050085264",
+      "url": "https://jobs.comcast.com/job/nashville/xfinity-outside-sales-professional/45483/104050085264"
+    },
+    "103996044992": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "103996044992",
+      "url": "https://jobs.comcast.com/job/knoxville/xfinity-outside-sales-representative/45483/103996044992"
+    },
+    "104415070480": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "104415070480",
+      "url": "https://jobs.comcast.com/job/boston/residential-installation-and-service-technician/45483/104415070480"
+    },
+    "104050084960": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104050084960",
+      "url": "https://jobs.comcast.com/job/martinez/xfinity-outside-sales-professional/45483/104050084960"
+    },
+    "104443183792": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104443183792",
+      "url": "https://jobs.comcast.com/job/monroe/xfinity-retail-sales-consultant/45483/104443183792"
+    },
+    "104012237936": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "104012237936",
+      "url": "https://jobs.comcast.com/job/league-city/xfinity-mobile-retail-service-associate/45483/104012237936"
+    },
+    "104015504160": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104015504160",
+      "url": "https://jobs.comcast.com/job/federal-way/xfinity-retail-sales-consultant/45483/104015504160"
+    },
+    "104044740176": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Retail Sales Consultant",
+      "job_id": "104044740176",
+      "url": "https://jobs.comcast.com/job/dearborn/retail-sales-consultant/45483/104044740176"
+    },
+    "104044739344": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104044739344",
+      "url": "https://jobs.comcast.com/job/puyallup/xfinity-retail-sales-consultant/45483/104044739344"
+    },
+    "104050080144": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104050080144",
+      "url": "https://jobs.comcast.com/job/atlanta/xfinity-outside-sales-professional/45483/104050080144"
+    },
+    "104301867568": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104301867568",
+      "url": "https://jobs.comcast.com/job/muskegon/xfinity-retail-sales-consultant/45483/104301867568"
+    },
+    "103426598016": {
+      "first_seen": 0,
+      "posted": "11/17/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103426598016",
+      "url": "https://jobs.comcast.com/job/east-peoria/xfinity-mobile-retail-service-associate/45483/103426598016"
+    },
+    "104044736320": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "104044736320",
+      "url": "https://jobs.comcast.com/job/houston/xfinity-outside-sales-representative/45483/104044736320"
+    },
+    "104134914976": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104134914976",
+      "url": "https://jobs.comcast.com/job/venice/xfinity-outside-sales-professional/45483/104134914976"
+    },
+    "104092601568": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104092601568",
+      "url": "https://jobs.comcast.com/job/falmouth/xfinity-retail-sales-consultant/45483/104092601568"
+    },
+    "104128176064": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104128176064",
+      "url": "https://jobs.comcast.com/job/jacksonville/xfinity-outside-sales-professional/45483/104128176064"
+    },
+    "104351096544": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Mobile Retail Service Associate- Bilingual Spanish",
+      "job_id": "104351096544",
+      "url": "https://jobs.comcast.com/job/miami/xfinity-mobile-retail-service-associate-bilingual-spanish/45483/104351096544"
+    },
+    "104092600656": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104092600656",
+      "url": "https://jobs.comcast.com/job/north-wales/xfinity-retail-sales-consultant/45483/104092600656"
+    },
+    "104092599968": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104092599968",
+      "url": "https://jobs.comcast.com/job/colorado-springs/xfinity-retail-sales-consultant/45483/104092599968"
+    },
+    "104430627376": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104430627376",
+      "url": "https://jobs.comcast.com/job/germantown/xfinity-retail-sales-consultant/45483/104430627376"
+    },
+    "104092598624": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "104092598624",
+      "url": "https://jobs.comcast.com/job/millersville-forest/xfinity-outside-sales-representative/45483/104092598624"
+    },
+    "104321333312": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104321333312",
+      "url": "https://jobs.comcast.com/job/fort-wayne/xfinity-retail-sales-consultant/45483/104321333312"
+    },
+    "104007903184": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Xfinity Retail Sales Consultant - Bilingual Spanish Preferred",
+      "job_id": "104007903184",
+      "url": "https://jobs.comcast.com/job/gaithersburg/xfinity-retail-sales-consultant-bilingual-spanish-preferred/45483/104007903184"
+    },
+    "104002744816": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "104002744816",
+      "url": "https://jobs.comcast.com/job/chicago/xfinity-mobile-retail-service-associate/45483/104002744816"
+    },
+    "104102230496": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "104102230496",
+      "url": "https://jobs.comcast.com/job/boston/xfinity-outside-sales-representative/45483/104102230496"
+    },
+    "104301864224": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "104301864224",
+      "url": "https://jobs.comcast.com/job/aspen/residential-installation-and-service-technician/45483/104301864224"
+    },
+    "104134901264": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104134901264",
+      "url": "https://jobs.comcast.com/job/owings-mills/xfinity-retail-sales-consultant/45483/104134901264"
+    },
+    "104012220944": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Xfinity Mobile Retail Service Associate - Bilingual Spanish",
+      "job_id": "104012220944",
+      "url": "https://jobs.comcast.com/job/miami/xfinity-mobile-retail-service-associate-bilingual-spanish/45483/104012220944"
+    },
+    "104044720720": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "104044720720",
+      "url": "https://jobs.comcast.com/job/missouri-city/xfinity-outside-sales-representative/45483/104044720720"
+    },
+    "104344555296": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104344555296",
+      "url": "https://jobs.comcast.com/job/hialeah/xfinity-outside-sales-professional/45483/104344555296"
+    },
+    "104044718928": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104044718928",
+      "url": "https://jobs.comcast.com/job/aberdeen/xfinity-retail-sales-consultant/45483/104044718928"
+    },
+    "104092589744": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "104092589744",
+      "url": "https://jobs.comcast.com/job/baltimore/xfinity-outside-sales-representative/45483/104092589744"
+    },
+    "104351082096": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Event Field Sales Professional",
+      "job_id": "104351082096",
+      "url": "https://jobs.comcast.com/job/ft-pierce/xfinity-event-field-sales-professional/45483/104351082096"
+    },
+    "104044718784": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "104044718784",
+      "url": "https://jobs.comcast.com/job/houston/xfinity-outside-sales-representative/45483/104044718784"
+    },
+    "104050070608": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104050070608",
+      "url": "https://jobs.comcast.com/job/richmond/xfinity-retail-sales-consultant/45483/104050070608"
+    },
+    "104128168896": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104128168896",
+      "url": "https://jobs.comcast.com/job/jacksonville/xfinity-outside-sales-professional/45483/104128168896"
+    },
+    "104351074880": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104351074880",
+      "url": "https://jobs.comcast.com/job/west-palm-beach/xfinity-outside-sales-professional/45483/104351074880"
+    },
+    "104344549744": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104344549744",
+      "url": "https://jobs.comcast.com/job/fort-myers/xfinity-outside-sales-professional/45483/104344549744"
+    },
+    "104007896816": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104007896816",
+      "url": "https://jobs.comcast.com/job/frederick/xfinity-retail-sales-consultant/45483/104007896816"
+    },
+    "104092582672": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104092582672",
+      "url": "https://jobs.comcast.com/job/parker/xfinity-retail-sales-consultant/45483/104092582672"
+    },
+    "104392633520": {
+      "first_seen": 0,
+      "posted": "12/09/2026",
+      "title": "Remote Inbound Sales Representative (Voice)",
+      "job_id": "104392633520",
+      "url": "https://jobs.comcast.com/job/pennsylvania/remote-inbound-sales-representative-voice/45483/104392633520"
+    },
+    "104050066544": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104050066544",
+      "url": "https://jobs.comcast.com/job/huntsville/xfinity-outside-sales-professional/45483/104050066544"
+    },
+    "104351062912": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Retail Sales Consultant - Bilingual Spanish",
+      "job_id": "104351062912",
+      "url": "https://jobs.comcast.com/job/miami/xfinity-retail-sales-consultant-bilingual-spanish/45483/104351062912"
+    },
+    "104085908032": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104085908032",
+      "url": "https://jobs.comcast.com/job/chambersburg/xfinity-retail-sales-consultant/45483/104085908032"
+    },
+    "104308515280": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Mobile Retail Service Associate - Bilingual Spanish",
+      "job_id": "104308515280",
+      "url": "https://jobs.comcast.com/job/naples/xfinity-mobile-retail-service-associate-bilingual-spanish/45483/104308515280"
+    },
+    "104344540016": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Event Field Sales Professional",
+      "job_id": "104344540016",
+      "url": "https://jobs.comcast.com/job/miami/xfinity-event-field-sales-professional/45483/104344540016"
+    },
+    "104044686544": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "104044686544",
+      "url": "https://jobs.comcast.com/job/houston/xfinity-outside-sales-representative/45483/104044686544"
+    },
+    "104007890080": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "104007890080",
+      "url": "https://jobs.comcast.com/job/fayetteville/xfinity-mobile-retail-service-associate/45483/104007890080"
+    },
+    "102932163296": {
+      "first_seen": 0,
+      "posted": "11/06/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102932163296",
+      "url": "https://jobs.comcast.com/job/palatka/residential-installation-and-service-technician/45483/102932163296"
+    },
+    "102883214336": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102883214336",
+      "url": "https://jobs.comcast.com/job/albuquerque/residential-installation-and-service-technician/45483/102883214336"
+    },
+    "102048359568": {
+      "first_seen": 0,
+      "posted": "10/16/2026",
+      "title": "Xfinity Retail Sales Consultant - Bilingual Spanish",
+      "job_id": "102048359568",
+      "url": "https://jobs.comcast.com/job/miami/xfinity-retail-sales-consultant-bilingual-spanish/45483/102048359568"
+    },
+    "102174834544": {
+      "first_seen": 0,
+      "posted": "10/19/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102174834544",
+      "url": "https://jobs.comcast.com/job/steamboat-springs/xfinity-retail-sales-consultant/45483/102174834544"
+    },
+    "103083603888": {
+      "first_seen": 0,
+      "posted": "11/09/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103083603888",
+      "url": "https://jobs.comcast.com/job/danville/xfinity-mobile-retail-service-associate/45483/103083603888"
+    },
+    "103352516608": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103352516608",
+      "url": "https://jobs.comcast.com/job/ocean-city/residential-installation-and-service-technician/45483/103352516608"
+    },
+    "101149278784": {
+      "first_seen": 0,
+      "posted": "09/25/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "101149278784",
+      "url": "https://jobs.comcast.com/job/grand-rapids/xfinity-mobile-retail-service-associate/45483/101149278784"
+    },
+    "103507351696": {
+      "first_seen": 0,
+      "posted": "11/19/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103507351696",
+      "url": "https://jobs.comcast.com/job/brighton/xfinity-retail-sales-consultant/45483/103507351696"
+    },
+    "102486545632": {
+      "first_seen": 0,
+      "posted": "10/26/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102486545632",
+      "url": "https://jobs.comcast.com/job/bellevue/xfinity-retail-sales-consultant/45483/102486545632"
+    },
+    "102275625584": {
+      "first_seen": 0,
+      "posted": "10/22/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "102275625584",
+      "url": "https://jobs.comcast.com/job/everett/xfinity-mobile-retail-service-associate/45483/102275625584"
+    },
+    "103255725408": {
+      "first_seen": 0,
+      "posted": "11/13/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "103255725408",
+      "url": "https://jobs.comcast.com/job/lindon/xfinity-outside-sales-professional/45483/103255725408"
+    },
+    "102656287200": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician (EGPC)",
+      "job_id": "102656287200",
+      "url": "https://jobs.comcast.com/job/baltimore/residential-installation-and-service-technician-egpc/45483/102656287200"
+    },
+    "101749772160": {
+      "first_seen": 0,
+      "posted": "10/09/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "101749772160",
+      "url": "https://jobs.comcast.com/job/king-of-prussia/xfinity-retail-sales-consultant/45483/101749772160"
+    },
+    "101875576080": {
+      "first_seen": 0,
+      "posted": "10/12/2026",
+      "title": "Xfinity Retail Sales Consultant - Bilingual Spanish",
+      "job_id": "101875576080",
+      "url": "https://jobs.comcast.com/job/miami/xfinity-retail-sales-consultant-bilingual-spanish/45483/101875576080"
+    },
+    "102569666864": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102569666864",
+      "url": "https://jobs.comcast.com/job/peoria/residential-installation-and-service-technician/45483/102569666864"
+    },
+    "102784385520": {
+      "first_seen": 0,
+      "posted": "11/02/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102784385520",
+      "url": "https://jobs.comcast.com/job/olympia/xfinity-retail-sales-consultant/45483/102784385520"
+    },
+    "103272100048": {
+      "first_seen": 0,
+      "posted": "11/13/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "103272100048",
+      "url": "https://jobs.comcast.com/job/concord/xfinity-outside-sales-professional/45483/103272100048"
+    },
+    "101956753120": {
+      "first_seen": 0,
+      "posted": "10/14/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "101956753120",
+      "url": "https://jobs.comcast.com/job/tacoma/xfinity-retail-sales-consultant/45483/101956753120"
+    },
+    "103871815632": {
+      "first_seen": 0,
+      "posted": "11/27/2026",
+      "title": "Xfinity Event Field Sales Representative",
+      "job_id": "103871815632",
+      "url": "https://jobs.comcast.com/job/indianapolis/xfinity-event-field-sales-representative/45483/103871815632"
+    },
+    "102861355440": {
+      "first_seen": 0,
+      "posted": "11/04/2026",
+      "title": "Xfinity Retail Sales Consultant-Bilingual Spanish Preferred",
+      "job_id": "102861355440",
+      "url": "https://jobs.comcast.com/job/groton/xfinity-retail-sales-consultant-bilingual-spanish-preferred/45483/102861355440"
+    },
+    "102290372528": {
+      "first_seen": 0,
+      "posted": "10/22/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "102290372528",
+      "url": "https://jobs.comcast.com/job/houston/xfinity-outside-sales-representative/45483/102290372528"
+    },
+    "103568309968": {
+      "first_seen": 0,
+      "posted": "11/20/2026",
+      "title": "Mobile Retail Service Associate",
+      "job_id": "103568309968",
+      "url": "https://jobs.comcast.com/job/knoxville/mobile-retail-service-associate/45483/103568309968"
+    },
+    "102932161136": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102932161136",
+      "url": "https://jobs.comcast.com/job/leesburg/residential-installation-and-service-technician/45483/102932161136"
+    },
+    "103689519728": {
+      "first_seen": 0,
+      "posted": "11/23/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103689519728",
+      "url": "https://jobs.comcast.com/job/langhorne/xfinity-retail-sales-consultant/45483/103689519728"
+    },
+    "103383420304": {
+      "first_seen": 0,
+      "posted": "11/18/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103383420304",
+      "url": "https://jobs.comcast.com/job/savannah/residential-installation-and-service-technician/45483/103383420304"
+    },
+    "102341208848": {
+      "first_seen": 0,
+      "posted": "10/23/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102341208848",
+      "url": "https://jobs.comcast.com/job/westminster/xfinity-retail-sales-consultant/45483/102341208848"
+    },
+    "103255724560": {
+      "first_seen": 0,
+      "posted": "11/13/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "103255724560",
+      "url": "https://jobs.comcast.com/job/layton/xfinity-outside-sales-professional/45483/103255724560"
+    },
+    "103399789296": {
+      "first_seen": 0,
+      "posted": "11/16/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103399789296",
+      "url": "https://jobs.comcast.com/job/woodbury/xfinity-retail-sales-consultant/45483/103399789296"
+    },
+    "103443174368": {
+      "first_seen": 0,
+      "posted": "11/20/2026",
+      "title": "Xfinity Event Field Sales Representative",
+      "job_id": "103443174368",
+      "url": "https://jobs.comcast.com/job/lansing/xfinity-event-field-sales-representative/45483/103443174368"
+    },
+    "102871303472": {
+      "first_seen": 0,
+      "posted": "11/04/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "102871303472",
+      "url": "https://jobs.comcast.com/job/katy/xfinity-mobile-retail-service-associate/45483/102871303472"
+    },
+    "102000238160": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102000238160",
+      "url": "https://jobs.comcast.com/job/memphis/residential-installation-and-service-technician/45483/102000238160"
+    },
+    "102553391216": {
+      "first_seen": 0,
+      "posted": "10/28/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "102553391216",
+      "url": "https://jobs.comcast.com/job/miami/xfinity-outside-sales-representative/45483/102553391216"
+    },
+    "104092609568": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "104092609568",
+      "url": "https://jobs.comcast.com/job/dover/residential-installation-and-service-technician/45483/104092609568"
+    },
+    "103171390208": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103171390208",
+      "url": "https://jobs.comcast.com/job/champaign/xfinity-retail-sales-consultant/45483/103171390208"
+    },
+    "103082047488": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103082047488",
+      "url": "https://jobs.comcast.com/job/lanham-seabrook/residential-installation-and-service-technician/45483/103082047488"
+    },
+    "103082047456": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103082047456",
+      "url": "https://jobs.comcast.com/job/baltimore/residential-installation-and-service-technician/45483/103082047456"
+    },
+    "102784383776": {
+      "first_seen": 0,
+      "posted": "11/02/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102784383776",
+      "url": "https://jobs.comcast.com/job/framingham/xfinity-retail-sales-consultant/45483/102784383776"
+    },
+    "102478932096": {
+      "first_seen": 0,
+      "posted": "10/26/2026",
+      "title": "Xfinity Mobile Retail Service Associate - Bilingual Spanish",
+      "job_id": "102478932096",
+      "url": "https://jobs.comcast.com/job/miami/xfinity-mobile-retail-service-associate-bilingual-spanish/45483/102478932096"
+    },
+    "102830402448": {
+      "first_seen": 0,
+      "posted": "11/03/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102830402448",
+      "url": "https://jobs.comcast.com/job/spokane/xfinity-retail-sales-consultant/45483/102830402448"
+    },
+    "103739715056": {
+      "first_seen": 0,
+      "posted": "11/24/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "103739715056",
+      "url": "https://jobs.comcast.com/job/minneapolis-st-paul-bloomington/xfinity-outside-sales-representative/45483/103739715056"
+    },
+    "103390079136": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103390079136",
+      "url": "https://jobs.comcast.com/job/henrico/xfinity-retail-sales-consultant/45483/103390079136"
+    },
+    "103171388656": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "103171388656",
+      "url": "https://jobs.comcast.com/job/portsmouth/xfinity-outside-sales-professional/45483/103171388656"
+    },
+    "103082045360": {
+      "first_seen": 0,
+      "posted": "11/09/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103082045360",
+      "url": "https://jobs.comcast.com/job/pueblo/xfinity-retail-sales-consultant/45483/103082045360"
+    },
+    "103399784384": {
+      "first_seen": 0,
+      "posted": "11/16/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103399784384",
+      "url": "https://jobs.comcast.com/job/alpharetta/xfinity-retail-sales-consultant/45483/103399784384"
+    },
+    "103082044512": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103082044512",
+      "url": "https://jobs.comcast.com/job/lakewood/xfinity-mobile-retail-service-associate/45483/103082044512"
+    },
+    "102254850912": {
+      "first_seen": 0,
+      "posted": "10/21/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102254850912",
+      "url": "https://jobs.comcast.com/job/nashua/xfinity-retail-sales-consultant/45483/102254850912"
+    },
+    "100808638496": {
+      "first_seen": 0,
+      "posted": "10/24/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "100808638496",
+      "url": "https://jobs.comcast.com/job/gettysburg/xfinity-outside-sales-representative/45483/100808638496"
+    },
+    "103176772512": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103176772512",
+      "url": "https://jobs.comcast.com/job/olive-branch/xfinity-retail-sales-consultant/45483/103176772512"
+    },
+    "103996043888": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103996043888",
+      "url": "https://jobs.comcast.com/job/grand-rapids/xfinity-mobile-retail-service-associate/45483/103996043888"
+    },
+    "103248538672": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Solar Sales Rep",
+      "job_id": "103248538672",
+      "url": "https://jobs.comcast.com/job/laurel/solar-sales-rep/45483/103248538672"
+    },
+    "102871298496": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102871298496",
+      "url": "https://jobs.comcast.com/job/chicago/residential-installation-and-service-technician/45483/102871298496"
+    },
+    "102651196336": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "102651196336",
+      "url": "https://jobs.comcast.com/job/woodbury/xfinity-mobile-retail-service-associate/45483/102651196336"
+    },
+    "102659719472": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102659719472",
+      "url": "https://jobs.comcast.com/job/huntington/residential-installation-and-service-technician/45483/102659719472"
+    },
+    "103216900128": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103216900128",
+      "url": "https://jobs.comcast.com/job/springfield/xfinity-retail-sales-consultant/45483/103216900128"
+    },
+    "103171384048": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103171384048",
+      "url": "https://jobs.comcast.com/job/allston/xfinity-retail-sales-consultant/45483/103171384048"
+    },
+    "103171383216": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103171383216",
+      "url": "https://jobs.comcast.com/job/santa-fe/xfinity-mobile-retail-service-associate/45483/103171383216"
+    },
+    "103134912208": {
+      "first_seen": 0,
+      "posted": "11/10/2026",
+      "title": "Xfinity Retail Sales Consultant - Bilingual Spanish",
+      "job_id": "103134912208",
+      "url": "https://jobs.comcast.com/job/cape-coral/xfinity-retail-sales-consultant-bilingual-spanish/45483/103134912208"
+    },
+    "103255722528": {
+      "first_seen": 0,
+      "posted": "11/13/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "103255722528",
+      "url": "https://jobs.comcast.com/job/logan/xfinity-outside-sales-professional/45483/103255722528"
+    },
+    "101477737088": {
+      "first_seen": 0,
+      "posted": "10/03/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "101477737088",
+      "url": "https://jobs.comcast.com/job/salem/xfinity-outside-sales-representative/45483/101477737088"
+    },
+    "103352506304": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103352506304",
+      "url": "https://jobs.comcast.com/job/frederick/residential-installation-and-service-technician/45483/103352506304"
+    },
+    "103744572752": {
+      "first_seen": 0,
+      "posted": "11/24/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "103744572752",
+      "url": "https://jobs.comcast.com/job/indianapolis/xfinity-outside-sales-representative/45483/103744572752"
+    },
+    "102871293104": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102871293104",
+      "url": "https://jobs.comcast.com/job/romeoville/residential-installation-and-service-technician/45483/102871293104"
+    },
+    "103352505152": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103352505152",
+      "url": "https://jobs.comcast.com/job/harrisonburg/residential-installation-and-service-technician/45483/103352505152"
+    },
+    "102866686912": {
+      "first_seen": 0,
+      "posted": "11/04/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "102866686912",
+      "url": "https://jobs.comcast.com/job/katy/xfinity-mobile-retail-service-associate/45483/102866686912"
+    },
+    "103788130080": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103788130080",
+      "url": "https://jobs.comcast.com/job/new-jersey/xfinity-retail-sales-consultant/45483/103788130080"
+    },
+    "103082034416": {
+      "first_seen": 0,
+      "posted": "11/09/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "103082034416",
+      "url": "https://jobs.comcast.com/job/morgantown/xfinity-outside-sales-representative/45483/103082034416"
+    },
+    "103352502192": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103352502192",
+      "url": "https://jobs.comcast.com/job/westminster/residential-installation-and-service-technician/45483/103352502192"
+    },
+    "103267325872": {
+      "first_seen": 0,
+      "posted": "11/13/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103267325872",
+      "url": "https://jobs.comcast.com/job/sugar-land/xfinity-mobile-retail-service-associate/45483/103267325872"
+    },
+    "103267325824": {
+      "first_seen": 0,
+      "posted": "11/13/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103267325824",
+      "url": "https://jobs.comcast.com/job/danville/xfinity-retail-sales-consultant/45483/103267325824"
+    },
+    "103176764496": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "103176764496",
+      "url": "https://jobs.comcast.com/job/lawrence/xfinity-outside-sales-professional/45483/103176764496"
+    },
+    "103255721136": {
+      "first_seen": 0,
+      "posted": "11/13/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "103255721136",
+      "url": "https://jobs.comcast.com/job/blue-springs/xfinity-outside-sales-representative/45483/103255721136"
+    },
+    "102367060672": {
+      "first_seen": 0,
+      "posted": "10/24/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102367060672",
+      "url": "https://jobs.comcast.com/job/seattle/xfinity-retail-sales-consultant/45483/102367060672"
+    },
+    "103016625360": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103016625360",
+      "url": "https://jobs.comcast.com/job/huntsville/residential-installation-and-service-technician/45483/103016625360"
+    },
+    "103352500992": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103352500992",
+      "url": "https://jobs.comcast.com/job/lynchburg/residential-installation-and-service-technician/45483/103352500992"
+    },
+    "103272085488": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103272085488",
+      "url": "https://jobs.comcast.com/job/indianapolis/xfinity-retail-sales-consultant/45483/103272085488"
+    },
+    "103216893216": {
+      "first_seen": 0,
+      "posted": "11/12/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103216893216",
+      "url": "https://jobs.comcast.com/job/tucson/xfinity-retail-sales-consultant/45483/103216893216"
+    },
+    "103469827120": {
+      "first_seen": 0,
+      "posted": "11/18/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103469827120",
+      "url": "https://jobs.comcast.com/job/manitowoc/xfinity-retail-sales-consultant/45483/103469827120"
+    },
+    "103216892816": {
+      "first_seen": 0,
+      "posted": "11/12/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "103216892816",
+      "url": "https://jobs.comcast.com/job/williamsport/xfinity-outside-sales-representative/45483/103216892816"
+    },
+    "101749749392": {
+      "first_seen": 0,
+      "posted": "10/09/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "101749749392",
+      "url": "https://jobs.comcast.com/job/orland-park/xfinity-mobile-retail-service-associate/45483/101749749392"
+    },
+    "102787788224": {
+      "first_seen": 0,
+      "posted": "11/02/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102787788224",
+      "url": "https://jobs.comcast.com/job/lakewood/xfinity-retail-sales-consultant/45483/102787788224"
+    },
+    "101275280512": {
+      "first_seen": 0,
+      "posted": "09/28/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "101275280512",
+      "url": "https://jobs.comcast.com/job/kentwood/xfinity-retail-sales-consultant/45483/101275280512"
+    },
+    "103530094560": {
+      "first_seen": 0,
+      "posted": "11/19/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103530094560",
+      "url": "https://jobs.comcast.com/job/santa-maria/xfinity-retail-sales-consultant/45483/103530094560"
+    },
+    "103352499312": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103352499312",
+      "url": "https://jobs.comcast.com/job/salisbury/residential-installation-and-service-technician/45483/103352499312"
+    },
+    "103352498800": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103352498800",
+      "url": "https://jobs.comcast.com/job/culpeper/residential-installation-and-service-technician/45483/103352498800"
+    },
+    "103125203088": {
+      "first_seen": 0,
+      "posted": "11/10/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103125203088",
+      "url": "https://jobs.comcast.com/job/stockton/xfinity-mobile-retail-service-associate/45483/103125203088"
+    },
+    "102367053424": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102367053424",
+      "url": "https://jobs.comcast.com/job/charlottesville/xfinity-retail-sales-consultant/45483/102367053424"
+    },
+    "103782862048": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Xfinity Mobile Retail Service Associate -Part Time",
+      "job_id": "103782862048",
+      "url": "https://jobs.comcast.com/job/toms-river/xfinity-mobile-retail-service-associate-part-time/45483/103782862048"
+    },
+    "102948998432": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102948998432",
+      "url": "https://jobs.comcast.com/job/oak-ridge/residential-installation-and-service-technician/45483/102948998432"
+    },
+    "103016623056": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103016623056",
+      "url": "https://jobs.comcast.com/job/smyrna/residential-installation-and-service-technician/45483/103016623056"
+    },
+    "102948998208": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Residential Installation & Service Technician (EGPC)",
+      "job_id": "102948998208",
+      "url": "https://jobs.comcast.com/job/antioch/residential-installation-and-service-technician-egpc/45483/102948998208"
+    },
+    "102473674640": {
+      "first_seen": 0,
+      "posted": "10/26/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "102473674640",
+      "url": "https://jobs.comcast.com/job/pembroke-pines/xfinity-outside-sales-representative/45483/102473674640"
+    },
+    "103426593760": {
+      "first_seen": 0,
+      "posted": "11/17/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103426593760",
+      "url": "https://jobs.comcast.com/job/naples/xfinity-retail-sales-consultant/45483/103426593760"
+    },
+    "102605011088": {
+      "first_seen": 0,
+      "posted": "10/29/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "102605011088",
+      "url": "https://jobs.comcast.com/job/san-rafael/xfinity-mobile-retail-service-associate/45483/102605011088"
+    },
+    "103705779056": {
+      "first_seen": 0,
+      "posted": "11/23/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103705779056",
+      "url": "https://jobs.comcast.com/job/schaumburg/xfinity-mobile-retail-service-associate/45483/103705779056"
+    },
+    "101669647504": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "101669647504",
+      "url": "https://jobs.comcast.com/job/plymouth/xfinity-retail-sales-consultant/45483/101669647504"
+    },
+    "101570408544": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Install 3, Solar Panel Installation",
+      "job_id": "101570408544",
+      "url": "https://jobs.comcast.com/job/laurel/install-3-solar-panel-installation/45483/101570408544"
+    },
+    "102341180736": {
+      "first_seen": 0,
+      "posted": "10/23/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102341180736",
+      "url": "https://jobs.comcast.com/job/rio-grande/xfinity-retail-sales-consultant/45483/102341180736"
+    },
+    "103507321616": {
+      "first_seen": 0,
+      "posted": "11/19/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103507321616",
+      "url": "https://jobs.comcast.com/job/hillsboro/xfinity-retail-sales-consultant/45483/103507321616"
+    },
+    "102948995088": {
+      "first_seen": 0,
+      "posted": "11/06/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "102948995088",
+      "url": "https://jobs.comcast.com/job/san-francisco/xfinity-outside-sales-professional/45483/102948995088"
+    },
+    "103016620128": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103016620128",
+      "url": "https://jobs.comcast.com/job/mobile/residential-installation-and-service-technician/45483/103016620128"
+    },
+    "101570407456": {
+      "first_seen": 0,
+      "posted": "10/05/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "101570407456",
+      "url": "https://jobs.comcast.com/job/avon/xfinity-retail-sales-consultant/45483/101570407456"
+    },
+    "102871275104": {
+      "first_seen": 0,
+      "posted": "11/04/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "102871275104",
+      "url": "https://jobs.comcast.com/job/spring/xfinity-mobile-retail-service-associate/45483/102871275104"
+    },
+    "102564964624": {
+      "first_seen": 0,
+      "posted": "11/06/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102564964624",
+      "url": "https://jobs.comcast.com/job/danbury/xfinity-retail-sales-consultant/45483/102564964624"
+    },
+    "102932146320": {
+      "first_seen": 0,
+      "posted": "11/06/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102932146320",
+      "url": "https://jobs.comcast.com/job/key-largo/xfinity-retail-sales-consultant/45483/102932146320"
+    },
+    "103164312096": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103164312096",
+      "url": "https://jobs.comcast.com/job/rutland/xfinity-retail-sales-consultant/45483/103164312096"
+    },
+    "103782853712": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103782853712",
+      "url": "https://jobs.comcast.com/job/west-long-branch/xfinity-retail-sales-consultant/45483/103782853712"
+    },
+    "103744568832": {
+      "first_seen": 0,
+      "posted": "11/24/2026",
+      "title": "Xfinity Event Field Sales Representative",
+      "job_id": "103744568832",
+      "url": "https://jobs.comcast.com/job/plymouth/xfinity-event-field-sales-representative/45483/103744568832"
+    },
+    "103082018336": {
+      "first_seen": 0,
+      "posted": "11/09/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103082018336",
+      "url": "https://jobs.comcast.com/job/silverdale/xfinity-retail-sales-consultant/45483/103082018336"
+    },
+    "102958965328": {
+      "first_seen": 0,
+      "posted": "11/06/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "102958965328",
+      "url": "https://jobs.comcast.com/job/salem/xfinity-mobile-retail-service-associate/45483/102958965328"
+    },
+    "103739688624": {
+      "first_seen": 0,
+      "posted": "11/24/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103739688624",
+      "url": "https://jobs.comcast.com/job/gurnee/xfinity-mobile-retail-service-associate/45483/103739688624"
+    },
+    "103176756096": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "103176756096",
+      "url": "https://jobs.comcast.com/job/taunton/xfinity-outside-sales-representative/45483/103176756096"
+    },
+    "102871271440": {
+      "first_seen": 0,
+      "posted": "11/04/2026",
+      "title": "Xfinity Event Field Sales Representative",
+      "job_id": "102871271440",
+      "url": "https://jobs.comcast.com/job/union-city/xfinity-event-field-sales-representative/45483/102871271440"
+    },
+    "104085914912": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "104085914912",
+      "url": "https://jobs.comcast.com/job/culpeper/residential-installation-and-service-technician/45483/104085914912"
+    },
+    "103782850784": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Xfinity Event Field Sales Representative",
+      "job_id": "103782850784",
+      "url": "https://jobs.comcast.com/job/homewood/xfinity-event-field-sales-representative/45483/103782850784"
+    },
+    "103164311296": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103164311296",
+      "url": "https://jobs.comcast.com/job/mt-pleasant/xfinity-retail-sales-consultant/45483/103164311296"
+    },
+    "103262350336": {
+      "first_seen": 0,
+      "posted": "11/13/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "103262350336",
+      "url": "https://jobs.comcast.com/job/eugene/xfinity-outside-sales-professional/45483/103262350336"
+    },
+    "103433287072": {
+      "first_seen": 0,
+      "posted": "11/17/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103433287072",
+      "url": "https://jobs.comcast.com/job/san-rafael/xfinity-retail-sales-consultant/45483/103433287072"
+    },
+    "102932143808": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102932143808",
+      "url": "https://jobs.comcast.com/job/lowell/xfinity-retail-sales-consultant/45483/102932143808"
+    },
+    "102932143520": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102932143520",
+      "url": "https://jobs.comcast.com/job/jacksonville/residential-installation-and-service-technician/45483/102932143520"
+    },
+    "102517141904": {
+      "first_seen": 0,
+      "posted": "10/27/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102517141904",
+      "url": "https://jobs.comcast.com/job/bellingham/xfinity-retail-sales-consultant/45483/102517141904"
+    },
+    "102932142960": {
+      "first_seen": 0,
+      "posted": "11/06/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102932142960",
+      "url": "https://jobs.comcast.com/job/tallahassee/residential-installation-and-service-technician/45483/102932142960"
+    },
+    "102861315376": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Xfinity Retail Sales Consultant - Bilingual Spanish",
+      "job_id": "102861315376",
+      "url": "https://jobs.comcast.com/job/homewood/xfinity-retail-sales-consultant-bilingual-spanish/45483/102861315376"
+    },
+    "103060660816": {
+      "first_seen": 0,
+      "posted": "11/12/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103060660816",
+      "url": "https://jobs.comcast.com/job/brunswick/residential-installation-and-service-technician/45483/103060660816"
+    },
+    "102290353504": {
+      "first_seen": 0,
+      "posted": "10/22/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "102290353504",
+      "url": "https://jobs.comcast.com/job/silver-spring/xfinity-outside-sales-professional/45483/102290353504"
+    },
+    "103016613696": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103016613696",
+      "url": "https://jobs.comcast.com/job/west-monroe/residential-installation-and-service-technician/45483/103016613696"
+    },
+    "102905010816": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102905010816",
+      "url": "https://jobs.comcast.com/job/albuquerque/xfinity-retail-sales-consultant/45483/102905010816"
+    },
+    "102962348272": {
+      "first_seen": 0,
+      "posted": "11/06/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102962348272",
+      "url": "https://jobs.comcast.com/job/puyallup/xfinity-retail-sales-consultant/45483/102962348272"
+    },
+    "102898445424": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102898445424",
+      "url": "https://jobs.comcast.com/job/washington-d-c/residential-installation-and-service-technician/45483/102898445424"
+    },
+    "103492826224": {
+      "first_seen": 0,
+      "posted": "11/18/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103492826224",
+      "url": "https://jobs.comcast.com/job/thornton/xfinity-retail-sales-consultant/45483/103492826224"
+    },
+    "102871261040": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102871261040",
+      "url": "https://jobs.comcast.com/job/merrillville/residential-installation-and-service-technician/45483/102871261040"
+    },
+    "102898443104": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102898443104",
+      "url": "https://jobs.comcast.com/job/santa-fe/xfinity-retail-sales-consultant/45483/102898443104"
+    },
+    "102510827632": {
+      "first_seen": 0,
+      "posted": "10/27/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102510827632",
+      "url": "https://jobs.comcast.com/job/batavia/xfinity-retail-sales-consultant/45483/102510827632"
+    },
+    "102495036048": {
+      "first_seen": 0,
+      "posted": "10/27/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102495036048",
+      "url": "https://jobs.comcast.com/job/redmond/xfinity-retail-sales-consultant/45483/102495036048"
+    },
+    "102758113760": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102758113760",
+      "url": "https://jobs.comcast.com/job/greenwood/xfinity-retail-sales-consultant/45483/102758113760"
+    },
+    "102467423616": {
+      "first_seen": 0,
+      "posted": "10/26/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102467423616",
+      "url": "https://jobs.comcast.com/job/arlington/xfinity-retail-sales-consultant/45483/102467423616"
+    },
+    "102948982432": {
+      "first_seen": 0,
+      "posted": "11/06/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102948982432",
+      "url": "https://jobs.comcast.com/job/bartlett/xfinity-retail-sales-consultant/45483/102948982432"
+    },
+    "102656235520": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102656235520",
+      "url": "https://jobs.comcast.com/job/richmond/residential-installation-and-service-technician/45483/102656235520"
+    },
+    "102871255216": {
+      "first_seen": 0,
+      "posted": "11/22/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102871255216",
+      "url": "https://jobs.comcast.com/job/panama-city/residential-installation-and-service-technician/45483/102871255216"
+    },
+    "103216873568": {
+      "first_seen": 0,
+      "posted": "12/05/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103216873568",
+      "url": "https://jobs.comcast.com/job/ann-arbor/xfinity-retail-sales-consultant/45483/103216873568"
+    },
+    "103399748976": {
+      "first_seen": 0,
+      "posted": "11/16/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103399748976",
+      "url": "https://jobs.comcast.com/job/tigard/xfinity-retail-sales-consultant/45483/103399748976"
+    },
+    "103534558688": {
+      "first_seen": 0,
+      "posted": "11/19/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103534558688",
+      "url": "https://jobs.comcast.com/job/havertown/xfinity-retail-sales-consultant/45483/103534558688"
+    },
+    "102779948432": {
+      "first_seen": 0,
+      "posted": "11/02/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102779948432",
+      "url": "https://jobs.comcast.com/job/naples/xfinity-retail-sales-consultant/45483/102779948432"
+    },
+    "103782834768": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103782834768",
+      "url": "https://jobs.comcast.com/job/turnersville/xfinity-retail-sales-consultant/45483/103782834768"
+    },
+    "103125197520": {
+      "first_seen": 0,
+      "posted": "11/10/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103125197520",
+      "url": "https://jobs.comcast.com/job/gilford/xfinity-retail-sales-consultant/45483/103125197520"
+    },
+    "102656234752": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102656234752",
+      "url": "https://jobs.comcast.com/job/bluefield/residential-installation-and-service-technician/45483/102656234752"
+    },
+    "103782832768": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103782832768",
+      "url": "https://jobs.comcast.com/job/exton/xfinity-retail-sales-consultant/45483/103782832768"
+    },
+    "103171329600": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Retail Sales Consultant-Bilingual Spanish Preferred",
+      "job_id": "103171329600",
+      "url": "https://jobs.comcast.com/job/methuen/xfinity-retail-sales-consultant-bilingual-spanish-preferred/45483/103171329600"
+    },
+    "103164308784": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103164308784",
+      "url": "https://jobs.comcast.com/job/grandville/xfinity-retail-sales-consultant/45483/103164308784"
+    },
+    "103705756240": {
+      "first_seen": 0,
+      "posted": "11/23/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103705756240",
+      "url": "https://jobs.comcast.com/job/portland/xfinity-retail-sales-consultant/45483/103705756240"
+    },
+    "103016603536": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103016603536",
+      "url": "https://jobs.comcast.com/job/hendersonville/residential-installation-and-service-technician/45483/103016603536"
+    },
+    "103216869168": {
+      "first_seen": 0,
+      "posted": "11/12/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103216869168",
+      "url": "https://jobs.comcast.com/job/arvada/xfinity-mobile-retail-service-associate/45483/103216869168"
+    },
+    "103255708240": {
+      "first_seen": 0,
+      "posted": "11/13/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "103255708240",
+      "url": "https://jobs.comcast.com/job/sandy-hills/xfinity-outside-sales-professional/45483/103255708240"
+    },
+    "102871250688": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102871250688",
+      "url": "https://jobs.comcast.com/job/champaign/residential-installation-and-service-technician/45483/102871250688"
+    },
+    "102659702016": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102659702016",
+      "url": "https://jobs.comcast.com/job/portsmouth/residential-installation-and-service-technician/45483/102659702016"
+    },
+    "104308557472": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104308557472",
+      "url": "https://jobs.comcast.com/job/venice/xfinity-outside-sales-professional/45483/104308557472"
+    },
+    "102659724848": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102659724848",
+      "url": "https://jobs.comcast.com/job/south-burlington/residential-installation-and-service-technician/45483/102659724848"
+    },
+    "103267329808": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Xfinity Sales Professional",
+      "job_id": "103267329808",
+      "url": "https://jobs.comcast.com/job/tigard/xfinity-sales-professional/45483/103267329808"
+    },
+    "104415070992": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "104415070992",
+      "url": "https://jobs.comcast.com/job/portsmouth/residential-installation-and-service-technician/45483/104415070992"
+    },
+    "104415070912": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "104415070912",
+      "url": "https://jobs.comcast.com/job/danbury/residential-installation-and-service-technician/45483/104415070912"
+    },
+    "104507956128": {
+      "first_seen": 0,
+      "posted": "12/12/2026",
+      "title": "Xfinity Mobile Retail Associate",
+      "job_id": "104507956128",
+      "url": "https://jobs.comcast.com/job/washington/xfinity-mobile-retail-associate/45483/104507956128"
+    },
+    "104610290528": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Xfinity Event Field Sales Representative",
+      "job_id": "104610290528",
+      "url": "https://jobs.comcast.com/job/libertyville/xfinity-event-field-sales-representative/45483/104610290528"
+    },
+    "104415070464": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "104415070464",
+      "url": "https://jobs.comcast.com/job/westfield/residential-installation-and-service-technician/45483/104415070464"
+    },
+    "103390082448": {
+      "first_seen": 0,
+      "posted": "11/16/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103390082448",
+      "url": "https://jobs.comcast.com/job/yuba-city/xfinity-mobile-retail-service-associate/45483/103390082448"
+    },
+    "104491884976": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "104491884976",
+      "url": "https://jobs.comcast.com/job/roseville/xfinity-mobile-retail-service-associate/45483/104491884976"
+    },
+    "104475778416": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104475778416",
+      "url": "https://jobs.comcast.com/job/independence/xfinity-retail-sales-consultant/45483/104475778416"
+    },
+    "104660087728": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104660087728",
+      "url": "https://jobs.comcast.com/job/olympia/xfinity-retail-sales-consultant/45483/104660087728"
+    },
+    "102817284528": {
+      "first_seen": 0,
+      "posted": "11/03/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "102817284528",
+      "url": "https://jobs.comcast.com/job/olympia/xfinity-mobile-retail-service-associate/45483/102817284528"
+    },
+    "103352513216": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103352513216",
+      "url": "https://jobs.comcast.com/job/martinsville/residential-installation-and-service-technician/45483/103352513216"
+    },
+    "104682920352": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "104682920352",
+      "url": "https://jobs.comcast.com/job/port-murray/xfinity-outside-sales-representative/45483/104682920352"
+    },
+    "104605253008": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104605253008",
+      "url": "https://jobs.comcast.com/job/bloomingdale/xfinity-retail-sales-consultant/45483/104605253008"
+    },
+    "102871301696": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102871301696",
+      "url": "https://jobs.comcast.com/job/orange-park/residential-installation-and-service-technician/45483/102871301696"
+    },
+    "104646800784": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104646800784",
+      "url": "https://jobs.comcast.com/job/waterbury/xfinity-retail-sales-consultant/45483/104646800784"
+    },
+    "104648466016": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "104648466016",
+      "url": "https://jobs.comcast.com/job/mobile/xfinity-mobile-retail-service-associate/45483/104648466016"
+    },
+    "102871300240": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102871300240",
+      "url": "https://jobs.comcast.com/job/saint-augustine/residential-installation-and-service-technician/45483/102871300240"
+    },
+    "104451611968": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104451611968",
+      "url": "https://jobs.comcast.com/job/westwood/xfinity-retail-sales-consultant/45483/104451611968"
+    },
+    "104415067344": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "104415067344",
+      "url": "https://jobs.comcast.com/job/branford/residential-installation-and-service-technician/45483/104415067344"
+    },
+    "103788135536": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Xfinity Mobile Retail Service Associate-Part Time",
+      "job_id": "103788135536",
+      "url": "https://jobs.comcast.com/job/havertown/xfinity-mobile-retail-service-associate-part-time/45483/103788135536"
+    },
+    "104002755200": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "104002755200",
+      "url": "https://jobs.comcast.com/job/washington-d-c/xfinity-outside-sales-representative/45483/104002755200"
+    },
+    "103426597568": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103426597568",
+      "url": "https://jobs.comcast.com/job/bloomington/xfinity-retail-sales-consultant/45483/103426597568"
+    },
+    "102659720128": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102659720128",
+      "url": "https://jobs.comcast.com/job/santa-fe/residential-installation-and-service-technician/45483/102659720128"
+    },
+    "100949096288": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "100949096288",
+      "url": "https://jobs.comcast.com/job/wheaton/xfinity-retail-sales-consultant/45483/100949096288"
+    },
+    "102053364144": {
+      "first_seen": 0,
+      "posted": "10/16/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102053364144",
+      "url": "https://jobs.comcast.com/job/venice/residential-installation-and-service-technician/45483/102053364144"
+    },
+    "104351100288": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104351100288",
+      "url": "https://jobs.comcast.com/job/centennial/xfinity-retail-sales-consultant/45483/104351100288"
+    },
+    "104646794288": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Outside Sales Representative",
+      "job_id": "104646794288",
+      "url": "https://jobs.comcast.com/job/charleston/xfinity-outside-sales-representative/45483/104646794288"
+    },
+    "103792503552": {
+      "first_seen": 0,
+      "posted": "12/12/2026",
+      "title": "Xfinity Retail Sales Consultant- Bilingual Portuguese Speaking",
+      "job_id": "103792503552",
+      "url": "https://jobs.comcast.com/job/new-bedford/xfinity-retail-sales-consultant-bilingual-portuguese-speaking/45483/103792503552"
+    },
+    "103262369376": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "103262369376",
+      "url": "https://jobs.comcast.com/job/sebring/xfinity-mobile-retail-service-associate/45483/103262369376"
+    },
+    "104646793168": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "104646793168",
+      "url": "https://jobs.comcast.com/job/muskegon/xfinity-mobile-retail-service-associate/45483/104646793168"
+    },
+    "104646792464": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104646792464",
+      "url": "https://jobs.comcast.com/job/colorado-springs/xfinity-retail-sales-consultant/45483/104646792464"
+    },
+    "103340730784": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103340730784",
+      "url": "https://jobs.comcast.com/job/elkton/residential-installation-and-service-technician/45483/103340730784"
+    },
+    "103148073056": {
+      "first_seen": 0,
+      "posted": "12/13/2026",
+      "title": "Residential Installation & Service Technician (EGPC)",
+      "job_id": "103148073056",
+      "url": "https://jobs.comcast.com/job/kemah/residential-installation-and-service-technician-egpc/45483/103148073056"
+    },
+    "103148073008": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Residential Installation & Service Technician (EGPC)",
+      "job_id": "103148073008",
+      "url": "https://jobs.comcast.com/job/houston/residential-installation-and-service-technician-egpc/45483/103148073008"
+    },
+    "104437027376": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104437027376",
+      "url": "https://jobs.comcast.com/job/burlington/xfinity-retail-sales-consultant/45483/104437027376"
+    },
+    "103016626048": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103016626048",
+      "url": "https://jobs.comcast.com/job/knoxville/residential-installation-and-service-technician/45483/103016626048"
+    },
+    "104610279072": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Xfinity Event Field Sales Representative",
+      "job_id": "104610279072",
+      "url": "https://jobs.comcast.com/job/mchenry/xfinity-event-field-sales-representative/45483/104610279072"
+    },
+    "103340729776": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103340729776",
+      "url": "https://jobs.comcast.com/job/waldorf/residential-installation-and-service-technician/45483/103340729776"
+    },
+    "104652212400": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104652212400",
+      "url": "https://jobs.comcast.com/job/atlanta/xfinity-retail-sales-consultant/45483/104652212400"
+    },
+    "103433303088": {
+      "first_seen": 0,
+      "posted": "11/17/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103433303088",
+      "url": "https://jobs.comcast.com/job/corvallis/xfinity-retail-sales-consultant/45483/103433303088"
+    },
+    "102212351712": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102212351712",
+      "url": "https://jobs.comcast.com/job/west-palm-beach/residential-installation-and-service-technician/45483/102212351712"
+    },
+    "103792495248": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103792495248",
+      "url": "https://jobs.comcast.com/job/bellingham/xfinity-retail-sales-consultant/45483/103792495248"
+    },
+    "104646778768": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104646778768",
+      "url": "https://jobs.comcast.com/job/plainville/xfinity-retail-sales-consultant/45483/104646778768"
+    },
+    "103148068992": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Residential Installation & Service Technician (EGPC)",
+      "job_id": "103148068992",
+      "url": "https://jobs.comcast.com/job/missouri-city/residential-installation-and-service-technician-egpc/45483/103148068992"
+    },
+    "102871276400": {
+      "first_seen": 0,
+      "posted": "11/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102871276400",
+      "url": "https://jobs.comcast.com/job/lansing/xfinity-retail-sales-consultant/45483/102871276400"
+    },
+    "102043083424": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102043083424",
+      "url": "https://jobs.comcast.com/job/nashville/residential-installation-and-service-technician/45483/102043083424"
+    },
+    "103082016960": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103082016960",
+      "url": "https://jobs.comcast.com/job/williston/xfinity-retail-sales-consultant/45483/103082016960"
+    },
+    "103996033680": {
+      "first_seen": 0,
+      "posted": "12/12/2026",
+      "title": "Mobile Retail Service Associate",
+      "job_id": "103996033680",
+      "url": "https://jobs.comcast.com/job/savannah/mobile-retail-service-associate/45483/103996033680"
+    },
+    "104605233504": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "104605233504",
+      "url": "https://jobs.comcast.com/job/tucson/xfinity-mobile-retail-service-associate/45483/104605233504"
+    },
+    "103352492832": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103352492832",
+      "url": "https://jobs.comcast.com/job/millersville-forest/residential-installation-and-service-technician/45483/103352492832"
+    },
+    "102827067376": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102827067376",
+      "url": "https://jobs.comcast.com/job/murray/xfinity-retail-sales-consultant/45483/102827067376"
+    },
+    "103082016144": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103082016144",
+      "url": "https://jobs.comcast.com/job/palm-beach-gardens/xfinity-retail-sales-consultant/45483/103082016144"
+    },
+    "103492828864": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103492828864",
+      "url": "https://jobs.comcast.com/job/greensburg/xfinity-retail-sales-consultant/45483/103492828864"
+    },
+    "102871261232": {
+      "first_seen": 0,
+      "posted": "11/13/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102871261232",
+      "url": "https://jobs.comcast.com/job/homewood/residential-installation-and-service-technician/45483/102871261232"
+    },
+    "104092574016": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "104092574016",
+      "url": "https://jobs.comcast.com/job/houston/xfinity-mobile-retail-service-associate/45483/104092574016"
+    },
+    "103352489184": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "103352489184",
+      "url": "https://jobs.comcast.com/job/dover/residential-installation-and-service-technician/45483/103352489184"
+    },
+    "104614616096": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104614616096",
+      "url": "https://jobs.comcast.com/job/tallahassee/xfinity-retail-sales-consultant/45483/104614616096"
+    },
+    "102624465168": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102624465168",
+      "url": "https://jobs.comcast.com/job/dallas/residential-installation-and-service-technician/45483/102624465168"
+    },
+    "103577755744": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103577755744",
+      "url": "https://jobs.comcast.com/job/decatur/xfinity-retail-sales-consultant/45483/103577755744"
+    },
+    "103330770720": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Xfinity Retail Sales Consultant - Bilingual Spanish",
+      "job_id": "103330770720",
+      "url": "https://jobs.comcast.com/job/bolingbrook/xfinity-retail-sales-consultant-bilingual-spanish/45483/103330770720"
+    },
+    "103810472592": {
+      "first_seen": 0,
+      "posted": "11/26/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "103810472592",
+      "url": "https://jobs.comcast.com/job/roseville/xfinity-retail-sales-consultant/45483/103810472592"
+    },
+    "103016602880": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Residential Installation & Service Technician (EGPC)",
+      "job_id": "103016602880",
+      "url": "https://jobs.comcast.com/job/houston/residential-installation-and-service-technician-egpc/45483/103016602880"
+    },
+    "104134865424": {
+      "first_seen": 0,
+      "posted": "12/03/2026",
+      "title": "Xfinity Event Field Sales Professional",
+      "job_id": "104134865424",
+      "url": "https://jobs.comcast.com/job/tallahassee/xfinity-event-field-sales-professional/45483/104134865424"
+    },
+    "104694660720": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104694660720",
+      "url": "https://jobs.comcast.com/job/union-city/xfinity-retail-sales-consultant/45483/104694660720"
+    },
+    "104694646768": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104694646768",
+      "url": "https://jobs.comcast.com/job/minnetonka/xfinity-retail-sales-consultant/45483/104694646768"
+    },
+    "104694644864": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104694644864",
+      "url": "https://jobs.comcast.com/job/hinesville/xfinity-retail-sales-consultant/45483/104694644864"
+    },
+    "104181961808": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Data Engineer 3 - Data Analytics & Business Intelligence",
+      "job_id": "104181961808",
+      "url": "https://jobs.comcast.com/job/philadelphia/data-engineer-3-data-analytics-and-business-intelligence/45483/104181961808"
+    },
+    "104691075632": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Manager 1, Small & Medium Business Direct Sales - Outside Sales, Comcast Business",
+      "job_id": "104691075632",
+      "url": "https://jobs.comcast.com/job/indianapolis/manager-1-small-and-medium-business-direct-sales-outside-sales-comcast-business/45483/104691075632"
+    },
+    "104691054352": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104691054352",
+      "url": "https://jobs.comcast.com/job/woodbridge/xfinity-retail-sales-consultant/45483/104691054352"
+    },
+    "104689605840": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Entry Level Solar Installer",
+      "job_id": "104689605840",
+      "url": "https://jobs.comcast.com/job/tampa/entry-level-solar-installer/45483/104689605840"
+    },
+    "104689598400": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104689598400",
+      "url": "https://jobs.comcast.com/job/leesburg/xfinity-retail-sales-consultant/45483/104689598400"
+    },
+    "104689598096": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Service Coordinator -- Solar",
+      "job_id": "104689598096",
+      "url": "https://jobs.comcast.com/job/laurel/service-coordinator-solar/45483/104689598096"
+    },
+    "104689596544": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Xfinity Retail Store Manager",
+      "job_id": "104689596544",
+      "url": "https://jobs.comcast.com/job/gaithersburg/xfinity-retail-store-manager/45483/104689596544"
+    },
+    "104682921488": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Xfinity Outside Sales Professional",
+      "job_id": "104682921488",
+      "url": "https://jobs.comcast.com/job/boardman/xfinity-outside-sales-professional/45483/104682921488"
+    },
+    "104038179744": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Sr. Partner Sales Manager",
+      "job_id": "104038179744",
+      "url": "https://jobs.comcast.com/job/texas/sr-partner-sales-manager/45483/104038179744"
+    },
+    "104682921056": {
+      "first_seen": 0,
+      "posted": "12/16/2026",
+      "title": "Sr Specialist, Experience Readiness",
+      "job_id": "104682921056",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-specialist-experience-readiness/45483/104682921056"
+    },
+    "104605230528": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Analyst, Finance",
+      "job_id": "104605230528",
+      "url": "https://jobs.comcast.com/job/tigard/analyst-finance/45483/104605230528"
+    },
+    "104656757520": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Manager 1, Small & Medium Business Direct Sales - Retail Field Sales",
+      "job_id": "104656757520",
+      "url": "https://jobs.comcast.com/job/plymouth/manager-1-small-and-medium-business-direct-sales-retail-field-sales/45483/104656757520"
+    },
+    "104646806320": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Manager 1, Small & Medium Business Direct Sales - Outside Sales",
+      "job_id": "104646806320",
+      "url": "https://jobs.comcast.com/job/savannah/manager-1-small-and-medium-business-direct-sales-outside-sales/45483/104646806320"
+    },
+    "104646796048": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Dir 1, SMB Direct Sales (Outside Sales)",
+      "job_id": "104646796048",
+      "url": "https://jobs.comcast.com/job/atlanta/dir-1-smb-direct-sales-outside-sales/45483/104646796048"
+    },
+    "104301865408": {
+      "first_seen": 0,
+      "posted": "12/15/2026",
+      "title": "Executive Director, Global AdTech Solutions Engineering & Professional Services",
+      "job_id": "104301865408",
+      "url": "https://jobs.comcast.com/job/new-york/executive-director-global-adtech-solutions-engineering-and-professional-services/45483/104301865408"
+    },
+    "104614642016": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Logistics Rep 2",
+      "job_id": "104614642016",
+      "url": "https://jobs.comcast.com/job/bellmawr/logistics-rep-2/45483/104614642016"
+    },
+    "101176721184": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Sr. C++ Backend Engineer - Hybrid 2 days - Reston, VA - FreeWheel",
+      "job_id": "101176721184",
+      "url": "https://jobs.comcast.com/job/reston/sr-c-backend-engineer-hybrid-2-days-reston-va-freewheel/45483/101176721184"
+    },
+    "104610286672": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Engineer 4, ISP Engineering",
+      "job_id": "104610286672",
+      "url": "https://jobs.comcast.com/job/municipality-of-bethel-park/engineer-4-isp-engineering/45483/104610286672"
+    },
+    "104610282464": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Data Engineer 2 - Reston, VA - Freewheel",
+      "job_id": "104610282464",
+      "url": "https://jobs.comcast.com/job/reston/data-engineer-2-reston-va-freewheel/45483/104610282464"
+    },
+    "104610272912": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Sr. Lead, Program Management Program Management - Accelerated Development (External Programming)",
+      "job_id": "104610272912",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-lead-program-management-program-management-accelerated-development-external-programming/45483/104610272912"
+    },
+    "104610272368": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Supply Chain Professional",
+      "job_id": "104610272368",
+      "url": "https://jobs.comcast.com/job/puyallup/supply-chain-professional/45483/104610272368"
+    },
+    "104610262752": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Sr Director, Product Finance",
+      "job_id": "104610262752",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-director-product-finance/45483/104610262752"
+    },
+    "104605250464": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Auditor, Financial Operations (NBCU)",
+      "job_id": "104605250464",
+      "url": "https://jobs.comcast.com/job/philadelphia/auditor-financial-operations-nbcu/45483/104605250464"
+    },
+    "104598712736": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Account Executive 2, Community Account Sales",
+      "job_id": "104598712736",
+      "url": "https://jobs.comcast.com/job/state-college/account-executive-2-community-account-sales/45483/104598712736"
+    },
+    "95990583072": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "HR Manager - Spectacor",
+      "job_id": "95990583072",
+      "url": "https://jobs.comcast.com/job/philadelphia/hr-manager-spectacor/45483/95990583072"
+    },
+    "102302216000": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Sr. Lead, Talent Management - Engagement",
+      "job_id": "102302216000",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-lead-talent-management-engagement/45483/102302216000"
+    },
+    "104598703904": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Manager, Development Expansion",
+      "job_id": "104598703904",
+      "url": "https://jobs.comcast.com/job/berlin/manager-development-expansion/45483/104598703904"
+    },
+    "104308517424": {
+      "first_seen": 0,
+      "posted": "12/14/2026",
+      "title": "Director, Frontline Ops Comms",
+      "job_id": "104308517424",
+      "url": "https://jobs.comcast.com/job/philadelphia/director-frontline-ops-comms/45483/104308517424"
+    },
+    "104523553472": {
+      "first_seen": 0,
+      "posted": "12/12/2026",
+      "title": "Data Engineer 3 - Freewheel",
+      "job_id": "104523553472",
+      "url": "https://jobs.comcast.com/job/reston/data-engineer-3-freewheel/45483/104523553472"
+    },
+    "100808638896": {
+      "first_seen": 0,
+      "posted": "09/18/2026",
+      "title": "Manager, Software Engineering (AdTech - Distributed Systems) - 2 Days Onsite - Chicago, IL or Reston, VA - FreeWheel",
+      "job_id": "100808638896",
+      "url": "https://jobs.comcast.com/job/englewood/manager-software-engineering-adtech-distributed-systems-2-days-onsite-chicago-il-or-reston-va-freew/45483/100808638896"
+    },
+    "104443166304": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Retail Assistant Store Manager, Independence, MO",
+      "job_id": "104443166304",
+      "url": "https://jobs.comcast.com/job/independence/xfinity-retail-assistant-store-manager-independence-mo/45483/104443166304"
+    },
+    "102648424000": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Xfinity Retail Assistant Store Manager",
+      "job_id": "102648424000",
+      "url": "https://jobs.comcast.com/job/indianapolis/xfinity-retail-assistant-store-manager/45483/102648424000"
+    },
+    "104085923280": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Site Reliability Engineer - Infrastructure - (Reston, VA Hybrid) FreeWheel",
+      "job_id": "104085923280",
+      "url": "https://jobs.comcast.com/job/reston/site-reliability-engineer-infrastructure-reston-va-hybrid-freewheel/45483/104085923280"
+    },
+    "104175204048": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Sr. Manager, Events",
+      "job_id": "104175204048",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-manager-events/45483/104175204048"
+    },
+    "104050066624": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Merchant Payments Operations, Analyst 4",
+      "job_id": "104050066624",
+      "url": "https://jobs.comcast.com/job/philadelphia/merchant-payments-operations-analyst-4/45483/104050066624"
+    },
+    "104050066432": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Merchant Payments Operations, Analyst 5",
+      "job_id": "104050066432",
+      "url": "https://jobs.comcast.com/job/philadelphia/merchant-payments-operations-analyst-5/45483/104050066432"
+    },
+    "100133687888": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Python Engineer (Snowflake) - Chicago, IL- ONSITE 2X Weekly- FreeWheel",
+      "job_id": "100133687888",
+      "url": "https://jobs.comcast.com/job/chicago/python-engineer-snowflake-chicago-il-onsite-2x-weekly-freewheel/45483/100133687888"
+    },
+    "104482720576": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Senior Agentic/AI Software Engineer (Python, Java, C++, or GoLang) - Chicago, IL- ONSITE 2X Week- FreeWheel",
+      "job_id": "104482720576",
+      "url": "https://jobs.comcast.com/job/chicago/senior-agentic-ai-software-engineer-python-java-c-or-golang-chicago-il-onsite-2x-week-freewheel/45483/104482720576"
+    },
+    "102302216576": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Senior Director, Benefits Risk & Retirement Governance",
+      "job_id": "102302216576",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-director-benefits-risk-and-retirement-governance/45483/102302216576"
+    },
+    "104437027232": {
+      "first_seen": 0,
+      "posted": "12/11/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "104437027232",
+      "url": "https://jobs.comcast.com/job/augusta/xfinity-retail-sales-consultant/45483/104437027232"
+    },
+    "104447608512": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Account Executive, Market Retail",
+      "job_id": "104447608512",
+      "url": "https://jobs.comcast.com/job/golden-valley/account-executive-market-retail/45483/104447608512"
+    },
+    "104438583776": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Program Manager 4, Program Management",
+      "job_id": "104438583776",
+      "url": "https://jobs.comcast.com/job/philadelphia/program-manager-4-program-management/45483/104438583776"
+    },
+    "104430631136": {
+      "first_seen": 0,
+      "posted": "12/10/2026",
+      "title": "Account Executive, Advertising Sales",
+      "job_id": "104430631136",
+      "url": "https://jobs.comcast.com/job/farmington/account-executive-advertising-sales/45483/104430631136"
+    },
+    "104392667680": {
+      "first_seen": 0,
+      "posted": "12/09/2026",
+      "title": "Sr. Analyst, Enterprise Analytics",
+      "job_id": "104392667680",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-analyst-enterprise-analytics/45483/104392667680"
+    },
+    "104394127296": {
+      "first_seen": 0,
+      "posted": "12/09/2026",
+      "title": "Coordinator, Financial Corporate Communications",
+      "job_id": "104394127296",
+      "url": "https://jobs.comcast.com/job/philadelphia/coordinator-financial-corporate-communications/45483/104394127296"
+    },
+    "99751304176": {
+      "first_seen": 0,
+      "posted": "09/15/2026",
+      "title": "Sr. Solutions Engineer, Advertisers - FreeWheel - NYC",
+      "job_id": "99751304176",
+      "url": "https://jobs.comcast.com/job/new-york/sr-solutions-engineer-advertisers-freewheel-nyc/45483/99751304176"
+    },
+    "104360564256": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Sr. Analyst, Forecasting Performance Insights",
+      "job_id": "104360564256",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-analyst-forecasting-performance-insights/45483/104360564256"
+    },
+    "104360564224": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "AI Content Specialist",
+      "job_id": "104360564224",
+      "url": "https://jobs.comcast.com/job/centennial/ai-content-specialist/45483/104360564224"
+    },
+    "104360555056": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Senior Marketing Operations Specialist",
+      "job_id": "104360555056",
+      "url": "https://jobs.comcast.com/job/centennial/senior-marketing-operations-specialist/45483/104360555056"
+    },
+    "102302212544": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Executive Director, Data Analytics and Benefits Enablement",
+      "job_id": "102302212544",
+      "url": "https://jobs.comcast.com/job/philadelphia/executive-director-data-analytics-and-benefits-enablement/45483/102302212544"
+    },
+    "104356209984": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Site Reliabilty Engineer",
+      "job_id": "104356209984",
+      "url": "https://jobs.comcast.com/job/centennial/site-reliabilty-engineer/45483/104356209984"
+    },
+    "104356203232": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Platform Infrastructure Engineer III",
+      "job_id": "104356203232",
+      "url": "https://jobs.comcast.com/job/philadelphia/platform-infrastructure-engineer-iii/45483/104356203232"
+    },
+    "103689516464": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Senior Analyst, Sales FP&A",
+      "job_id": "103689516464",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-analyst-sales-fp-and-a/45483/103689516464"
+    },
+    "104351063856": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Specialist, Experience Validation",
+      "job_id": "104351063856",
+      "url": "https://jobs.comcast.com/job/philadelphia/specialist-experience-validation/45483/104351063856"
+    },
+    "101037908560": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Account Executive, Group Sales",
+      "job_id": "101037908560",
+      "url": "https://jobs.comcast.com/job/philadelphia/account-executive-group-sales/45483/101037908560"
+    },
+    "104344549920": {
+      "first_seen": 0,
+      "posted": "12/08/2026",
+      "title": "Operator 3, Master Control",
+      "job_id": "104344549920",
+      "url": "https://jobs.comcast.com/job/centennial/operator-3-master-control/45483/104344549920"
+    },
+    "102866676576": {
+      "first_seen": 0,
+      "posted": "11/04/2026",
+      "title": "Senior Product Manager, Connected Living",
+      "job_id": "102866676576",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-product-manager-connected-living/45483/102866676576"
+    },
+    "102298878016": {
+      "first_seen": 0,
+      "posted": "12/07/2026",
+      "title": "Sr. Specialist, Talent Management - WFS",
+      "job_id": "102298878016",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-specialist-talent-management-wfs/45483/102298878016"
+    },
+    "103696149632": {
+      "first_seen": 0,
+      "posted": "11/23/2026",
+      "title": "Salesforce Engineer 2 - FreeWheel - NYC (Onsite 4x week)",
+      "job_id": "103696149632",
+      "url": "https://jobs.comcast.com/job/new-york/salesforce-engineer-2-freewheel-nyc-onsite-4x-week/45483/103696149632"
+    },
+    "101958654928": {
+      "first_seen": 0,
+      "posted": "10/15/2026",
+      "title": "Director, AI Cloud Strategy",
+      "job_id": "101958654928",
+      "url": "https://jobs.comcast.com/job/philadelphia/director-ai-cloud-strategy/45483/101958654928"
+    },
+    "103568250336": {
+      "first_seen": 0,
+      "posted": "11/20/2026",
+      "title": "Backend C++ Software Engineer - 2 Days ONSITE - Chicago, IL or Reston, VA - FreeWheel",
+      "job_id": "103568250336",
+      "url": "https://jobs.comcast.com/job/reston/backend-c-software-engineer-2-days-onsite-chicago-il-or-reston-va-freewheel/45483/103568250336"
+    },
+    "104191748032": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Software Engineer 2 - FreeWheel",
+      "job_id": "104191748032",
+      "url": "https://jobs.comcast.com/job/reston/software-engineer-2-freewheel/45483/104191748032"
+    },
+    "98575453568": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Data Center Critical Infrastructure Engineer",
+      "job_id": "98575453568",
+      "url": "https://jobs.comcast.com/job/centennial/data-center-critical-infrastructure-engineer/45483/98575453568"
+    },
+    "104182002000": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Agentic/AI Software Engineer (Python, Java, C++, or GoLang) - Chicago, IL- ONSITE 2X Week- FreeWheel",
+      "job_id": "104182002000",
+      "url": "https://jobs.comcast.com/job/chicago/agentic-ai-software-engineer-python-java-c-or-golang-chicago-il-onsite-2x-week-freewheel/45483/104182002000"
+    },
+    "104181995792": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Lead Solutions Engineer- DSP - FreeWheel - NYC",
+      "job_id": "104181995792",
+      "url": "https://jobs.comcast.com/job/new-york/lead-solutions-engineer-dsp-freewheel-nyc/45483/104181995792"
+    },
+    "104175210688": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "Manager of Field Operations Employee Communications",
+      "job_id": "104175210688",
+      "url": "https://jobs.comcast.com/job/philadelphia/manager-of-field-operations-employee-communications/45483/104175210688"
+    },
+    "104175197328": {
+      "first_seen": 0,
+      "posted": "12/04/2026",
+      "title": "C++ Sr. Software Engineer",
+      "job_id": "104175197328",
+      "url": "https://jobs.comcast.com/job/new-york/c-sr-software-engineer/45483/104175197328"
+    },
+    "104102235984": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Sr. Manager, Network Engineering",
+      "job_id": "104102235984",
+      "url": "https://jobs.comcast.com/job/mount-laurel/sr-manager-network-engineering/45483/104102235984"
+    },
+    "96224240160": {
+      "first_seen": 0,
+      "posted": "12/02/2026",
+      "title": "Lead Analyst - Credit Risk Management",
+      "job_id": "96224240160",
+      "url": "https://jobs.comcast.com/job/philadelphia/lead-analyst-credit-risk-management/45483/96224240160"
+    },
+    "104038178528": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Lead Solutions Engineer, Advertisers - FreeWheel - NYC",
+      "job_id": "104038178528",
+      "url": "https://jobs.comcast.com/job/new-york/lead-solutions-engineer-advertisers-freewheel-nyc/45483/104038178528"
+    },
+    "104038177184": {
+      "first_seen": 0,
+      "posted": "12/01/2026",
+      "title": "Sr. Solutions Engineer, Advertisers - FreeWheel - NYC",
+      "job_id": "104038177184",
+      "url": "https://jobs.comcast.com/job/new-york/sr-solutions-engineer-advertisers-freewheel-nyc/45483/104038177184"
+    },
+    "103209660432": {
+      "first_seen": 0,
+      "posted": "11/12/2026",
+      "title": "Manager, AI Cloud Strategy",
+      "job_id": "103209660432",
+      "url": "https://jobs.comcast.com/job/philadelphia/manager-ai-cloud-strategy/45483/103209660432"
+    },
+    "100084453408": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Site Reliability Engineer 3 - Reston, VA - Hybrid - Freewheel",
+      "job_id": "100084453408",
+      "url": "https://jobs.comcast.com/job/reston/site-reliability-engineer-3-reston-va-hybrid-freewheel/45483/100084453408"
+    },
+    "103996042384": {
+      "first_seen": 0,
+      "posted": "11/30/2026",
+      "title": "Technical Advisor",
+      "job_id": "103996042384",
+      "url": "https://jobs.comcast.com/job/philadelphia/technical-advisor/45483/103996042384"
+    },
+    "102768471136": {
+      "first_seen": 0,
+      "posted": "11/25/2026",
+      "title": "Software Engineer 3 - FreeWheel",
+      "job_id": "102768471136",
+      "url": "https://jobs.comcast.com/job/reston/software-engineer-3-freewheel/45483/102768471136"
+    },
+    "96871287424": {
+      "first_seen": 0,
+      "posted": "11/23/2026",
+      "title": "AWS Cloud Infra SRE - (Reston, VA Hybrid) - FreeWheel",
+      "job_id": "96871287424",
+      "url": "https://jobs.comcast.com/job/reston/aws-cloud-infra-sre-reston-va-hybrid-freewheel/45483/96871287424"
+    },
+    "103426592224": {
+      "first_seen": 0,
+      "posted": "11/17/2026",
+      "title": "Sr. Analyst, Business Information Systems (Glean) - FreeWheel",
+      "job_id": "103426592224",
+      "url": "https://jobs.comcast.com/job/new-york/sr-analyst-business-information-systems-glean-freewheel/45483/103426592224"
+    },
+    "102302223984": {
+      "first_seen": 0,
+      "posted": "11/20/2026",
+      "title": "Sr Director, Talent Management - Skills Intelligence",
+      "job_id": "102302223984",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-director-talent-management-skills-intelligence/45483/102302223984"
+    },
+    "100437338640": {
+      "first_seen": 0,
+      "posted": "09/10/2026",
+      "title": "Lead Software Engineer (AdTech and Distributed Systems) - Reston, VA- ONSITE 2X Weely- FreeWheel",
+      "job_id": "100437338640",
+      "url": "https://jobs.comcast.com/job/englewood/lead-software-engineer-adtech-and-distributed-systems-reston-va-onsite-2x-weely-freewheel/45483/100437338640"
+    },
+    "98895951776": {
+      "first_seen": 0,
+      "posted": "11/20/2026",
+      "title": "Concessions",
+      "job_id": "98895951776",
+      "url": "https://jobs.comcast.com/job/voorhees-township/concessions/45483/98895951776"
+    },
+    "96888641456": {
+      "first_seen": 0,
+      "posted": "11/20/2026",
+      "title": "Zamboni Driver",
+      "job_id": "96888641456",
+      "url": "https://jobs.comcast.com/job/voorhees-township/zamboni-driver/45483/96888641456"
+    },
+    "103537989008": {
+      "first_seen": 0,
+      "posted": "11/19/2026",
+      "title": "Product Manager, API & Developer Experience",
+      "job_id": "103537989008",
+      "url": "https://jobs.comcast.com/job/new-york/product-manager-api-and-developer-experience/45483/103537989008"
+    },
+    "103534573824": {
+      "first_seen": 0,
+      "posted": "11/19/2026",
+      "title": "Product Manager",
+      "job_id": "103534573824",
+      "url": "https://jobs.comcast.com/job/new-york/product-manager/45483/103534573824"
+    },
+    "103489409008": {
+      "first_seen": 0,
+      "posted": "11/18/2026",
+      "title": "Senior Network Automation Engineer \u2013 Software Development",
+      "job_id": "103489409008",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-network-automation-engineer-software-development/45483/103489409008"
+    },
+    "103125198192": {
+      "first_seen": 0,
+      "posted": "11/10/2026",
+      "title": "Video Operations Technician 2",
+      "job_id": "103125198192",
+      "url": "https://jobs.comcast.com/job/centennial/video-operations-technician-2/45483/103125198192"
+    },
+    "96569921808": {
+      "first_seen": 0,
+      "posted": "11/11/2026",
+      "title": "Sr. Analyst, Finance",
+      "job_id": "96569921808",
+      "url": "https://jobs.comcast.com/job/philadelphia/sr-analyst-finance/45483/96569921808"
+    },
+    "100731547152": {
+      "first_seen": 0,
+      "posted": "09/16/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "100731547152",
+      "url": "https://jobs.comcast.com/job/alexandria/smb-senior-account-executive-comcast-business/45483/100731547152"
+    },
+    "98761887024": {
+      "first_seen": 0,
+      "posted": "10/09/2026",
+      "title": "Senior Embedded Software Engineer",
+      "job_id": "98761887024",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-embedded-software-engineer/45483/98761887024"
+    },
+    "102354219248": {
+      "first_seen": 0,
+      "posted": "10/23/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "102354219248",
+      "url": "https://jobs.comcast.com/job/oakland/xfinity-mobile-retail-service-associate/45483/102354219248"
+    },
+    "102774648992": {
+      "first_seen": 0,
+      "posted": "11/02/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102774648992",
+      "url": "https://jobs.comcast.com/job/chicago/residential-installation-and-service-technician/45483/102774648992"
+    },
+    "101356365440": {
+      "first_seen": 0,
+      "posted": "09/30/2026",
+      "title": "Senior Account Executive, Comcast Business",
+      "job_id": "101356365440",
+      "url": "https://jobs.comcast.com/job/ft-pierce/senior-account-executive-comcast-business/45483/101356365440"
+    },
+    "101104801184": {
+      "first_seen": 0,
+      "posted": "09/24/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "101104801184",
+      "url": "https://jobs.comcast.com/job/vancouver/smb-senior-account-executive-comcast-business/45483/101104801184"
+    },
+    "100635152896": {
+      "first_seen": 0,
+      "posted": "09/14/2026",
+      "title": "SMB Account Executive, Comcast Business",
+      "job_id": "100635152896",
+      "url": "https://jobs.comcast.com/job/indianapolis/smb-account-executive-comcast-business/45483/100635152896"
+    },
+    "100735998880": {
+      "first_seen": 0,
+      "posted": "09/16/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "100735998880",
+      "url": "https://jobs.comcast.com/job/harrisburg/smb-senior-account-executive-comcast-business/45483/100735998880"
+    },
+    "100178995856": {
+      "first_seen": 0,
+      "posted": "09/04/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "100178995856",
+      "url": "https://jobs.comcast.com/job/sacramento/smb-senior-account-executive-comcast-business/45483/100178995856"
+    },
+    "101707116384": {
+      "first_seen": 0,
+      "posted": "10/08/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "101707116384",
+      "url": "https://jobs.comcast.com/job/kokomo/smb-senior-account-executive-comcast-business/45483/101707116384"
+    },
+    "101400268544": {
+      "first_seen": 0,
+      "posted": "10/28/2026",
+      "title": "Sr. Sales Engineer - FreeWheel - NYC",
+      "job_id": "101400268544",
+      "url": "https://jobs.comcast.com/job/new-york/sr-sales-engineer-freewheel-nyc/45483/101400268544"
+    },
+    "100828520288": {
+      "first_seen": 0,
+      "posted": "09/18/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "100828520288",
+      "url": "https://jobs.comcast.com/job/merced/smb-senior-account-executive-comcast-business/45483/100828520288"
+    },
+    "100354606512": {
+      "first_seen": 0,
+      "posted": "09/08/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "100354606512",
+      "url": "https://jobs.comcast.com/job/rutland/smb-senior-account-executive-comcast-business/45483/100354606512"
+    },
+    "101266857520": {
+      "first_seen": 0,
+      "posted": "09/28/2026",
+      "title": "Senior Account Executive, Comcast Business",
+      "job_id": "101266857520",
+      "url": "https://jobs.comcast.com/job/tallahassee/senior-account-executive-comcast-business/45483/101266857520"
+    },
+    "100501218768": {
+      "first_seen": 0,
+      "posted": "09/11/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "100501218768",
+      "url": "https://jobs.comcast.com/job/framingham/smb-senior-account-executive-comcast-business/45483/100501218768"
+    },
+    "101581741232": {
+      "first_seen": 0,
+      "posted": "10/05/2026",
+      "title": "Python Engineer (Django) - Chicago - ONSITE 2X Week- FreeWheel",
+      "job_id": "101581741232",
+      "url": "https://jobs.comcast.com/job/chicago/python-engineer-django-chicago-onsite-2x-week-freewheel/45483/101581741232"
+    },
+    "102341172688": {
+      "first_seen": 0,
+      "posted": "10/23/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102341172688",
+      "url": "https://jobs.comcast.com/job/north-wales/xfinity-retail-sales-consultant/45483/102341172688"
+    },
+    "102341168400": {
+      "first_seen": 0,
+      "posted": "10/23/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102341168400",
+      "url": "https://jobs.comcast.com/job/owings-mills/xfinity-retail-sales-consultant/45483/102341168400"
+    },
+    "98850005136": {
+      "first_seen": 0,
+      "posted": "10/06/2026",
+      "title": "Principal Adversary Emulation Engineer",
+      "job_id": "98850005136",
+      "url": "https://jobs.comcast.com/job/philadelphia/principal-adversary-emulation-engineer/45483/98850005136"
+    },
+    "101883555872": {
+      "first_seen": 0,
+      "posted": "10/12/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "101883555872",
+      "url": "https://jobs.comcast.com/job/springfield/xfinity-retail-sales-consultant/45483/101883555872"
+    },
+    "102205724752": {
+      "first_seen": 0,
+      "posted": "10/20/2026",
+      "title": "Senior Account Executive, Comcast Business",
+      "job_id": "102205724752",
+      "url": "https://jobs.comcast.com/job/west-palm-beach/senior-account-executive-comcast-business/45483/102205724752"
+    },
+    "102254854080": {
+      "first_seen": 0,
+      "posted": "10/21/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102254854080",
+      "url": "https://jobs.comcast.com/job/dover/xfinity-retail-sales-consultant/45483/102254854080"
+    },
+    "98372966896": {
+      "first_seen": 0,
+      "posted": "10/22/2026",
+      "title": "Xfinity Mobile Retail Service Associate",
+      "job_id": "98372966896",
+      "url": "https://jobs.comcast.com/job/everett/xfinity-mobile-retail-service-associate/45483/98372966896"
+    },
+    "102048354688": {
+      "first_seen": 0,
+      "posted": "10/16/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "102048354688",
+      "url": "https://jobs.comcast.com/job/davie/residential-installation-and-service-technician/45483/102048354688"
+    },
+    "88577301216": {
+      "first_seen": 0,
+      "posted": "11/18/2025",
+      "title": "Xfinity Retail Sales Consultant-PT",
+      "job_id": "88577301216",
+      "url": "https://jobs.comcast.com/job/naples/xfinity-retail-sales-consultant-pt/45483/88577301216"
+    },
+    "101097116688": {
+      "first_seen": 0,
+      "posted": "09/24/2026",
+      "title": "Senior Auditor, Financial Operations (Corporate/Spectacor)",
+      "job_id": "101097116688",
+      "url": "https://jobs.comcast.com/job/philadelphia/senior-auditor-financial-operations-corporate-spectacor/45483/101097116688"
+    },
+    "97932230112": {
+      "first_seen": 0,
+      "posted": "09/25/2026",
+      "title": "Residential Installation & Service Technician",
+      "job_id": "97932230112",
+      "url": "https://jobs.comcast.com/job/tallahassee/residential-installation-and-service-technician/45483/97932230112"
+    },
+    "100394102816": {
+      "first_seen": 0,
+      "posted": "09/09/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "100394102816",
+      "url": "https://jobs.comcast.com/job/branford/smb-senior-account-executive-comcast-business/45483/100394102816"
+    },
+    "101630662816": {
+      "first_seen": 0,
+      "posted": "10/06/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "101630662816",
+      "url": "https://jobs.comcast.com/job/washington/smb-senior-account-executive-comcast-business/45483/101630662816"
+    },
+    "100944054144": {
+      "first_seen": 0,
+      "posted": "09/21/2026",
+      "title": "SMB Account Executive, Comcast Business",
+      "job_id": "100944054144",
+      "url": "https://jobs.comcast.com/job/flint/smb-account-executive-comcast-business/45483/100944054144"
+    },
+    "101962157680": {
+      "first_seen": 0,
+      "posted": "10/14/2026",
+      "title": "Xfinity Retail Service Associate",
+      "job_id": "101962157680",
+      "url": "https://jobs.comcast.com/job/sugar-land/xfinity-retail-service-associate/45483/101962157680"
+    },
+    "100090129040": {
+      "first_seen": 0,
+      "posted": "09/02/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "100090129040",
+      "url": "https://jobs.comcast.com/job/baltimore/smb-senior-account-executive-comcast-business/45483/100090129040"
+    },
+    "102205717824": {
+      "first_seen": 0,
+      "posted": "10/20/2026",
+      "title": "Xfinity Retail Sales Consultant",
+      "job_id": "102205717824",
+      "url": "https://jobs.comcast.com/job/richmond/xfinity-retail-sales-consultant/45483/102205717824"
+    },
+    "99716373504": {
+      "first_seen": 0,
+      "posted": "08/25/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "99716373504",
+      "url": "https://jobs.comcast.com/job/atlanta/smb-senior-account-executive-comcast-business/45483/99716373504"
+    },
+    "100394098192": {
+      "first_seen": 0,
+      "posted": "09/09/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "100394098192",
+      "url": "https://jobs.comcast.com/job/florence/smb-senior-account-executive-comcast-business/45483/100394098192"
+    },
+    "99716373360": {
+      "first_seen": 0,
+      "posted": "08/25/2026",
+      "title": "SMB Account Executive, Comcast Business.",
+      "job_id": "99716373360",
+      "url": "https://jobs.comcast.com/job/north-charleston/smb-account-executive-comcast-business/45483/99716373360"
+    },
+    "99850734384": {
+      "first_seen": 0,
+      "posted": "08/28/2026",
+      "title": "SMB Senior Account Executive, Comcast Business",
+      "job_id": "99850734384",
+      "url": "https://jobs.comcast.com/job/arlington/smb-senior-account-executive-comcast-business/45483/99850734384"
+    }
+  }
+}
