@@ -1,5 +1,11 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Dec 21 02:06 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    }
+  ],
   "jobs": [
     {
       "company": "Google",
@@ -245,6 +251,38 @@
         "url": "https://www.amazon.jobs/en/jobs/10634672/software-development-engineer-amazon-msk-managed-streaming-for-kafka",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634457",
+        "key": "10634457",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Front-End Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10634457/front-end-engineer",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634707",
+        "key": "10634707",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "System Development Engineer I, Central Infrastructure Analytics Team (CIAT)",
+        "url": "https://www.amazon.jobs/en/jobs/10634707/system-development-engineer-i-central-infrastructure-analytics-team-ciat",
+        "work_type": "",
+        "years": "1+ yrs"
       },
       "slug": "amazon"
     }
