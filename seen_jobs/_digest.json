@@ -1,5 +1,89 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "103983466030211782",
+        "key": "103983466030211782",
+        "location": "Mountain View, CA, USA; +2 more",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Generative Media AI / Apparel ML",
+        "title": "Software Engineer, Generative Media AI, Apparel ML",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/103983466030211782",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814647",
+        "key": "210814647",
+        "location": "NY, United States",
+        "posted": "2026-12-21",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-21",
+        "title": "Software Engineer (Java/AWS/Kotlin)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814647",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816943",
+        "key": "210816943",
+        "location": "Palo Alto, CA, United States; +1 more",
+        "posted": "2026-12-21",
+        "salary": "$124K\u2013$150K",
+        "source_posted": "2026-12-21",
+        "title": "Software Engineer II",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816943",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818399",
+        "key": "210818399",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-21",
+        "salary": "$124K\u2013$150K",
+        "source_posted": "2026-12-21",
+        "title": "Software Engineer II - iOS Developer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818399",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Mastercard",
+      "job": {
+        "job_id": "R-274079",
+        "key": "R-274079",
+        "location": "O Fallon, United States of America, 63368-7263",
+        "posted": "2026-12-21",
+        "salary": "$92K\u2013$147K",
+        "source_posted": "2026-12-21",
+        "team": "Engineering",
+        "title": "Software Engineer II",
+        "url": "https://careers.mastercard.com/us/en/job/R-274079/Software-Engineer-II",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "mastercard"
+    }
+  ],
   "last_sent": "2026-12-21T09"
 }
