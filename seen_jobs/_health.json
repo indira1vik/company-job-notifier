@@ -1,8 +1,4 @@
 {
-  "amazon": {
-    "consecutive_failures": 1,
-    "last_error": "Only part of the list was read. Error on page 17: Amazon API request failed with status 503"
-  },
   "amd": {
     "broken_since": "2026-12-20T22:08:01+00:00",
     "consecutive_failures": 3,
