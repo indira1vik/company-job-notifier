@@ -129,9 +129,9 @@ individual contributors. To change what you get, edit the lists at the top of `c
   help desk, technical support) is kept despite
   a non-software or hardware phrase, e.g. "IT Support Specialist", "Help Desk Technician",
   "Software Engineer III – AI Enablement". Manager, intern and executive phrases still drop it.
-- **Site-side searches:** some companies only ask their site for some jobs (Uber Engineer and Science, CVS
+- **Site-side searches:** some companies only ask their site for some jobs (Amazon Corporate, CVS
   keyword "software", CVS Workday Technology family). Jobs outside those searches are not seen at all. Each
-  company's search is explained in the README under "Company Search URLs".
+  company's search is explained in the README under "Companies".
 - **Audit tool:** `python tools/filter_audit.py --show 20` lists every stored job the filters drop, grouped by the rule that dropped it.
 
 - **US check:**
