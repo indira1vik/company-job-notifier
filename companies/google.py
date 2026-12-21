@@ -8,13 +8,11 @@ from core.filters import (
 )
 from companies.parsers.google import get_total_pages, get_total_results, parse_jobs
 
+# Every Google job in the United States (all levels and job types), newest first.
+# sort_by=date only changes the order; each run reads the whole list anyway.
 GOOGLE_SEARCH_URL = (
     "https://www.google.com/about/careers/applications/jobs/results/"
     "?location=United%20States"
-    "&target_level=MID"
-    "&target_level=EARLY"
-    "&target_level=ADVANCED"
-    "&employment_type=FULL_TIME"
     "&sort_by=date"
 )
 

@@ -9,14 +9,13 @@ from core.filters import (
 )
 from companies.parsers.goldman_sachs import get_total_pages, get_total_results, parse_jobs
 
+# All jobs in these US offices, newest first (every experience level).
 GOLDMAN_SACHS_SEARCH_URL = (
     "https://higher.gs.com/results"
-    "?EXPERIENCE_LEVEL=Analyst|Associate|Vice%20President"
-    "&LOCATION=Albany|New%20York|Atlanta|Boston|Chicago|Dallas|Houston|Irving"
-    "|Richardson|Denver|Detroit|Troy|Draper|Salt%20Lake%20City|Jersey%20City"
-    "|Morristown|Los%20Angeles|Menlo%20Park|Newport%20Beach|San%20Francisco"
-    "|Miami|West%20Palm%20Beach|Minneapolis|Philadelphia|Pittsburgh|Seattle"
-    "|Washington|Wilmington"
+    "?LOCATION=AZ|Albany|Atlanta|Boston|Chicago|Deerfield|Cincinnati|Dallas|Draper|Houston"
+    "|Richardson|Jersey%20City|Los%20Angeles|Newport%20Beach|San%20Francisco|Miami|Tampa"
+    "|West%20Palm%20Beach|Minneapolis|New%20York|Philadelphia|Salt%20Lake%20City|Washington"
+    "|Westport|Wilmington"
     "&page=1"
     "&sort=POSTED_DATE"
 )

@@ -7,13 +7,6 @@ from bs4 import BeautifulSoup
 LYFT_BASE_URL = "https://app.careerpuck.com"
 LYFT_JOB_LINK_RE = re.compile(r"/job-board/lyft/job/(?P<job_id>\d+)")
 LYFT_TOTAL_RESULTS_RE = re.compile(r"(?P<count>\d+)\s+job postings found", re.IGNORECASE)
-LYFT_DEPARTMENT_NAMES = {
-    "Software Engineering",
-    "University",
-    "Data Science",
-    "Data Analytics & Business Intelligence",
-    "Security & Privacy",
-}
 # US postings look like "San Francisco, CA", "New York, NY, San Francisco, CA" or "U.S. Anywhere".
 US_LOCATION_RE = re.compile(r",\s*[A-Z]{2}\b|\bU\.?S\.?\b")
 
@@ -56,9 +49,6 @@ def _normalize_json_job(raw_job: dict) -> dict | None:
         for department in raw_job.get("departments") or []
         if isinstance(department, dict)
     ]
-    if not LYFT_DEPARTMENT_NAMES.intersection(departments):
-        return None
-
     office_names = [
         office.get("name", "").strip()
         for office in raw_job.get("offices") or []

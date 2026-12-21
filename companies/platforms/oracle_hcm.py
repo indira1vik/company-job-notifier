@@ -1,5 +1,7 @@
 """Adapter for Oracle Recruiting Cloud career sites (hcmUI CandidateExperience) via their REST API."""
 
+from urllib.parse import quote
+
 from companies.platforms import json_api
 from companies.base import CompanyDefinition
 from core.filters import (
@@ -18,11 +20,21 @@ def oracle_hcm_company(
     host: str,
     site_number: str,
     location_id: str,
-    category_ids: tuple[str, ...],
+    category_ids: tuple[str, ...] = (),
+    posted_within_days: int | None = None,
+    flex_fields: tuple[str, ...] = (),
+    search_url: str = "",
     default_max_pages: int = 2,
     default_full_scrape_max_pages: int = 300,
 ) -> CompanyDefinition:
-    """Build a company from Oracle facet IDs (location and job categories), newest first."""
+    """
+    Build a company from Oracle facet IDs, newest first.
+
+    location_id: the location (country) filter. category_ids: job categories.
+    posted_within_days: only jobs posted in the last N days (the site's "Posting dates" filter: 7, 30, ...).
+    flex_fields: company-specific filters, as "AttributeChar6|Technology".
+    search_url: the same search on the careers site, to open in a browser.
+    """
     site_url = f"https://{host}/hcmUI/CandidateExperience/en/sites/{site_number}"
 
     def api_url(page_num: int) -> str:
@@ -35,6 +47,12 @@ def oracle_hcm_company(
                 f"locationId={location_id}",
             )
             + (("selectedCategoriesFacet=" + "%3B".join(category_ids),) if category_ids else ())
+            + ((f"selectedPostingDatesFacet={posted_within_days}",) if posted_within_days else ())
+            + (
+                ("selectedFlexFieldsFacets=" + "%3B".join(quote(f'"{field}"', safe="") for field in flex_fields),)
+                if flex_fields
+                else ()
+            )
         )
         return (
             f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
@@ -78,7 +96,7 @@ def oracle_hcm_company(
     return CompanyDefinition(
         slug=slug,
         display_name=display_name,
-        default_search_url=site_url,
+        default_search_url=search_url or site_url,
         default_max_pages=default_max_pages,
         default_full_scrape_max_pages=default_full_scrape_max_pages,
         wait_selectors=(),

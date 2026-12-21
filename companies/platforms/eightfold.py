@@ -17,11 +17,19 @@ def eightfold_company(
     display_name: str,
     host: str,
     domain: str,
+    filters: dict[str, str] | None = None,
+    search_url: str = "",
     extra_excluded_title_phrases: tuple[str, ...] = (),
     default_max_pages: int = 3,
     default_full_scrape_max_pages: int = 200,
 ) -> CompanyDefinition:
-    """Build a company from an Eightfold host and company domain; US jobs, newest first."""
+    """
+    Build a company from an Eightfold host and company domain, newest first.
+
+    filters: the search's filters, as the careers site puts them in its address
+    (default: location "United States"). search_url: the same search, to open in a browser.
+    """
+    filters = filters or {"location": "United States"}
     api_url = f"https://{host}/api/apply/v2/jobs"
     site_url = f"https://{host}/careers"
 
@@ -35,7 +43,7 @@ def eightfold_company(
                     "domain": domain,
                     "start": (page_num - 1) * PAGE_SIZE,
                     "num": PAGE_SIZE,
-                    "location": "United States",
+                    **filters,
                     "sort_by": "new",
                 },
                 timeout=30000,
@@ -67,7 +75,7 @@ def eightfold_company(
     return CompanyDefinition(
         slug=slug,
         display_name=display_name,
-        default_search_url=site_url,
+        default_search_url=search_url or site_url,
         default_max_pages=default_max_pages,
         default_full_scrape_max_pages=default_full_scrape_max_pages,
         wait_selectors=(),

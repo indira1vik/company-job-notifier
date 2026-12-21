@@ -7,7 +7,9 @@ from core.filters import (
 from companies.parsers.lyft import get_total_pages, get_total_results, parse_jobs
 
 LYFT_API_URL = "https://api.careerpuck.com/v1/public/job-boards/lyft"
-LYFT_SEARCH_URL = "https://app.careerpuck.com/job-board/lyft"
+# The job board filtered to the United States. The bot reads every Lyft job from the API
+# and keeps the US ones itself (companies/parsers/lyft.py), which matches this filter.
+LYFT_SEARCH_URL = "https://app.careerpuck.com/job-board/lyft?locationId=l5xIqk1_"
 
 EXCLUDED_ROLE_KEYWORDS = EXCLUDED_LEVEL_KEYWORDS
 EXCLUDED_TITLE_PHRASES = DEFAULT_EXCLUDED_TITLE_PHRASES

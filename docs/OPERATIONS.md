@@ -129,9 +129,9 @@ individual contributors. To change what you get, edit the lists at the top of `c
   help desk, technical support) is kept despite
   a non-software or hardware phrase, e.g. "IT Support Specialist", "Help Desk Technician",
   "Software Engineer III – AI Enablement". Manager, intern and executive phrases still drop it.
-- **Site-side searches:** some companies only ask their site for engineering jobs (Apple software teams, Uber
-  Engineer and Science, CVS "software development engineer", Amazon categories). IT support jobs at those companies
-  are not seen at all.
+- **Site-side searches:** some companies only ask their site for some jobs (Uber Engineer and Science, CVS
+  keyword "software", CVS Workday Technology family). Jobs outside those searches are not seen at all. Each
+  company's search is explained in the README under "Company Search URLs".
 - **Audit tool:** `python tools/filter_audit.py --show 20` lists every stored job the filters drop, grouped by the rule that dropped it.
 
 - **US check:**
@@ -141,43 +141,43 @@ individual contributors. To change what you get, edit the lists at the top of `c
 Widening a filter does not resend old jobs: every listed job is already saved as seen, matching or not. It
 applies to new postings from then on. To also get recent jobs the old filter dropped, see "Widen filters" below.
 
-## Companies (43)
+## Companies (72)
 
 Every run reads each company's full listing; the page limits in each company file only need to exceed the site's page count.
 
 | Slug | Company | Source | Pages | Site-side filter |
 |---|---|---|---|---|
-| `amazon` | Amazon | amazon.jobs `search.json` | all / all | US (`normalized_country_code`), full-time, non-manager, 6 tech categories, newest |
-| `apple` | Apple | search page embedded JSON | 2 / 90 | US, Software & Services teams |
-| `cvs` | CVS Health | jobs.cvshealth.com | 2 / 6 | keyword search |
+| `amazon` | Amazon | amazon.jobs `search.json` | 250 / 250 | US, Corporate job function (all corporate categories); read in two parts (non-manager, manager) because one search returns at most 10,000 |
+| `apple` | Apple | search page embedded JSON | 2 / 400 | US, all teams |
+| `cvs` | CVS Health | jobs.cvshealth.com (Phenom feed) | all | keyword "software", US |
 | `cvs_wd` | CVS Health (Workday) | Workday | 2 / 6 | tech job family; shares IDs with `cvs` |
-| `goldman-sachs` | Goldman Sachs | higher.gs.com | 2 / 30 | Analyst/Associate/VP, US offices |
-| `google` | Google | careers page JSON | 5 / 25 | US, EARLY/MID/ADVANCED |
-| `lyft` | Lyft | CareerPuck API | 1 / 1 | eng, data, security departments; US cities |
+| `goldman-sachs` | Goldman Sachs | higher.gs.com | 2 / 100 | US offices, all levels |
+| `google` | Google | careers page JSON | 5 / 150 | US, all levels and job types |
+| `lyft` | Lyft | CareerPuck API | 1 / 1 | US locations (all departments) |
 | `meta` | Meta | GraphQL | 1 / 1 | full-time, US offices, newest |
 | `salesforce` | Salesforce | Workday | 3 / 6 | US |
-| `uber` | Uber | jobs.uber.com API (in-page fetch) | all | Engineer + Science teams, US |
+| `uber` | Uber | jobs.uber.com API (in-page fetch) | all | US (`countries=`), all teams |
 | `nvidia` | NVIDIA | Workday | 6 / 60 | US |
 | `hp` | HP | Workday | 3 / 50 | US |
-| `samsung` | Samsung | Workday | 3 / 50 | US |
+| `samsung` | Samsung | Workday | 3 / 50 | US, Software job family |
 | `cisco` | Cisco | Workday | 5 / 50 | US from job path |
-| `disney` | Disney | disneycareers.com (Radancy) results | all (~5 pages) | US country facet |
-| `paypal` | PayPal | Workday | 3 / 50 | US from job path |
+| `disney` | Disney | disneycareers.com (Radancy, `platforms/radancy.py`) | all (~5 pages) | US country facet |
+| `paypal` | PayPal | Eightfold PCSX at paypal.eightfold.ai (in-page fetch) | all | US, remote included (moved from Workday Dec 2026) |
 | `intel` | Intel | Workday | 3 / 50 | US from job path |
 | `yahoo` | Yahoo | Workday | 3 / 50 | US |
 | `redhat` | Red Hat | Workday | 3 / 50 | US |
 | `capitalone` | Capital One | Workday (wd12) | 5 / 50 | US from job path |
 | `paloalto` | Palo Alto Networks | Workday `panwexternalcareers` | 4 / 50 | US from job path |
 | `adobe` | Adobe | Workday `external_experienced` | 20 / 50 | US; not sorted newest-first, so all pages are read |
-| `jpmc` | JPMorgan Chase | Oracle Recruiting Cloud | 4 / 40 | US, newest |
-| `dell` | Dell | Oracle Recruiting Cloud | 2 / 40 | US, newest |
-| `ford` | Ford | Oracle Recruiting Cloud | 2 / 40 | US, newest |
-| `amex` | American Express | Oracle Recruiting Cloud | 2 / 40 | US, newest |
-| `oracle` | Oracle | Oracle Recruiting Cloud `CX_45001` | 4 / 90 | US, newest |
-| `ibm` | IBM | ibm.com search API | 3 / 20 | US, Entry Level + Professional |
+| `jpmc` | JPMorgan Chase | Oracle Recruiting Cloud | all | US, posted in the last 7 days |
+| `dell` | Dell | Oracle Recruiting Cloud (site `careers`) | all | US |
+| `ford` | Ford | Oracle Recruiting Cloud | all | US, posted in the last 7 days |
+| `amex` | American Express | Oracle Recruiting Cloud | all | US, Technology (`AttributeChar6`), last 7 days |
+| `oracle` | Oracle | Oracle Recruiting Cloud `CX_45001` | all | US, posted in the last 7 days |
+| `ibm` | IBM | ibm.com search API | all | US, all levels, newest |
 | `paramount` | Paramount | SuccessFactors HTML | 2 / 10 | US (client-side), newest |
-| `netflix` | Netflix | Eightfold API | 3 / 40 | US, newest |
-| `microsoft` | Microsoft | Eightfold PCSX (in-page fetch) | 8 / 60 | US, individual contributor, full-time, newest |
+| `netflix` | Netflix | Eightfold API | all | US and Canada (`Region=ucan`), newest |
+| `microsoft` | Microsoft | Eightfold PCSX (in-page fetch, `platforms/pcsx.py`) | all | US, remote included |
 | `doordash` | DoorDash | Greenhouse `doordashusa` | all | US |
 | `reddit` | Reddit | Greenhouse | all | US |
 | `stripe` | Stripe | Greenhouse | all | US offices |
@@ -190,6 +190,35 @@ Every run reads each company's full listing; the page limits in each company fil
 | `atlassian` | Atlassian | JSON embedded in the atlassian.com careers page | all | US (location text) |
 | `intuit` | Intuit | jobs.intuit.com (Radancy) results | all (~6 pages; not sorted by date) | US country facet |
 | `spotify` | Spotify | Lever | all | US |
+| `starbucks` | Starbucks | Eightfold PCSX (in-page fetch) | all | US, Technology category, remote included |
+| `marykay` | Mary Kay | SelectMinds "IT opportunities" page HTML | 1 page | IT jobs (fails loudly if the page fills up) |
+| `plexus` | Plexus Worldwide | Greenhouse `plexusworldwidellc` | all | US |
+| `verkada` | Verkada | Greenhouse | all | US |
+| `seekout` | SeekOut | Greenhouse | all | US |
+| `barclays` | Barclays | search.jobs.barclays (Radancy) | all | US country facet |
+| `statestreet` | State Street | Workday (wd1) | 3 / 200 | US, Technology job family |
+| `workiva` | Workiva | Workday (wd503) | 3 / 200 | US from job path |
+| `voya` | Voya Financial | Workday `godirect` / `voya_jobs` | 3 / 200 | job family from the link, US from job path |
+| `mastercard` | Mastercard | careers.mastercard.com (Phenom feed, `platforms/phenom.py`) | all | US |
+| `capitalg` | CapitalG (portfolio) | careers.capitalg.com (Consider API, in-page fetch with the page's CSRF token) | all | US, posted in the last 7 days; jobs at portfolio companies |
+| `whitepages` | Whitepages | Paylocity board (embedded `pageData`) | all | US |
+| `comcast` | Comcast | jobs.comcast.com (Radancy) | all | US country facet |
+| `bytedance` | ByteDance | jobs.bytedance.com search API | all (~3 requests) | Graduates (`recruitment_id_list=201`); US kept locally |
+| `honeycomb` | Honeycomb Insurance | Greenhouse `honeycombinsurance` | all | office: United States |
+| `accenture` | Accenture | accenture.com job search feed (`findjobs`) | all | US site, Experience = Early Career, newest |
+| `coinbase` | Coinbase | Greenhouse | all | US (location text) |
+| `terzo` | Terzo | Greenhouse | all | US |
+| `samsara` | Samsara | Greenhouse | all | office group: USA |
+| `fanatics` | Fanatics Collectibles | Greenhouse `fanaticscollectibles` | all | office: United States; 4 Career Site Categories |
+| `grafana` | Grafana Labs | Greenhouse `grafanalabs` | all | office: USA (Remote) |
+| `affirm` | Affirm | Greenhouse | all | US |
+| `cloudflare` | Cloudflare | Greenhouse | all | US offices (locations are work styles); office shown as location |
+| `twilio` | Twilio | Greenhouse | all | office group: USA |
+| `tailscale` | Tailscale | Greenhouse | all | office: Remote (United States) |
+| `gitlab` | GitLab | Greenhouse | all | department: Engineering; US (location text) |
+| `dropbox` | Dropbox | Greenhouse | all | office: US |
+| `mozilla` | Mozilla | Greenhouse | all | office: Remote US |
+| `hudl` | Hudl | Greenhouse | all | office group: USA - All Locations |
 
 **Not possible:** Tesla. Its careers site returns 403 Access Denied to automation.
 
@@ -228,7 +257,7 @@ Turns are saved in `seen_jobs/_workday.json`. wd12 (Capital One, Salesforce) has
 | Variable | Default | Meaning |
 |---|---|---|
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | — | Telegram destination (required) |
-| `COMPANIES` | `apple` locally; all 43 in the workflows | Comma-separated slugs to scrape |
+| `COMPANIES` | `apple` locally; all 72 in the workflows | Comma-separated slugs to scrape |
 | `ALERT_TIMEZONE` | `America/Phoenix` | Time zone for the digest hour and dates |
 | `DIGEST_HOURS` | `9,15,18,21` | Hours (0–23) after which a digest is sent |
 | `MAX_SEEN_JOBS` | `5000` | Saved jobs per company. Above it, the oldest jobs no longer listed are dropped after a complete read; listed jobs are never dropped (JPMorgan alone lists about 4,700) |

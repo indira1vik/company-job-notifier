@@ -42,6 +42,35 @@ from companies.lyft import COMPANY as LYFT
 from companies.meta import COMPANY as META
 from companies.salesforce import COMPANY as SALESFORCE
 from companies.uber import COMPANY as UBER
+from companies.starbucks import COMPANY as STARBUCKS
+from companies.marykay import COMPANY as MARYKAY
+from companies.plexus import COMPANY as PLEXUS
+from companies.verkada import COMPANY as VERKADA
+from companies.barclays import COMPANY as BARCLAYS
+from companies.seekout import COMPANY as SEEKOUT
+from companies.statestreet import COMPANY as STATESTREET
+from companies.workiva import COMPANY as WORKIVA
+from companies.voya import COMPANY as VOYA
+from companies.mastercard import COMPANY as MASTERCARD
+from companies.capitalg import COMPANY as CAPITALG
+from companies.whitepages import COMPANY as WHITEPAGES
+from companies.comcast import COMPANY as COMCAST
+from companies.bytedance import COMPANY as BYTEDANCE
+from companies.honeycomb import COMPANY as HONEYCOMB
+from companies.accenture import COMPANY as ACCENTURE
+from companies.coinbase import COMPANY as COINBASE
+from companies.terzo import COMPANY as TERZO
+from companies.samsara import COMPANY as SAMSARA
+from companies.fanatics import COMPANY as FANATICS
+from companies.grafana import COMPANY as GRAFANA
+from companies.affirm import COMPANY as AFFIRM
+from companies.cloudflare import COMPANY as CLOUDFLARE
+from companies.twilio import COMPANY as TWILIO
+from companies.tailscale import COMPANY as TAILSCALE
+from companies.gitlab import COMPANY as GITLAB
+from companies.dropbox import COMPANY as DROPBOX
+from companies.mozilla import COMPANY as MOZILLA
+from companies.hudl import COMPANY as HUDL
 
 COMPANIES: dict[str, CompanyDefinition] = {
     AMAZON.slug: AMAZON,
@@ -87,6 +116,35 @@ COMPANIES: dict[str, CompanyDefinition] = {
     CEREBRAS.slug: CEREBRAS,
     ATLASSIAN.slug: ATLASSIAN,
     INTUIT.slug: INTUIT,
+    STARBUCKS.slug: STARBUCKS,
+    MARYKAY.slug: MARYKAY,
+    PLEXUS.slug: PLEXUS,
+    VERKADA.slug: VERKADA,
+    BARCLAYS.slug: BARCLAYS,
+    SEEKOUT.slug: SEEKOUT,
+    STATESTREET.slug: STATESTREET,
+    WORKIVA.slug: WORKIVA,
+    VOYA.slug: VOYA,
+    MASTERCARD.slug: MASTERCARD,
+    CAPITALG.slug: CAPITALG,
+    WHITEPAGES.slug: WHITEPAGES,
+    COMCAST.slug: COMCAST,
+    BYTEDANCE.slug: BYTEDANCE,
+    HONEYCOMB.slug: HONEYCOMB,
+    ACCENTURE.slug: ACCENTURE,
+    COINBASE.slug: COINBASE,
+    TERZO.slug: TERZO,
+    SAMSARA.slug: SAMSARA,
+    FANATICS.slug: FANATICS,
+    GRAFANA.slug: GRAFANA,
+    AFFIRM.slug: AFFIRM,
+    CLOUDFLARE.slug: CLOUDFLARE,
+    TWILIO.slug: TWILIO,
+    TAILSCALE.slug: TAILSCALE,
+    GITLAB.slug: GITLAB,
+    DROPBOX.slug: DROPBOX,
+    MOZILLA.slug: MOZILLA,
+    HUDL.slug: HUDL,
 }
 
 

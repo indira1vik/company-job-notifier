@@ -15,7 +15,9 @@ from companies.parsers.uber import get_total_pages, get_total_results, parse_job
 # honours `team` and `page`, so the US-only filter is applied client-side.
 UBER_JOBS_SITE_URL = "https://jobs.uber.com/en/jobs/"
 UBER_SEARCH_API_PATH = "/api/jobs/search/"
-UBER_SEARCH_URL = f"{UBER_JOBS_SITE_URL}?team=Engineer&team=Science"
+# Every Uber job in the United States (all teams). The search's filters (countries=, team=)
+# are passed on to the site's job API as they are.
+UBER_SEARCH_URL = f"{UBER_JOBS_SITE_URL}?countries=United+States"
 
 UBER_COUNTRY = "united states"
 
@@ -24,7 +26,7 @@ EXCLUDED_TITLE_PHRASES = DEFAULT_EXCLUDED_TITLE_PHRASES
 
 
 RESULTS_PER_PAGE = 10
-MAX_API_PAGES = 100
+MAX_API_PAGES = 150
 _FILTERED_JOBS_CACHE: dict[str, list[dict]] = {}
 
 
@@ -45,7 +47,7 @@ def _page_num_from_url(url: str) -> int:
 
 def _api_query(search_url: str, page_num: int) -> str:
     params = parse_qs(urlsplit(search_url).query)
-    query = [("team", team) for team in params.get("team", [])]
+    query = [(key, value) for key, values in params.items() if key != "page" for value in values]
     query.append(("page", str(page_num)))
     return f"{UBER_SEARCH_API_PATH}?{urlencode(query)}"
 
@@ -147,8 +149,8 @@ COMPANY = CompanyDefinition(
     display_name="Uber",
     default_search_url=UBER_SEARCH_URL,
     # The Uber API is not sorted by recency, so regular runs cover the full filtered set.
-    default_max_pages=50,
-    default_full_scrape_max_pages=50,
+    default_max_pages=150,
+    default_full_scrape_max_pages=150,
     wait_selectors=(
         'a[href*="/en/jobs/"]',
         'text=Search jobs',

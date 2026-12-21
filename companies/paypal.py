@@ -1,13 +1,18 @@
-from companies.platforms.workday import is_us_posting, workday_company
+"""PayPal careers (Eightfold PCSX at paypal.eightfold.ai): every job in the United States.
 
-COMPANY = workday_company(
+Replaced PayPal's Workday site in December 2026, which refused most automated requests.
+"""
+
+from companies.platforms.pcsx import pcsx_company
+
+COMPANY = pcsx_company(
     slug="paypal",
     display_name="PayPal",
-    host="paypal.wd1.myworkdayjobs.com",
-    tenant="paypal",
-    site="jobs",
-    applied_facets={
-    },
-    # PayPal's location filter lists individual cities, not countries.
-    posting_filter=is_us_posting,
+    base_url="https://paypal.eightfold.ai",
+    domain="paypal.com",
+    filters=[("location", "United States"), ("filter_include_remote", "1")],
+    search_url=(
+        "https://paypal.eightfold.ai/careers?domain=paypal.com&start=0&location=United+States"
+        "&pid=274923927529&sort_by=distance&filter_include_remote=1&filter_include_relocation=0"
+    ),
 )

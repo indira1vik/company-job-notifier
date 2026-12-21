@@ -10,17 +10,8 @@ from core.filters import (
     WANTED_TITLE_KEYWORDS,
 )
 
-APPLE_SEARCH_URL = (
-    "https://jobs.apple.com/en-us/search"
-        "?location=united-states-USA"
-    "&team=apps-and-frameworks-SFTWR-AF+cloud-and-infrastructure-SFTWR-CLD"
-    "+core-operating-systems-SFTWR-COS+devops-and-site-reliability-SFTWR-DSR"
-    "+engineering-project-management-SFTWR-EPM"
-    "+information-systems-and-technology-SFTWR-ISTECH"
-    "+machine-learning-and-ai-SFTWR-MCHLN+security-and-privacy-SFTWR-SEC"
-    "+software-quality-automation-and-tools-SFTWR-SQAT"
-    "+wireless-software-SFTWR-WSFT"
-)
+# Every Apple job in the United States (all teams).
+APPLE_SEARCH_URL = "https://jobs.apple.com/en-us/search?location=united-states-USA"
 
 EXCLUDED_ROLE_KEYWORDS = EXCLUDED_LEVEL_KEYWORDS
 EXCLUDED_TITLE_PHRASES = DEFAULT_EXCLUDED_TITLE_PHRASES
@@ -75,7 +66,8 @@ COMPANY = CompanyDefinition(
     display_name="Apple",
     default_search_url=APPLE_SEARCH_URL,
     default_max_pages=2,
-    default_full_scrape_max_pages=150,
+    # About 4,800 US jobs, 20 a page: ~240 pages.
+    default_full_scrape_max_pages=400,
     wait_selectors=(),
     build_search_url=build_search_url,
     parse_jobs=json_api.parse_jobs,

@@ -5,6 +5,7 @@ import json
 import re
 import time
 from typing import Callable
+from urllib.parse import urlencode
 
 from companies.platforms import json_api
 from companies.base import CompanyDefinition
@@ -150,7 +151,8 @@ def workday_company(
     return CompanyDefinition(
         slug=slug,
         display_name=display_name,
-        default_search_url=site_url,
+        # The same search on the careers site, with the filters in the address.
+        default_search_url=f"{site_url}?{urlencode(applied_facets, doseq=True)}" if applied_facets else site_url,
         default_max_pages=default_max_pages,
         default_full_scrape_max_pages=default_full_scrape_max_pages,
         wait_selectors=(),

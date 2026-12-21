@@ -5,10 +5,12 @@ COMPANY = oracle_hcm_company(
     display_name="Oracle",
     host="eeho.fa.us2.oraclecloud.com",
     site_number="CX_45001",
-    # United States
+    # Country: United States
     location_id="300000000149325",
-    category_ids=(),
-    # Oracle posts many jobs a day (~2,000 open in the US).
-    default_max_pages=4,
-    default_full_scrape_max_pages=300,
+    posted_within_days=7,
+    search_url=(
+        "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/jobs"
+        "?lastSelectedFacet=POSTING_DATES&mode=location&selectedLocationsFacet=300000000149325"
+        "&selectedPostingDatesFacet=7"
+    ),
 )

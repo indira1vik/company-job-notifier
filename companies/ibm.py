@@ -12,13 +12,14 @@ from core.filters import (
 )
 
 IBM_API_URL = "https://www-api.ibm.com/search/api/v2"
-IBM_SEARCH_URL = "https://www.ibm.com/careers/search"
+# Every IBM job in the United States, newest first.
+IBM_SEARCH_URL = "https://www.ibm.com/careers/search?field_keyword_05[0]=United%20States&sort=dcdate_desc"
 PAGE_SIZE = 30
 
 # field_keyword_05 = country, 08 = category, 18 = experience level, 19 = location.
+# The same filters as IBM_SEARCH_URL: field_keyword_05 is the country.
 IBM_FILTERS = [
     {"term": {"field_keyword_05": "United States"}},
-    {"terms": {"field_keyword_18": ["Entry Level", "Professional"]}},
 ]
 JOB_ID_RE = re.compile(r"jobId=(\d+)")
 
@@ -79,7 +80,7 @@ COMPANY = CompanyDefinition(
     display_name="IBM",
     default_search_url=IBM_SEARCH_URL,
     default_max_pages=3,
-    default_full_scrape_max_pages=100,
+    default_full_scrape_max_pages=200,
     wait_selectors=(),
     build_search_url=json_api.build_search_url,
     parse_jobs=json_api.parse_jobs,

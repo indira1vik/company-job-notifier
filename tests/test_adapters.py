@@ -8,7 +8,8 @@ import pytest
 from core import config
 from companies.parsers import meta as meta_parser
 from core import runner
-from companies import atlassian, disney
+from companies import atlassian
+from companies.platforms import radancy
 from companies.platforms import json_api, workday
 from companies.registry import COMPANIES
 
@@ -43,10 +44,24 @@ def test_disney_results():
       <a href="/en/job/burbank/iam-architect/391/104851550288" data-job-id="104851550288"><h2>IAM Architect</h2>
       <span class="job-brand">Corporate</span><span class="job-location">Burbank,  California</span></a>
       </li></ul></section>"""
-    jobs, total = disney.parse_results(html)
+    jobs, total = radancy.parse_results(html, "https://www.disneycareers.com/en")
     assert total == 458
     assert jobs[0]["key"] == "104851550288" and jobs[0]["location"] == "Burbank, California"
     assert jobs[0]["url"] == "https://www.disneycareers.com/en/job/burbank/iam-architect/391/104851550288"
+
+
+def test_radancy_details_next_to_the_link():
+    # Barclays puts the location and date beside the job link, not inside it.
+    html = """<section id="search-results" data-total-results="80"><section id="search-results-list">
+      <div class="list-item"><a class="job-title--link" data-job-id="98522053024"
+        href="/job/whippany/executive-product-manager-vp/13015/98522053024"><strong>Executive Product Manager - VP</strong></a>
+      <div class="job-location">Whippany, United States</div><div class="job-date"><span>17 Dec</span></div></div>
+      </section></section>"""
+    jobs, total = radancy.parse_results(html, "https://search.jobs.barclays")
+    assert total == 80
+    assert jobs[0]["title"] == "Executive Product Manager - VP"
+    assert (jobs[0]["location"], jobs[0]["posted"]) == ("Whippany, United States", "17 Dec")
+    assert jobs[0]["url"] == "https://search.jobs.barclays/job/whippany/executive-product-manager-vp/13015/98522053024"
 
 
 class _Response:
@@ -71,7 +86,7 @@ def test_workday_gate_stops_after_a_refusal(monkeypatch):
 
 def test_only_cloudflare_workday_hosts_are_limited():
     limited = {slug for slug, company in COMPANIES.items() if company.limited_requests}
-    assert {"nvidia", "cisco", "samsung", "cvs_wd"} <= limited
+    assert {"nvidia", "cisco", "samsung", "cvs_wd", "workiva", "statestreet", "voya"} <= limited
     assert not limited & {"capitalone", "salesforce", "disney", "google"}
 
 
@@ -121,3 +136,64 @@ def test_quick_read_stops_after_two_pages_of_saved_jobs(monkeypatch):
 def test_a_refusal_keeps_the_pages_already_read(monkeypatch):
     keys, stats = _read(monkeypatch, [["a"], json_api.SiteRefused("no"), ["b"]])
     assert keys == ["a"] and stats.refused and not stats.complete
+
+
+def test_greenhouse_board_filters_follow_the_board_page():
+    import asyncio
+    from companies.platforms.greenhouse import greenhouse_company
+
+    offices = {"offices": [
+        {"id": 1, "name": "USA", "child_ids": [2]},
+        {"id": 2, "name": "Remote - AZ", "child_ids": []},
+        {"id": 3, "name": "Canada", "child_ids": []},
+    ]}
+    departments = {"departments": [
+        {"id": 10, "name": "Engineering", "child_ids": [11]},
+        {"id": 11, "name": "Platform", "child_ids": []},
+        {"id": 12, "name": "Sales", "child_ids": []},
+    ]}
+
+    def posting(job_id, office, department, category):
+        return {
+            "id": job_id, "title": f"Software Engineer {job_id}", "location": {"name": "Remote"},
+            "first_published": "2026-12-20T10:00:00", "absolute_url": f"https://example.com/{job_id}",
+            "offices": [{"id": office}], "departments": [{"id": department}],
+            "metadata": [{"name": "Career Site Categories", "value": [category]}],
+        }
+
+    jobs = {"jobs": [
+        posting(100, 2, 11, "Engineering & Technology"),  # US office below USA, sub-department: kept
+        posting(101, 3, 11, "Engineering & Technology"),  # Canada: dropped
+        posting(102, 2, 12, "Engineering & Technology"),  # Sales: dropped
+        posting(103, 2, 11, "Retail"),                    # other category: dropped
+    ]}
+
+    class Response:
+        def __init__(self, body):
+            self.body, self.ok, self.status = body, True, 200
+
+        async def json(self):
+            return self.body
+
+    class Request:
+        async def get(self, url, timeout=None):
+            if url.endswith("/offices"):
+                return Response(offices)
+            if url.endswith("/departments"):
+                return Response(departments)
+            assert "content=true" in url
+            return Response(jobs)
+
+    class Page:
+        class context:
+            request = Request()
+
+    class Config:
+        slug = "example"
+
+    company = greenhouse_company(
+        slug="example", display_name="Example", board="example",
+        offices=(1,), departments=(10,), categories={"Career Site Categories": {"Engineering & Technology"}},
+    )
+    payload = json.loads(asyncio.run(company.fetch_page_html(Page(), Config(), "")))
+    assert [job["job_id"] for job in payload["jobs"]] == ["100"]
