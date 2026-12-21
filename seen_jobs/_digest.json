@@ -83,6 +83,56 @@
         "years": ""
       },
       "slug": "mastercard"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634364",
+        "key": "10634364",
+        "location": "Pasadena, California",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Applied Scientist II",
+        "url": "https://www.amazon.jobs/en/jobs/10634364/applied-scientist-ii",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634416",
+        "key": "10634416",
+        "location": "New York, New York",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Software Development Engineer, Amazon Brand Stores",
+        "url": "https://www.amazon.jobs/en/jobs/10634416/software-development-engineer-amazon-brand-stores",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "191617",
+        "key": "191617",
+        "location": "Dallas, United States",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Engineering - Identity & Access Management Engineering - Software Engineer - Associate",
+        "title": "Engineering - Identity & Access Management Engineering - Software Engineer - Associate",
+        "url": "https://higher.gs.com/roles/191617",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "goldman-sachs"
     }
   ],
   "last_sent": "2026-12-21T09"
