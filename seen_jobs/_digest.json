@@ -133,6 +133,104 @@
         "years": "3+ yrs"
       },
       "slug": "goldman-sachs"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634531",
+        "key": "10634531",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Applied Scientist, Last Mile Science",
+        "url": "https://www.amazon.jobs/en/jobs/10634531/applied-scientist-last-mile-science",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816752",
+        "key": "210816752",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-21",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-21",
+        "title": "Software Engineer III (Java/React/AWS)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816752",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210819046",
+        "key": "210819046",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-21",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-21",
+        "title": "AWS Software Engineer III - Backend/Java/Python",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819046",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068115",
+        "key": "1970393557076034",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-21",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-21",
+        "team": "Software Engineering",
+        "title": "Software Engineer II - AI Infrastructure",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076034",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "345087",
+        "key": "345087",
+        "location": "United States",
+        "posted": "2026-12-21",
+        "salary": "$53K\u2013$132K",
+        "source_posted": "2026-12-21",
+        "title": "Consulting Software Developer - CCL - Oracle Health",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345087",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Comcast",
+      "job": {
+        "job_id": "98161367328",
+        "key": "98161367328",
+        "location": "Multiple Locations",
+        "posted": "2026-12-21",
+        "salary": "$136K\u2013$214K",
+        "source_posted": "12/21/2026",
+        "team": "Information Technology AI",
+        "title": "Backend Platform Engineer - AI Operations Platform",
+        "url": "https://jobs.comcast.com/job/philadelphia/backend-platform-engineer-ai-operations-platform/45483/98161367328",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "comcast"
     }
   ],
   "last_sent": "2026-12-21T09"
