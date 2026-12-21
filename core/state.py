@@ -55,6 +55,14 @@ _TITLE_NORMALIZATIONS = (
 _TITLE_REGEX_NORMALIZATIONS = (
     (re.compile(r"\b(?:enginner|engineeer|enigneer|engneer|enginer)(s?)\b"), r"engineer\1"),
     (re.compile(r"\b(swe|sde|mle)(\d)\b"), r"\1 \2"),
+    # "Developer" describing something else, not the job: "Developer Relations", "Engineer, Developer Platform".
+    (
+        re.compile(
+            r"(?<!software )(?<!ios )(?<!android )(?<!mobile )\bdeveloper (?=(?:relations|evangelist|experience|platform|productivity|tools|tooling|ecosystem|"
+            r"community|marketing|success|support|intelligence|observability|app engineer|and performance)\b)"
+        ),
+        "dev ",
+    ),
     # Level one: "Data Engineer I", "Business Analyst 1", "Software Engineer I/II".
     (re.compile(r"\b(engineer|developer|scientist|analyst|programmer|sde|swe)(s?) (?:i|1)(?![\w&])"), r"\1\2 level one"),
 )

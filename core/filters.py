@@ -17,6 +17,9 @@ WANTED_TITLE_KEYWORDS = (
     "software engineering",
     "software developer",
     "software development engineer",
+    # Any developer: "Java Developer", "MuleSoft Developer". Not "Developer Relations" or
+    # "Developer Platform", which are about developers (see core/state.py).
+    "developer",
     "sde",
     "swe",
     "full stack",
@@ -208,6 +211,14 @@ NON_SOFTWARE_ROLE_PHRASES = (
     "implementation engineer",
     "partner engineer",
     "developer advocate",
+    # "Developers" who do not write software.
+    "business developer",
+    "bus developer",
+    "content developer",
+    "curriculum developer",
+    "course developer",
+    "training developer",
+    "cmf developer",
     "gtm",
     "marketing engineer",
     "enablement",

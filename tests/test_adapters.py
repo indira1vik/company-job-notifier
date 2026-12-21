@@ -8,7 +8,7 @@ import pytest
 from core import config
 from companies.parsers import meta as meta_parser
 from core import runner
-from companies import atlassian
+from companies import atlassian, bestbuy
 from companies.platforms import radancy
 from companies.platforms import json_api, workday
 from companies.registry import COMPANIES
@@ -197,3 +197,24 @@ def test_greenhouse_board_filters_follow_the_board_page():
     )
     payload = json.loads(asyncio.run(company.fetch_page_html(Page(), Config(), "")))
     assert [job["job_id"] for job in payload["jobs"]] == ["100"]
+
+
+def test_best_buy_results():
+    fields = {
+        "reqid": "3765356",
+        "jobtitle": "Engineer, eCommerce &amp; Marketplace",
+        "lastupdated": "18-Dec-2026",
+        "formtext12": "Richfield",
+        "formtext10": "Minnesota ",
+    }
+    job = {"Questions": [{"QuestionName": name, "Value": value} for name, value in fields.items()], "Link": "https://x/1"}
+    assert bestbuy.parse_results({"Jobs": {"Job": [job]}}) == [
+        {
+            "key": "3765356",
+            "job_id": "3765356",
+            "title": "Engineer, eCommerce & Marketplace",
+            "location": "Richfield, Minnesota",
+            "posted": "2026-12-18",
+            "url": "https://x/1",
+        }
+    ]

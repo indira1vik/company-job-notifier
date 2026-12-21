@@ -71,6 +71,7 @@ from companies.gitlab import COMPANY as GITLAB
 from companies.dropbox import COMPANY as DROPBOX
 from companies.mozilla import COMPANY as MOZILLA
 from companies.hudl import COMPANY as HUDL
+from companies.bestbuy import COMPANY as BESTBUY
 
 COMPANIES: dict[str, CompanyDefinition] = {
     AMAZON.slug: AMAZON,
@@ -145,6 +146,7 @@ COMPANIES: dict[str, CompanyDefinition] = {
     DROPBOX.slug: DROPBOX,
     MOZILLA.slug: MOZILLA,
     HUDL.slug: HUDL,
+    BESTBUY.slug: BESTBUY,
 }
 
 

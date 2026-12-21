@@ -12,6 +12,13 @@ KEEP = [
     "New Grad 2027 - Software Engineer",
     "Software Engineer, New Grad / Senior",
     "Junior Frontend Developer",
+    # Any developer
+    "Java Developer",
+    "Application Developer-Java & Web Technologies",
+    "Salesforce Developer & Administrator, Ads Services",
+    "Software Engineer, Developer Experience",
+    "iOS Developer Tools Engineer \u2013 Car Experience",
+    "Machine Learning Engineer, Developer Platform",
     "Jr. Software Developer",
     "Front-End Engineer",
     "Backend Engineer (Python)",
@@ -51,6 +58,14 @@ KEEP = [
 ]
 
 DROP = [
+    # Not software developers
+    "Tech Business Developer III - AMZ10365249",
+    "Business Developer (Sales) - Early Career - 2027, Amazon Shipping",
+    "Developer Relations Engineer",
+    "Product Engineer, Developer Platform",
+    "Executive Assistant, Developer and Performance Technology",
+    "Curriculum Developer",
+    "Senior Java Developer",
     # Levels above early career
     "Senior Software Engineer",
     "Sr. Software Engineer",

@@ -101,7 +101,7 @@ Target: **US only**, **early-career software, mobile, FDE, AI/ML and support rol
 individual contributors. To change what you get, edit the lists at the top of `core/filters.py`.
 
 - **Wanted titles** (whole words, any case, plurals count), `WANTED_TITLE_KEYWORDS`:
-  - software engineer/engineering, software developer, software development engineer, SDE, SWE, full stack, frontend, backend;
+  - software engineer/engineering, software development engineer, any developer ("Java Developer"; not "Developer Relations" or "Engineer, Developer Platform"), SDE, SWE, full stack, frontend, backend;
   - mobile: Android, mobile developer/engineer, iOS developer/engineer;
   - forward deployed engineer/engineering, FDE;
   - AI and ML: AI engineer/developer/software/research/researcher/scientist, applied AI, AI/ML, agentic, AI agent, LLM,
@@ -121,7 +121,7 @@ individual contributors. To change what you get, edit the lists at the top of `c
 - **Dropped:**
   - Managers, directors ("Dir,"), supervisors, TPMs, "head of", leaders, interns and co-ops.
   - Executives, including VP (at Goldman too, where it is a level above Associate).
-  - Customer-facing roles: sales, pre-sales, solutions, customer, field, support, partner, consulting and technical-marketing engineers; solutions architects, consultants, developer advocates, account executives.
+  - Customer-facing roles: sales, pre-sales, solutions, customer, field, support, partner, consulting and technical-marketing engineers; solutions architects, consultants, developer advocates, business/content/curriculum developers, account executives.
   - Specialists, recruiters, contractors, administrative and business-partner roles.
   - Hardware, chip, fab, data-center, automotive and audio/visual engineering, unless the title also says software.
 - **Core-role override:** a title naming a core role (`CORE_ROLE_PHRASES`: software engineer/developer, SDE, SWE,
@@ -141,7 +141,7 @@ individual contributors. To change what you get, edit the lists at the top of `c
 Widening a filter does not resend old jobs: every listed job is already saved as seen, matching or not. It
 applies to new postings from then on. To also get recent jobs the old filter dropped, see "Widen filters" below.
 
-## Companies (72)
+## Companies (73)
 
 Every run reads each company's full listing; the page limits in each company file only need to exceed the site's page count.
 
@@ -219,6 +219,7 @@ Every run reads each company's full listing; the page limits in each company fil
 | `dropbox` | Dropbox | Greenhouse | all | office: US |
 | `mozilla` | Mozilla | Greenhouse | all | office: Remote US |
 | `hudl` | Hudl | Greenhouse | all | office group: USA - All Locations |
+| `bestbuy` | Best Buy | BrassRing search API (token from the home page) | all | Digital and Technology category; date is "last updated" |
 
 **Not possible:** Tesla. Its careers site returns 403 Access Denied to automation.
 
@@ -257,7 +258,7 @@ Turns are saved in `seen_jobs/_workday.json`. wd12 (Capital One, Salesforce) has
 | Variable | Default | Meaning |
 |---|---|---|
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | — | Telegram destination (required) |
-| `COMPANIES` | `apple` locally; all 72 in the workflows | Comma-separated slugs to scrape |
+| `COMPANIES` | `apple` locally; all 73 in the workflows | Comma-separated slugs to scrape |
 | `ALERT_TIMEZONE` | `America/Phoenix` | Time zone for the digest hour and dates |
 | `DIGEST_HOURS` | `9,15,18,21` | Hours (0–23) after which a digest is sent |
 | `MAX_SEEN_JOBS` | `5000` | Saved jobs per company. Above it, the oldest jobs no longer listed are dropped after a complete read; listed jobs are never dropped (JPMorgan alone lists about 4,700) |
