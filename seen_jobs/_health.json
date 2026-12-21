@@ -12,7 +12,9 @@
     "status": "broken"
   },
   "nvidia": {
-    "consecutive_failures": 2,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    "broken_since": "2026-12-21T22:07:16+00:00",
+    "consecutive_failures": 3,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
+    "status": "broken"
   }
 }
