@@ -69759,13 +69759,6 @@
       "job_id": "10608012",
       "url": "https://www.amazon.jobs/en/jobs/10608012/manager-iii-plan-dev-amz10263042"
     },
-    "10607175": {
-      "first_seen": 1797843840.3180006,
-      "posted": "2026-12-21",
-      "title": "Data Center Manager, DCO",
-      "job_id": "10607175",
-      "url": "https://www.amazon.jobs/en/jobs/10607175/data-center-manager-dco"
-    },
     "10608024": {
       "first_seen": 1797843840.3180015,
       "posted": "2026-12-21",
@@ -74077,6 +74070,20 @@
       "title": "Applied Scientist, Artificial General Intelligence, Frontier AI",
       "job_id": "10633637",
       "url": "https://www.amazon.jobs/en/jobs/10633637/applied-scientist-artificial-general-intelligence-frontier-ai"
+    },
+    "10634119": {
+      "first_seen": 1797847325.3050623,
+      "posted": "2026-12-21",
+      "title": "Sr. Manager, Executive Customer Missions, Global Executive Relations",
+      "job_id": "10634119",
+      "url": "https://www.amazon.jobs/en/jobs/10634119/sr-manager-executive-customer-missions-global-executive-relations"
+    },
+    "10634115": {
+      "first_seen": 1797847325.3050656,
+      "posted": "2026-12-21",
+      "title": "Sr. Manager, Solution Architecture, AWS Federal Financials",
+      "job_id": "10634115",
+      "url": "https://www.amazon.jobs/en/jobs/10634115/sr-manager-solution-architecture-aws-federal-financials"
     }
   }
 }
