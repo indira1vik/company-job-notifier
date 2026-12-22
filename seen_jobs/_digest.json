@@ -149,6 +149,39 @@
         "years": "3+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200618377-0836",
+        "key": "200618377-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Machine Learning and AI",
+        "title": "AIML - Machine Learning Engineer, Foundation Models",
+        "url": "https://jobs.apple.com/en-us/details/200618377-0836/aiml-machine-learning-engineer-foundation-models?team=MLAI",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814242",
+        "key": "210814242",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "title": "Full Stack Java Software Engineer II- AWS/ React",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814242",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-21T21"
