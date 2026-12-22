@@ -12,8 +12,8 @@
     "status": "broken"
   },
   "apple": {
-    "consecutive_failures": 1,
-    "last_error": "Only part of the list was read. Error on page 56: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&page=56\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrom"
+    "consecutive_failures": 2,
+    "last_error": "Only part of the list was read. Error on page 99: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&page=99\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrom"
   },
   "cvs_wd": {
     "broken_since": "2026-12-21T21:06:56+00:00",
@@ -44,10 +44,6 @@
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
-  },
-  "tmobile": {
-    "consecutive_failures": 1,
-    "last_error": "Only part of the list was read. Timeout on page 2: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://careers.t-mobile.com/page/2?filter%5Bcategory%5D%5B0%5D=Technology&filter%5Bcategory%5D%5B1%5D=Information%20Technology&sort_by=update_date\n    - user-agent: Mozilla/5.0 (M"
   },
   "yahoo": {
     "broken_since": "2026-12-22T02:07:47+00:00",
