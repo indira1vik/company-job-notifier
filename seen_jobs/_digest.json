@@ -182,6 +182,38 @@
         "years": "2+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Workday",
+      "job": {
+        "job_id": "JR-0107516",
+        "key": "JR-0107516",
+        "location": "USA, CA, Pleasanton",
+        "posted": "2026-12-22",
+        "salary": "$124K\u2013$222K",
+        "source_posted": "Posted 6 Days Ago",
+        "title": "Software Development Engineer - Document Intelligence",
+        "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Software-Development-Engineer---Document-Intelligence_JR-0107516",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "workday"
+    },
+    {
+      "company": "Workday",
+      "job": {
+        "job_id": "JR-0111561",
+        "key": "JR-0111561",
+        "location": "USA.VA.Reston",
+        "posted": "2026-12-22",
+        "salary": "$124K\u2013$222K",
+        "source_posted": "Posted 7 Days Ago",
+        "title": "Software Development Engineer - US Federal",
+        "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USAVAReston/Software-Development-Engineer---US-Federal_JR-0111561",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "workday"
     }
   ],
   "last_sent": "2026-12-21T21"
