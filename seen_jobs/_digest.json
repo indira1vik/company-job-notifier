@@ -14,6 +14,11 @@
       "at": "Dec 22 11:09 AM",
       "company": "Oracle",
       "message": "Broken for 3 consecutive runs. Last error: Only part of the list was read. Error on page 11: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_45001,limit=25,offset=250,sortBy=POSTING_DATES_DESC,locationId=300000000149325,selectedPostingDatesFacet=7\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36\n    - accept: application/json\n    - accept-encoding: gzip,deflate,br\n"
+    },
+    {
+      "at": "Dec 22 12:08 PM",
+      "company": "Oracle",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -183,6 +188,40 @@
         "years": "1+ yrs"
       },
       "slug": "ibm"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702418-3337",
+        "key": "200702418-3337",
+        "location": "Seattle",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Compute Runtime Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200702418-3337/compute-runtime-software-engineer?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Comcast",
+      "job": {
+        "job_id": "103524596256",
+        "key": "103524596256",
+        "location": "Reston, VA",
+        "posted": "2026-12-22",
+        "salary": "$122K\u2013$183K",
+        "source_posted": "12/22/2026",
+        "team": "Computer Engineering AI",
+        "title": "AI/ML Software Engineer 3 - Hybrid 2 Days - Reston, VA - FreeWheel",
+        "url": "https://jobs.comcast.com/job/reston/ai-ml-software-engineer-3-hybrid-2-days-reston-va-freewheel/45483/103524596256",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "comcast"
     }
   ],
   "last_sent": "2026-12-22T09"
