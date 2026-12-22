@@ -1,5 +1,21 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Dec 22 11:02 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Only part of the list was read. Page 2: Workday refused the request (status 429)"
+    },
+    {
+      "at": "Dec 22 11:07 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 22 11:09 AM",
+      "company": "Oracle",
+      "message": "Broken for 3 consecutive runs. Last error: Only part of the list was read. Error on page 11: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_45001,limit=25,offset=250,sortBy=POSTING_DATES_DESC,locationId=300000000149325,selectedPostingDatesFacet=7\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36\n    - accept: application/json\n    - accept-encoding: gzip,deflate,br\n"
+    }
+  ],
   "jobs": [
     {
       "company": "Amazon",
@@ -100,6 +116,73 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "191876",
+        "key": "191876",
+        "location": "Dallas, United States",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Asset & Wealth Management-Cloud Engineer - Software Engineer -Associate-Dallas",
+        "title": "Asset & Wealth Management-Cloud Engineer - Software Engineer -Associate",
+        "url": "https://higher.gs.com/roles/191876",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "goldman-sachs"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210751458",
+        "key": "210751458",
+        "location": "OH, United States",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "title": "Software Engineer III - Java and Cloud",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210751458",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818168",
+        "key": "210818168",
+        "location": "Chicago, IL, United States; +1 more",
+        "posted": "2026-12-22",
+        "salary": "$114K\u2013$155K",
+        "source_posted": "2026-12-22",
+        "title": "Backend Software Engineer III - JAVA/Springboot",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818168",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "149370",
+        "key": "149370",
+        "location": "Multiple Cities",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Confluent - Technical Support Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149370",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-22T09"
