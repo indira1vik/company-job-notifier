@@ -9,6 +9,11 @@
       "at": "Dec 22 05:08 AM",
       "company": "Voya Financial",
       "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 22 06:02 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -112,6 +117,38 @@
         "years": "4+ yrs"
       },
       "slug": "capitalg"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10635132",
+        "key": "10635132",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Applied Scientist II, Kiro Science",
+        "url": "https://www.amazon.jobs/en/jobs/10635132/applied-scientist-ii-kiro-science",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018353",
+        "key": "26018353",
+        "location": "New York, NY, United States; +2 more",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "title": "AI Engineer II - Forward Deployed Engineer - Enterprise AI Platforms",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018353",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-21T21"
