@@ -19,6 +19,11 @@
       "at": "Dec 22 12:08 PM",
       "company": "Oracle",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 02:07 PM",
+      "company": "Workiva",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
     }
   ],
   "jobs": [
@@ -367,6 +372,122 @@
         "years": "5+ yrs"
       },
       "slug": "deloitte"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702583-3543",
+        "key": "200702583-3543",
+        "location": "San Diego",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Job Title Software Development Engineer in Test - Charging & Inductive Power",
+        "url": "https://jobs.apple.com/en-us/details/200702583-3543/job-title-software-development-engineer-in-test-charging-inductive-power?team=SFTWR",
+        "work_type": "",
+        "years": "4\u20135 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702580-3543",
+        "key": "200702580-3543",
+        "location": "San Diego",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Software Engineer - Device Management & Partners, CoreOS",
+        "url": "https://jobs.apple.com/en-us/details/200702580-3543/software-engineer-device-management-partners-coreos?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200700248-0836",
+        "key": "200700248-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Software Development Engineer in Test - Energy Technologies",
+        "url": "https://jobs.apple.com/en-us/details/200700248-0836/software-development-engineer-in-test-energy-technologies?team=SFTWR",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702574-0836",
+        "key": "200702574-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Machine Learning Research Engineer, Graphics & Compute Accel",
+        "url": "https://jobs.apple.com/en-us/details/200702574-0836/machine-learning-research-engineer-graphics-compute-accel?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10635999",
+        "key": "10635999",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Software Development Engineer II, Amazon Compensation Technology",
+        "url": "https://www.amazon.jobs/en/jobs/10635999/software-development-engineer-ii-amazon-compensation-technology",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10635976",
+        "key": "10635976",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Applied Scientist II, Sponsored Products and Brands Auctions",
+        "url": "https://www.amazon.jobs/en/jobs/10635976/applied-scientist-ii-sponsored-products-and-brands-auctions",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355173",
+        "key": "355173",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-22",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-22",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355173",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-22T09"
