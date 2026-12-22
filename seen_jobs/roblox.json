@@ -1,0 +1,1254 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "roblox"
+  },
+  "jobs": {
+    "8347779": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "[2027] Analytics Data Product Intern",
+      "job_id": "8347779",
+      "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779"
+    },
+    "8242621": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "[2027] Applied Scientist - PhD Intern",
+      "job_id": "8242621",
+      "url": "https://careers.roblox.com/jobs/8242621?gh_jid=8242621"
+    },
+    "8379556": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "[2027] Data Scientist - PhD Early Career - Economy",
+      "job_id": "8379556",
+      "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556"
+    },
+    "8384186": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "[2027] Data Scientist - PhD Early Career - Safety",
+      "job_id": "8384186",
+      "url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186"
+    },
+    "8242619": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "[2027] Data Scientist - PhD Intern",
+      "job_id": "8242619",
+      "url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619"
+    },
+    "8435831": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "[2027] Engine Software Engineer, Early Career",
+      "job_id": "8435831",
+      "url": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831"
+    },
+    "8430269": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "[2027] Frontend Software Engineer, Early Career",
+      "job_id": "8430269",
+      "url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269"
+    },
+    "8486186": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "[2027] Machine Learning Engineer, Early Career",
+      "job_id": "8486186",
+      "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186"
+    },
+    "8431693": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "[2027] Security Software Engineer, Early Career",
+      "job_id": "8431693",
+      "url": "https://careers.roblox.com/jobs/8431693?gh_jid=8431693"
+    },
+    "8242623": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "[2027] Senior Machine Learning Engineer - PhD Early Career",
+      "job_id": "8242623",
+      "url": "https://careers.roblox.com/jobs/8242623?gh_jid=8242623"
+    },
+    "8072244": {
+      "first_seen": 0,
+      "posted": "2026-08-05",
+      "title": "[2027] Software Engineer, Early Career",
+      "job_id": "8072244",
+      "url": "https://careers.roblox.com/jobs/8072244?gh_jid=8072244"
+    },
+    "8186634": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Director, Capacity Planning & Engineering",
+      "job_id": "8186634",
+      "url": "https://careers.roblox.com/jobs/8186634?gh_jid=8186634"
+    },
+    "7754152": {
+      "first_seen": 0,
+      "posted": "2026-05-15",
+      "title": "Distinguished Engineer, Creation Platform - Content Systems",
+      "job_id": "7754152",
+      "url": "https://careers.roblox.com/jobs/7754152?gh_jid=7754152"
+    },
+    "8104808": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Distinguished Engineer, Machine Learning - Discovery",
+      "job_id": "8104808",
+      "url": "https://careers.roblox.com/jobs/8104808?gh_jid=8104808"
+    },
+    "7332473": {
+      "first_seen": 0,
+      "posted": "2025-10-15",
+      "title": "Distinguished Engineer, Machine Learning - Economy",
+      "job_id": "7332473",
+      "url": "https://careers.roblox.com/jobs/7332473?gh_jid=7332473"
+    },
+    "8204659": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Engineering Director, Storage",
+      "job_id": "8204659",
+      "url": "https://careers.roblox.com/jobs/8204659?gh_jid=8204659"
+    },
+    "7655813": {
+      "first_seen": 0,
+      "posted": "2026-03-03",
+      "title": "Engineering Manager, Ads Experience",
+      "job_id": "7655813",
+      "url": "https://careers.roblox.com/jobs/7655813?gh_jid=7655813"
+    },
+    "8036430": {
+      "first_seen": 0,
+      "posted": "2026-06-29",
+      "title": "Engineering Manager, Enterprise Security",
+      "job_id": "8036430",
+      "url": "https://careers.roblox.com/jobs/8036430?gh_jid=8036430"
+    },
+    "7905464": {
+      "first_seen": 0,
+      "posted": "2026-05-08",
+      "title": "Engineering Manager, Home & Discovery Infrastructure",
+      "job_id": "7905464",
+      "url": "https://careers.roblox.com/jobs/7905464?gh_jid=7905464"
+    },
+    "8381857": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Engineering Manager - Programming Model",
+      "job_id": "8381857",
+      "url": "https://careers.roblox.com/jobs/8381857?gh_jid=8381857"
+    },
+    "8283711": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Engineering Manager - Reliability Engineering",
+      "job_id": "8283711",
+      "url": "https://careers.roblox.com/jobs/8283711?gh_jid=8283711"
+    },
+    "8221568": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Principal AI Infrastructure Engineer, Build Platform",
+      "job_id": "8221568",
+      "url": "https://careers.roblox.com/jobs/8221568?gh_jid=8221568"
+    },
+    "8386818": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Principal Backend Engineer, Real-Time Safety Systems",
+      "job_id": "8386818",
+      "url": "https://careers.roblox.com/jobs/8386818?gh_jid=8386818"
+    },
+    "8212529": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Principal Client Platform Engineer",
+      "job_id": "8212529",
+      "url": "https://careers.roblox.com/jobs/8212529?gh_jid=8212529"
+    },
+    "8351078": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Principal Endpoint Platform Engineer",
+      "job_id": "8351078",
+      "url": "https://careers.roblox.com/jobs/8351078?gh_jid=8351078"
+    },
+    "7872401": {
+      "first_seen": 0,
+      "posted": "2026-05-05",
+      "title": "Principal Engineer - ML Platform",
+      "job_id": "7872401",
+      "url": "https://careers.roblox.com/jobs/7872401?gh_jid=7872401"
+    },
+    "7834163": {
+      "first_seen": 0,
+      "posted": "2026-05-06",
+      "title": "Principal Engineer, Studio Builder Tools",
+      "job_id": "7834163",
+      "url": "https://careers.roblox.com/jobs/7834163?gh_jid=7834163"
+    },
+    "8356968": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Principal Frontend Software Engineer - Communications",
+      "job_id": "8356968",
+      "url": "https://careers.roblox.com/jobs/8356968?gh_jid=8356968"
+    },
+    "8257625": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Principal Machine Learning Engineer - Matchmaking",
+      "job_id": "8257625",
+      "url": "https://careers.roblox.com/jobs/8257625?gh_jid=8257625"
+    },
+    "8448432": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Principal Machine Learning Engineer, Reliability",
+      "job_id": "8448432",
+      "url": "https://careers.roblox.com/jobs/8448432?gh_jid=8448432"
+    },
+    "8090079": {
+      "first_seen": 0,
+      "posted": "2026-07-28",
+      "title": "Principal Machine Learning Infrastructure Engineer, Ads",
+      "job_id": "8090079",
+      "url": "https://careers.roblox.com/jobs/8090079?gh_jid=8090079"
+    },
+    "8283467": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Principal Network Security Engineer",
+      "job_id": "8283467",
+      "url": "https://careers.roblox.com/jobs/8283467?gh_jid=8283467"
+    },
+    "8036287": {
+      "first_seen": 0,
+      "posted": "2026-08-06",
+      "title": "Principal Rendering Engineer",
+      "job_id": "8036287",
+      "url": "https://careers.roblox.com/jobs/8036287?gh_jid=8036287"
+    },
+    "8056346": {
+      "first_seen": 0,
+      "posted": "2026-07-15",
+      "title": "Principal Security GRC Analyst",
+      "job_id": "8056346",
+      "url": "https://careers.roblox.com/jobs/8056346?gh_jid=8056346"
+    },
+    "7789332": {
+      "first_seen": 0,
+      "posted": "2026-04-07",
+      "title": "Principal Security Software Engineer, Application Security",
+      "job_id": "7789332",
+      "url": "https://careers.roblox.com/jobs/7789332?gh_jid=7789332"
+    },
+    "8099958": {
+      "first_seen": 0,
+      "posted": "2026-08-12",
+      "title": "Principal Security Software Engineer, IAM",
+      "job_id": "8099958",
+      "url": "https://careers.roblox.com/jobs/8099958?gh_jid=8099958"
+    },
+    "8283619": {
+      "first_seen": 0,
+      "posted": "2026-11-26",
+      "title": "Principal Security Software Engineer - Identity Access Management (IAM)",
+      "job_id": "8283619",
+      "url": "https://careers.roblox.com/jobs/8283619?gh_jid=8283619"
+    },
+    "7655346": {
+      "first_seen": 0,
+      "posted": "2026-02-26",
+      "title": "Principal/Senior Machine Learning Scientist - Search and Discovery",
+      "job_id": "7655346",
+      "url": "https://careers.roblox.com/jobs/7655346?gh_jid=7655346"
+    },
+    "8017415": {
+      "first_seen": 0,
+      "posted": "2026-06-23",
+      "title": "Principal Software Engineer",
+      "job_id": "8017415",
+      "url": "https://careers.roblox.com/jobs/8017415?gh_jid=8017415"
+    },
+    "8092905": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Principal Software Engineer- Account Authentication",
+      "job_id": "8092905",
+      "url": "https://careers.roblox.com/jobs/8092905?gh_jid=8092905"
+    },
+    "8201883": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Principal Software Engineer, Ads User Experience",
+      "job_id": "8201883",
+      "url": "https://careers.roblox.com/jobs/8201883?gh_jid=8201883"
+    },
+    "8259270": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Principal Software Engineer, Agent Infrastructure",
+      "job_id": "8259270",
+      "url": "https://careers.roblox.com/jobs/8259270?gh_jid=8259270"
+    },
+    "8233354": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Principal Software Engineer, App Performance",
+      "job_id": "8233354",
+      "url": "https://careers.roblox.com/jobs/8233354?gh_jid=8233354"
+    },
+    "8211933": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Principal Software Engineer - Avatar Personalization",
+      "job_id": "8211933",
+      "url": "https://careers.roblox.com/jobs/8211933?gh_jid=8211933"
+    },
+    "8221564": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Principal Software Engineer, Build",
+      "job_id": "8221564",
+      "url": "https://careers.roblox.com/jobs/8221564?gh_jid=8221564"
+    },
+    "8094470": {
+      "first_seen": 0,
+      "posted": "2026-08-24",
+      "title": "Principal Software Engineer - Commercial Content",
+      "job_id": "8094470",
+      "url": "https://careers.roblox.com/jobs/8094470?gh_jid=8094470"
+    },
+    "8024627": {
+      "first_seen": 0,
+      "posted": "2026-06-24",
+      "title": "Principal Software Engineer - Compute (Kubernetes)",
+      "job_id": "8024627",
+      "url": "https://careers.roblox.com/jobs/8024627?gh_jid=8024627"
+    },
+    "7650307": {
+      "first_seen": 0,
+      "posted": "2026-03-03",
+      "title": "Principal Software Engineer - Content Lifecycle",
+      "job_id": "7650307",
+      "url": "https://careers.roblox.com/jobs/7650307?gh_jid=7650307"
+    },
+    "8227778": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Principal Software Engineer, Core Services",
+      "job_id": "8227778",
+      "url": "https://careers.roblox.com/jobs/8227778?gh_jid=8227778"
+    },
+    "8310779": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Principal Software Engineer, Creator Analytics",
+      "job_id": "8310779",
+      "url": "https://careers.roblox.com/jobs/8310779?gh_jid=8310779"
+    },
+    "8186482": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Principal Software Engineer, Creator Game Operations",
+      "job_id": "8186482",
+      "url": "https://careers.roblox.com/jobs/8186482?gh_jid=8186482"
+    },
+    "8332418": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Principal Software Engineer, Creator Hub",
+      "job_id": "8332418",
+      "url": "https://careers.roblox.com/jobs/8332418?gh_jid=8332418"
+    },
+    "8412822": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Principal Software Engineer - Data Ingestion",
+      "job_id": "8412822",
+      "url": "https://careers.roblox.com/jobs/8412822?gh_jid=8412822"
+    },
+    "8052237": {
+      "first_seen": 0,
+      "posted": "2026-08-27",
+      "title": "Principal Software Engineer, Data Tooling",
+      "job_id": "8052237",
+      "url": "https://careers.roblox.com/jobs/8052237?gh_jid=8052237"
+    },
+    "8412820": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Principal Software Engineer, Developer Frameworks & Tools",
+      "job_id": "8412820",
+      "url": "https://careers.roblox.com/jobs/8412820?gh_jid=8412820"
+    },
+    "7991993": {
+      "first_seen": 0,
+      "posted": "2026-06-10",
+      "title": "Principal Software Engineer, Engineering Acceleration",
+      "job_id": "7991993",
+      "url": "https://careers.roblox.com/jobs/7991993?gh_jid=7991993"
+    },
+    "8227830": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Principal Software Engineer, Engine Systems",
+      "job_id": "8227830",
+      "url": "https://careers.roblox.com/jobs/8227830?gh_jid=8227830"
+    },
+    "7744272": {
+      "first_seen": 0,
+      "posted": "2026-04-01",
+      "title": "Principal Software Engineer, Engine Tools",
+      "job_id": "7744272",
+      "url": "https://careers.roblox.com/jobs/7744272?gh_jid=7744272"
+    },
+    "8430757": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Principal Software Engineer - Game Engine Security",
+      "job_id": "8430757",
+      "url": "https://careers.roblox.com/jobs/8430757?gh_jid=8430757"
+    },
+    "7978492": {
+      "first_seen": 0,
+      "posted": "2026-06-04",
+      "title": "Principal Software Engineer, GPU Compute",
+      "job_id": "7978492",
+      "url": "https://careers.roblox.com/jobs/7978492?gh_jid=7978492"
+    },
+    "8284037": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Principal Software Engineer, Languages & Compilers",
+      "job_id": "8284037",
+      "url": "https://careers.roblox.com/jobs/8284037?gh_jid=8284037"
+    },
+    "8029695": {
+      "first_seen": 0,
+      "posted": "2026-06-26",
+      "title": "Principal Software Engineer, Metrics Platform",
+      "job_id": "8029695",
+      "url": "https://careers.roblox.com/jobs/8029695?gh_jid=8029695"
+    },
+    "8292678": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Principal Software Engineer - Observability",
+      "job_id": "8292678",
+      "url": "https://careers.roblox.com/jobs/8292678?gh_jid=8292678"
+    },
+    "8036892": {
+      "first_seen": 0,
+      "posted": "2026-07-06",
+      "title": "Principal Software Engineer - Roblox Database",
+      "job_id": "8036892",
+      "url": "https://careers.roblox.com/jobs/8036892?gh_jid=8036892"
+    },
+    "8248311": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Principal Software Engineer - Service Networking",
+      "job_id": "8248311",
+      "url": "https://careers.roblox.com/jobs/8248311?gh_jid=8248311"
+    },
+    "8247322": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Principal Software Engineer - Streaming",
+      "job_id": "8247322",
+      "url": "https://careers.roblox.com/jobs/8247322?gh_jid=8247322"
+    },
+    "8174172": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Principal Software Engineer, WebRTC",
+      "job_id": "8174172",
+      "url": "https://careers.roblox.com/jobs/8174172?gh_jid=8174172"
+    },
+    "8440676": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Principal Technical Program Manager",
+      "job_id": "8440676",
+      "url": "https://careers.roblox.com/jobs/8440676?gh_jid=8440676"
+    },
+    "8440816": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Security Software Engineer Technical Lead - Threat Vulnerability Management",
+      "job_id": "8440816",
+      "url": "https://careers.roblox.com/jobs/8440816?gh_jid=8440816"
+    },
+    "8359456": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Senior AI Application Engineer, Creator Tools",
+      "job_id": "8359456",
+      "url": "https://careers.roblox.com/jobs/8359456?gh_jid=8359456"
+    },
+    "8204785": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Senior C++ Engineer, Real-time Engine",
+      "job_id": "8204785",
+      "url": "https://careers.roblox.com/jobs/8204785?gh_jid=8204785"
+    },
+    "8287825": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Senior Data Center Engineer",
+      "job_id": "8287825",
+      "url": "https://careers.roblox.com/jobs/8287825?gh_jid=8287825"
+    },
+    "8070890": {
+      "first_seen": 0,
+      "posted": "2026-07-21",
+      "title": "Senior Detection and Response Engineer",
+      "job_id": "8070890",
+      "url": "https://careers.roblox.com/jobs/8070890?gh_jid=8070890"
+    },
+    "8168155": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Senior Director, Privacy, Product and Platform Security",
+      "job_id": "8168155",
+      "url": "https://careers.roblox.com/jobs/8168155?gh_jid=8168155"
+    },
+    "8161954": {
+      "first_seen": 0,
+      "posted": "2026-09-08",
+      "title": "Senior Engineering Manager, Ads Data Platform",
+      "job_id": "8161954",
+      "url": "https://careers.roblox.com/jobs/8161954?gh_jid=8161954"
+    },
+    "7764306": {
+      "first_seen": 0,
+      "posted": "2026-03-30",
+      "title": "Senior Engineering Manager, Search and Discovery",
+      "job_id": "7764306",
+      "url": "https://careers.roblox.com/jobs/7764306?gh_jid=7764306"
+    },
+    "8397868": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Senior Enterprise Security Engineer",
+      "job_id": "8397868",
+      "url": "https://careers.roblox.com/jobs/8397868?gh_jid=8397868"
+    },
+    "8168346": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Senior Frontend Engineer, Discovery UX",
+      "job_id": "8168346",
+      "url": "https://careers.roblox.com/jobs/8168346?gh_jid=8168346"
+    },
+    "8037101": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Frontend Software Engineer, Ads Experience",
+      "job_id": "8037101",
+      "url": "https://careers.roblox.com/jobs/8037101?gh_jid=8037101"
+    },
+    "8414771": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Frontend Software Engineer - Marketplace",
+      "job_id": "8414771",
+      "url": "https://careers.roblox.com/jobs/8414771?gh_jid=8414771"
+    },
+    "8084095": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Senior Machine Learning Engineer, 3D Data",
+      "job_id": "8084095",
+      "url": "https://careers.roblox.com/jobs/8084095?gh_jid=8084095"
+    },
+    "7351220": {
+      "first_seen": 0,
+      "posted": "2025-10-24",
+      "title": "Senior Machine Learning Engineer, Ads",
+      "job_id": "7351220",
+      "url": "https://careers.roblox.com/jobs/7351220?gh_jid=7351220"
+    },
+    "8311549": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Senior Machine Learning Engineer, Behavioral Detection",
+      "job_id": "8311549",
+      "url": "https://careers.roblox.com/jobs/8311549?gh_jid=8311549"
+    },
+    "7729109": {
+      "first_seen": 0,
+      "posted": "2026-03-25",
+      "title": "Senior Machine Learning Engineer - Economy ML",
+      "job_id": "7729109",
+      "url": "https://careers.roblox.com/jobs/7729109?gh_jid=7729109"
+    },
+    "8282837": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Senior Machine Learning Infrastructure Engineer, Matchmaking",
+      "job_id": "8282837",
+      "url": "https://careers.roblox.com/jobs/8282837?gh_jid=8282837"
+    },
+    "8383958": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Senior Manager, Security Governance, Risk and Compliance",
+      "job_id": "8383958",
+      "url": "https://careers.roblox.com/jobs/8383958?gh_jid=8383958"
+    },
+    "8440674": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Senior Network Engineer, AI Infra",
+      "job_id": "8440674",
+      "url": "https://careers.roblox.com/jobs/8440674?gh_jid=8440674"
+    },
+    "8487851": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Network Engineer, Backbone/ Edge Network",
+      "job_id": "8487851",
+      "url": "https://careers.roblox.com/jobs/8487851?gh_jid=8487851"
+    },
+    "8440678": {
+      "first_seen": 0,
+      "posted": "2026-12-06",
+      "title": "Senior Network Engineer, Backbone/ Edge Network",
+      "job_id": "8440678",
+      "url": "https://careers.roblox.com/jobs/8440678?gh_jid=8440678"
+    },
+    "8440680": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Network Reliability Engineer - Cloud Networking",
+      "job_id": "8440680",
+      "url": "https://careers.roblox.com/jobs/8440680?gh_jid=8440680"
+    },
+    "8407613": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Senior/Principal AI Platform Engineer, Foundation AI",
+      "job_id": "8407613",
+      "url": "https://careers.roblox.com/jobs/8407613?gh_jid=8407613"
+    },
+    "7656541": {
+      "first_seen": 0,
+      "posted": "2026-03-04",
+      "title": "Senior Quality Engineer",
+      "job_id": "7656541",
+      "url": "https://careers.roblox.com/jobs/7656541?gh_jid=7656541"
+    },
+    "8260128": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Senior Security Operations Engineer, Incident Response",
+      "job_id": "8260128",
+      "url": "https://careers.roblox.com/jobs/8260128?gh_jid=8260128"
+    },
+    "8397870": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Security Software Engineer, Enterprise IAM",
+      "job_id": "8397870",
+      "url": "https://careers.roblox.com/jobs/8397870?gh_jid=8397870"
+    },
+    "8016408": {
+      "first_seen": 0,
+      "posted": "2026-06-18",
+      "title": "Senior Security Software Engineer, IAM",
+      "job_id": "8016408",
+      "url": "https://careers.roblox.com/jobs/8016408?gh_jid=8016408"
+    },
+    "7896061": {
+      "first_seen": 0,
+      "posted": "2026-05-07",
+      "title": "Senior Security Software Engineer, Infrastructure Security",
+      "job_id": "7896061",
+      "url": "https://careers.roblox.com/jobs/7896061?gh_jid=7896061"
+    },
+    "8198167": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Senior Security Software Engineer, Sandbox Platforms",
+      "job_id": "8198167",
+      "url": "https://careers.roblox.com/jobs/8198167?gh_jid=8198167"
+    },
+    "8148679": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Senior Site Reliability Engineer, Compute",
+      "job_id": "8148679",
+      "url": "https://careers.roblox.com/jobs/8148679?gh_jid=8148679"
+    },
+    "8042554": {
+      "first_seen": 0,
+      "posted": "2026-07-01",
+      "title": "Senior Site Reliability Engineer, Compute",
+      "job_id": "8042554",
+      "url": "https://careers.roblox.com/jobs/8042554?gh_jid=8042554"
+    },
+    "8131354": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Senior Software Engineer, 3D Engine Scalability",
+      "job_id": "8131354",
+      "url": "https://careers.roblox.com/jobs/8131354?gh_jid=8131354"
+    },
+    "8204801": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Senior Software Engineer, 3D Systems",
+      "job_id": "8204801",
+      "url": "https://careers.roblox.com/jobs/8204801?gh_jid=8204801"
+    },
+    "8350721": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Software Engineer- Account Access & Controls",
+      "job_id": "8350721",
+      "url": "https://careers.roblox.com/jobs/8350721?gh_jid=8350721"
+    },
+    "8469702": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Senior Software Engineer - Account Authentication",
+      "job_id": "8469702",
+      "url": "https://careers.roblox.com/jobs/8469702?gh_jid=8469702"
+    },
+    "7655780": {
+      "first_seen": 0,
+      "posted": "2026-03-03",
+      "title": "Senior Software Engineer, Ads Experience (C++)",
+      "job_id": "7655780",
+      "url": "https://careers.roblox.com/jobs/7655780?gh_jid=7655780"
+    },
+    "8315904": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Senior Software Engineer, Ads Measurement",
+      "job_id": "8315904",
+      "url": "https://careers.roblox.com/jobs/8315904?gh_jid=8315904"
+    },
+    "8259968": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Software Engineer, App Performance",
+      "job_id": "8259968",
+      "url": "https://careers.roblox.com/jobs/8259968?gh_jid=8259968"
+    },
+    "7360413": {
+      "first_seen": 0,
+      "posted": "2025-11-03",
+      "title": "Senior Software Engineer, App Performance",
+      "job_id": "7360413",
+      "url": "https://careers.roblox.com/jobs/7360413?gh_jid=7360413"
+    },
+    "8259970": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Software Engineer, App Performance",
+      "job_id": "8259970",
+      "url": "https://careers.roblox.com/jobs/8259970?gh_jid=8259970"
+    },
+    "8187491": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Senior Software Engineer, Automation Tools",
+      "job_id": "8187491",
+      "url": "https://careers.roblox.com/jobs/8187491?gh_jid=8187491"
+    },
+    "7540219": {
+      "first_seen": 0,
+      "posted": "2026-01-16",
+      "title": "Senior Software Engineer, Avatar Animation",
+      "job_id": "7540219",
+      "url": "https://careers.roblox.com/jobs/7540219?gh_jid=7540219"
+    },
+    "8186640": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Senior Software Engineer (Backend), Co-Experience",
+      "job_id": "8186640",
+      "url": "https://careers.roblox.com/jobs/8186640?gh_jid=8186640"
+    },
+    "8311454": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Senior Software Engineer, Build Platform",
+      "job_id": "8311454",
+      "url": "https://careers.roblox.com/jobs/8311454?gh_jid=8311454"
+    },
+    "8025510": {
+      "first_seen": 0,
+      "posted": "2026-06-24",
+      "title": "Senior Software Engineer (C++)",
+      "job_id": "8025510",
+      "url": "https://careers.roblox.com/jobs/8025510?gh_jid=8025510"
+    },
+    "8036535": {
+      "first_seen": 0,
+      "posted": "2026-07-07",
+      "title": "Senior Software Engineer, Client Systems (C++)",
+      "job_id": "8036535",
+      "url": "https://careers.roblox.com/jobs/8036535?gh_jid=8036535"
+    },
+    "8447898": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Senior Software Engineer - Compute",
+      "job_id": "8447898",
+      "url": "https://careers.roblox.com/jobs/8447898?gh_jid=8447898"
+    },
+    "8440682": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Software Engineer - Compute Cells RKS",
+      "job_id": "8440682",
+      "url": "https://careers.roblox.com/jobs/8440682?gh_jid=8440682"
+    },
+    "8154929": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Senior Software Engineer, Computer Graphics",
+      "job_id": "8154929",
+      "url": "https://careers.roblox.com/jobs/8154929?gh_jid=8154929"
+    },
+    "8089039": {
+      "first_seen": 0,
+      "posted": "2026-08-03",
+      "title": "Senior Software Engineer - Consoles",
+      "job_id": "8089039",
+      "url": "https://careers.roblox.com/jobs/8089039?gh_jid=8089039"
+    },
+    "8259606": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Senior Software Engineer, Consumer Apps",
+      "job_id": "8259606",
+      "url": "https://careers.roblox.com/jobs/8259606?gh_jid=8259606"
+    },
+    "8127056": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Senior Software Engineer - Consumer Apps Desktop",
+      "job_id": "8127056",
+      "url": "https://careers.roblox.com/jobs/8127056?gh_jid=8127056"
+    },
+    "8350727": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Senior Software Engineer, Content Understanding",
+      "job_id": "8350727",
+      "url": "https://careers.roblox.com/jobs/8350727?gh_jid=8350727"
+    },
+    "8079797": {
+      "first_seen": 0,
+      "posted": "2026-08-20",
+      "title": "Senior Software Engineer - Core Platform and Systems",
+      "job_id": "8079797",
+      "url": "https://careers.roblox.com/jobs/8079797?gh_jid=8079797"
+    },
+    "8079799": {
+      "first_seen": 0,
+      "posted": "2026-08-20",
+      "title": "Senior Software Engineer - Core UX Studio",
+      "job_id": "8079799",
+      "url": "https://careers.roblox.com/jobs/8079799?gh_jid=8079799"
+    },
+    "8366921": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Senior Software Engineer, Data Engineering",
+      "job_id": "8366921",
+      "url": "https://careers.roblox.com/jobs/8366921?gh_jid=8366921"
+    },
+    "8042578": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Senior Software Engineer, Data Infrastructure Compute",
+      "job_id": "8042578",
+      "url": "https://careers.roblox.com/jobs/8042578?gh_jid=8042578"
+    },
+    "8287516": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Software Engineer - Data Infrastructure Safety",
+      "job_id": "8287516",
+      "url": "https://careers.roblox.com/jobs/8287516?gh_jid=8287516"
+    },
+    "8244812": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Senior Software Engineer, Developer Frameworks & Tools",
+      "job_id": "8244812",
+      "url": "https://careers.roblox.com/jobs/8244812?gh_jid=8244812"
+    },
+    "8211271": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Senior Software Engineer, Developer Tools",
+      "job_id": "8211271",
+      "url": "https://careers.roblox.com/jobs/8211271?gh_jid=8211271"
+    },
+    "8381855": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Software Engineer, Engine Build Systems",
+      "job_id": "8381855",
+      "url": "https://careers.roblox.com/jobs/8381855?gh_jid=8381855"
+    },
+    "8047829": {
+      "first_seen": 0,
+      "posted": "2026-07-28",
+      "title": "Senior Software Engineer, Engineering Acceleration",
+      "job_id": "8047829",
+      "url": "https://careers.roblox.com/jobs/8047829?gh_jid=8047829"
+    },
+    "8238467": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Senior Software Engineer, Engine Harmony",
+      "job_id": "8238467",
+      "url": "https://careers.roblox.com/jobs/8238467?gh_jid=8238467"
+    },
+    "8346849": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Senior Software Engineer, Engine Infrastructure",
+      "job_id": "8346849",
+      "url": "https://careers.roblox.com/jobs/8346849?gh_jid=8346849"
+    },
+    "8470079": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Software Engineer, Engine Orchestration",
+      "job_id": "8470079",
+      "url": "https://careers.roblox.com/jobs/8470079?gh_jid=8470079"
+    },
+    "8036757": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Senior Software Engineer (Full Stack), Global Actions",
+      "job_id": "8036757",
+      "url": "https://careers.roblox.com/jobs/8036757?gh_jid=8036757"
+    },
+    "8204799": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Senior Software Engineer, Game Engine",
+      "job_id": "8204799",
+      "url": "https://careers.roblox.com/jobs/8204799?gh_jid=8204799"
+    },
+    "7449585": {
+      "first_seen": 0,
+      "posted": "2025-12-08",
+      "title": "Senior Software Engineer - Game Engine Systems (C++)",
+      "job_id": "7449585",
+      "url": "https://careers.roblox.com/jobs/7449585?gh_jid=7449585"
+    },
+    "8205219": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Senior Software Engineer, Geometry Systems",
+      "job_id": "8205219",
+      "url": "https://careers.roblox.com/jobs/8205219?gh_jid=8205219"
+    },
+    "8265850": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Software Engineer - IAM",
+      "job_id": "8265850",
+      "url": "https://careers.roblox.com/jobs/8265850?gh_jid=8265850"
+    },
+    "8148696": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Senior Software Engineer - Machine Bootstrap",
+      "job_id": "8148696",
+      "url": "https://careers.roblox.com/jobs/8148696?gh_jid=8148696"
+    },
+    "8275414": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Senior Software Engineer (Machine Learning) - Economy ML",
+      "job_id": "8275414",
+      "url": "https://careers.roblox.com/jobs/8275414?gh_jid=8275414"
+    },
+    "8443488": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Software Engineer, Matchmaking",
+      "job_id": "8443488",
+      "url": "https://careers.roblox.com/jobs/8443488?gh_jid=8443488"
+    },
+    "8014486": {
+      "first_seen": 0,
+      "posted": "2026-06-23",
+      "title": "Senior Software Engineer, Metric Platform",
+      "job_id": "8014486",
+      "url": "https://careers.roblox.com/jobs/8014486?gh_jid=8014486"
+    },
+    "8268776": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Senior Software Engineer-ML Platform",
+      "job_id": "8268776",
+      "url": "https://careers.roblox.com/jobs/8268776?gh_jid=8268776"
+    },
+    "8247320": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Senior Software Engineer - Network Transport",
+      "job_id": "8247320",
+      "url": "https://careers.roblox.com/jobs/8247320?gh_jid=8247320"
+    },
+    "8394812": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer - Notifications",
+      "job_id": "8394812",
+      "url": "https://careers.roblox.com/jobs/8394812?gh_jid=8394812"
+    },
+    "8335608": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Senior Software Engineer - Payments Foundation",
+      "job_id": "8335608",
+      "url": "https://careers.roblox.com/jobs/8335608?gh_jid=8335608"
+    },
+    "7309267": {
+      "first_seen": 0,
+      "posted": "2025-10-10",
+      "title": "Senior Software Engineer, Platform",
+      "job_id": "7309267",
+      "url": "https://careers.roblox.com/jobs/7309267?gh_jid=7309267"
+    },
+    "8127033": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Senior Software Engineer, Privacy Infrastructure",
+      "job_id": "8127033",
+      "url": "https://careers.roblox.com/jobs/8127033?gh_jid=8127033"
+    },
+    "8287853": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Senior Software Engineer, Realtime Analytics Platform",
+      "job_id": "8287853",
+      "url": "https://careers.roblox.com/jobs/8287853?gh_jid=8287853"
+    },
+    "8283709": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Software Engineer, Reliability",
+      "job_id": "8283709",
+      "url": "https://careers.roblox.com/jobs/8283709?gh_jid=8283709"
+    },
+    "7561743": {
+      "first_seen": 0,
+      "posted": "2026-01-23",
+      "title": "Senior Software Engineer - Replication",
+      "job_id": "7561743",
+      "url": "https://careers.roblox.com/jobs/7561743?gh_jid=7561743"
+    },
+    "8350723": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Senior Software Engineer, Roblox OS",
+      "job_id": "8350723",
+      "url": "https://careers.roblox.com/jobs/8350723?gh_jid=8350723"
+    },
+    "8397795": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Software Engineer - UGC Marketplace",
+      "job_id": "8397795",
+      "url": "https://careers.roblox.com/jobs/8397795?gh_jid=8397795"
+    },
+    "8265736": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Senior Software Engineer, Video Rendering",
+      "job_id": "8265736",
+      "url": "https://careers.roblox.com/jobs/8265736?gh_jid=8265736"
+    },
+    "8350725": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Senior Software Engineer, Web Platform",
+      "job_id": "8350725",
+      "url": "https://careers.roblox.com/jobs/8350725?gh_jid=8350725"
+    },
+    "8265761": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Senior Technical Program Manager, Engine",
+      "job_id": "8265761",
+      "url": "https://careers.roblox.com/jobs/8265761?gh_jid=8265761"
+    },
+    "8348625": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Senior Technical Program Manager: Privacy",
+      "job_id": "8348625",
+      "url": "https://careers.roblox.com/jobs/8348625?gh_jid=8348625"
+    },
+    "8286836": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Workday Engineer",
+      "job_id": "8286836",
+      "url": "https://careers.roblox.com/jobs/8286836?gh_jid=8286836"
+    },
+    "8469704": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Software Engineer, Account Authentication",
+      "job_id": "8469704",
+      "url": "https://careers.roblox.com/jobs/8469704?gh_jid=8469704"
+    },
+    "8386848": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Software Engineer, Communication Safety",
+      "job_id": "8386848",
+      "url": "https://careers.roblox.com/jobs/8386848?gh_jid=8386848"
+    },
+    "8448356": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Software Engineer, Continuous Integration",
+      "job_id": "8448356",
+      "url": "https://careers.roblox.com/jobs/8448356?gh_jid=8448356"
+    },
+    "8475761": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Software Engineer, Creator Content",
+      "job_id": "8475761",
+      "url": "https://careers.roblox.com/jobs/8475761?gh_jid=8475761"
+    },
+    "8168881": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Software Engineer, Data Access",
+      "job_id": "8168881",
+      "url": "https://careers.roblox.com/jobs/8168881?gh_jid=8168881"
+    },
+    "8159857": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Software Engineer, Data Model",
+      "job_id": "8159857",
+      "url": "https://careers.roblox.com/jobs/8159857?gh_jid=8159857"
+    },
+    "8395051": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Software Engineer, Data Tooling",
+      "job_id": "8395051",
+      "url": "https://careers.roblox.com/jobs/8395051?gh_jid=8395051"
+    },
+    "8304210": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Software Engineer, Discovery UX",
+      "job_id": "8304210",
+      "url": "https://careers.roblox.com/jobs/8304210?gh_jid=8304210"
+    },
+    "8243631": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Software Engineer, Engine Harmony",
+      "job_id": "8243631",
+      "url": "https://careers.roblox.com/jobs/8243631?gh_jid=8243631"
+    },
+    "8171506": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Software Engineer, Engine Infrastructure",
+      "job_id": "8171506",
+      "url": "https://careers.roblox.com/jobs/8171506?gh_jid=8171506"
+    },
+    "8159854": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Software Engineer, Engine Systems",
+      "job_id": "8159854",
+      "url": "https://careers.roblox.com/jobs/8159854?gh_jid=8159854"
+    },
+    "8259453": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Software Engineer, Frontend - Economy",
+      "job_id": "8259453",
+      "url": "https://careers.roblox.com/jobs/8259453?gh_jid=8259453"
+    },
+    "8402973": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Software Engineer, Identity and Access Management",
+      "job_id": "8402973",
+      "url": "https://careers.roblox.com/jobs/8402973?gh_jid=8402973"
+    },
+    "8394163": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Software Engineering Manager - 2D Engine",
+      "job_id": "8394163",
+      "url": "https://careers.roblox.com/jobs/8394163?gh_jid=8394163"
+    },
+    "8338380": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Software Engineering Manager - Engine Networking",
+      "job_id": "8338380",
+      "url": "https://careers.roblox.com/jobs/8338380?gh_jid=8338380"
+    },
+    "7482015": {
+      "first_seen": 0,
+      "posted": "2025-12-18",
+      "title": "Software Engineering Manager, Engine UI",
+      "job_id": "7482015",
+      "url": "https://careers.roblox.com/jobs/7482015?gh_jid=7482015"
+    },
+    "8222106": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Software Engineering Manager - Network Transport",
+      "job_id": "8222106",
+      "url": "https://careers.roblox.com/jobs/8222106?gh_jid=8222106"
+    },
+    "8262223": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Software Engineer, ROS Knowledge Discovery",
+      "job_id": "8262223",
+      "url": "https://careers.roblox.com/jobs/8262223?gh_jid=8262223"
+    },
+    "8431246": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Software Engineer, Subscriptions",
+      "job_id": "8431246",
+      "url": "https://careers.roblox.com/jobs/8431246?gh_jid=8431246"
+    },
+    "8046794": {
+      "first_seen": 0,
+      "posted": "2026-07-07",
+      "title": "Technical Director - AI Roblox Studio",
+      "job_id": "8046794",
+      "url": "https://careers.roblox.com/jobs/8046794?gh_jid=8046794"
+    }
+  }
+}

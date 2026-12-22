@@ -1,0 +1,659 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "notion"
+  },
+  "jobs": {
+    "939da8ac-3f55-4e23-8b13-ed4867a8f4e0": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Head of Global Security Assurance",
+      "job_id": "939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+      "url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0"
+    },
+    "1fc309c8-da20-4ff2-84c7-8b863ece2b0a": {
+      "first_seen": 0,
+      "posted": "2026-08-24",
+      "title": "Software Engineer, Developer Platform",
+      "job_id": "1fc309c8-da20-4ff2-84c7-8b863ece2b0a",
+      "url": "https://jobs.ashbyhq.com/notion/1fc309c8-da20-4ff2-84c7-8b863ece2b0a"
+    },
+    "9c657032-41df-4799-99e6-28c8da06d5cb": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Enterprise Business Development Representative",
+      "job_id": "9c657032-41df-4799-99e6-28c8da06d5cb",
+      "url": "https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb"
+    },
+    "05e14247-17c4-4e98-9a13-53828a4e2f13": {
+      "first_seen": 0,
+      "posted": "2026-04-02",
+      "title": "Business Development Representative, New York",
+      "job_id": "05e14247-17c4-4e98-9a13-53828a4e2f13",
+      "url": "https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13"
+    },
+    "9a406802-a19e-4b0f-b1e5-340b3a7af6fd": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Enterprise Business Development Representative",
+      "job_id": "9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+      "url": "https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd"
+    },
+    "b21fef72-4864-4a3e-a627-91557a0f8a36": {
+      "first_seen": 0,
+      "posted": "2026-04-01",
+      "title": "Business Development Representative, San Francisco",
+      "job_id": "b21fef72-4864-4a3e-a627-91557a0f8a36",
+      "url": "https://jobs.ashbyhq.com/notion/b21fef72-4864-4a3e-a627-91557a0f8a36"
+    },
+    "10437426-14c8-4c45-8075-67959ce80393": {
+      "first_seen": 0,
+      "posted": "2025-08-07",
+      "title": "Forward Deployed Engineer, GTM, AMER",
+      "job_id": "10437426-14c8-4c45-8075-67959ce80393",
+      "url": "https://jobs.ashbyhq.com/notion/10437426-14c8-4c45-8075-67959ce80393"
+    },
+    "d02d5ff4-fea3-4be8-b142-cb120e966399": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Manager, Sales Development",
+      "job_id": "d02d5ff4-fea3-4be8-b142-cb120e966399",
+      "url": "https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399"
+    },
+    "f663839e-46ac-44ad-9720-da2b6aa28093": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Sales Recruiter",
+      "job_id": "f663839e-46ac-44ad-9720-da2b6aa28093",
+      "url": "https://jobs.ashbyhq.com/notion/f663839e-46ac-44ad-9720-da2b6aa28093"
+    },
+    "8b82e596-e828-45db-94d5-b76acc89e749": {
+      "first_seen": 0,
+      "posted": "2026-02-12",
+      "title": "Product Operations Manager",
+      "job_id": "8b82e596-e828-45db-94d5-b76acc89e749",
+      "url": "https://jobs.ashbyhq.com/notion/8b82e596-e828-45db-94d5-b76acc89e749"
+    },
+    "1c58623e-73f8-43c7-a342-1475c2eab7af": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Program Manager, Digital and Scaled Outcomes (Customer Success)",
+      "job_id": "1c58623e-73f8-43c7-a342-1475c2eab7af",
+      "url": "https://jobs.ashbyhq.com/notion/1c58623e-73f8-43c7-a342-1475c2eab7af"
+    },
+    "f603aedb-1454-4a75-b2f0-a3afb2a8f973": {
+      "first_seen": 0,
+      "posted": "2026-07-02",
+      "title": "Business Development Manager, Product & Platform",
+      "job_id": "f603aedb-1454-4a75-b2f0-a3afb2a8f973",
+      "url": "https://jobs.ashbyhq.com/notion/f603aedb-1454-4a75-b2f0-a3afb2a8f973"
+    },
+    "5d8c1ec6-e9ea-416b-9715-880bf5037abc": {
+      "first_seen": 0,
+      "posted": "2026-04-23",
+      "title": "Software Engineer, Collections Experience",
+      "job_id": "5d8c1ec6-e9ea-416b-9715-880bf5037abc",
+      "url": "https://jobs.ashbyhq.com/notion/5d8c1ec6-e9ea-416b-9715-880bf5037abc"
+    },
+    "15f37b73-d217-469a-adfc-2e50cc9e2374": {
+      "first_seen": 0,
+      "posted": "2026-04-27",
+      "title": "Enterprise Technical Support Engineer",
+      "job_id": "15f37b73-d217-469a-adfc-2e50cc9e2374",
+      "url": "https://jobs.ashbyhq.com/notion/15f37b73-d217-469a-adfc-2e50cc9e2374"
+    },
+    "576401b9-66e7-4407-a9e2-8aafaa590082": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Lifecycle Marketing Manager, Campaign Strategy & Execution",
+      "job_id": "576401b9-66e7-4407-a9e2-8aafaa590082",
+      "url": "https://jobs.ashbyhq.com/notion/576401b9-66e7-4407-a9e2-8aafaa590082"
+    },
+    "85947779-6b87-466a-98bc-30a640448c28": {
+      "first_seen": 0,
+      "posted": "2026-07-06",
+      "title": "Software Engineer, Early Career (AI)",
+      "job_id": "85947779-6b87-466a-98bc-30a640448c28",
+      "url": "https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28"
+    },
+    "def3f337-5593-491c-b34d-e0b53f2a5cac": {
+      "first_seen": 0,
+      "posted": "2026-06-09",
+      "title": "Software Engineer, AI Product Security",
+      "job_id": "def3f337-5593-491c-b34d-e0b53f2a5cac",
+      "url": "https://jobs.ashbyhq.com/notion/def3f337-5593-491c-b34d-e0b53f2a5cac"
+    },
+    "6597b600-7781-46e6-b70a-a9af4fb2b61b": {
+      "first_seen": 0,
+      "posted": "2026-06-11",
+      "title": "People Analytics Lead - Recruiting",
+      "job_id": "6597b600-7781-46e6-b70a-a9af4fb2b61b",
+      "url": "https://jobs.ashbyhq.com/notion/6597b600-7781-46e6-b70a-a9af4fb2b61b"
+    },
+    "076371b1-e9b0-4ad7-b67b-ae9e4572f65a": {
+      "first_seen": 0,
+      "posted": "2026-06-22",
+      "title": "Head of Early Career Recruiting",
+      "job_id": "076371b1-e9b0-4ad7-b67b-ae9e4572f65a",
+      "url": "https://jobs.ashbyhq.com/notion/076371b1-e9b0-4ad7-b67b-ae9e4572f65a"
+    },
+    "297b4ece-765f-4eea-b1b8-46057cb6501f": {
+      "first_seen": 0,
+      "posted": "2026-07-06",
+      "title": "Software Engineer, Growth (Early Career)",
+      "job_id": "297b4ece-765f-4eea-b1b8-46057cb6501f",
+      "url": "https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f"
+    },
+    "6b9d5c16-450a-42e4-af2a-d492460ca811": {
+      "first_seen": 0,
+      "posted": "2026-06-30",
+      "title": "Recruiting Program Manager",
+      "job_id": "6b9d5c16-450a-42e4-af2a-d492460ca811",
+      "url": "https://jobs.ashbyhq.com/notion/6b9d5c16-450a-42e4-af2a-d492460ca811"
+    },
+    "f5f95c45-7a2b-4abd-9875-f64dfbc89342": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Enterprise Solutions Consultant (New York, NY)",
+      "job_id": "f5f95c45-7a2b-4abd-9875-f64dfbc89342",
+      "url": "https://jobs.ashbyhq.com/notion/f5f95c45-7a2b-4abd-9875-f64dfbc89342"
+    },
+    "b58ad3ae-5fdd-4a9f-9ef5-0c0f3ebce147": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Lead Product Marketing Manager, Core Product",
+      "job_id": "b58ad3ae-5fdd-4a9f-9ef5-0c0f3ebce147",
+      "url": "https://jobs.ashbyhq.com/notion/b58ad3ae-5fdd-4a9f-9ef5-0c0f3ebce147"
+    },
+    "e12b83e9-18bd-4f5b-8bf8-16c78726559a": {
+      "first_seen": 0,
+      "posted": "2026-07-27",
+      "title": "Commercial Solutions Consultant, San Francisco",
+      "job_id": "e12b83e9-18bd-4f5b-8bf8-16c78726559a",
+      "url": "https://jobs.ashbyhq.com/notion/e12b83e9-18bd-4f5b-8bf8-16c78726559a"
+    },
+    "00f42dd8-c3b3-45cf-829e-550b675b3dd8": {
+      "first_seen": 0,
+      "posted": "2026-07-27",
+      "title": "Mid-Market Solutions Consultant, New York",
+      "job_id": "00f42dd8-c3b3-45cf-829e-550b675b3dd8",
+      "url": "https://jobs.ashbyhq.com/notion/00f42dd8-c3b3-45cf-829e-550b675b3dd8"
+    },
+    "43b37ac5-1ce9-4106-8df1-1ae8515087ee": {
+      "first_seen": 0,
+      "posted": "2026-07-27",
+      "title": "Enterprise Solutions Consultant (Atlanta, GA)",
+      "job_id": "43b37ac5-1ce9-4106-8df1-1ae8515087ee",
+      "url": "https://jobs.ashbyhq.com/notion/43b37ac5-1ce9-4106-8df1-1ae8515087ee"
+    },
+    "8c7e45c0-85ad-485e-aa6d-4b440d2e0723": {
+      "first_seen": 0,
+      "posted": "2026-07-27",
+      "title": "Mid-Market Solutions Consultant, San Francisco",
+      "job_id": "8c7e45c0-85ad-485e-aa6d-4b440d2e0723",
+      "url": "https://jobs.ashbyhq.com/notion/8c7e45c0-85ad-485e-aa6d-4b440d2e0723"
+    },
+    "9ecff4f6-409e-4600-a53d-9016139592ce": {
+      "first_seen": 0,
+      "posted": "2026-07-27",
+      "title": "Enterprise Solutions Consultant, San Francisco",
+      "job_id": "9ecff4f6-409e-4600-a53d-9016139592ce",
+      "url": "https://jobs.ashbyhq.com/notion/9ecff4f6-409e-4600-a53d-9016139592ce"
+    },
+    "a1e9f265-7a8d-4acd-9503-3c36b6f7008b": {
+      "first_seen": 0,
+      "posted": "2026-07-27",
+      "title": "Commercial Solutions Consultant, New York",
+      "job_id": "a1e9f265-7a8d-4acd-9503-3c36b6f7008b",
+      "url": "https://jobs.ashbyhq.com/notion/a1e9f265-7a8d-4acd-9503-3c36b6f7008b"
+    },
+    "4967b1cf-a1f7-417b-b650-feebbff767a3": {
+      "first_seen": 0,
+      "posted": "2026-07-28",
+      "title": "Enterprise Outcomes Architect (Customer Success)",
+      "job_id": "4967b1cf-a1f7-417b-b650-feebbff767a3",
+      "url": "https://jobs.ashbyhq.com/notion/4967b1cf-a1f7-417b-b650-feebbff767a3"
+    },
+    "ff294bf0-7dc1-48d6-876d-25acc8de264e": {
+      "first_seen": 0,
+      "posted": "2026-07-29",
+      "title": "Commercial Outcomes Architect (Customer Success)",
+      "job_id": "ff294bf0-7dc1-48d6-876d-25acc8de264e",
+      "url": "https://jobs.ashbyhq.com/notion/ff294bf0-7dc1-48d6-876d-25acc8de264e"
+    },
+    "a31170a3-a951-4794-a61f-56640dce1aee": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Outcomes Growth Strategy and Programs Lead",
+      "job_id": "a31170a3-a951-4794-a61f-56640dce1aee",
+      "url": "https://jobs.ashbyhq.com/notion/a31170a3-a951-4794-a61f-56640dce1aee"
+    },
+    "da9a9a45-10e3-4c6a-916f-f89ee4cf29a4": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "GTM Pricing & Packaging Lead, Commercial Operations",
+      "job_id": "da9a9a45-10e3-4c6a-916f-f89ee4cf29a4",
+      "url": "https://jobs.ashbyhq.com/notion/da9a9a45-10e3-4c6a-916f-f89ee4cf29a4"
+    },
+    "14879c7f-ded7-4e7f-932c-fb4a294afd68": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Brand Marketing Lead",
+      "job_id": "14879c7f-ded7-4e7f-932c-fb4a294afd68",
+      "url": "https://jobs.ashbyhq.com/notion/14879c7f-ded7-4e7f-932c-fb4a294afd68"
+    },
+    "ca74504a-9b91-4ce3-b0df-97919b46e749": {
+      "first_seen": 0,
+      "posted": "2026-08-10",
+      "title": "Software Engineer, Product Infrastructure",
+      "job_id": "ca74504a-9b91-4ce3-b0df-97919b46e749",
+      "url": "https://jobs.ashbyhq.com/notion/ca74504a-9b91-4ce3-b0df-97919b46e749"
+    },
+    "3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "job_id": "3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
+      "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c"
+    },
+    "e32799d2-8ef8-4803-8189-c72514afa816": {
+      "first_seen": 0,
+      "posted": "2026-08-14",
+      "title": "Software Engineer, New Grad (Dec 2026)",
+      "job_id": "e32799d2-8ef8-4803-8189-c72514afa816",
+      "url": "https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816"
+    },
+    "369fd192-61d8-48d2-9430-49905d733349": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Mid-Market Outcomes Architect (Customer Success)",
+      "job_id": "369fd192-61d8-48d2-9430-49905d733349",
+      "url": "https://jobs.ashbyhq.com/notion/369fd192-61d8-48d2-9430-49905d733349"
+    },
+    "8ee34d10-ba59-44bb-b12c-0130e908810d": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Executive Operations Partner - EPD (Executive Assistant)",
+      "job_id": "8ee34d10-ba59-44bb-b12c-0130e908810d",
+      "url": "https://jobs.ashbyhq.com/notion/8ee34d10-ba59-44bb-b12c-0130e908810d"
+    },
+    "3e988191-692b-48b7-969f-61c000c1636e": {
+      "first_seen": 0,
+      "posted": "2026-08-26",
+      "title": "Forward Deployed Architect",
+      "job_id": "3e988191-692b-48b7-969f-61c000c1636e",
+      "url": "https://jobs.ashbyhq.com/notion/3e988191-692b-48b7-969f-61c000c1636e"
+    },
+    "be994bb4-c680-4f57-b3bd-7e689175317f": {
+      "first_seen": 0,
+      "posted": "2026-08-31",
+      "title": "GTM Compensation Lead, Commercial Operations",
+      "job_id": "be994bb4-c680-4f57-b3bd-7e689175317f",
+      "url": "https://jobs.ashbyhq.com/notion/be994bb4-c680-4f57-b3bd-7e689175317f"
+    },
+    "42279d85-cf60-4c3c-bf82-92b9e215f3c7": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Senior Field Marketer",
+      "job_id": "42279d85-cf60-4c3c-bf82-92b9e215f3c7",
+      "url": "https://jobs.ashbyhq.com/notion/42279d85-cf60-4c3c-bf82-92b9e215f3c7"
+    },
+    "a92eb06e-8ef3-4118-b496-94f3cdf8005d": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Commercial Counsel",
+      "job_id": "a92eb06e-8ef3-4118-b496-94f3cdf8005d",
+      "url": "https://jobs.ashbyhq.com/notion/a92eb06e-8ef3-4118-b496-94f3cdf8005d"
+    },
+    "59f2246d-9cb5-4e97-879e-46c902dc276a": {
+      "first_seen": 0,
+      "posted": "2026-09-03",
+      "title": "Brand Designer, Creative Studio",
+      "job_id": "59f2246d-9cb5-4e97-879e-46c902dc276a",
+      "url": "https://jobs.ashbyhq.com/notion/59f2246d-9cb5-4e97-879e-46c902dc276a"
+    },
+    "0d000633-4a69-4dae-ab5f-da19b5ab8cc0": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Business Operations & Strategy",
+      "job_id": "0d000633-4a69-4dae-ab5f-da19b5ab8cc0",
+      "url": "https://jobs.ashbyhq.com/notion/0d000633-4a69-4dae-ab5f-da19b5ab8cc0"
+    },
+    "ead663e3-3eb2-4e0e-97e5-86820062dd68": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Software Engineer, User Database Infrastructure",
+      "job_id": "ead663e3-3eb2-4e0e-97e5-86820062dd68",
+      "url": "https://jobs.ashbyhq.com/notion/ead663e3-3eb2-4e0e-97e5-86820062dd68"
+    },
+    "73b0e05e-317f-4f84-8fb2-58dc8c3790a6": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Technical Program Manager, EPD",
+      "job_id": "73b0e05e-317f-4f84-8fb2-58dc8c3790a6",
+      "url": "https://jobs.ashbyhq.com/notion/73b0e05e-317f-4f84-8fb2-58dc8c3790a6"
+    },
+    "e9bf7ffa-9cf2-4360-a2e4-e9fa66859927": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Software Engineer, Data Platform Foundations Lead",
+      "job_id": "e9bf7ffa-9cf2-4360-a2e4-e9fa66859927",
+      "url": "https://jobs.ashbyhq.com/notion/e9bf7ffa-9cf2-4360-a2e4-e9fa66859927"
+    },
+    "72e0f2c1-d599-4301-8096-491835757b9e": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Strategic Finance, Corporate",
+      "job_id": "72e0f2c1-d599-4301-8096-491835757b9e",
+      "url": "https://jobs.ashbyhq.com/notion/72e0f2c1-d599-4301-8096-491835757b9e"
+    },
+    "9a4b059a-f42b-438e-8098-9acda96825bf": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Talent Management",
+      "job_id": "9a4b059a-f42b-438e-8098-9acda96825bf",
+      "url": "https://jobs.ashbyhq.com/notion/9a4b059a-f42b-438e-8098-9acda96825bf"
+    },
+    "be6e1a35-d467-48e6-96bf-62afc4ad0126": {
+      "first_seen": 0,
+      "posted": "2026-10-14",
+      "title": "Product Manager, Connections",
+      "job_id": "be6e1a35-d467-48e6-96bf-62afc4ad0126",
+      "url": "https://jobs.ashbyhq.com/notion/be6e1a35-d467-48e6-96bf-62afc4ad0126"
+    },
+    "6cc63b00-3a79-4f34-ae85-7b7283ecbf1d": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Software Engineer, Infrastructure Security",
+      "job_id": "6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
+      "url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d"
+    },
+    "d82a0b31-59b8-4699-ae8d-6fb3fe47518c": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Software Engineer, Mobile Core (Android)",
+      "job_id": "d82a0b31-59b8-4699-ae8d-6fb3fe47518c",
+      "url": "https://jobs.ashbyhq.com/notion/d82a0b31-59b8-4699-ae8d-6fb3fe47518c"
+    },
+    "e9827815-0e9a-489f-a121-41ae83f54f77": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Head of Sales Recruiting, AMER",
+      "job_id": "e9827815-0e9a-489f-a121-41ae83f54f77",
+      "url": "https://jobs.ashbyhq.com/notion/e9827815-0e9a-489f-a121-41ae83f54f77"
+    },
+    "92de7ece-b7d9-4b2a-b9cb-b978cc690a46": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Payroll Analyst, Americas",
+      "job_id": "92de7ece-b7d9-4b2a-b9cb-b978cc690a46",
+      "url": "https://jobs.ashbyhq.com/notion/92de7ece-b7d9-4b2a-b9cb-b978cc690a46"
+    },
+    "c25bba57-f0f2-4d2b-8363-fbe04bc1fba0": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Global Mobility Manager",
+      "job_id": "c25bba57-f0f2-4d2b-8363-fbe04bc1fba0",
+      "url": "https://jobs.ashbyhq.com/notion/c25bba57-f0f2-4d2b-8363-fbe04bc1fba0"
+    },
+    "4f678608-f9f7-455d-b81c-9433ec974d0e": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Recruiting Coordinator,  AMER",
+      "job_id": "4f678608-f9f7-455d-b81c-9433ec974d0e",
+      "url": "https://jobs.ashbyhq.com/notion/4f678608-f9f7-455d-b81c-9433ec974d0e"
+    },
+    "57b88701-42ce-4c7d-901d-bf65a6256ebc": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Global Demo Engineer",
+      "job_id": "57b88701-42ce-4c7d-901d-bf65a6256ebc",
+      "url": "https://jobs.ashbyhq.com/notion/57b88701-42ce-4c7d-901d-bf65a6256ebc"
+    },
+    "30a5c739-185f-4a55-8a63-85974d687444": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Business Systems Engineer",
+      "job_id": "30a5c739-185f-4a55-8a63-85974d687444",
+      "url": "https://jobs.ashbyhq.com/notion/30a5c739-185f-4a55-8a63-85974d687444"
+    },
+    "8c0bf773-e536-45c9-9a6c-8ee478148cc8": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Software Engineer, Developer Platform",
+      "job_id": "8c0bf773-e536-45c9-9a6c-8ee478148cc8",
+      "url": "https://jobs.ashbyhq.com/notion/8c0bf773-e536-45c9-9a6c-8ee478148cc8"
+    },
+    "06c2599d-4dd5-4f97-843f-7194b546f042": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Software Engineer, Web Infrastructure",
+      "job_id": "06c2599d-4dd5-4f97-843f-7194b546f042",
+      "url": "https://jobs.ashbyhq.com/notion/06c2599d-4dd5-4f97-843f-7194b546f042"
+    },
+    "45f60d0e-e44f-40c5-985e-4096a8966860": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Growth Engineer, Startups & SMBs",
+      "job_id": "45f60d0e-e44f-40c5-985e-4096a8966860",
+      "url": "https://jobs.ashbyhq.com/notion/45f60d0e-e44f-40c5-985e-4096a8966860"
+    },
+    "73a71747-28d3-4dda-a718-77336056e687": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Data Engineer, Product",
+      "job_id": "73a71747-28d3-4dda-a718-77336056e687",
+      "url": "https://jobs.ashbyhq.com/notion/73a71747-28d3-4dda-a718-77336056e687"
+    },
+    "881d1ece-c6a4-476d-b18d-d699627195e5": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Design Engineer, Notion.com",
+      "job_id": "881d1ece-c6a4-476d-b18d-d699627195e5",
+      "url": "https://jobs.ashbyhq.com/notion/881d1ece-c6a4-476d-b18d-d699627195e5"
+    },
+    "d27acf46-d250-4c23-a95d-1480eab74b0a": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Business Recruiter, Foundation (G&A)",
+      "job_id": "d27acf46-d250-4c23-a95d-1480eab74b0a",
+      "url": "https://jobs.ashbyhq.com/notion/d27acf46-d250-4c23-a95d-1480eab74b0a"
+    },
+    "82819e88-adf1-4ab6-a9d1-e091cc3330d2": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Manager, Commercial Outcome Architects (Customer Success)",
+      "job_id": "82819e88-adf1-4ab6-a9d1-e091cc3330d2",
+      "url": "https://jobs.ashbyhq.com/notion/82819e88-adf1-4ab6-a9d1-e091cc3330d2"
+    },
+    "f524ef6b-6a8a-4d73-b7ff-eac85bd6c887": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Software Engineer, Growth",
+      "job_id": "f524ef6b-6a8a-4d73-b7ff-eac85bd6c887",
+      "url": "https://jobs.ashbyhq.com/notion/f524ef6b-6a8a-4d73-b7ff-eac85bd6c887"
+    },
+    "43ffba97-b64a-4c6a-ac13-c803253c9413": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Software Engineering Intern, Full Stack (Summer 2027)",
+      "job_id": "43ffba97-b64a-4c6a-ac13-c803253c9413",
+      "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413"
+    },
+    "27090d0f-07d3-419b-adaa-837b5e22f947": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Software Engineering Intern, iOS (Summer 2027)",
+      "job_id": "27090d0f-07d3-419b-adaa-837b5e22f947",
+      "url": "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947"
+    },
+    "e4b7c4d5-9c71-4f82-bf32-0af60e1f2a9f": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Revenue Enablement Program Manager, AMER",
+      "job_id": "e4b7c4d5-9c71-4f82-bf32-0af60e1f2a9f",
+      "url": "https://jobs.ashbyhq.com/notion/e4b7c4d5-9c71-4f82-bf32-0af60e1f2a9f"
+    },
+    "ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Product Design Intern (Summer 2027)",
+      "job_id": "ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
+      "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9"
+    },
+    "b741addb-c38b-4b62-9786-ea86a30953d2": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Market Researcher",
+      "job_id": "b741addb-c38b-4b62-9786-ea86a30953d2",
+      "url": "https://jobs.ashbyhq.com/notion/b741addb-c38b-4b62-9786-ea86a30953d2"
+    },
+    "0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Software Engineer, Collections Infra",
+      "job_id": "0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f",
+      "url": "https://jobs.ashbyhq.com/notion/0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f"
+    },
+    "a8143379-6693-4046-b8cf-1528178d0f0f": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "CX Systems & Automation Lead",
+      "job_id": "a8143379-6693-4046-b8cf-1528178d0f0f",
+      "url": "https://jobs.ashbyhq.com/notion/a8143379-6693-4046-b8cf-1528178d0f0f"
+    },
+    "a44f0b68-2840-4fe6-ab39-72fa3797ece4": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Data Scientist, Growth Marketing",
+      "job_id": "a44f0b68-2840-4fe6-ab39-72fa3797ece4",
+      "url": "https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4"
+    },
+    "dece89c1-a9b0-4dff-81ba-14f1b248a4de": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Central Sales Strategy & Operations Lead",
+      "job_id": "dece89c1-a9b0-4dff-81ba-14f1b248a4de",
+      "url": "https://jobs.ashbyhq.com/notion/dece89c1-a9b0-4dff-81ba-14f1b248a4de"
+    },
+    "fa8774a1-cf25-4837-913f-a295d1aa93da": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Internal Communications Lead, EPD",
+      "job_id": "fa8774a1-cf25-4837-913f-a295d1aa93da",
+      "url": "https://jobs.ashbyhq.com/notion/fa8774a1-cf25-4837-913f-a295d1aa93da"
+    },
+    "b2b51423-b2d8-4d87-bc5c-d9cf7ff56432": {
+      "first_seen": 0,
+      "posted": "2026-11-21",
+      "title": "Senior Principal Risk Analyst",
+      "job_id": "b2b51423-b2d8-4d87-bc5c-d9cf7ff56432",
+      "url": "https://jobs.ashbyhq.com/notion/b2b51423-b2d8-4d87-bc5c-d9cf7ff56432"
+    },
+    "81706c75-51b2-462b-ac20-910e9c322d44": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Manager, Commercial Solutions Consultant",
+      "job_id": "81706c75-51b2-462b-ac20-910e9c322d44",
+      "url": "https://jobs.ashbyhq.com/notion/81706c75-51b2-462b-ac20-910e9c322d44"
+    },
+    "c777ed1e-e23f-4b76-bc21-039aaf06c1de": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Staff Software Engineer, AI Agents",
+      "job_id": "c777ed1e-e23f-4b76-bc21-039aaf06c1de",
+      "url": "https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de"
+    },
+    "3173dcda-294d-4174-a740-fd3a19f83e1f": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Manager, Mid-Market Solutions Consultants",
+      "job_id": "3173dcda-294d-4174-a740-fd3a19f83e1f",
+      "url": "https://jobs.ashbyhq.com/notion/3173dcda-294d-4174-a740-fd3a19f83e1f"
+    },
+    "7d6d4e82-2b5f-4501-aeb4-e208e76a9ffd": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Manager, Mid-Market Solutions Consultants",
+      "job_id": "7d6d4e82-2b5f-4501-aeb4-e208e76a9ffd",
+      "url": "https://jobs.ashbyhq.com/notion/7d6d4e82-2b5f-4501-aeb4-e208e76a9ffd"
+    },
+    "6652bc71-72fc-4ad0-80d2-b3391ea98072": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Field Experience & Workflows Enablement Manager",
+      "job_id": "6652bc71-72fc-4ad0-80d2-b3391ea98072",
+      "url": "https://jobs.ashbyhq.com/notion/6652bc71-72fc-4ad0-80d2-b3391ea98072"
+    },
+    "c2492e50-496c-41b1-8b41-77100f826c26": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Manager, Commercial Solutions Consultants",
+      "job_id": "c2492e50-496c-41b1-8b41-77100f826c26",
+      "url": "https://jobs.ashbyhq.com/notion/c2492e50-496c-41b1-8b41-77100f826c26"
+    },
+    "91f1c46f-c6f3-4b3d-877a-16067ac0487f": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Head of Field Strategy & Operations",
+      "job_id": "91f1c46f-c6f3-4b3d-877a-16067ac0487f",
+      "url": "https://jobs.ashbyhq.com/notion/91f1c46f-c6f3-4b3d-877a-16067ac0487f"
+    },
+    "17338911-9313-4146-90f5-abd9fa5a17b0": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Software Engineer, Trust & Safety",
+      "job_id": "17338911-9313-4146-90f5-abd9fa5a17b0",
+      "url": "https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0"
+    },
+    "1bee97c0-721a-43a0-8e76-5b6a28b4ab90": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Global Equity Admin",
+      "job_id": "1bee97c0-721a-43a0-8e76-5b6a28b4ab90",
+      "url": "https://jobs.ashbyhq.com/notion/1bee97c0-721a-43a0-8e76-5b6a28b4ab90"
+    },
+    "f1c9385c-3be2-4f91-afdf-dadf302b5fe5": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Applied AI Architect, Enterprise",
+      "job_id": "f1c9385c-3be2-4f91-afdf-dadf302b5fe5",
+      "url": "https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5"
+    },
+    "05e1df5d-7488-4770-a4a9-4d6eb3f1ef83": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Staff Accountant",
+      "job_id": "05e1df5d-7488-4770-a4a9-4d6eb3f1ef83",
+      "url": "https://jobs.ashbyhq.com/notion/05e1df5d-7488-4770-a4a9-4d6eb3f1ef83"
+    },
+    "f6181a34-210c-4b75-b7db-97042b76a8da": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Research Engineer, Notion Labs",
+      "job_id": "f6181a34-210c-4b75-b7db-97042b76a8da",
+      "url": "https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da"
+    },
+    "7fd77861-6fe7-45ba-958a-97ebe33f642d": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Video Lead",
+      "job_id": "7fd77861-6fe7-45ba-958a-97ebe33f642d",
+      "url": "https://jobs.ashbyhq.com/notion/7fd77861-6fe7-45ba-958a-97ebe33f642d"
+    },
+    "18af969b-f135-4609-a932-1383cdc75774": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Billing Support Specialist - CX",
+      "job_id": "18af969b-f135-4609-a932-1383cdc75774",
+      "url": "https://jobs.ashbyhq.com/notion/18af969b-f135-4609-a932-1383cdc75774"
+    },
+    "52fd9d0c-053f-4944-9a0d-edb699c58555": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "People Partner, Foundation",
+      "job_id": "52fd9d0c-053f-4944-9a0d-edb699c58555",
+      "url": "https://jobs.ashbyhq.com/notion/52fd9d0c-053f-4944-9a0d-edb699c58555"
+    }
+  }
+}

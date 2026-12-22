@@ -1,0 +1,862 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "plaid"
+  },
+  "jobs": {
+    "5d8abedc-018a-4b42-ae1f-0e70b34f2007": {
+      "first_seen": 0,
+      "posted": "2026-06-03",
+      "title": "Strategic Initiatives",
+      "job_id": "5d8abedc-018a-4b42-ae1f-0e70b34f2007",
+      "url": "https://jobs.ashbyhq.com/plaid/5d8abedc-018a-4b42-ae1f-0e70b34f2007"
+    },
+    "453966dc-6854-421d-8cac-0eee80cf2048": {
+      "first_seen": 0,
+      "posted": "2026-07-22",
+      "title": "Strategic Finance Lead, Product & Engineering",
+      "job_id": "453966dc-6854-421d-8cac-0eee80cf2048",
+      "url": "https://jobs.ashbyhq.com/plaid/453966dc-6854-421d-8cac-0eee80cf2048"
+    },
+    "b9a8a319-ee80-4e91-95d8-4e5d3ca1336a": {
+      "first_seen": 0,
+      "posted": "2026-04-20",
+      "title": "Account Executive - Fintech Named",
+      "job_id": "b9a8a319-ee80-4e91-95d8-4e5d3ca1336a",
+      "url": "https://jobs.ashbyhq.com/plaid/b9a8a319-ee80-4e91-95d8-4e5d3ca1336a"
+    },
+    "80a4b684-c9ca-4a4b-95b7-95ffa04cf149": {
+      "first_seen": 0,
+      "posted": "2026-05-26",
+      "title": "Account Executive - SMB",
+      "job_id": "80a4b684-c9ca-4a4b-95b7-95ffa04cf149",
+      "url": "https://jobs.ashbyhq.com/plaid/80a4b684-c9ca-4a4b-95b7-95ffa04cf149"
+    },
+    "94ecbba3-660c-4604-a4f5-071f5c2c74d8": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Product Manager - Connectivity Platform",
+      "job_id": "94ecbba3-660c-4604-a4f5-071f5c2c74d8",
+      "url": "https://jobs.ashbyhq.com/plaid/94ecbba3-660c-4604-a4f5-071f5c2c74d8"
+    },
+    "018e6e4f-6ba9-4a79-879e-a8b778e14a51": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "AI Partner Development Manager",
+      "job_id": "018e6e4f-6ba9-4a79-879e-a8b778e14a51",
+      "url": "https://jobs.ashbyhq.com/plaid/018e6e4f-6ba9-4a79-879e-a8b778e14a51"
+    },
+    "4a865873-eafa-423d-b9ae-3afd31ae4678": {
+      "first_seen": 0,
+      "posted": "2026-07-22",
+      "title": "Head of Corporate Development",
+      "job_id": "4a865873-eafa-423d-b9ae-3afd31ae4678",
+      "url": "https://jobs.ashbyhq.com/plaid/4a865873-eafa-423d-b9ae-3afd31ae4678"
+    },
+    "98c030bd-a72d-4045-87aa-b8ff7d0d43fb": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Senior Analytics Engineer",
+      "job_id": "98c030bd-a72d-4045-87aa-b8ff7d0d43fb",
+      "url": "https://jobs.ashbyhq.com/plaid/98c030bd-a72d-4045-87aa-b8ff7d0d43fb"
+    },
+    "5c5d4414-347c-4caa-be88-384dec2d074b": {
+      "first_seen": 0,
+      "posted": "2026-05-04",
+      "title": "Software Engineer, Backend",
+      "job_id": "5c5d4414-347c-4caa-be88-384dec2d074b",
+      "url": "https://jobs.ashbyhq.com/plaid/5c5d4414-347c-4caa-be88-384dec2d074b"
+    },
+    "58033600-5c9e-40bc-877e-64479e957a1e": {
+      "first_seen": 0,
+      "posted": "2026-05-04",
+      "title": "Senior Software Engineer, Backend",
+      "job_id": "58033600-5c9e-40bc-877e-64479e957a1e",
+      "url": "https://jobs.ashbyhq.com/plaid/58033600-5c9e-40bc-877e-64479e957a1e"
+    },
+    "ecc50d24-e303-480d-85d7-3041c1508cfe": {
+      "first_seen": 0,
+      "posted": "2026-05-04",
+      "title": "Software Engineer, Full Stack",
+      "job_id": "ecc50d24-e303-480d-85d7-3041c1508cfe",
+      "url": "https://jobs.ashbyhq.com/plaid/ecc50d24-e303-480d-85d7-3041c1508cfe"
+    },
+    "664df3be-6be0-432f-8a35-ec7af986fd0d": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Software Engineer, Backend",
+      "job_id": "664df3be-6be0-432f-8a35-ec7af986fd0d",
+      "url": "https://jobs.ashbyhq.com/plaid/664df3be-6be0-432f-8a35-ec7af986fd0d"
+    },
+    "7e10c0b5-a09a-4e07-aaa8-899a7f82a0c9": {
+      "first_seen": 0,
+      "posted": "2026-05-04",
+      "title": "Software Engineer, Backend",
+      "job_id": "7e10c0b5-a09a-4e07-aaa8-899a7f82a0c9",
+      "url": "https://jobs.ashbyhq.com/plaid/7e10c0b5-a09a-4e07-aaa8-899a7f82a0c9"
+    },
+    "51d7f702-e76c-4305-b3d4-50d270ec7d1c": {
+      "first_seen": 0,
+      "posted": "2026-05-04",
+      "title": "Senior Software Engineer, Backend",
+      "job_id": "51d7f702-e76c-4305-b3d4-50d270ec7d1c",
+      "url": "https://jobs.ashbyhq.com/plaid/51d7f702-e76c-4305-b3d4-50d270ec7d1c"
+    },
+    "c5b20de5-48c4-47c6-bd53-4798178e078f": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Senior Software Engineer, Backend",
+      "job_id": "c5b20de5-48c4-47c6-bd53-4798178e078f",
+      "url": "https://jobs.ashbyhq.com/plaid/c5b20de5-48c4-47c6-bd53-4798178e078f"
+    },
+    "a4a868a6-555a-4119-bbd7-6300f16d9045": {
+      "first_seen": 0,
+      "posted": "2026-05-04",
+      "title": "Senior Software Engineer, Full Stack",
+      "job_id": "a4a868a6-555a-4119-bbd7-6300f16d9045",
+      "url": "https://jobs.ashbyhq.com/plaid/a4a868a6-555a-4119-bbd7-6300f16d9045"
+    },
+    "24f357ee-b2fc-4f86-bab9-d10ecfb99003": {
+      "first_seen": 0,
+      "posted": "2026-05-04",
+      "title": "Senior Software Engineer, Full Stack",
+      "job_id": "24f357ee-b2fc-4f86-bab9-d10ecfb99003",
+      "url": "https://jobs.ashbyhq.com/plaid/24f357ee-b2fc-4f86-bab9-d10ecfb99003"
+    },
+    "d7cfe5b0-211a-41aa-a3c8-ea2844799a68": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Senior Software Engineer, Full Stack",
+      "job_id": "d7cfe5b0-211a-41aa-a3c8-ea2844799a68",
+      "url": "https://jobs.ashbyhq.com/plaid/d7cfe5b0-211a-41aa-a3c8-ea2844799a68"
+    },
+    "a9dc0810-546b-4773-9545-2862409e24b4": {
+      "first_seen": 0,
+      "posted": "2026-05-04",
+      "title": "Software Engineer, Full Stack",
+      "job_id": "a9dc0810-546b-4773-9545-2862409e24b4",
+      "url": "https://jobs.ashbyhq.com/plaid/a9dc0810-546b-4773-9545-2862409e24b4"
+    },
+    "8de90516-8070-42c5-8b04-267bf6785bea": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Software Engineer, Full Stack",
+      "job_id": "8de90516-8070-42c5-8b04-267bf6785bea",
+      "url": "https://jobs.ashbyhq.com/plaid/8de90516-8070-42c5-8b04-267bf6785bea"
+    },
+    "6887f482-81b4-4ec8-8f52-bb29c796f2e8": {
+      "first_seen": 0,
+      "posted": "2026-06-01",
+      "title": "Internal Communications",
+      "job_id": "6887f482-81b4-4ec8-8f52-bb29c796f2e8",
+      "url": "https://jobs.ashbyhq.com/plaid/6887f482-81b4-4ec8-8f52-bb29c796f2e8"
+    },
+    "f214bf6c-2008-4eab-8943-03f5d03088c2": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Software Engineer - Security Engineering",
+      "job_id": "f214bf6c-2008-4eab-8943-03f5d03088c2",
+      "url": "https://jobs.ashbyhq.com/plaid/f214bf6c-2008-4eab-8943-03f5d03088c2"
+    },
+    "822cc76e-10b8-49bc-86e4-aff2870ded25": {
+      "first_seen": 0,
+      "posted": "2026-05-20",
+      "title": "Account Management Lead - SMB",
+      "job_id": "822cc76e-10b8-49bc-86e4-aff2870ded25",
+      "url": "https://jobs.ashbyhq.com/plaid/822cc76e-10b8-49bc-86e4-aff2870ded25"
+    },
+    "3b205208-b07b-4acd-8abc-09f0fd0f88f1": {
+      "first_seen": 0,
+      "posted": "2026-06-15",
+      "title": "Engineering Manager - AI Applications",
+      "job_id": "3b205208-b07b-4acd-8abc-09f0fd0f88f1",
+      "url": "https://jobs.ashbyhq.com/plaid/3b205208-b07b-4acd-8abc-09f0fd0f88f1"
+    },
+    "6b08e0e9-2159-4002-bf54-b30dd5bda80c": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Business Operations",
+      "job_id": "6b08e0e9-2159-4002-bf54-b30dd5bda80c",
+      "url": "https://jobs.ashbyhq.com/plaid/6b08e0e9-2159-4002-bf54-b30dd5bda80c"
+    },
+    "07cde72b-a127-48a8-b01a-570de5768340": {
+      "first_seen": 0,
+      "posted": "2026-08-20",
+      "title": "Staff Site Reliability Engineer - Release Engineering",
+      "job_id": "07cde72b-a127-48a8-b01a-570de5768340",
+      "url": "https://jobs.ashbyhq.com/plaid/07cde72b-a127-48a8-b01a-570de5768340"
+    },
+    "b2856bcf-37a5-45bd-8c8b-d9f863be7e3e": {
+      "first_seen": 0,
+      "posted": "2026-07-21",
+      "title": "Account Executive - Insurance (Named)",
+      "job_id": "b2856bcf-37a5-45bd-8c8b-d9f863be7e3e",
+      "url": "https://jobs.ashbyhq.com/plaid/b2856bcf-37a5-45bd-8c8b-d9f863be7e3e"
+    },
+    "99398882-3594-46ce-9fa6-98fed631b3c6": {
+      "first_seen": 0,
+      "posted": "2026-06-30",
+      "title": "Engineering Manager - Dashboard Foundations",
+      "job_id": "99398882-3594-46ce-9fa6-98fed631b3c6",
+      "url": "https://jobs.ashbyhq.com/plaid/99398882-3594-46ce-9fa6-98fed631b3c6"
+    },
+    "127d31ff-3a16-488b-ba01-6e87dbb96957": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Staff Software Engineer - Data Infrastructure",
+      "job_id": "127d31ff-3a16-488b-ba01-6e87dbb96957",
+      "url": "https://jobs.ashbyhq.com/plaid/127d31ff-3a16-488b-ba01-6e87dbb96957"
+    },
+    "dfe0f4e7-1c44-447a-82a7-aa2733b134ad": {
+      "first_seen": 0,
+      "posted": "2026-07-10",
+      "title": "Senior Software Engineer - Product Security",
+      "job_id": "dfe0f4e7-1c44-447a-82a7-aa2733b134ad",
+      "url": "https://jobs.ashbyhq.com/plaid/dfe0f4e7-1c44-447a-82a7-aa2733b134ad"
+    },
+    "3a0611c3-7b8e-4962-bb48-dcd7ba04f352": {
+      "first_seen": 0,
+      "posted": "2026-07-10",
+      "title": "Account Executive - Fraud",
+      "job_id": "3a0611c3-7b8e-4962-bb48-dcd7ba04f352",
+      "url": "https://jobs.ashbyhq.com/plaid/3a0611c3-7b8e-4962-bb48-dcd7ba04f352"
+    },
+    "15bb46d9-ed78-47c2-80b4-df72f7e4cf5c": {
+      "first_seen": 0,
+      "posted": "2026-07-10",
+      "title": "Account Executive - Credit",
+      "job_id": "15bb46d9-ed78-47c2-80b4-df72f7e4cf5c",
+      "url": "https://jobs.ashbyhq.com/plaid/15bb46d9-ed78-47c2-80b4-df72f7e4cf5c"
+    },
+    "270dab8c-03a5-4a7f-b130-e0ba65a00aa5": {
+      "first_seen": 0,
+      "posted": "2026-07-10",
+      "title": "Account Executive - Credit",
+      "job_id": "270dab8c-03a5-4a7f-b130-e0ba65a00aa5",
+      "url": "https://jobs.ashbyhq.com/plaid/270dab8c-03a5-4a7f-b130-e0ba65a00aa5"
+    },
+    "8b5aa324-bbb5-472b-8536-76b705c80829": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Product Manager, Financial Management",
+      "job_id": "8b5aa324-bbb5-472b-8536-76b705c80829",
+      "url": "https://jobs.ashbyhq.com/plaid/8b5aa324-bbb5-472b-8536-76b705c80829"
+    },
+    "542d46b1-1032-49c8-b96f-806ace7b3a8b": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Product Manager, Growth",
+      "job_id": "542d46b1-1032-49c8-b96f-806ace7b3a8b",
+      "url": "https://jobs.ashbyhq.com/plaid/542d46b1-1032-49c8-b96f-806ace7b3a8b"
+    },
+    "41448609-24d6-44ea-a5ba-c87cf3dc3f0d": {
+      "first_seen": 0,
+      "posted": "2026-08-12",
+      "title": "Staff Software Engineer - AI & Intelligent Tooling",
+      "job_id": "41448609-24d6-44ea-a5ba-c87cf3dc3f0d",
+      "url": "https://jobs.ashbyhq.com/plaid/41448609-24d6-44ea-a5ba-c87cf3dc3f0d"
+    },
+    "7c89a775-c8b0-4a31-9e98-1e856a29ac3e": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Product Communications Manager",
+      "job_id": "7c89a775-c8b0-4a31-9e98-1e856a29ac3e",
+      "url": "https://jobs.ashbyhq.com/plaid/7c89a775-c8b0-4a31-9e98-1e856a29ac3e"
+    },
+    "732e7ecc-e653-4e7c-aa8d-767de14fde65": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Account Executive Manager, SMB",
+      "job_id": "732e7ecc-e653-4e7c-aa8d-767de14fde65",
+      "url": "https://jobs.ashbyhq.com/plaid/732e7ecc-e653-4e7c-aa8d-767de14fde65"
+    },
+    "eec5ea17-d0dc-47cd-ba45-a89f78ff2bd6": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Sales Manager, Fintech",
+      "job_id": "eec5ea17-d0dc-47cd-ba45-a89f78ff2bd6",
+      "url": "https://jobs.ashbyhq.com/plaid/eec5ea17-d0dc-47cd-ba45-a89f78ff2bd6"
+    },
+    "87db265b-1a34-415b-8cc0-b08393eba9cc": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Content Producer",
+      "job_id": "87db265b-1a34-415b-8cc0-b08393eba9cc",
+      "url": "https://jobs.ashbyhq.com/plaid/87db265b-1a34-415b-8cc0-b08393eba9cc"
+    },
+    "a063f469-1ec5-44d1-8cc5-1da47a7b8783": {
+      "first_seen": 0,
+      "posted": "2026-10-03",
+      "title": "Product Operations Specialist",
+      "job_id": "a063f469-1ec5-44d1-8cc5-1da47a7b8783",
+      "url": "https://jobs.ashbyhq.com/plaid/a063f469-1ec5-44d1-8cc5-1da47a7b8783"
+    },
+    "eeb094c3-da73-411e-8dda-b3f4ee397f97": {
+      "first_seen": 0,
+      "posted": "2026-09-03",
+      "title": "Senior Data Engineer",
+      "job_id": "eeb094c3-da73-411e-8dda-b3f4ee397f97",
+      "url": "https://jobs.ashbyhq.com/plaid/eeb094c3-da73-411e-8dda-b3f4ee397f97"
+    },
+    "c85370cf-7391-4307-9757-42f2ee25b98a": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Senior Data Scientist - Embedded Insights",
+      "job_id": "c85370cf-7391-4307-9757-42f2ee25b98a",
+      "url": "https://jobs.ashbyhq.com/plaid/c85370cf-7391-4307-9757-42f2ee25b98a"
+    },
+    "a1db9566-d51d-495e-9e87-4d57ac307d3c": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Senior Machine Learning Engineer - Embedded Insights",
+      "job_id": "a1db9566-d51d-495e-9e87-4d57ac307d3c",
+      "url": "https://jobs.ashbyhq.com/plaid/a1db9566-d51d-495e-9e87-4d57ac307d3c"
+    },
+    "361c4725-ab72-4895-a3aa-9b642f4927a9": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Staff Data Scientist - Fraud",
+      "job_id": "361c4725-ab72-4895-a3aa-9b642f4927a9",
+      "url": "https://jobs.ashbyhq.com/plaid/361c4725-ab72-4895-a3aa-9b642f4927a9"
+    },
+    "55eacfa6-71e0-42ac-8788-04dc1e5fd694": {
+      "first_seen": 0,
+      "posted": "2026-09-12",
+      "title": "Data Science Manager - Fraud",
+      "job_id": "55eacfa6-71e0-42ac-8788-04dc1e5fd694",
+      "url": "https://jobs.ashbyhq.com/plaid/55eacfa6-71e0-42ac-8788-04dc1e5fd694"
+    },
+    "d2f89c8e-551d-402b-9e81-c42577292d63": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Account Executive - Fraud",
+      "job_id": "d2f89c8e-551d-402b-9e81-c42577292d63",
+      "url": "https://jobs.ashbyhq.com/plaid/d2f89c8e-551d-402b-9e81-c42577292d63"
+    },
+    "e9a9aeab-be90-43f3-b898-63a846cb5777": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Senior Machine Learning Engineer - Fraud",
+      "job_id": "e9a9aeab-be90-43f3-b898-63a846cb5777",
+      "url": "https://jobs.ashbyhq.com/plaid/e9a9aeab-be90-43f3-b898-63a846cb5777"
+    },
+    "5e56c0a6-3caa-4255-8c63-95c29cbc2a32": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Staff Machine Learning Engineer (Research Scientist) - Fraud",
+      "job_id": "5e56c0a6-3caa-4255-8c63-95c29cbc2a32",
+      "url": "https://jobs.ashbyhq.com/plaid/5e56c0a6-3caa-4255-8c63-95c29cbc2a32"
+    },
+    "85cd5d07-9920-45fa-931a-daf8c3558e5b": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Staff Machine Learning Engineer - Fraud",
+      "job_id": "85cd5d07-9920-45fa-931a-daf8c3558e5b",
+      "url": "https://jobs.ashbyhq.com/plaid/85cd5d07-9920-45fa-931a-daf8c3558e5b"
+    },
+    "2482391e-a6c0-433f-9f6d-5221ee296d22": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Product Marketing Manager - Payments",
+      "job_id": "2482391e-a6c0-433f-9f6d-5221ee296d22",
+      "url": "https://jobs.ashbyhq.com/plaid/2482391e-a6c0-433f-9f6d-5221ee296d22"
+    },
+    "39360c45-ad24-4458-b4fe-def71a41c02d": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Staff Software Engineer - Alternative Access",
+      "job_id": "39360c45-ad24-4458-b4fe-def71a41c02d",
+      "url": "https://jobs.ashbyhq.com/plaid/39360c45-ad24-4458-b4fe-def71a41c02d"
+    },
+    "bc64da24-0699-4611-8e62-49ffafe2a3e9": {
+      "first_seen": 0,
+      "posted": "2026-09-19",
+      "title": "AI Security Engineer",
+      "job_id": "bc64da24-0699-4611-8e62-49ffafe2a3e9",
+      "url": "https://jobs.ashbyhq.com/plaid/bc64da24-0699-4611-8e62-49ffafe2a3e9"
+    },
+    "4d2f0d16-863d-46c5-bc86-2780a34eff44": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Senior Financial Analyst, FP&A",
+      "job_id": "4d2f0d16-863d-46c5-bc86-2780a34eff44",
+      "url": "https://jobs.ashbyhq.com/plaid/4d2f0d16-863d-46c5-bc86-2780a34eff44"
+    },
+    "e872aa15-c768-40be-8986-2f1fa2a686f3": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Financial Analyst, Corporate Finance & Strategy",
+      "job_id": "e872aa15-c768-40be-8986-2f1fa2a686f3",
+      "url": "https://jobs.ashbyhq.com/plaid/e872aa15-c768-40be-8986-2f1fa2a686f3"
+    },
+    "a4957047-cdb0-4cfc-86f4-635c8bfcf764": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Technical Sourcer - Data Science/Machine Learning",
+      "job_id": "a4957047-cdb0-4cfc-86f4-635c8bfcf764",
+      "url": "https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764"
+    },
+    "9ca3fb8f-70cc-4a0b-90d3-2918049a2beb": {
+      "first_seen": 0,
+      "posted": "2026-09-25",
+      "title": "Technical Sourcer",
+      "job_id": "9ca3fb8f-70cc-4a0b-90d3-2918049a2beb",
+      "url": "https://jobs.ashbyhq.com/plaid/9ca3fb8f-70cc-4a0b-90d3-2918049a2beb"
+    },
+    "4c4af954-2c70-4a3c-acc2-97c58211f920": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Senior Security Analyst, Security Risk Management",
+      "job_id": "4c4af954-2c70-4a3c-acc2-97c58211f920",
+      "url": "https://jobs.ashbyhq.com/plaid/4c4af954-2c70-4a3c-acc2-97c58211f920"
+    },
+    "d085d50f-c375-4977-84c7-a387023ae42c": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Staff Product Manager - Data Supply Expansion",
+      "job_id": "d085d50f-c375-4977-84c7-a387023ae42c",
+      "url": "https://jobs.ashbyhq.com/plaid/d085d50f-c375-4977-84c7-a387023ae42c"
+    },
+    "cf3f2740-a2ef-4512-8607-2895930680a3": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Commercial Lead, Banking and Wealth",
+      "job_id": "cf3f2740-a2ef-4512-8607-2895930680a3",
+      "url": "https://jobs.ashbyhq.com/plaid/cf3f2740-a2ef-4512-8607-2895930680a3"
+    },
+    "60597a34-79d5-45ac-a0c8-b3340fa88b95": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Product Manager, Privacy & Data Governance",
+      "job_id": "60597a34-79d5-45ac-a0c8-b3340fa88b95",
+      "url": "https://jobs.ashbyhq.com/plaid/60597a34-79d5-45ac-a0c8-b3340fa88b95"
+    },
+    "f1e8a2ca-d4cc-4b00-9548-c73bce9cf069": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Staff Product Manager - AI & Data Foundations",
+      "job_id": "f1e8a2ca-d4cc-4b00-9548-c73bce9cf069",
+      "url": "https://jobs.ashbyhq.com/plaid/f1e8a2ca-d4cc-4b00-9548-c73bce9cf069"
+    },
+    "058c0896-18fb-47a5-8b34-2f1a78623312": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Product Manager - Data Supply Health and Traffic",
+      "job_id": "058c0896-18fb-47a5-8b34-2f1a78623312",
+      "url": "https://jobs.ashbyhq.com/plaid/058c0896-18fb-47a5-8b34-2f1a78623312"
+    },
+    "9de91efe-7adc-4288-87fb-7bd04af36b3b": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Technical Support Engineer",
+      "job_id": "9de91efe-7adc-4288-87fb-7bd04af36b3b",
+      "url": "https://jobs.ashbyhq.com/plaid/9de91efe-7adc-4288-87fb-7bd04af36b3b"
+    },
+    "7afacfa6-14ac-4c37-ab68-461accd29d07": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Integrations Operations Engineer",
+      "job_id": "7afacfa6-14ac-4c37-ab68-461accd29d07",
+      "url": "https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07"
+    },
+    "c7395637-aa6b-43c0-8204-f0381f9b04be": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Executive Operations Leader",
+      "job_id": "c7395637-aa6b-43c0-8204-f0381f9b04be",
+      "url": "https://jobs.ashbyhq.com/plaid/c7395637-aa6b-43c0-8204-f0381f9b04be"
+    },
+    "3c20e5d7-70e7-4f16-9c10-478c095d974a": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Business Development - Data Access",
+      "job_id": "3c20e5d7-70e7-4f16-9c10-478c095d974a",
+      "url": "https://jobs.ashbyhq.com/plaid/3c20e5d7-70e7-4f16-9c10-478c095d974a"
+    },
+    "a342fecf-4607-42bb-9dce-2952cfa6ad33": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Strategic Finance, GTM & Revenue",
+      "job_id": "a342fecf-4607-42bb-9dce-2952cfa6ad33",
+      "url": "https://jobs.ashbyhq.com/plaid/a342fecf-4607-42bb-9dce-2952cfa6ad33"
+    },
+    "6a872dae-0b58-40b0-bdf8-22e18c5d346f": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Named Enterprise Account Executive- Mortgage",
+      "job_id": "6a872dae-0b58-40b0-bdf8-22e18c5d346f",
+      "url": "https://jobs.ashbyhq.com/plaid/6a872dae-0b58-40b0-bdf8-22e18c5d346f"
+    },
+    "dcac16fa-23c3-430b-9317-d2095cc4d4cd": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Product Marketing Manager - Onboarding",
+      "job_id": "dcac16fa-23c3-430b-9317-d2095cc4d4cd",
+      "url": "https://jobs.ashbyhq.com/plaid/dcac16fa-23c3-430b-9317-d2095cc4d4cd"
+    },
+    "fad10f05-0d0e-45d5-9c02-2e4d628f3a16": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Account Executive - The Financial News Network",
+      "job_id": "fad10f05-0d0e-45d5-9c02-2e4d628f3a16",
+      "url": "https://jobs.ashbyhq.com/plaid/fad10f05-0d0e-45d5-9c02-2e4d628f3a16"
+    },
+    "c13f8cf4-4ac7-404b-a8d9-7787dc82a89a": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Technical Account Manager - Enterprise",
+      "job_id": "c13f8cf4-4ac7-404b-a8d9-7787dc82a89a",
+      "url": "https://jobs.ashbyhq.com/plaid/c13f8cf4-4ac7-404b-a8d9-7787dc82a89a"
+    },
+    "865f7c94-9da4-49ac-b490-2f770bd94b1c": {
+      "first_seen": 0,
+      "posted": "2026-10-15",
+      "title": "Senior Product Security Engineer",
+      "job_id": "865f7c94-9da4-49ac-b490-2f770bd94b1c",
+      "url": "https://jobs.ashbyhq.com/plaid/865f7c94-9da4-49ac-b490-2f770bd94b1c"
+    },
+    "133efd08-50bc-45fd-968f-e1f3a3e4e463": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Executive Assistant Team Lead",
+      "job_id": "133efd08-50bc-45fd-968f-e1f3a3e4e463",
+      "url": "https://jobs.ashbyhq.com/plaid/133efd08-50bc-45fd-968f-e1f3a3e4e463"
+    },
+    "8f977054-b828-44be-820e-68807e076d6d": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Sales Engineer - Regulated Industries",
+      "job_id": "8f977054-b828-44be-820e-68807e076d6d",
+      "url": "https://jobs.ashbyhq.com/plaid/8f977054-b828-44be-820e-68807e076d6d"
+    },
+    "5fcafbf0-5dff-4227-b9aa-452c506c757d": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Income Tax Manager",
+      "job_id": "5fcafbf0-5dff-4227-b9aa-452c506c757d",
+      "url": "https://jobs.ashbyhq.com/plaid/5fcafbf0-5dff-4227-b9aa-452c506c757d"
+    },
+    "6466dc3d-8717-4be3-ad86-121ad0e43c04": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Sales Engineer - Public Sector",
+      "job_id": "6466dc3d-8717-4be3-ad86-121ad0e43c04",
+      "url": "https://jobs.ashbyhq.com/plaid/6466dc3d-8717-4be3-ad86-121ad0e43c04"
+    },
+    "784a394d-9b34-46ec-afcc-07ba36c02f9c": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Executive Assistant, Office of the CEO",
+      "job_id": "784a394d-9b34-46ec-afcc-07ba36c02f9c",
+      "url": "https://jobs.ashbyhq.com/plaid/784a394d-9b34-46ec-afcc-07ba36c02f9c"
+    },
+    "229eb28e-a8ab-41a9-97ca-b59c77793d65": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Engineering Manager - Consumer",
+      "job_id": "229eb28e-a8ab-41a9-97ca-b59c77793d65",
+      "url": "https://jobs.ashbyhq.com/plaid/229eb28e-a8ab-41a9-97ca-b59c77793d65"
+    },
+    "19f01e49-1284-42a7-88e2-c6d60a3c531e": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sales Engineer - Enterprise",
+      "job_id": "19f01e49-1284-42a7-88e2-c6d60a3c531e",
+      "url": "https://jobs.ashbyhq.com/plaid/19f01e49-1284-42a7-88e2-c6d60a3c531e"
+    },
+    "4ade9d79-433a-4098-ab23-88ace9dfb668": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Fraud Product Marketing Lead",
+      "job_id": "4ade9d79-433a-4098-ab23-88ace9dfb668",
+      "url": "https://jobs.ashbyhq.com/plaid/4ade9d79-433a-4098-ab23-88ace9dfb668"
+    },
+    "5b5ff8c1-f0c2-41b6-958a-dad63a71d784": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Product Marketing Manager - Credit",
+      "job_id": "5b5ff8c1-f0c2-41b6-958a-dad63a71d784",
+      "url": "https://jobs.ashbyhq.com/plaid/5b5ff8c1-f0c2-41b6-958a-dad63a71d784"
+    },
+    "3a15bd9d-e44c-4f88-bdbe-3f75d9053002": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Economist, Macro & Economic Insights",
+      "job_id": "3a15bd9d-e44c-4f88-bdbe-3f75d9053002",
+      "url": "https://jobs.ashbyhq.com/plaid/3a15bd9d-e44c-4f88-bdbe-3f75d9053002"
+    },
+    "a6324085-a7f8-4acd-9e36-a330a6249c4d": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Senior Infrastructure Engineer - Network Infrastructure",
+      "job_id": "a6324085-a7f8-4acd-9e36-a330a6249c4d",
+      "url": "https://jobs.ashbyhq.com/plaid/a6324085-a7f8-4acd-9e36-a330a6249c4d"
+    },
+    "59a9c229-3600-441e-9a21-9e8204de68de": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "(Contract) GTM Recruiter",
+      "job_id": "59a9c229-3600-441e-9a21-9e8204de68de",
+      "url": "https://jobs.ashbyhq.com/plaid/59a9c229-3600-441e-9a21-9e8204de68de"
+    },
+    "8d8378cf-edf2-4c86-afcc-49df91ece2e4": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Machine Learning Engineer - Income Insights",
+      "job_id": "8d8378cf-edf2-4c86-afcc-49df91ece2e4",
+      "url": "https://jobs.ashbyhq.com/plaid/8d8378cf-edf2-4c86-afcc-49df91ece2e4"
+    },
+    "c38d85e9-4608-4615-a65b-baac1b80f871": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "People Operations Manager",
+      "job_id": "c38d85e9-4608-4615-a65b-baac1b80f871",
+      "url": "https://jobs.ashbyhq.com/plaid/c38d85e9-4608-4615-a65b-baac1b80f871"
+    },
+    "ab20fc18-c64f-4c04-9471-c5ed74828e8d": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "(Contract) Recruiter",
+      "job_id": "ab20fc18-c64f-4c04-9471-c5ed74828e8d",
+      "url": "https://jobs.ashbyhq.com/plaid/ab20fc18-c64f-4c04-9471-c5ed74828e8d"
+    },
+    "fe9fab1a-5d42-455d-88d3-908214291927": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Executive Assistant, CTO & EA Manager",
+      "job_id": "fe9fab1a-5d42-455d-88d3-908214291927",
+      "url": "https://jobs.ashbyhq.com/plaid/fe9fab1a-5d42-455d-88d3-908214291927"
+    },
+    "43e5792e-272d-4f6f-8f88-7ae1c30c4bcf": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "GTM Recruiter",
+      "job_id": "43e5792e-272d-4f6f-8f88-7ae1c30c4bcf",
+      "url": "https://jobs.ashbyhq.com/plaid/43e5792e-272d-4f6f-8f88-7ae1c30c4bcf"
+    },
+    "7c712529-b9dd-4208-8030-46d7cac383a6": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Commercial Counsel",
+      "job_id": "7c712529-b9dd-4208-8030-46d7cac383a6",
+      "url": "https://jobs.ashbyhq.com/plaid/7c712529-b9dd-4208-8030-46d7cac383a6"
+    },
+    "d2a86680-506f-4388-8c48-c817e8872730": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Workplace Operations Manager",
+      "job_id": "d2a86680-506f-4388-8c48-c817e8872730",
+      "url": "https://jobs.ashbyhq.com/plaid/d2a86680-506f-4388-8c48-c817e8872730"
+    },
+    "c6d60c71-94f6-4083-a7ab-48a6b8e77f05": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Experienced Engineering Manager, Payments",
+      "job_id": "c6d60c71-94f6-4083-a7ab-48a6b8e77f05",
+      "url": "https://jobs.ashbyhq.com/plaid/c6d60c71-94f6-4083-a7ab-48a6b8e77f05"
+    },
+    "39168403-8a4d-47eb-b601-67f7f84a7439": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Product Manager - Agent Trust",
+      "job_id": "39168403-8a4d-47eb-b601-67f7f84a7439",
+      "url": "https://jobs.ashbyhq.com/plaid/39168403-8a4d-47eb-b601-67f7f84a7439"
+    },
+    "b5060d3e-7714-4f71-8141-b3956ef3af57": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Staff Product Manager - Agent Trust",
+      "job_id": "b5060d3e-7714-4f71-8141-b3956ef3af57",
+      "url": "https://jobs.ashbyhq.com/plaid/b5060d3e-7714-4f71-8141-b3956ef3af57"
+    },
+    "62ae216d-86c8-42ea-8590-0c0b7e68c464": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Sales Engineer - Banking and Wealth",
+      "job_id": "62ae216d-86c8-42ea-8590-0c0b7e68c464",
+      "url": "https://jobs.ashbyhq.com/plaid/62ae216d-86c8-42ea-8590-0c0b7e68c464"
+    },
+    "77571da7-404a-49dc-9f98-b9b24df1dba2": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Manager, Machine Learning Engineer - Credit",
+      "job_id": "77571da7-404a-49dc-9f98-b9b24df1dba2",
+      "url": "https://jobs.ashbyhq.com/plaid/77571da7-404a-49dc-9f98-b9b24df1dba2"
+    },
+    "130486d3-15c8-4a9f-8dc6-41850b77c24c": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Senior Brand Designer, Systems",
+      "job_id": "130486d3-15c8-4a9f-8dc6-41850b77c24c",
+      "url": "https://jobs.ashbyhq.com/plaid/130486d3-15c8-4a9f-8dc6-41850b77c24c"
+    },
+    "bd39ffbf-8722-440f-a4aa-4aefc8049b97": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Product Manager - Account Verification",
+      "job_id": "bd39ffbf-8722-440f-a4aa-4aefc8049b97",
+      "url": "https://jobs.ashbyhq.com/plaid/bd39ffbf-8722-440f-a4aa-4aefc8049b97"
+    },
+    "cbcbf629-9386-4a05-898f-2b26bca33c1d": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Account Executive - Banking and Wealth, Territory Accounts",
+      "job_id": "cbcbf629-9386-4a05-898f-2b26bca33c1d",
+      "url": "https://jobs.ashbyhq.com/plaid/cbcbf629-9386-4a05-898f-2b26bca33c1d"
+    },
+    "8315280a-2498-4b41-9b98-621a61c1f4dc": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Staff Software Engineer - Device Fingerprinting",
+      "job_id": "8315280a-2498-4b41-9b98-621a61c1f4dc",
+      "url": "https://jobs.ashbyhq.com/plaid/8315280a-2498-4b41-9b98-621a61c1f4dc"
+    },
+    "61b376cf-3449-48d3-b85d-38c139f94b4a": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Lifecycle Marketing Specialist",
+      "job_id": "61b376cf-3449-48d3-b85d-38c139f94b4a",
+      "url": "https://jobs.ashbyhq.com/plaid/61b376cf-3449-48d3-b85d-38c139f94b4a"
+    },
+    "bedae333-aa7f-4bf8-9d20-59fa3ba699b8": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Implementation Specialist - Enterprise",
+      "job_id": "bedae333-aa7f-4bf8-9d20-59fa3ba699b8",
+      "url": "https://jobs.ashbyhq.com/plaid/bedae333-aa7f-4bf8-9d20-59fa3ba699b8"
+    },
+    "2602117d-bfcc-407a-ae28-ea3a7c7aa216": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Fraud Intelligence Analyst",
+      "job_id": "2602117d-bfcc-407a-ae28-ea3a7c7aa216",
+      "url": "https://jobs.ashbyhq.com/plaid/2602117d-bfcc-407a-ae28-ea3a7c7aa216"
+    },
+    "5ce31754-38f3-4c77-9120-766c3daae6bb": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Virtual Event Manager",
+      "job_id": "5ce31754-38f3-4c77-9120-766c3daae6bb",
+      "url": "https://jobs.ashbyhq.com/plaid/5ce31754-38f3-4c77-9120-766c3daae6bb"
+    },
+    "b5b792fb-3d27-4c23-8a09-e13518a21640": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Lifecycle Marketing Manager, Consumer",
+      "job_id": "b5b792fb-3d27-4c23-8a09-e13518a21640",
+      "url": "https://jobs.ashbyhq.com/plaid/b5b792fb-3d27-4c23-8a09-e13518a21640"
+    },
+    "5ce95dc1-c7a4-47ed-8f33-5b3ad50bbc90": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Strategic Partner Manager, Banking and Wealth",
+      "job_id": "5ce95dc1-c7a4-47ed-8f33-5b3ad50bbc90",
+      "url": "https://jobs.ashbyhq.com/plaid/5ce95dc1-c7a4-47ed-8f33-5b3ad50bbc90"
+    },
+    "809788ad-2422-4854-8ea5-134519953403": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Enterprise Account Management Leader",
+      "job_id": "809788ad-2422-4854-8ea5-134519953403",
+      "url": "https://jobs.ashbyhq.com/plaid/809788ad-2422-4854-8ea5-134519953403"
+    },
+    "aede5b88-a25a-4d43-b867-4e7d50f5a7e2": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Technical Recruiter - Specialized Eng",
+      "job_id": "aede5b88-a25a-4d43-b867-4e7d50f5a7e2",
+      "url": "https://jobs.ashbyhq.com/plaid/aede5b88-a25a-4d43-b867-4e7d50f5a7e2"
+    },
+    "f32b0212-1da8-47f4-ae5a-7a66404d822c": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Account Executive Manager - Credit",
+      "job_id": "f32b0212-1da8-47f4-ae5a-7a66404d822c",
+      "url": "https://jobs.ashbyhq.com/plaid/f32b0212-1da8-47f4-ae5a-7a66404d822c"
+    },
+    "c8c9f90e-1a7d-4efc-930d-c0f716523bad": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Tech Lead Software Engineer, Unified Link",
+      "job_id": "c8c9f90e-1a7d-4efc-930d-c0f716523bad",
+      "url": "https://jobs.ashbyhq.com/plaid/c8c9f90e-1a7d-4efc-930d-c0f716523bad"
+    },
+    "9d0d825c-08be-4460-82f1-ef464029d588": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Staff Software Engineer - KYA & Agent Intelligence",
+      "job_id": "9d0d825c-08be-4460-82f1-ef464029d588",
+      "url": "https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588"
+    },
+    "c9e63b56-5382-4438-ad2d-1b1ccd29c57a": {
+      "first_seen": 0,
+      "posted": "2026-08-22",
+      "title": "Engineering Manager - Supply & Traffic",
+      "job_id": "c9e63b56-5382-4438-ad2d-1b1ccd29c57a",
+      "url": "https://jobs.ashbyhq.com/plaid/c9e63b56-5382-4438-ad2d-1b1ccd29c57a"
+    },
+    "8c1ba507-66f2-40ce-808c-9bf1c4c78fd4": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Territory Account Executive - Fintech",
+      "job_id": "8c1ba507-66f2-40ce-808c-9bf1c4c78fd4",
+      "url": "https://jobs.ashbyhq.com/plaid/8c1ba507-66f2-40ce-808c-9bf1c4c78fd4"
+    },
+    "e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Engineering Manager - Experience",
+      "job_id": "e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc",
+      "url": "https://jobs.ashbyhq.com/plaid/e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc"
+    },
+    "c00ba3d9-6394-4225-bc8d-73d582074c16": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Named Enterprise Account Executive, Gaming",
+      "job_id": "c00ba3d9-6394-4225-bc8d-73d582074c16",
+      "url": "https://jobs.ashbyhq.com/plaid/c00ba3d9-6394-4225-bc8d-73d582074c16"
+    },
+    "74e02aa0-abad-46e5-9280-53f0a3d82335": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Named Enterprise Account Executive, Marketplaces",
+      "job_id": "74e02aa0-abad-46e5-9280-53f0a3d82335",
+      "url": "https://jobs.ashbyhq.com/plaid/74e02aa0-abad-46e5-9280-53f0a3d82335"
+    },
+    "1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Site Reliability Engineer",
+      "job_id": "1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9",
+      "url": "https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9"
+    },
+    "c169026e-3f8c-4d9e-a2cd-55f52eddca9b": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Data Scientist - ML Forecasting",
+      "job_id": "c169026e-3f8c-4d9e-a2cd-55f52eddca9b",
+      "url": "https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b"
+    },
+    "9d0ec2aa-bed2-4575-9e5d-27d9f36f81af": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Support Specialist",
+      "job_id": "9d0ec2aa-bed2-4575-9e5d-27d9f36f81af",
+      "url": "https://jobs.ashbyhq.com/plaid/9d0ec2aa-bed2-4575-9e5d-27d9f36f81af"
+    },
+    "fe58a130-5893-48fe-9557-663e0753f6a7": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Data Engineer",
+      "job_id": "fe58a130-5893-48fe-9557-663e0753f6a7",
+      "url": "https://jobs.ashbyhq.com/plaid/fe58a130-5893-48fe-9557-663e0753f6a7"
+    },
+    "4ecc8b0c-1e2c-4d25-90ac-5d3a516af078": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Engineering Manager - Account Verification",
+      "job_id": "4ecc8b0c-1e2c-4d25-90ac-5d3a516af078",
+      "url": "https://jobs.ashbyhq.com/plaid/4ecc8b0c-1e2c-4d25-90ac-5d3a516af078"
+    }
+  }
+}

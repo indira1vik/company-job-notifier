@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "smartrent"
+  },
+  "jobs": {
+    "6178917004": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Access Control Manager",
+      "job_id": "6178917004",
+      "url": "https://job-boards.greenhouse.io/smartrent/jobs/6178917004"
+    },
+    "6262712004": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Client Project Manager II",
+      "job_id": "6262712004",
+      "url": "https://job-boards.greenhouse.io/smartrent/jobs/6262712004"
+    },
+    "6250702004": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Data Engineer",
+      "job_id": "6250702004",
+      "url": "https://job-boards.greenhouse.io/smartrent/jobs/6250702004"
+    },
+    "6251130004": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Lead Data Scientist",
+      "job_id": "6251130004",
+      "url": "https://job-boards.greenhouse.io/smartrent/jobs/6251130004"
+    },
+    "6192943004": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Senior Software Engineer",
+      "job_id": "6192943004",
+      "url": "https://job-boards.greenhouse.io/smartrent/jobs/6192943004"
+    }
+  }
+}

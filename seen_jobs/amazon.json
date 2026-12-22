@@ -5632,13 +5632,6 @@
       "job_id": "10599912",
       "url": "https://www.amazon.jobs/en/jobs/10599912/software-engineer-i-commerce"
     },
-    "10604851": {
-      "first_seen": 0,
-      "posted": "November 17, 2026",
-      "title": "Research Scientist, Special Projects",
-      "job_id": "10604851",
-      "url": "https://www.amazon.jobs/en/jobs/10604851/research-scientist-special-projects"
-    },
     "10599200": {
       "first_seen": 0,
       "posted": "November 6, 2026",
@@ -69542,13 +69535,6 @@
       "job_id": "10593877",
       "url": "https://www.amazon.jobs/en/jobs/10593877/data-center-manager"
     },
-    "10593750": {
-      "first_seen": 1797843840.318127,
-      "posted": "2026-12-21",
-      "title": "Finance Manager, Alexa 1P and Alexa Home Finance",
-      "job_id": "10593750",
-      "url": "https://www.amazon.jobs/en/jobs/10593750/finance-manager-alexa-1p-and-alexa-home-finance"
-    },
     "10591374": {
       "first_seen": 1797843840.3181279,
       "posted": "2026-12-21",
@@ -73860,6 +73846,34 @@
       "title": "Software Development Engineer II, PowerGrid",
       "job_id": "10634677",
       "url": "https://www.amazon.jobs/en/jobs/10634677/software-development-engineer-ii-powergrid"
+    },
+    "10634915": {
+      "first_seen": 1797901327.6767995,
+      "posted": "2026-12-22",
+      "title": "Design Change Manager, Design Center Engineering",
+      "job_id": "10634915",
+      "url": "https://www.amazon.jobs/en/jobs/10634915/design-change-manager-design-center-engineering"
+    },
+    "10634904": {
+      "first_seen": 1797901327.6768017,
+      "posted": "2026-12-22",
+      "title": "Mission Operations Engineer I, Amazon Leo Government",
+      "job_id": "10634904",
+      "url": "https://www.amazon.jobs/en/jobs/10634904/mission-operations-engineer-i-amazon-leo-government"
+    },
+    "10634284": {
+      "first_seen": 1797901327.6768029,
+      "posted": "2026-12-22",
+      "title": "Learning Experience Designer",
+      "job_id": "10634284",
+      "url": "https://www.amazon.jobs/en/jobs/10634284/learning-experience-designer"
+    },
+    "10633780": {
+      "first_seen": 1797901327.6768043,
+      "posted": "2026-12-22",
+      "title": "Hardware Development Engineer II",
+      "job_id": "10633780",
+      "url": "https://www.amazon.jobs/en/jobs/10633780/hardware-development-engineer-ii"
     }
   }
 }

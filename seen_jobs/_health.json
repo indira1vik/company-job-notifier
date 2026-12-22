@@ -1,6 +1,6 @@
 {
   "adobe": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   },
   "amd": {
@@ -16,7 +16,7 @@
     "status": "broken"
   },
   "intel": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   },
   "nvidia": {
@@ -26,15 +26,15 @@
     "status": "broken"
   },
   "paloalto": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   },
   "redhat": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   },
   "yahoo": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   }
 }

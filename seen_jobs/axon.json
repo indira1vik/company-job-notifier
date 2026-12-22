@@ -1,0 +1,757 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "axon"
+  },
+  "jobs": {
+    "7711953003": {
+      "first_seen": 0,
+      "posted": "2026-05-13",
+      "title": "CAD and Fabrication Specialist",
+      "job_id": "7711953003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7711953003"
+    },
+    "8223702003": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Director, Mechanical Engineering",
+      "job_id": "8223702003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8223702003"
+    },
+    "8210649003": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Electrical Engineer II, RF Test Engineer",
+      "job_id": "8210649003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8210649003"
+    },
+    "7576921003": {
+      "first_seen": 0,
+      "posted": "2026-07-09",
+      "title": "Electrical Engineer II, TASER",
+      "job_id": "7576921003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7576921003"
+    },
+    "7985918003": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Electrical Engineer II, Video Products, Sustaining",
+      "job_id": "7985918003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7985918003"
+    },
+    "8102212003": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "IT Support Technician III",
+      "job_id": "8102212003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8102212003"
+    },
+    "8222390003": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "IT Support Technician V",
+      "job_id": "8222390003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8222390003"
+    },
+    "8225512003": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Marketing Data & Insights Lead",
+      "job_id": "8225512003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8225512003"
+    },
+    "8196965003": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Mechanical Design Engineer I (Hybrid)",
+      "job_id": "8196965003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8196965003"
+    },
+    "8228522003": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Mechanical Design Engineer II",
+      "job_id": "8228522003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8228522003"
+    },
+    "8196947003": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Mechanical Design Engineer II (Hybrid)",
+      "job_id": "8196947003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8196947003"
+    },
+    "7624194003": {
+      "first_seen": 0,
+      "posted": "2026-05-27",
+      "title": "Mechanical Engineer II",
+      "job_id": "7624194003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7624194003"
+    },
+    "8233112003": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Mechanical Engineer II (Onsite)",
+      "job_id": "8233112003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8233112003"
+    },
+    "7577003003": {
+      "first_seen": 0,
+      "posted": "2026-03-10",
+      "title": "Principal Machine Learning Engineer",
+      "job_id": "7577003003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7577003003"
+    },
+    "7482008003": {
+      "first_seen": 0,
+      "posted": "2025-09-30",
+      "title": "Principal Product Manager, Hardware",
+      "job_id": "7482008003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7482008003"
+    },
+    "7485942003": {
+      "first_seen": 0,
+      "posted": "2025-10-02",
+      "title": "Principal Product Manager, Software",
+      "job_id": "7485942003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7485942003"
+    },
+    "7485956003": {
+      "first_seen": 0,
+      "posted": "2025-10-02",
+      "title": "Principal Product Manager, Software",
+      "job_id": "7485956003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7485956003"
+    },
+    "7482032003": {
+      "first_seen": 0,
+      "posted": "2025-09-30",
+      "title": "Principal Product Manager, Software",
+      "job_id": "7482032003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7482032003"
+    },
+    "7821001003": {
+      "first_seen": 0,
+      "posted": "2026-08-13",
+      "title": "Principal Security Operations Engineer",
+      "job_id": "7821001003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7821001003"
+    },
+    "8036118003": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Principal Technical Program Management",
+      "job_id": "8036118003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8036118003"
+    },
+    "7870276003": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Principal Wireless Systems Architect, Radio Frequency (RF) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "7870276003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7870276003"
+    },
+    "7930341003": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Principal Wireless Systems Architect, Radio Frequency (RF) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "7930341003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7930341003"
+    },
+    "8232186003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Principal Wireless Systems Architect, Radio Frequency (RF) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232186003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232186003"
+    },
+    "8232183003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Principal Wireless Systems Architect, Radio Frequency (RF) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232183003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232183003"
+    },
+    "7930893003": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Principal Wireless Systems Architect, Radio Frequency (RF) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "7930893003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7930893003"
+    },
+    "8232191003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Principal Wireless Systems Architect, Radio Frequency (RF) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232191003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232191003"
+    },
+    "7930339003": {
+      "first_seen": 0,
+      "posted": "2026-08-21",
+      "title": "Principal Wireless Systems Architect, Radio Frequency (RF) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "7930339003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7930339003"
+    },
+    "7686507003": {
+      "first_seen": 0,
+      "posted": "2026-04-01",
+      "title": "Product Manager II, Software",
+      "job_id": "7686507003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7686507003"
+    },
+    "7764155003": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Product Operations Manager II, GTM Strategy",
+      "job_id": "7764155003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7764155003"
+    },
+    "7761541003": {
+      "first_seen": 0,
+      "posted": "2026-06-11",
+      "title": "Senior Computer Vision and Machine Learning Research Scientist",
+      "job_id": "7761541003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7761541003"
+    },
+    "7902827003": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Senior Data Scientist - Product Intelligence Analytics",
+      "job_id": "7902827003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7902827003"
+    },
+    "7998391003": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Senior Director, Product Management (Hardware), Axon 911",
+      "job_id": "7998391003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7998391003"
+    },
+    "7823205003": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Senior Electrical Engineer II, Robotics",
+      "job_id": "7823205003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7823205003"
+    },
+    "7624135003": {
+      "first_seen": 0,
+      "posted": "2026-05-13",
+      "title": "Senior Electrical Engineer II, Video",
+      "job_id": "7624135003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7624135003"
+    },
+    "8232216003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF Schematic and Circuit Board Design | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232216003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232216003"
+    },
+    "8232211003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF Schematic and Circuit Board Design | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232211003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232211003"
+    },
+    "8232207003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF Schematic and Circuit Board Design | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232207003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232207003"
+    },
+    "8232197003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF Schematic and Circuit Board Design | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232197003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232197003"
+    },
+    "8232212003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF Schematic and Circuit Board Design | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232212003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232212003"
+    },
+    "8232214003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF Schematic and Circuit Board Design | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232214003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232214003"
+    },
+    "8232215003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF Schematic and Circuit Board Design | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232215003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232215003"
+    },
+    "8232190003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232190003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232190003"
+    },
+    "8232193003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232193003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232193003"
+    },
+    "8232189003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232189003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232189003"
+    },
+    "8232192003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232192003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232192003"
+    },
+    "8232000003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232000003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232000003"
+    },
+    "8232188003": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Electrical Engineer, RF & Wireless Hardware (Chip-Down Design) | Remote-Eligible or Relocation Assistance Provided",
+      "job_id": "8232188003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8232188003"
+    },
+    "7861094003": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Senior Embedded Engineer, Axon 911 (Relocation Assistance Available)",
+      "job_id": "7861094003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7861094003"
+    },
+    "8009906003": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Senior Firmware Engineer I - Batteries",
+      "job_id": "8009906003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8009906003"
+    },
+    "7981676003": {
+      "first_seen": 0,
+      "posted": "2026-08-31",
+      "title": "Senior FPGA & Firmware Engineer - SDR",
+      "job_id": "7981676003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7981676003"
+    },
+    "7902820003": {
+      "first_seen": 0,
+      "posted": "2026-08-31",
+      "title": "Senior FPGA & Firmware Engineer - SDR",
+      "job_id": "7902820003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7902820003"
+    },
+    "7600731003": {
+      "first_seen": 0,
+      "posted": "2026-10-01",
+      "title": "Senior Hardware Systems Engineer \u2013 Counter-UAS (Onsite)",
+      "job_id": "7600731003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7600731003"
+    },
+    "7888103003": {
+      "first_seen": 0,
+      "posted": "2026-08-17",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "7888103003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7888103003"
+    },
+    "7658523003": {
+      "first_seen": 0,
+      "posted": "2026-03-09",
+      "title": "Senior Manager,  Electrical Engineering",
+      "job_id": "7658523003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7658523003"
+    },
+    "8196956003": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Senior Mechanical Design Engineer I (Hybrid)",
+      "job_id": "8196956003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8196956003"
+    },
+    "7576917003": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Mechanical Design Engineer II",
+      "job_id": "7576917003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7576917003"
+    },
+    "7576897003": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Mechanical Engineer II",
+      "job_id": "7576897003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7576897003"
+    },
+    "7624153003": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Mechanical Engineer II",
+      "job_id": "7624153003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7624153003"
+    },
+    "7576614003": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Mechanical Engineer II",
+      "job_id": "7576614003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7576614003"
+    },
+    "8010068003": {
+      "first_seen": 0,
+      "posted": "2026-09-30",
+      "title": "Senior Mechanical Engineer II",
+      "job_id": "8010068003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8010068003"
+    },
+    "8228519003": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Mechanical Engineer - Sustaining Products",
+      "job_id": "8228519003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8228519003"
+    },
+    "7504120003": {
+      "first_seen": 0,
+      "posted": "2025-10-23",
+      "title": "Senior Platform Software Engineer, Axon 911",
+      "job_id": "7504120003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7504120003"
+    },
+    "8082307003": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Senior Product Builder, Field Experience and GTM, Fusus",
+      "job_id": "8082307003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8082307003"
+    },
+    "7577011003": {
+      "first_seen": 0,
+      "posted": "2026-06-11",
+      "title": "Senior Product Manager, Defeat | Dedrone by Axon",
+      "job_id": "7577011003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7577011003"
+    },
+    "7481986003": {
+      "first_seen": 0,
+      "posted": "2025-09-30",
+      "title": "Senior Product Manager, Hardware",
+      "job_id": "7481986003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7481986003"
+    },
+    "8105274003": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Senior Product Manager I, Axon 911",
+      "job_id": "8105274003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8105274003"
+    },
+    "8105272003": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Senior Product Manager II, Axon 911",
+      "job_id": "8105272003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8105272003"
+    },
+    "8031620003": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Senior Product Manager, Integrations & Solutions | Dedrone by Axon",
+      "job_id": "8031620003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8031620003"
+    },
+    "7481975003": {
+      "first_seen": 0,
+      "posted": "2025-09-30",
+      "title": "Senior Product Manager, Software",
+      "job_id": "7481975003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7481975003"
+    },
+    "7486970003": {
+      "first_seen": 0,
+      "posted": "2025-10-03",
+      "title": "Senior Product Manager, Software",
+      "job_id": "7486970003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7486970003"
+    },
+    "7486973003": {
+      "first_seen": 0,
+      "posted": "2025-10-03",
+      "title": "Senior Product Manager, Software",
+      "job_id": "7486973003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7486973003"
+    },
+    "8031615003": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Senior Product Manager, Software | Dedrone by Axon",
+      "job_id": "8031615003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8031615003"
+    },
+    "8038248003": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Product Manager, TASER Fleet",
+      "job_id": "8038248003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8038248003"
+    },
+    "8201515003": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Senior QA Engineer, Axon 911",
+      "job_id": "8201515003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8201515003"
+    },
+    "7816771003": {
+      "first_seen": 0,
+      "posted": "2026-09-08",
+      "title": "Senior RF Hardware Design Engineer",
+      "job_id": "7816771003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7816771003"
+    },
+    "7728075003": {
+      "first_seen": 0,
+      "posted": "2026-06-25",
+      "title": "Senior Site Reliability Engineer I",
+      "job_id": "7728075003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7728075003"
+    },
+    "7798749003": {
+      "first_seen": 0,
+      "posted": "2026-07-08",
+      "title": "Senior Site Reliability Engineer I",
+      "job_id": "7798749003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7798749003"
+    },
+    "7700624003": {
+      "first_seen": 0,
+      "posted": "2026-04-17",
+      "title": "Senior Software Embedded Engineer",
+      "job_id": "7700624003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7700624003"
+    },
+    "7499970003": {
+      "first_seen": 0,
+      "posted": "2025-10-22",
+      "title": "Senior Software Engineer, Axon 911",
+      "job_id": "7499970003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7499970003"
+    },
+    "8163121003": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Senior Software Engineer, Axon 911 (Relocation Assistance Available)",
+      "job_id": "8163121003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8163121003"
+    },
+    "8076931003": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Senior Software Engineer, Axon AI",
+      "job_id": "8076931003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8076931003"
+    },
+    "7704335003": {
+      "first_seen": 0,
+      "posted": "2026-06-24",
+      "title": "Senior Software Engineer I",
+      "job_id": "7704335003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7704335003"
+    },
+    "7766519003": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Senior Software Engineer II",
+      "job_id": "7766519003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7766519003"
+    },
+    "7984524003": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Staff Software Engineer, Networking",
+      "job_id": "7984524003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7984524003"
+    },
+    "7624137003": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Systems Engineer",
+      "job_id": "7624137003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7624137003"
+    },
+    "7865792003": {
+      "first_seen": 0,
+      "posted": "2026-08-13",
+      "title": "Senior Technical Program Manager II",
+      "job_id": "7865792003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7865792003"
+    },
+    "7612070003": {
+      "first_seen": 0,
+      "posted": "2026-04-14",
+      "title": "Site Reliability Engineer II",
+      "job_id": "7612070003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7612070003"
+    },
+    "7804565003": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Software Engineering Manager, Forward Deployed Engineering",
+      "job_id": "7804565003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7804565003"
+    },
+    "6308656003": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Sr Director, Software Engineering - Core Infrastructure",
+      "job_id": "6308656003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/6308656003"
+    },
+    "7674607003": {
+      "first_seen": 0,
+      "posted": "2026-03-23",
+      "title": "Sr Electrical Engineer I",
+      "job_id": "7674607003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7674607003"
+    },
+    "7788918003": {
+      "first_seen": 0,
+      "posted": "2026-06-29",
+      "title": "Sr Machine Learning Engineer II",
+      "job_id": "7788918003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7788918003"
+    },
+    "7720052003": {
+      "first_seen": 0,
+      "posted": "2026-04-29",
+      "title": "Sr Mechanical Design Engineer II",
+      "job_id": "7720052003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7720052003"
+    },
+    "8036139003": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Sr. Principal Technical Program Manager",
+      "job_id": "8036139003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8036139003"
+    },
+    "7577007003": {
+      "first_seen": 0,
+      "posted": "2026-02-03",
+      "title": "Sr. Product Manager II, Computer Vision & Tracking",
+      "job_id": "7577007003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7577007003"
+    },
+    "8183795003": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr Product Manager II - Hardware Peripherals",
+      "job_id": "8183795003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8183795003"
+    },
+    "7995994003": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "Sr. Product Operations Manager I - VR International",
+      "job_id": "7995994003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7995994003"
+    },
+    "8204571003": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Sr Software Engineer I, Forward Deployed Engineering",
+      "job_id": "8204571003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8204571003"
+    },
+    "8199185003": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Sr. Software Engineer II",
+      "job_id": "8199185003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8199185003"
+    },
+    "6576640003": {
+      "first_seen": 0,
+      "posted": "2025-05-15",
+      "title": "Staff Embedded Application Software Engineer",
+      "job_id": "6576640003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/6576640003"
+    },
+    "6308703003": {
+      "first_seen": 0,
+      "posted": "2025-07-28",
+      "title": "Staff/Principal Full Stack Software Engineer",
+      "job_id": "6308703003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/6308703003"
+    },
+    "6664111003": {
+      "first_seen": 0,
+      "posted": "2025-07-28",
+      "title": "Staff/Principal Full Stack Software Engineer",
+      "job_id": "6664111003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/6664111003"
+    },
+    "8221356003": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Staff Site Reliability Engineer",
+      "job_id": "8221356003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8221356003"
+    },
+    "8009627003": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Staff Site Reliability Engineer",
+      "job_id": "8009627003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8009627003"
+    },
+    "8222715003": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Staff Site Reliability Engineer",
+      "job_id": "8222715003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8222715003"
+    },
+    "6672318003": {
+      "first_seen": 0,
+      "posted": "2025-08-18",
+      "title": "Staff Software Engineer, Justice & Corrections",
+      "job_id": "6672318003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/6672318003"
+    },
+    "7577042003": {
+      "first_seen": 0,
+      "posted": "2026-08-07",
+      "title": "System Test Engineer II",
+      "job_id": "7577042003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/7577042003"
+    },
+    "8040053003": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Unity Developer - Internal Tools",
+      "job_id": "8040053003",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/8040053003"
+    }
+  }
+}

@@ -1,0 +1,1394 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "target"
+  },
+  "jobs": {
+    "R0000484193": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Manager, Risk & Controls",
+      "job_id": "R0000484193",
+      "url": "https://corporate.target.com/jobs/w41/93/manager,-risk-controls"
+    },
+    "R0000484107": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Trend Designer, Home",
+      "job_id": "R0000484107",
+      "url": "https://corporate.target.com/jobs/w41/07/trend-designer,-home"
+    },
+    "R0000484187": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Sr Manager Risk & Controls",
+      "job_id": "R0000484187",
+      "url": "https://corporate.target.com/jobs/w41/87/sr-manager-risk-controls"
+    },
+    "R0000484197": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Sr. Inventory Analyst Home Care (Minneapolis)",
+      "job_id": "R0000484197",
+      "url": "https://corporate.target.com/jobs/w41/97/sr-inventory-analyst-home-care-minneapolis"
+    },
+    "R0000484194": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Sr. Inventory Analyst Pets (Minneapolis)",
+      "job_id": "R0000484194",
+      "url": "https://corporate.target.com/jobs/w41/94/sr-inventory-analyst-pets-minneapolis"
+    },
+    "R0000479134": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Lead Business Partner Site Merch Enablement, Lower Funnel & Refresh",
+      "job_id": "R0000479134",
+      "url": "https://corporate.target.com/jobs/w91/34/lead-business-partner-site-merch-enablement,-lower-funnel-refresh"
+    },
+    "R0000483538": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Senior Designer, Universal Thread (Wovens)",
+      "job_id": "R0000483538",
+      "url": "https://corporate.target.com/jobs/w35/38/senior-designer,-universal-thread-wovens"
+    },
+    "R0000454084": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Lead Full Stack Engineer - AI Platform Team",
+      "job_id": "R0000454084",
+      "url": "https://corporate.target.com/jobs/w40/84/lead-full-stack-engineer-ai-platform-team"
+    },
+    "R0000448660": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Lead Engineer - Cloud Security (Remote Eligible)",
+      "job_id": "R0000448660",
+      "url": "https://corporate.target.com/jobs/w86/60/lead-engineer-cloud-security-cloud-security-platform-cspm-remote-eligible"
+    },
+    "R0000480014": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Sr Engineer - Enterprise Cart & Checkout",
+      "job_id": "R0000480014",
+      "url": "https://corporate.target.com/jobs/w00/14/sr-engineer-enterprise-cart-checkout"
+    },
+    "R0000484108": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Principal Product Manager - Warehouse Systems (Remote Eligible)",
+      "job_id": "R0000484108",
+      "url": "https://corporate.target.com/jobs/w41/08/principal-product-manager-warehouse-systems-remote-eligible"
+    },
+    "R0000483943": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Sr. Buyer, Gift Card",
+      "job_id": "R0000483943",
+      "url": "https://corporate.target.com/jobs/w39/43/sr-buyer,-gift-card"
+    },
+    "R0000445031": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Principal Security Engineer \u2013 Business Information Security Office (BISO) (Remote Eligible)",
+      "job_id": "R0000445031",
+      "url": "https://corporate.target.com/jobs/w50/31/principal-security-engineer-\u2013-business-information-security-office-biso-remote-eligible"
+    },
+    "R0000478150": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Lead Engineer \u2013 Cloud Security",
+      "job_id": "R0000478150",
+      "url": "https://corporate.target.com/jobs/w81/50/lead-engineer-\u2013-cloud-security-security-governance"
+    },
+    "R0000483953": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Sr Professional Strategic Sourcing - Retail and Distribution Center Supplies",
+      "job_id": "R0000483953",
+      "url": "https://corporate.target.com/jobs/w39/53/sr-professional-strategic-sourcing-retail-and-distribution-center-supplies"
+    },
+    "R0000484095": {
+      "first_seen": 0,
+      "posted": "2026-12-20",
+      "title": "Sr Manager GIS",
+      "job_id": "R0000484095",
+      "url": "https://corporate.target.com/jobs/w40/95/sr-manager-gis"
+    },
+    "R0000483966": {
+      "first_seen": 0,
+      "posted": "2026-12-20",
+      "title": "Sr. Merch Planner Jewelry (Minneapolis)",
+      "job_id": "R0000483966",
+      "url": "https://corporate.target.com/jobs/w39/66/sr-merch-planner-jewelry-minneapolis"
+    },
+    "R0000475611": {
+      "first_seen": 0,
+      "posted": "2026-12-19",
+      "title": "Product Engineer - Organized Spaces",
+      "job_id": "R0000475611",
+      "url": "https://corporate.target.com/jobs/w56/11/product-engineer-organized-spaces"
+    },
+    "R0000482649": {
+      "first_seen": 0,
+      "posted": "2026-12-19",
+      "title": "Regional Real Estate Director (Remote Eligible)",
+      "job_id": "R0000482649",
+      "url": "https://corporate.target.com/jobs/w26/49/regional-real-estate-director-remote-eligible"
+    },
+    "R0000484058": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Manager Category Site Merchandising, Home",
+      "job_id": "R0000484058",
+      "url": "https://corporate.target.com/jobs/w40/58/sr-manager-category-site-merchandising,-home"
+    },
+    "R0000476621": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Accounting Manager, Revenue Accounting (Loyalty) (Remote Eligible)",
+      "job_id": "R0000476621",
+      "url": "https://corporate.target.com/jobs/w66/21/accounting-manager,-revenue-accounting-loyalty"
+    },
+    "R0000484062": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Analyst Category Site Merchandising, Essentials & Beauty",
+      "job_id": "R0000484062",
+      "url": "https://corporate.target.com/jobs/w40/62/sr-analyst-category-site-merchandising,-essentials-beauty"
+    },
+    "R0000483109": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Product Delivery Manager - Merchandising",
+      "job_id": "R0000483109",
+      "url": "https://corporate.target.com/jobs/w31/09/sr-product-delivery-manager-merchandising"
+    },
+    "R0000483782": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Consultant HR Shared Services - Scheduling and Timekeeping",
+      "job_id": "R0000483782",
+      "url": "https://corporate.target.com/jobs/w37/82/sr-consultant-hr-shared-services-scheduling-and-timekeeping"
+    },
+    "R0000484055": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Merch Planner Dec Home (Minneapolis)",
+      "job_id": "R0000484055",
+      "url": "https://corporate.target.com/jobs/w40/55/sr-merch-planner-dec-home-minneapolis"
+    },
+    "R0000484059": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Promo Planner - Beverages",
+      "job_id": "R0000484059",
+      "url": "https://corporate.target.com/jobs/w40/59/promo-planner-beverages"
+    },
+    "R0000481878": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Lead UX Product Designer, Design Systems",
+      "job_id": "R0000481878",
+      "url": "https://corporate.target.com/jobs/w18/78/lead-ux-product-designer,-design-systems"
+    },
+    "R0000481133-94086-6017": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Lead Data Scientist - Supply Chain Network Planning Design (applied ML)",
+      "job_id": "R0000481133-94086-6017",
+      "url": "https://corporate.target.com/jobs/w60/17/lead-data-scientist-supply-chain-network-planning-design-applied-ml"
+    },
+    "R0000481133": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Lead Data Scientist - Supply Chain Network Planning Design (applied ML)",
+      "job_id": "R0000481133",
+      "url": "https://corporate.target.com/jobs/w11/33/lead-data-scientist-supply-chain-network-planning-design-applied-ml"
+    },
+    "R0000483763": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Loyalty Strategy Lead",
+      "job_id": "R0000483763",
+      "url": "https://corporate.target.com/jobs/w37/63/loyalty-strategy-lead"
+    },
+    "R0000483983": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Admin Assistant - Apparel & Accessories- Women's Team",
+      "job_id": "R0000483983",
+      "url": "https://corporate.target.com/jobs/w39/83/sr-admin-assistant-apparel-accessories-women-s-team"
+    },
+    "R0000476117": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr. Manager, Inventory Accounting Modernization (Remote Eligible)",
+      "job_id": "R0000476117",
+      "url": "https://corporate.target.com/jobs/w61/17/sr-manager,-inventory-accounting"
+    },
+    "R0000444860": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Lead Data Engineer - Finance Tech",
+      "job_id": "R0000444860",
+      "url": "https://corporate.target.com/jobs/w48/60/lead-data-engineer-finance-tech"
+    },
+    "R0000484115": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Sr Inventory Analyst - Health & Wellness (Minneapolis)",
+      "job_id": "R0000484115",
+      "url": "https://corporate.target.com/jobs/w41/15/sr-inventory-analyst-health-wellness-minneapolis"
+    },
+    "R0000481240": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Manager, Roundel Partner Solutions - Target Product Ads",
+      "job_id": "R0000481240",
+      "url": "https://corporate.target.com/jobs/w12/40/senior-manager,-roundel-partner-solutions-target-product-ads"
+    },
+    "R0000482613": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Sr Program Owner Data Governance",
+      "job_id": "R0000482613",
+      "url": "https://corporate.target.com/jobs/w26/13/sr-program-owner-data-governance"
+    },
+    "R0000483984": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Merch Planner, Women\u2019s Apparel \u2013 A New Day Bottoms (Minneapolis)",
+      "job_id": "R0000483984",
+      "url": "https://corporate.target.com/jobs/w39/84/merch-planner,-women-s-apparel-\u2013-a-new-day-bottoms-minneapolis"
+    },
+    "R0000482612": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Enterprise Data Governance Lead",
+      "job_id": "R0000482612",
+      "url": "https://corporate.target.com/jobs/w26/12/enterprise-data-governance-lead"
+    },
+    "R0000483904": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Account Manager, Roundel - Discretionary (Remote Eligible)",
+      "job_id": "R0000483904",
+      "url": "https://corporate.target.com/jobs/w39/04/account-manager,-roundel-discretionary-remote-eligible"
+    },
+    "R0000483902": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Lead Item Operations Specialist",
+      "job_id": "R0000483902",
+      "url": "https://corporate.target.com/jobs/w39/02/lead-item-operations-specialist"
+    },
+    "R0000481810": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Lead UX Operations Manager - Merch",
+      "job_id": "R0000481810",
+      "url": "https://corporate.target.com/jobs/w18/10/lead-ux-operations-manager-merch"
+    },
+    "R0000483330": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Merchandising Insights Sr Analyst",
+      "job_id": "R0000483330",
+      "url": "https://corporate.target.com/jobs/w33/30/merchandising-insights-sr-analyst"
+    },
+    "R0000478273": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr. Manager, Data Analytics \u2013 Experimentation & Product Analytics (Remote Eligible)",
+      "job_id": "R0000478273",
+      "url": "https://corporate.target.com/jobs/w82/73/sr-manager,-data-analytics-\u2013-experimentation-product-analytics-remote-eligible"
+    },
+    "R0000477908": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Guest Marketing Strategy Operations Lead",
+      "job_id": "R0000477908",
+      "url": "https://corporate.target.com/jobs/w79/08/guest-marketing-strategy-operations-lead"
+    },
+    "R0000483872": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Product Development Engineer",
+      "job_id": "R0000483872",
+      "url": "https://corporate.target.com/jobs/w38/72/product-development-engineer"
+    },
+    "R0000483885": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr Sourcing Manager - Wovens and Bottoms",
+      "job_id": "R0000483885",
+      "url": "https://corporate.target.com/jobs/w38/85/sr-sourcing-manager-wovens-and-bottoms"
+    },
+    "R0000481811": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Bindery Specialist (Dayside)",
+      "job_id": "R0000481811",
+      "url": "https://corporate.target.com/jobs/w18/11/bindery-specialist-dayside"
+    },
+    "R0000450965": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Inventory Analyst Intern - Minneapolis, MN (Starting Summer, 2027)",
+      "job_id": "R0000450965",
+      "url": "https://corporate.target.com/jobs/w09/65/inventory-analyst-intern-minneapolis,-mn-starting-summer,-2027"
+    },
+    "R0000482122": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Manager, New Business Development - Insights Solutions (Remote Eligible)",
+      "job_id": "R0000482122",
+      "url": "https://corporate.target.com/jobs/w21/22/senior-manager,-new-business-development-insights-solutions-remote-eligible"
+    },
+    "R0000483746": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Associate Buyer - Men's Bottoms and Swim",
+      "job_id": "R0000483746",
+      "url": "https://corporate.target.com/jobs/w37/46/associate-buyer-men-s-bottoms-and-swim"
+    },
+    "R0000483733": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Lead Paralegal - Litigation & Investigations",
+      "job_id": "R0000483733",
+      "url": "https://corporate.target.com/jobs/w37/33/lead-paralegal-litigation-investigations"
+    },
+    "R0000441173": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr Applied Data Scientist - Personalization RecSys (DNN, PyTorch, LLMs))",
+      "job_id": "R0000441173",
+      "url": "https://corporate.target.com/jobs/w11/73/sr-applied-data-scientist-personalization-applied-ml,-pytorch,-ml-ops"
+    },
+    "R0000441173-94086-6017": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr Applied Data Scientist - Personalization RecSys (DNN, PyTorch, LLMs))",
+      "job_id": "R0000441173-94086-6017",
+      "url": "https://corporate.target.com/jobs/w60/17/sr-applied-data-scientist-personalization-recsys-dnn,-pytorch,-llms"
+    },
+    "R0000483392": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Director Media Connections & Investment",
+      "job_id": "R0000483392",
+      "url": "https://corporate.target.com/jobs/w33/92/director-media-connections-investment"
+    },
+    "R0000482938": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Sr Manager Creative Production Strategy",
+      "job_id": "R0000482938",
+      "url": "https://corporate.target.com/jobs/w29/38/sr-manager-creative-production-strategy"
+    },
+    "R0000481471": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Forklift Operator (Dayside)",
+      "job_id": "R0000481471",
+      "url": "https://corporate.target.com/jobs/w14/71/forklift-operator-dayside"
+    },
+    "R0000483785": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Forklift Operator (Overnight)",
+      "job_id": "R0000483785",
+      "url": "https://corporate.target.com/jobs/w37/85/forklift-operator-overnight"
+    },
+    "R0000481160": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Large Press Feeder - Litho Mount (Dayside)",
+      "job_id": "R0000481160",
+      "url": "https://corporate.target.com/jobs/w11/60/large-press-feeder-litho-mount-dayside"
+    },
+    "R0000475423": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Principal Engineer - AI Platform (Forward Deployed Engineering and AI Builder Experience) (Remote Eligible)",
+      "job_id": "R0000475423",
+      "url": "https://corporate.target.com/jobs/w54/23/principal-engineer-ai-platform-forward-deployed-engineering-and-ai-builder-experience-remote-el"
+    },
+    "R0000475423-94086-6017": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Principal Engineer - AI Platform (Forward Deployed Engineering and AI Builder Experience) (Remote Eligible)",
+      "job_id": "R0000475423-94086-6017",
+      "url": "https://corporate.target.com/jobs/w60/17/principal-engineer-ai-platform-forward-deployed-engineering-and-ai-builder-experience-remote-el"
+    },
+    "R0000482341": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Engineer - Tax, Fees & Finance Enablement",
+      "job_id": "R0000482341",
+      "url": "https://corporate.target.com/jobs/w23/41/senior-engineer-tax,-fees-finance-enablement"
+    },
+    "R0000479610": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr Engineering Manager - Core Platform Services",
+      "job_id": "R0000479610",
+      "url": "https://corporate.target.com/jobs/w96/10/sr-engineering-manager-core-platform-services"
+    },
+    "R0000482778": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Inventory Accounting Analyst",
+      "job_id": "R0000482778",
+      "url": "https://corporate.target.com/jobs/w27/78/inventory-accounting-analyst"
+    },
+    "R0000483621": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Associate Buyer - A New Day",
+      "job_id": "R0000483621",
+      "url": "https://corporate.target.com/jobs/w36/21/associate-buyer-a-new-day"
+    },
+    "R0000482932": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Lead UX Designer, Emerging Experiences (Remote Eligible)",
+      "job_id": "R0000482932",
+      "url": "https://corporate.target.com/jobs/w29/32/lead-ux-designer,-emerging-experiences-remote-eligible"
+    },
+    "R0000480043": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Lead Forward Deployed Engineer (FDE) - AI Platforms (ML, LLMs, APIs, ML Ops) (Remote Eligible)",
+      "job_id": "R0000480043",
+      "url": "https://corporate.target.com/jobs/w00/43/lead-forward-deployed-engineer-fde-ai-platforms-ml,-llms,-apis,-ml-ops-remote-eligible"
+    },
+    "R0000482451": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Sr Paper Folder Operator (Overnight)",
+      "job_id": "R0000482451",
+      "url": "https://corporate.target.com/jobs/w24/51/sr-paper-folder-operator-overnight"
+    },
+    "R0000483510": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Sr Logistics Analyst (Hybrid)",
+      "job_id": "R0000483510",
+      "url": "https://corporate.target.com/jobs/w35/10/sr-logistics-analyst-hybrid"
+    },
+    "R0000483298": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sr Manager, Corporate Development",
+      "job_id": "R0000483298",
+      "url": "https://corporate.target.com/jobs/w32/98/sr-manager,-corporate-development"
+    },
+    "R0000482779": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sr Product Manager - Digital eCommerce & Emerging Experiences (Remote Eligible)",
+      "job_id": "R0000482779",
+      "url": "https://corporate.target.com/jobs/w27/79/sr-product-manager-digital-ecommerce-emerging-experiences-remote-eligible"
+    },
+    "R0000481491": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sr Applied Data Scientist - Ent Forecasting Engine (Time Series Forecasting, Applied ML)",
+      "job_id": "R0000481491",
+      "url": "https://corporate.target.com/jobs/w14/91/sr-applied-data-scientist-ent-forecasting-engine-time-series-forecasting,-applied-ml"
+    },
+    "R0000454141": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Sr Engineer - Database Platform Engineering",
+      "job_id": "R0000454141",
+      "url": "https://corporate.target.com/jobs/w41/41/sr-engineer-database-platform-engineering"
+    },
+    "R0000477622": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Lead UX Designer - Inspire & Motivate",
+      "job_id": "R0000477622",
+      "url": "https://corporate.target.com/jobs/w76/22/lead-ux-designer-inspire-motivate"
+    },
+    "R0000481677": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior UX Designer - Guest",
+      "job_id": "R0000481677",
+      "url": "https://corporate.target.com/jobs/w16/77/senior-ux-designer-guest"
+    },
+    "R0000479461": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Engineer \u2013 Security Visibility Infrastructure (Remote Eligible)",
+      "job_id": "R0000479461",
+      "url": "https://corporate.target.com/jobs/w94/61/senior-engineer-\u2013-security-visibility-infrastructure"
+    },
+    "R0000482037": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Lead Project Manager \u2013 Fulfillment Optimization, Same Day Delivery (Hybrid)",
+      "job_id": "R0000482037",
+      "url": "https://corporate.target.com/jobs/w20/37/lead-project-manager-\u2013-fulfillment-optimization,-same-day-delivery-hybrid"
+    },
+    "R0000483172": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Account Executive, Roundel Partner Solutions - Home (Accelerate) (Remote Eligible)",
+      "job_id": "R0000483172",
+      "url": "https://corporate.target.com/jobs/w31/72/account-executive,-roundel-partner-solutions-home-accelerate-remote-eligible"
+    },
+    "R0000477881": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr Frontend Engineer \u2013 Indirect Procurement",
+      "job_id": "R0000477881",
+      "url": "https://corporate.target.com/jobs/w78/81/sr-full-stack-engineer-\u2013-indirect-procurement"
+    },
+    "R0000481255": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr Product Manager - Campaign Management Platform",
+      "job_id": "R0000481255",
+      "url": "https://corporate.target.com/jobs/w12/55/sr-product-manager-campaign-management-platform"
+    },
+    "R0000483037": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr Business Partner Travel Services",
+      "job_id": "R0000483037",
+      "url": "https://corporate.target.com/jobs/w30/37/sr-business-partner-travel-services"
+    },
+    "R0000483061": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr Marketing Manager, Food & Beverage",
+      "job_id": "R0000483061",
+      "url": "https://corporate.target.com/jobs/w30/61/sr-marketing-manager,-food-beverage"
+    },
+    "R0000482326": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Area Manager Last Mile (Hybrid)",
+      "job_id": "R0000482326",
+      "url": "https://corporate.target.com/jobs/w23/26/area-manager-last-mile-hybrid"
+    },
+    "R0000450724": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Director Product Management - Roundel Campaign Management Tools (Remote Eligible)",
+      "job_id": "R0000450724",
+      "url": "https://corporate.target.com/jobs/w07/24/director-product-management-roundel-campaign-management-tools-remote-eligible"
+    },
+    "R0000483300": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Executive Assistant - Stakeholder Strategy & Impact",
+      "job_id": "R0000483300",
+      "url": "https://corporate.target.com/jobs/w33/00/executive-assistant-stakeholder-strategy-impact"
+    },
+    "R0000483316": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Director Asset Reliability (Hybrid)",
+      "job_id": "R0000483316",
+      "url": "https://corporate.target.com/jobs/w33/16/director-asset-reliability-hybrid"
+    },
+    "R0000483082": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Sr Manager, Labor Engineering (Hybrid)",
+      "job_id": "R0000483082",
+      "url": "https://corporate.target.com/jobs/w30/82/sr-manager,-labor-engineering-hybrid"
+    },
+    "R0000446172": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Principal Engineer - Application Security (AI security, Pen Testing, DevSecOps) (Remote Eligible)",
+      "job_id": "R0000446172",
+      "url": "https://corporate.target.com/jobs/w61/72/principal-engineer-application-security-ai-security,-pen-testing,-devsecops"
+    },
+    "R0000480773": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Sr Engineer - Workday",
+      "job_id": "R0000480773",
+      "url": "https://corporate.target.com/jobs/w07/73/sr-engineer-workday"
+    },
+    "R0000483155": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Sr Merch Planner Women's Apparel (Minneapolis)",
+      "job_id": "R0000483155",
+      "url": "https://corporate.target.com/jobs/w31/55/sr-merch-planner-women-s-apparel-minneapolis"
+    },
+    "R0000483116": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Product Manager - Showback",
+      "job_id": "R0000483116",
+      "url": "https://corporate.target.com/jobs/w31/16/senior-product-manager-showback"
+    },
+    "R0000480364": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Sr Engineer - Endpoint Security",
+      "job_id": "R0000480364",
+      "url": "https://corporate.target.com/jobs/w03/64/sr-engineer-us"
+    },
+    "R0000481989": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Senior Cybersecurity Analyst - CSIRT",
+      "job_id": "R0000481989",
+      "url": "https://corporate.target.com/jobs/w19/89/senior-cybersecurity-analyst-csirt"
+    },
+    "R0000483030": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Loyalty Strategy Lead, Benefits Marketing",
+      "job_id": "R0000483030",
+      "url": "https://corporate.target.com/jobs/w30/30/loyalty-strategy-lead,-benefits-marketing"
+    },
+    "R0000482801": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Principal Consultant Executive Development",
+      "job_id": "R0000482801",
+      "url": "https://corporate.target.com/jobs/w28/01/principal-consultant-executive-development"
+    },
+    "R0000482903": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Sr. Administrative Assistant, Government Affairs",
+      "job_id": "R0000482903",
+      "url": "https://corporate.target.com/jobs/w29/03/sr-administrative-assistant,-government-affairs"
+    },
+    "R0000481817": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Senior UX Product Designer - Platform Tools",
+      "job_id": "R0000481817",
+      "url": "https://corporate.target.com/jobs/w18/17/senior-ux-product-designer-platform-tools"
+    },
+    "R0000482085": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Lead Cybersecurity Analyst - Enterprise Incident Management",
+      "job_id": "R0000482085",
+      "url": "https://corporate.target.com/jobs/w20/85/lead-cybersecurity-analyst-enterprise-incident-management"
+    },
+    "R0000482124": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Sr Engineer",
+      "job_id": "R0000482124",
+      "url": "https://corporate.target.com/jobs/w21/24/sr-engineer"
+    },
+    "R0000482460": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Lead Engineer",
+      "job_id": "R0000482460",
+      "url": "https://corporate.target.com/jobs/w24/60/lead-engineer"
+    },
+    "R0000476456": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Sr Engineer - Stores & Supply Chain",
+      "job_id": "R0000476456",
+      "url": "https://corporate.target.com/jobs/w64/56/sr-engineer-stores-supply-chain"
+    },
+    "R0000482817": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Lead UX Researcher - AI Enablement",
+      "job_id": "R0000482817",
+      "url": "https://corporate.target.com/jobs/w28/17/lead-ux-researcher-ai-enablement"
+    },
+    "R0000476627": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Sr Android Engineer - Flagship Mobile App",
+      "job_id": "R0000476627",
+      "url": "https://corporate.target.com/jobs/w66/27/sr-android-engineer-flagship-mobile-app"
+    },
+    "R0000444296": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Lead Refrigeration Engineer - Store Design (Remote Eligible)",
+      "job_id": "R0000444296",
+      "url": "https://corporate.target.com/jobs/w42/96/lead-refrigeration-engineer-store-design-remote-eligible"
+    },
+    "R0000482950": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Accounting Manager, Retail Accounting",
+      "job_id": "R0000482950",
+      "url": "https://corporate.target.com/jobs/w29/50/accounting-manager,-retail-accounting"
+    },
+    "R0000482810": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Sr Specialist Bldg Ops - Maintenance Tech II",
+      "job_id": "R0000482810",
+      "url": "https://corporate.target.com/jobs/w28/10/sr-specialist-bldg-ops-maintenance-tech-ii"
+    },
+    "R0000479767": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Manager, Inventory Accounting Modernization",
+      "job_id": "R0000479767",
+      "url": "https://corporate.target.com/jobs/w97/67/manager,-inventory-accounting-modernization"
+    },
+    "R0000440326": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Engineer - Target.com Web Enablement",
+      "job_id": "R0000440326",
+      "url": "https://corporate.target.com/jobs/w03/26/senior-engineer-target-com-web-enablement"
+    },
+    "R0000482324": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Sr Business Partner SPT, Seasonal Collective",
+      "job_id": "R0000482324",
+      "url": "https://corporate.target.com/jobs/w23/24/sr-business-partner-spt,-seasonal-collective"
+    },
+    "R0000476794": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Lead Engineer - Data Platform Modernization (GCP, Hadoop, Java)",
+      "job_id": "R0000476794",
+      "url": "https://corporate.target.com/jobs/w67/94/lead-engineer-data-platform-modernization-gcp,-hadoop,-java"
+    },
+    "R0000482390": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Senior Admin Assistant - Enterprise Price",
+      "job_id": "R0000482390",
+      "url": "https://corporate.target.com/jobs/w23/90/senior-admin-assistant-enterprise-price"
+    },
+    "R0000454434": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Sr Applied Data Scientist - Experimentation and Measurement (Personalization, ML, A/B testing)",
+      "job_id": "R0000454434",
+      "url": "https://corporate.target.com/jobs/w44/34/sr-applied-data-scientist-1-1-personalization,-audience-and-experimentation-applied-ml,-pytoch,-a"
+    },
+    "R0000444492": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Lead Engineer - Red Team (Remote Eligible)",
+      "job_id": "R0000444492",
+      "url": "https://corporate.target.com/jobs/w44/92/lead-engineer-red-team-remote-eligible"
+    },
+    "R0000482526": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Sr Admin Assistant - Store Experience",
+      "job_id": "R0000482526",
+      "url": "https://corporate.target.com/jobs/w25/26/sr-admin-assistant-store-experience"
+    },
+    "R0000482567": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Manager, Digital Marketing Strategy",
+      "job_id": "R0000482567",
+      "url": "https://corporate.target.com/jobs/w25/67/manager,-digital-marketing-strategy"
+    },
+    "R0000480341": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Strategic Intelligence Sr Consultant",
+      "job_id": "R0000480341",
+      "url": "https://corporate.target.com/jobs/w03/41/strategic-intelligence-sr-consultant"
+    },
+    "R0000482045": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Android Engineer - Stores Mobile App",
+      "job_id": "R0000482045",
+      "url": "https://corporate.target.com/jobs/w20/45/android-engineer-stores-mobile-app"
+    },
+    "R0000481812": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Lead UX Operations Manager - Agent Experiences",
+      "job_id": "R0000481812",
+      "url": "https://corporate.target.com/jobs/w18/12/lead-ux-operations-manager-agent-experiences"
+    },
+    "R0000482520": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Sr Engineer - Workday",
+      "job_id": "R0000482520",
+      "url": "https://corporate.target.com/jobs/w25/20/sr-engineer-workday"
+    },
+    "R0000482333": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Principal Analyst \u2013 Information Security \u2013 Fraud Threat Intelligence",
+      "job_id": "R0000482333",
+      "url": "https://corporate.target.com/jobs/w23/33/principal-analyst-\u2013-information-security-\u2013-fraud-threat-intelligence"
+    },
+    "R0000475428": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Sr Engineer - Forward Deployed Engineer (FDE) AI Platforms team",
+      "job_id": "R0000475428",
+      "url": "https://corporate.target.com/jobs/w54/28/sr-engineer-forward-deployed-engineer-fde-ai-platforms-team"
+    },
+    "R0000482464": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Lead UX Designer -Guest Profile & Relationships",
+      "job_id": "R0000482464",
+      "url": "https://corporate.target.com/jobs/w24/64/lead-ux-designer-guest-profile-relationships"
+    },
+    "R0000482170": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Sr Engineer - Agentic Developer AI Platform / ThinkTank (Java, LLMs, Gen AI)",
+      "job_id": "R0000482170",
+      "url": "https://corporate.target.com/jobs/w21/70/sr-engineer-agentic-developer-ai-platform-thinktank-java,-llms,-gen-ai"
+    },
+    "R0000482098": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Lead Operations Research Scientist",
+      "job_id": "R0000482098",
+      "url": "https://corporate.target.com/jobs/w20/98/lead-operations-research-scientist"
+    },
+    "R0000478792": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops)",
+      "job_id": "R0000478792",
+      "url": "https://corporate.target.com/jobs/w87/92/sr-ai-engineer-advanced-ai-applied-ml,-gen-ai,-ml-ops"
+    },
+    "R0000482486": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Loyalty Strategy Lead",
+      "job_id": "R0000482486",
+      "url": "https://corporate.target.com/jobs/w24/86/loyalty-strategy-lead"
+    },
+    "R0000481985": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Lead Consultant Enterprise Partnerships",
+      "job_id": "R0000481985",
+      "url": "https://corporate.target.com/jobs/w19/85/lead-consultant-enterprise-partnerships"
+    },
+    "R0000480633": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Director Engineering - Business Information Security Office (BISO)",
+      "job_id": "R0000480633",
+      "url": "https://corporate.target.com/jobs/w06/33/director-engineering-business-information-security-office-biso"
+    },
+    "R0000480635": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Lead Engineer, Security Engineering \u2013 Secrets Portal",
+      "job_id": "R0000480635",
+      "url": "https://corporate.target.com/jobs/w06/35/lead-engineer,-security-engineering-\u2013-secrets-portal"
+    },
+    "R0000481663": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Sr. Manager, Fixed Assets Accounting",
+      "job_id": "R0000481663",
+      "url": "https://corporate.target.com/jobs/w16/63/sr-manager,-fixed-assets-accounting"
+    },
+    "R0000482339": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Sr Admin Assistant - Loyalty",
+      "job_id": "R0000482339",
+      "url": "https://corporate.target.com/jobs/w23/39/sr-admin-assistant-loyalty"
+    },
+    "R0000453623": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Lead Engineer - AI Security (Hybrid)",
+      "job_id": "R0000453623",
+      "url": "https://corporate.target.com/jobs/w36/23/lead-engineer-ai-security-hybrid"
+    },
+    "R0000477903": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Sr Marketing Manager, Annual Planning",
+      "job_id": "R0000477903",
+      "url": "https://corporate.target.com/jobs/w79/03/sr-marketing-manager,-annual-planning"
+    },
+    "R0000451795": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Inventory Analyst - Minneapolis, MN (Starting March 2027)",
+      "job_id": "R0000451795",
+      "url": "https://corporate.target.com/jobs/w17/95/inventory-analyst-minneapolis,-mn-starting-january-2027"
+    },
+    "R0000440740": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Lead Engineer - AI Security (Remote Eligible)",
+      "job_id": "R0000440740",
+      "url": "https://corporate.target.com/jobs/w07/40/lead-engineer-ai-security-remote-eligible"
+    },
+    "R0000480296": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Android Engineer \u2013 Mobile Application Platform",
+      "job_id": "R0000480296",
+      "url": "https://corporate.target.com/jobs/w02/96/android-engineer-\u2013-mobile-application-platform"
+    },
+    "R0000482041": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Sr BP Space & Presentation, Home",
+      "job_id": "R0000482041",
+      "url": "https://corporate.target.com/jobs/w20/41/sr-bp-space-presentation,-home"
+    },
+    "R0000481732": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Tax Analyst",
+      "job_id": "R0000481732",
+      "url": "https://corporate.target.com/jobs/w17/32/tax-analyst"
+    },
+    "R0000445160": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Principal Engineer - CI/CD",
+      "job_id": "R0000445160",
+      "url": "https://corporate.target.com/jobs/w51/60/principal-engineer-ci-cd"
+    },
+    "R0000481467": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Sr Art Director/ Designer, Seasonal Store Experience Mktg",
+      "job_id": "R0000481467",
+      "url": "https://corporate.target.com/jobs/w14/67/sr-art-director-designer,-seasonal-store-experience-mktg"
+    },
+    "R0000482040": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Sr Admin Assistant - FUN101",
+      "job_id": "R0000482040",
+      "url": "https://corporate.target.com/jobs/w20/40/sr-admin-assistant-fun101"
+    },
+    "R0000481991": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Director Engineering - Secrets and Cryptography",
+      "job_id": "R0000481991",
+      "url": "https://corporate.target.com/jobs/w19/91/director-engineering-secrets-and-cryptography"
+    },
+    "R0000480976": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Lead Engineer - Audience Platform",
+      "job_id": "R0000480976",
+      "url": "https://corporate.target.com/jobs/w09/76/lead-engineer-audience-platform"
+    },
+    "R0000482046": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Sr Graphic Designer, Brand Design Lab",
+      "job_id": "R0000482046",
+      "url": "https://corporate.target.com/jobs/w20/46/sr-graphic-designer,-brand-design-lab"
+    },
+    "R0000436732": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Lead Large Press Operator (Overnight)",
+      "job_id": "R0000436732",
+      "url": "https://corporate.target.com/jobs/w67/32/lead-large-press-operator-overnight"
+    },
+    "R0000479513": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Lead Large Press Operator - Litho Mount (Overnight)",
+      "job_id": "R0000479513",
+      "url": "https://corporate.target.com/jobs/w95/13/lead-large-press-operator-litho-mount-overnight"
+    },
+    "R0000481613-55445": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Sr Applied Data Scientist - Supply Chain Optimization (applied ML, Optimization, Simulation)",
+      "job_id": "R0000481613-55445",
+      "url": "https://corporate.target.com/jobs/w54/45/sr-applied-data-scientist-supply-chain-optimization-applied-ml,-optimization,-simulation"
+    },
+    "R0000481263": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Merchandising Insights Lead",
+      "job_id": "R0000481263",
+      "url": "https://corporate.target.com/jobs/w12/63/merchandising-insights-lead"
+    },
+    "R0000481613": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Sr Applied Data Scientist - Supply Chain Optimization (applied ML, Optimization, Simulation)",
+      "job_id": "R0000481613",
+      "url": "https://corporate.target.com/jobs/w16/13/sr-applied-data-scientist-supply-chain-optimization-applied-ml,-optimization,-simulation"
+    },
+    "R0000450574": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Financial Analyst Intern -  Minneapolis, MN (Starting Summer, 2027)",
+      "job_id": "R0000450574",
+      "url": "https://corporate.target.com/jobs/w05/74/financial-analyst-intern-minneapolis,-mn-starting-summer,-2027"
+    },
+    "R0000441295": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Lead Engineer Cyber AI - Full Stack",
+      "job_id": "R0000441295",
+      "url": "https://corporate.target.com/jobs/w12/95/lead-engineer-cyber-ai-ai-expert"
+    },
+    "R0000481253": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Senior Engineer - Authentication Team",
+      "job_id": "R0000481253",
+      "url": "https://corporate.target.com/jobs/w12/53/senior-engineer-authentication-team"
+    },
+    "R0000481248": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Lead Cybersecurity Engineer - Identity Access Management",
+      "job_id": "R0000481248",
+      "url": "https://corporate.target.com/jobs/w12/48/lead-cybersecurity-engineer-identity-access-management"
+    },
+    "R0000480638": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Principal Engineer AI Security \u2013 Security Architecture",
+      "job_id": "R0000480638",
+      "url": "https://corporate.target.com/jobs/w06/38/principal-engineer-ai-security-\u2013-security-architecture"
+    },
+    "R0000481364": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Product Manager - Merchandising, Planit Platform",
+      "job_id": "R0000481364",
+      "url": "https://corporate.target.com/jobs/w13/64/product-manager-merchandising,-planit-platform"
+    },
+    "R0000481132": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Sr. Incident Response Manager-Service Management",
+      "job_id": "R0000481132",
+      "url": "https://corporate.target.com/jobs/w11/32/sr-incident-response-manager-service-management"
+    },
+    "R0000481180": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Lead Engineer - Cloud Security Platform & CSPM (Hybrid)",
+      "job_id": "R0000481180",
+      "url": "https://corporate.target.com/jobs/w11/80/lead-engineer-cloud-security-platform-cspm-hybrid"
+    },
+    "R0000477612": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Senior Engineer - Network Security",
+      "job_id": "R0000477612",
+      "url": "https://corporate.target.com/jobs/w76/12/senior-engineer-network-security"
+    },
+    "R0000480970": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Senior Admin Assistant - Design A&A",
+      "job_id": "R0000480970",
+      "url": "https://corporate.target.com/jobs/w09/70/senior-admin-assistant-design-a-a"
+    },
+    "R0000480731": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Lead Benefits Consultant - Healthcare Strategy",
+      "job_id": "R0000480731",
+      "url": "https://corporate.target.com/jobs/w07/31/lead-benefits-consultant-healthcare-strategy"
+    },
+    "R0000478902": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Sr Engineer - Owned Brands",
+      "job_id": "R0000478902",
+      "url": "https://corporate.target.com/jobs/w89/02/sr-engineer-owned-brands"
+    },
+    "R0000478342": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Space & Presentation Business Partner Intern \u2013 Minneapolis, MN (Starting Summer 2027)",
+      "job_id": "R0000478342",
+      "url": "https://corporate.target.com/jobs/w83/42/space-presentation-business-partner-intern-\u2013-minneapolis,-mn-starting-summer-2027"
+    },
+    "R0000454247": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Principal Engineer \u2013 Supply Chain, Transportation Technology",
+      "job_id": "R0000454247",
+      "url": "https://corporate.target.com/jobs/w42/47/principal-engineer-\u2013-supply-chain,-transportation-technology"
+    },
+    "R0000480289": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Engineer - IAM",
+      "job_id": "R0000480289",
+      "url": "https://corporate.target.com/jobs/w02/89/engineer-iam"
+    },
+    "R0000477930": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Sr Technical Owner - Demand Management Energy Programs",
+      "job_id": "R0000477930",
+      "url": "https://corporate.target.com/jobs/w79/30/sr-technical-owner-demand-management-energy-programs"
+    },
+    "R0000475407": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Principal Engineer - Core Platform Services",
+      "job_id": "R0000475407",
+      "url": "https://corporate.target.com/jobs/w54/07/principal-engineer-core-platform-services"
+    },
+    "R0000477108": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Lead Security Engineer - Threat Management Platforms & Integrations (Remote Eligible)",
+      "job_id": "R0000477108",
+      "url": "https://corporate.target.com/jobs/w71/08/lead-security-engineer-threat-management-platforms-integrations"
+    },
+    "R0000477113": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Lead Security Engineer - Threat Management Platforms & Integrations (Remote Eligible)",
+      "job_id": "R0000477113",
+      "url": "https://corporate.target.com/jobs/w71/13/lead-security-engineer-threat-management-platforms-integrations"
+    },
+    "R0000402314": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Technology Leadership Program - Hybrid (Starting August 2027)",
+      "job_id": "R0000402314",
+      "url": "https://corporate.target.com/jobs/w23/14/technology-leadership-program-hybrid-starting-august-2027"
+    },
+    "R0000479381": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Lead Engineer \u2013 Operational Technology Security",
+      "job_id": "R0000479381",
+      "url": "https://corporate.target.com/jobs/w93/81/lead-engineer-\u2013-operational-technology-security"
+    },
+    "R0000479382": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Lead Engineer \u2013 Operational Technology Security",
+      "job_id": "R0000479382",
+      "url": "https://corporate.target.com/jobs/w93/82/lead-engineer-\u2013-operational-technology-security"
+    },
+    "R0000479405": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Sr. Manager, Claims - General Liability",
+      "job_id": "R0000479405",
+      "url": "https://corporate.target.com/jobs/w94/05/sr-manager,-claims-general-liability"
+    },
+    "R0000479347": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Sr Engineering Manager \u2013 Operational Technology Security (Remote Eligible)",
+      "job_id": "R0000479347",
+      "url": "https://corporate.target.com/jobs/w93/47/sr-engineering-manager-\u2013-operational-technology-security-remote-eligible"
+    },
+    "R0000479431": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Sr Admin Assistant -  Space, Presentation, Transitions - Frequency & Discretionary",
+      "job_id": "R0000479431",
+      "url": "https://corporate.target.com/jobs/w94/31/sr-admin-assistant-space,-presentation,-transitions-frequency-discretionary"
+    },
+    "R0000477561": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Data Center Engineer - Elk River, MN Data Center",
+      "job_id": "R0000477561",
+      "url": "https://corporate.target.com/jobs/w75/61/data-center-engineer-elk-river,-mn-data-center"
+    },
+    "R0000475089": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Sr Digital Press Operator (Overnight)",
+      "job_id": "R0000475089",
+      "url": "https://corporate.target.com/jobs/w50/89/sr-digital-press-operator-overnight"
+    },
+    "R0000476814": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Sr Data Analyst, Ecommerce & Product Analytics (Experimentation, Math/Stats, A/B testing, ML)",
+      "job_id": "R0000476814",
+      "url": "https://corporate.target.com/jobs/w68/14/sr-data-analyst,-ecommerce-product-analytics-experimentation,-math-stats,-a-b-testing,-ml"
+    },
+    "R0000478861": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Senior Engineer \u2013\u00a0Apply\u00a0For\u00a0CircleCard",
+      "job_id": "R0000478861",
+      "url": "https://corporate.target.com/jobs/w88/61/senior-engineer-\u2013\u00a0apply\u00a0for\u00a0circlecard"
+    },
+    "R0000440733": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Business Information Security Office (BISO) \u2013 Operational Technology",
+      "job_id": "R0000440733",
+      "url": "https://corporate.target.com/jobs/w07/33/business-information-security-officer-biso-\u2013-operational-technology"
+    },
+    "R0000478511": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Senior Engineer \u2013\u00a0Apply\u00a0For\u00a0CircleCard",
+      "job_id": "R0000478511",
+      "url": "https://corporate.target.com/jobs/w85/11/senior-engineer-\u2013\u00a0apply\u00a0for\u00a0circlecard"
+    },
+    "R0000478536": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Designer Intern, Owned Brands- Minneapolis, MN (Starting Summer, 2027)",
+      "job_id": "R0000478536",
+      "url": "https://corporate.target.com/jobs/w85/36/designer-intern,-owned-brands-minneapolis,-mn-starting-summer,-2027"
+    },
+    "R0000476196": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Sr Digital Press Operator (Dayside)",
+      "job_id": "R0000476196",
+      "url": "https://corporate.target.com/jobs/w61/96/sr-digital-press-operator-dayside"
+    },
+    "R0000451512": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Sr Engineer - Developer Platform",
+      "job_id": "R0000451512",
+      "url": "https://corporate.target.com/jobs/w15/12/sr-engineer-developer-platform"
+    },
+    "R0000477643": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Sr Engineer - In-Store Digital Marketing",
+      "job_id": "R0000477643",
+      "url": "https://corporate.target.com/jobs/w76/43/sr-engineer-in-store-digital-marketing"
+    },
+    "R0000477503": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Sr Applied Data Scientist - Search and Browse (applied ML, LLMs, ML Ops)",
+      "job_id": "R0000477503",
+      "url": "https://corporate.target.com/jobs/w75/03/sr-applied-data-scientist-search-and-browse-applied-ml,-llms,-ml-ops"
+    },
+    "R0000475403": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Engineer - Guest Feedback",
+      "job_id": "R0000475403",
+      "url": "https://corporate.target.com/jobs/w54/03/engineer-guest-feedback"
+    },
+    "R0000477470": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Sr BP Space & Presentation - Apparel & Accessories",
+      "job_id": "R0000477470",
+      "url": "https://corporate.target.com/jobs/w74/70/sr-bp-space-presentation-apparel-accessories"
+    },
+    "R0000476504": {
+      "first_seen": 0,
+      "posted": "2026-10-11",
+      "title": "Sr Structural Engineer - Target Properties",
+      "job_id": "R0000476504",
+      "url": "https://corporate.target.com/jobs/w65/04/sr-engineer-target-properties"
+    },
+    "R0000476126": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Accounting Manager, Revenue Accounting",
+      "job_id": "R0000476126",
+      "url": "https://corporate.target.com/jobs/w61/26/accounting-manager"
+    },
+    "R0000454429": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Engineer \u2013 Trend Brain Team (Backend/GenAI)",
+      "job_id": "R0000454429",
+      "url": "https://corporate.target.com/jobs/w44/29/engineer-\u2013-trend-brain-team-backend-genai"
+    },
+    "R0000454426": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Sr Engineer - Full Stack",
+      "job_id": "R0000454426",
+      "url": "https://corporate.target.com/jobs/w44/26/sr-engineer-full-stack"
+    },
+    "R0000440103": {
+      "first_seen": 0,
+      "posted": "2026-09-23",
+      "title": "Lead ACD Experiential Marketing",
+      "job_id": "R0000440103",
+      "url": "https://corporate.target.com/jobs/w01/03/lead-acd-experiential-marketing"
+    },
+    "R0000440731": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Lead Security Engineer \u2013 Business Information Security Office (BISO)",
+      "job_id": "R0000440731",
+      "url": "https://corporate.target.com/jobs/w07/31/lead-security-engineer-\u2013-proactive-security"
+    },
+    "R0000442814": {
+      "first_seen": 0,
+      "posted": "2026-09-10",
+      "title": "Sr. Engineer \u2013 Cloud and Compute Platform Teams",
+      "job_id": "R0000442814",
+      "url": "https://corporate.target.com/jobs/w28/14/sr-engineer-\u2013-cloud-and-compute-platform-teams"
+    },
+    "R0000451066": {
+      "first_seen": 0,
+      "posted": "2026-08-26",
+      "title": "MBA Intern, Finance Leadership Development Program (FLDP) Internship - (Summer 2027)",
+      "job_id": "R0000451066",
+      "url": "https://corporate.target.com/jobs/w10/66/mba-intern,-finance-leadership-development-program-fldp-internship-summer-2027"
+    },
+    "R0000451063": {
+      "first_seen": 0,
+      "posted": "2026-08-26",
+      "title": "Senior FP&A Manager / Finance Leadership Development Program (FLDP) - Minneapolis, MN / Hybrid (2027)",
+      "job_id": "R0000451063",
+      "url": "https://corporate.target.com/jobs/w10/63/senior-fp-a-manager-finance-leadership-development-program-fldp-minneapolis,-mn-hybrid-2027"
+    },
+    "R0000450206": {
+      "first_seen": 0,
+      "posted": "2026-08-25",
+      "title": "Engineer - Mobility",
+      "job_id": "R0000450206",
+      "url": "https://corporate.target.com/jobs/w02/06/engineer-mobility"
+    },
+    "R0000449986": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Engineer \u2013 Cloud and Compute Platform Teams",
+      "job_id": "R0000449986",
+      "url": "https://corporate.target.com/jobs/w99/86/engineer-\u2013-cloud-and-compute-platform-teams"
+    },
+    "R0000447206": {
+      "first_seen": 0,
+      "posted": "2026-08-11",
+      "title": "Lead Data Center Maintenance Technician (WEEKEND OVERNIGHTS)",
+      "job_id": "R0000447206",
+      "url": "https://corporate.target.com/jobs/w72/06/lead-data-center-maintenance-technician-weekend-overnights"
+    }
+  }
+}

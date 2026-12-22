@@ -1,0 +1,708 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "homedepot"
+  },
+  "jobs": {
+    "24336347": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Machine Learning Engineer II (Remote)",
+      "job_id": "Req201409",
+      "url": "https://careers.homedepot.com/job/24336347/machine-learning-engineer-ii-remote-remote/"
+    },
+    "24332404": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Cybersecurity Network Security Principal (Remote)",
+      "job_id": "Req201257",
+      "url": "https://careers.homedepot.com/job/24332404/cybersecurity-network-security-principal-remote-remote/"
+    },
+    "24243957": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Manager, Delivery Management - Store Systems (Remote)",
+      "job_id": "Req192310",
+      "url": "https://careers.homedepot.com/job/24243957/senior-manager-delivery-management-store-systems-remote-remote/"
+    },
+    "24332156": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Software Engineer Senior Principal, Online Experience (Remote)",
+      "job_id": "Req201671",
+      "url": "https://careers.homedepot.com/job/24332156/software-engineer-senior-principal-online-experience-remote-remote/"
+    },
+    "24331401": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Product Support Senior Manager (Remote)",
+      "job_id": "Req201496",
+      "url": "https://careers.homedepot.com/job/24331401/product-support-senior-manager-remote-remote/"
+    },
+    "24331116": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Administrative Assistant - Sr Director, AI Enablement",
+      "job_id": "Req201649",
+      "url": "https://careers.homedepot.com/job/24331116/administrative-assistant-sr-director-ai-enablement-atlanta-ga/"
+    },
+    "24326149": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "User Experience Designer",
+      "job_id": "Req201353",
+      "url": "https://careers.homedepot.com/job/24326149/user-experience-designer-houston-tx/"
+    },
+    "24325227": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Software Engineer II, Supply Chain Sourcing Core (Remote)",
+      "job_id": "Req201428",
+      "url": "https://careers.homedepot.com/job/24325227/software-engineer-ii-supply-chain-sourcing-core-remote-remote/"
+    },
+    "24324369": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Sr. Software Engineer, Kotlin Mobile Applications (Remote)",
+      "job_id": "Req201498",
+      "url": "https://careers.homedepot.com/job/24324369/sr-software-engineer-kotlin-mobile-applications-remote-remote/"
+    },
+    "23967058": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Product Manager",
+      "job_id": "Req195439",
+      "url": "https://careers.homedepot.com/job/23967058/product-manager-atlanta-ga/"
+    },
+    "23956715": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Software Engineering Manager, Financial Reporting",
+      "job_id": "Req194951",
+      "url": "https://careers.homedepot.com/job/23956715/senior-software-engineering-manager-financial-reporting-remote/"
+    },
+    "24146260": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Software Engineer, Kotlin Mobile Applications (Remote)",
+      "job_id": "Req198585",
+      "url": "https://careers.homedepot.com/job/24146260/sr-software-engineer-kotlin-mobile-applications-remote-remote/"
+    },
+    "24315842": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Software Engineer, Supply Chain Technology",
+      "job_id": "Req201213",
+      "url": "https://careers.homedepot.com/job/24315842/sr-software-engineer-supply-chain-technology-atlanta-ga/"
+    },
+    "24315841": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Salesforce Staff Software Engineer",
+      "job_id": "Req200779",
+      "url": "https://careers.homedepot.com/job/24315841/salesforce-staff-software-engineer-remote/"
+    },
+    "24311395": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Cybersecurity Engineer | Operational Assurance Resiliency (Remote)",
+      "job_id": "Req200517",
+      "url": "https://careers.homedepot.com/job/24311395/cybersecurity-engineer-operational-assurance-resiliency-remote-remote/"
+    },
+    "24305681": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Manager, Delivery Management - Pro (Remote)",
+      "job_id": "Req200646",
+      "url": "https://careers.homedepot.com/job/24305681/manager-delivery-management-pro-remote-remote/"
+    },
+    "24305680": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Machine Learning 2 (Remote)",
+      "job_id": "Req200423",
+      "url": "https://careers.homedepot.com/job/24305680/machine-learning-2-remote-remote/"
+    },
+    "24298086": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Product Manager, BlackLocus division",
+      "job_id": "Req200590",
+      "url": "https://careers.homedepot.com/job/24298086/senior-product-manager-blacklocus-division-remote/"
+    },
+    "24055805": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Software Engineer II, Supply Chain Sourcing Core (Remote)",
+      "job_id": "Req197159",
+      "url": "https://careers.homedepot.com/job/24055805/software-engineer-ii-supply-chain-sourcing-core-remote-remote/"
+    },
+    "24294426": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "STAFF SOFTWARE ENGINEER",
+      "job_id": "Req200439",
+      "url": "https://careers.homedepot.com/job/24294426/staff-software-engineer-remote/"
+    },
+    "24294425": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Senior Software Engineer Booking Platform",
+      "job_id": "Req200437",
+      "url": "https://careers.homedepot.com/job/24294425/senior-software-engineer-booking-platform-remote/"
+    },
+    "24294101": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Distinguished Engineer | Identity & Access Management Architecture (Remote)",
+      "job_id": "Req200497",
+      "url": "https://careers.homedepot.com/job/24294101/distinguished-engineer-identity-access-management-architecture-remote-remote/"
+    },
+    "24287351": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Director, Technology - AI Enablement",
+      "job_id": "Req200691",
+      "url": "https://careers.homedepot.com/job/24287351/director-technology-ai-enablement-remote/"
+    },
+    "24284342": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Software Engineer II - AI/ML (Remote)",
+      "job_id": "Req200671",
+      "url": "https://careers.homedepot.com/job/24284342/software-engineer-ii-ai-ml-remote-remote/"
+    },
+    "24282852": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "USER EXPERIENCE SENIOR MANAGER",
+      "job_id": "Req200480",
+      "url": "https://careers.homedepot.com/job/24282852/user-experience-senior-manager-atlanta-ga/"
+    },
+    "24281904": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Sr. Product Manager",
+      "job_id": "Req199828",
+      "url": "https://careers.homedepot.com/job/24281904/sr-product-manager-atlanta-ga/"
+    },
+    "24281645": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Cybersecurity Analyst - PII Compliance (Remote)",
+      "job_id": "Req199988",
+      "url": "https://careers.homedepot.com/job/24281645/cybersecurity-analyst-pii-compliance-remote-remote/"
+    },
+    "24281347": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Staff Software Engineer,Frontend Platforms & Developer Productivity (Remote)",
+      "job_id": "Req200382",
+      "url": "https://careers.homedepot.com/job/24281347/staff-software-engineer-frontend-platforms-developer-productivity-remote-remote/"
+    },
+    "24077958": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Principal Software Engineer - Online Experience (Remote)",
+      "job_id": "Req197140",
+      "url": "https://careers.homedepot.com/job/24077958/principal-software-engineer-online-experience-remote-remote/"
+    },
+    "24276812": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Software Engineer II - Tiny Homes Platform Engineering (Remote)",
+      "job_id": "Req200274",
+      "url": "https://careers.homedepot.com/job/24276812/software-engineer-ii-tiny-homes-platform-engineering-remote-remote/"
+    },
+    "24271681": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Product Manager",
+      "job_id": "Req199609",
+      "url": "https://careers.homedepot.com/job/24271681/senior-product-manager-atlanta-ga/"
+    },
+    "23788876": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior Software Engineer - IP&R Reliability Engineering (Remote)",
+      "job_id": "Req192134",
+      "url": "https://careers.homedepot.com/job/23788876/senior-software-engineer-ip-r-reliability-engineering-remote-remote/"
+    },
+    "24270309": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Senior AI Engineer (Remote)",
+      "job_id": "Req200384",
+      "url": "https://careers.homedepot.com/job/24270309/senior-ai-engineer-remote-remote/"
+    },
+    "24081013": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Staff Software Engineer, Supply Chain Warehouse Execution Systems (Remote)",
+      "job_id": "Req197219",
+      "url": "https://careers.homedepot.com/job/24081013/staff-software-engineer-supply-chain-warehouse-execution-systems-remote-remote/"
+    },
+    "24268508": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Data Engineer II (Remote)",
+      "job_id": "Req200367",
+      "url": "https://careers.homedepot.com/job/24268508/data-engineer-ii-remote-remote/"
+    },
+    "24268506": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Staff Data Engineer (Remote)",
+      "job_id": "Req200363",
+      "url": "https://careers.homedepot.com/job/24268506/staff-data-engineer-remote-remote/"
+    },
+    "24268507": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Senior Data Engineer (Remote)",
+      "job_id": "Req200364",
+      "url": "https://careers.homedepot.com/job/24268507/senior-data-engineer-remote-remote/"
+    },
+    "24268110": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Senior Software Developer",
+      "job_id": "Req200311",
+      "url": "https://careers.homedepot.com/job/24268110/senior-software-developer-houston-tx/"
+    },
+    "24268108": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Technology Senior Director, Cybersecurity (Remote)",
+      "job_id": "Req196156",
+      "url": "https://careers.homedepot.com/job/24268108/technology-senior-director-cybersecurity-remote-remote/"
+    },
+    "24267883": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "HOME SERVICES ONLINE ANALYTICS MANAGER",
+      "job_id": "Req200321",
+      "url": "https://careers.homedepot.com/job/24267883/home-services-online-analytics-manager-atlanta-ga/"
+    },
+    "23227949": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "PRODUCT MANAGER - SERVICES",
+      "job_id": "Req174928",
+      "url": "https://careers.homedepot.com/job/23227949/product-manager-services-atlanta-ga/"
+    },
+    "24254439": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Staff Software Engineer - Online Frontend (Remote)",
+      "job_id": "Req199409",
+      "url": "https://careers.homedepot.com/job/24254439/staff-software-engineer-online-frontend-remote-remote/"
+    },
+    "24250999": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Program Manager, Pro and Services Product",
+      "job_id": "Req199974",
+      "url": "https://careers.homedepot.com/job/24250999/program-manager-pro-and-services-product-atlanta-ga/"
+    },
+    "24245012": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "SR PRODUCT MANAGER",
+      "job_id": "Req199598",
+      "url": "https://careers.homedepot.com/job/24245012/sr-product-manager-remote/"
+    },
+    "24245011": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Product Manager",
+      "job_id": "Req199597",
+      "url": "https://careers.homedepot.com/job/24245011/product-manager-atlanta-ga/"
+    },
+    "23891034": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Product Manager \u2013 Customer Order Management",
+      "job_id": "Req192361",
+      "url": "https://careers.homedepot.com/job/23891034/product-manager-customer-order-management-atlanta-ga/"
+    },
+    "24237981": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Director Product Management",
+      "job_id": "Req199670",
+      "url": "https://careers.homedepot.com/job/24237981/director-product-management-atlanta-ga/"
+    },
+    "24237314": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Software Engineer II - Salesforce Engineering (Remote)",
+      "job_id": "Req199265",
+      "url": "https://careers.homedepot.com/job/24237314/software-engineer-ii-salesforce-engineering-remote-remote/"
+    },
+    "24237315": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Staff Software Engineer - Salesforce Engineering (Remote)",
+      "job_id": "Req199266",
+      "url": "https://careers.homedepot.com/job/24237315/staff-software-engineer-salesforce-engineering-remote-remote/"
+    },
+    "24237035": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Software Engineering Manager - Mobile Apps (Remote)",
+      "job_id": "Req199350",
+      "url": "https://careers.homedepot.com/job/24237035/software-engineering-manager-mobile-apps-remote-remote/"
+    },
+    "24236739": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Senior Product Manager",
+      "job_id": "Req199398",
+      "url": "https://careers.homedepot.com/job/24236739/senior-product-manager-atlanta-ga/"
+    },
+    "24228748": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Product Manager \u2013 Platforms and Orchestration",
+      "job_id": "Req198772",
+      "url": "https://careers.homedepot.com/job/24228748/product-manager-platforms-and-orchestration-atlanta-ga/"
+    },
+    "24221686": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "SR PRODUCT MANAGER - Generative BI",
+      "job_id": "Req199076",
+      "url": "https://careers.homedepot.com/job/24221686/sr-product-manager-generative-bi-atlanta-ga/"
+    },
+    "24217364": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Senior Product Manager",
+      "job_id": "Req199153",
+      "url": "https://careers.homedepot.com/job/24217364/senior-product-manager-atlanta-ga/"
+    },
+    "24149813": {
+      "first_seen": 0,
+      "posted": "2026-11-14",
+      "title": "Senior Software Engineer - Mobile Apps (Remote)",
+      "job_id": "Req198774",
+      "url": "https://careers.homedepot.com/job/24149813/senior-software-engineer-mobile-apps-remote-remote/"
+    },
+    "24145409": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Sr. Software Engineer - Agentic AI & MongoDB (Remote)",
+      "job_id": "Req199019",
+      "url": "https://careers.homedepot.com/job/24145409/sr-software-engineer-agentic-ai-mongodb-remote-remote/"
+    },
+    "23325487": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Staff Software Engineer - Enterprise Data Warehouse (Remote)",
+      "job_id": "Req178736",
+      "url": "https://careers.homedepot.com/job/23325487/staff-software-engineer-enterprise-data-warehouse-remote-remote/"
+    },
+    "24142224": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Analyst CXO",
+      "job_id": "Req198504",
+      "url": "https://careers.homedepot.com/job/24142224/senior-analyst-cxo-remote/"
+    },
+    "24141964": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "PRODUCT MANAGEMENT MANAGER",
+      "job_id": "Req198749",
+      "url": "https://careers.homedepot.com/job/24141964/product-management-manager-atlanta-ga/"
+    },
+    "24136888": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Senior Software Engineer - Online Experiences",
+      "job_id": "Req198373",
+      "url": "https://careers.homedepot.com/job/24136888/senior-software-engineer-online-experiences-remote/"
+    },
+    "24136887": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Software Engineer II - Backend (Remote)",
+      "job_id": "Req197124",
+      "url": "https://careers.homedepot.com/job/24136887/software-engineer-ii-backend-remote-remote/"
+    },
+    "23791835": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Software Engineer II - Reliability Engineering Tooling (Remote)",
+      "job_id": "Req192135",
+      "url": "https://careers.homedepot.com/job/23791835/software-engineer-ii-reliability-engineering-tooling-remote-remote/"
+    },
+    "24132945": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Senior Software Engineer (Data) - Orange Apron Media (Remote)",
+      "job_id": "Req198374",
+      "url": "https://careers.homedepot.com/job/24132945/senior-software-engineer-data-orange-apron-media-remote-remote/"
+    },
+    "24131768": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Senior Director, Technology \u2013 Cybersecurity Strategy, Architecture & AI Transformation (Remote)",
+      "job_id": "Req198740",
+      "url": "https://careers.homedepot.com/job/24131768/senior-director-technology-cybersecurity-strategy-architecture-ai-transformation-remote-remote/"
+    },
+    "24120359": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Cybersecurity Staff Analyst | Human Risk",
+      "job_id": "Req196932",
+      "url": "https://careers.homedepot.com/job/24120359/cybersecurity-staff-analyst-human-risk-remote/"
+    },
+    "24114138": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Director, Product Management - Store Operations Platforms",
+      "job_id": "Req198099",
+      "url": "https://careers.homedepot.com/job/24114138/director-product-management-store-operations-platforms-atlanta-ga/"
+    },
+    "24106582": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Software Engineer Sr. Manager | Marketing Technology (Remote)",
+      "job_id": "Req198070",
+      "url": "https://careers.homedepot.com/job/24106582/software-engineer-sr-manager-marketing-technology-remote-remote/"
+    },
+    "24105058": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "PRODUCT MANAGER",
+      "job_id": "Req197800",
+      "url": "https://careers.homedepot.com/job/24105058/product-manager-atlanta-ga/"
+    },
+    "24104570": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Product Principal, Product Detail Pages",
+      "job_id": "Req197662",
+      "url": "https://careers.homedepot.com/job/24104570/product-principal-product-detail-pages-atlanta-ga/"
+    },
+    "24104226": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Sr. Analyst- Pro Business Intelligence",
+      "job_id": "Req197954",
+      "url": "https://careers.homedepot.com/job/24104226/sr-analyst-pro-business-intelligence-atlanta-ga/"
+    },
+    "24098838": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "STAFF SOFTWARE ENGINEER",
+      "job_id": "Req196732",
+      "url": "https://careers.homedepot.com/job/24098838/staff-software-engineer-remote/"
+    },
+    "24090124": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Product Manager, Post Order Modification",
+      "job_id": "Req196889",
+      "url": "https://careers.homedepot.com/job/24090124/product-manager-post-order-modification-atlanta-ga/"
+    },
+    "24086845": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Sr Manager Product Management",
+      "job_id": "Req197539",
+      "url": "https://careers.homedepot.com/job/24086845/sr-manager-product-management-atlanta-ga/"
+    },
+    "24085283": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Sr Product Manager",
+      "job_id": "Req197418",
+      "url": "https://careers.homedepot.com/job/24085283/sr-product-manager-atlanta-ga/"
+    },
+    "24074752": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "SENIOR SOFTWARE ENGINEER",
+      "job_id": "Req196561",
+      "url": "https://careers.homedepot.com/job/24074752/senior-software-engineer-remote/"
+    },
+    "24034977": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "DIRECTOR PRODUCT MANAGEMENT",
+      "job_id": "Req195946",
+      "url": "https://careers.homedepot.com/job/24034977/director-product-management-atlanta-ga/"
+    },
+    "24027303": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Cybersecurity Manager - Enterprise Authentication Security Engineering (Remote)",
+      "job_id": "Req195315",
+      "url": "https://careers.homedepot.com/job/24027303/cybersecurity-manager-enterprise-authentication-security-engineering-remote-remote/"
+    },
+    "24020263": {
+      "first_seen": 0,
+      "posted": "2026-10-16",
+      "title": "PRODUCT MANAGER",
+      "job_id": "Req195951",
+      "url": "https://careers.homedepot.com/job/24020263/product-manager-atlanta-ga/"
+    },
+    "24000298": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Sr. Product Manager",
+      "job_id": "Req195368",
+      "url": "https://careers.homedepot.com/job/24000298/sr-product-manager-atlanta-ga/"
+    },
+    "23992630": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Senior Product Manager",
+      "job_id": "Req195707",
+      "url": "https://careers.homedepot.com/job/23992630/senior-product-manager-atlanta-ga/"
+    },
+    "23973258": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Senior Software Engineer - IBM Sterling (Remote)",
+      "job_id": "Req195325",
+      "url": "https://careers.homedepot.com/job/23973258/senior-software-engineer-ibm-sterling-remote-remote/"
+    },
+    "23971927": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Senior Software Engineer (Remote)",
+      "job_id": "Req195316",
+      "url": "https://careers.homedepot.com/job/23971927/senior-software-engineer-remote-remote/"
+    },
+    "23968283": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Sr. Product Manager",
+      "job_id": "Req195080",
+      "url": "https://careers.homedepot.com/job/23968283/sr-product-manager-atlanta-ga/"
+    },
+    "23957212": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "SR PRODUCT MANAGER - PAYMENTS",
+      "job_id": "Req195168",
+      "url": "https://careers.homedepot.com/job/23957212/sr-product-manager-payments-atlanta-ga/"
+    },
+    "23954899": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Senior Manager Product Management",
+      "job_id": "Req193999",
+      "url": "https://careers.homedepot.com/job/23954899/senior-manager-product-management-atlanta-ga/"
+    },
+    "23930988": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Salesforce Administrator",
+      "job_id": "Req194644",
+      "url": "https://careers.homedepot.com/job/23930988/salesforce-administrator-atlanta-ga/"
+    },
+    "23900748": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Manager, Operations Process",
+      "job_id": "Req193918",
+      "url": "https://careers.homedepot.com/job/23900748/manager-operations-process-atlanta-ga/"
+    },
+    "23900038": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "PRODUCT MANAGEMENT MANAGER",
+      "job_id": "Req192771",
+      "url": "https://careers.homedepot.com/job/23900038/product-management-manager-atlanta-ga/"
+    },
+    "23889839": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Senior Product Manager",
+      "job_id": "Req193531",
+      "url": "https://careers.homedepot.com/job/23889839/senior-product-manager-atlanta-ga/"
+    },
+    "23889840": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "PRODUCT MANAGER",
+      "job_id": "Req193582",
+      "url": "https://careers.homedepot.com/job/23889840/product-manager-atlanta-ga/"
+    },
+    "23888976": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Lead Data Scientist- Pro",
+      "job_id": "Req193695",
+      "url": "https://careers.homedepot.com/job/23888976/lead-data-scientist-pro-atlanta-ga/"
+    },
+    "23851663": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "SR PRODUCT MANAGER",
+      "job_id": "Req192845",
+      "url": "https://careers.homedepot.com/job/23851663/sr-product-manager-atlanta-ga/"
+    },
+    "23850786": {
+      "first_seen": 0,
+      "posted": "2026-09-09",
+      "title": "Software Engineer - Workforce Management",
+      "job_id": "Req190607",
+      "url": "https://careers.homedepot.com/job/23850786/software-engineer-workforce-management-remote/"
+    },
+    "23818787": {
+      "first_seen": 0,
+      "posted": "2026-09-04",
+      "title": "Enterprise Staff UX Designer",
+      "job_id": "Req192600",
+      "url": "https://careers.homedepot.com/job/23818787/enterprise-staff-ux-designer-atlanta-ga/"
+    },
+    "23818788": {
+      "first_seen": 0,
+      "posted": "2026-09-04",
+      "title": "Enterprise Senior UX Designer",
+      "job_id": "Req192604",
+      "url": "https://careers.homedepot.com/job/23818788/enterprise-senior-ux-designer-atlanta-ga/"
+    },
+    "23684795": {
+      "first_seen": 0,
+      "posted": "2026-08-10",
+      "title": "Senior UX Principal - Online",
+      "job_id": "Req189578",
+      "url": "https://careers.homedepot.com/job/23684795/senior-ux-principal-online-atlanta-ga/"
+    },
+    "23675985": {
+      "first_seen": 0,
+      "posted": "2026-08-06",
+      "title": "Staff UX Designer",
+      "job_id": "Req189348",
+      "url": "https://careers.homedepot.com/job/23675985/staff-ux-designer-atlanta-ga/"
+    },
+    "23631323": {
+      "first_seen": 0,
+      "posted": "2026-07-24",
+      "title": "Senior UX Principal - Enterprise Team",
+      "job_id": "Req187951",
+      "url": "https://careers.homedepot.com/job/23631323/senior-ux-principal-enterprise-team-atlanta-ga/"
+    },
+    "23605631": {
+      "first_seen": 0,
+      "posted": "2026-07-16",
+      "title": "UX Principal",
+      "job_id": "Req187100",
+      "url": "https://careers.homedepot.com/job/23605631/ux-principal-atlanta-ga/"
+    },
+    "23480918": {
+      "first_seen": 0,
+      "posted": "2026-06-09",
+      "title": "Senior Product Manager",
+      "job_id": "Req183419",
+      "url": "https://careers.homedepot.com/job/23480918/senior-product-manager-atlanta-ga/"
+    }
+  }
+}

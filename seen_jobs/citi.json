@@ -1,0 +1,2339 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "citi"
+  },
+  "jobs": {
+    "104904723232": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java eTrading Developer, Fixed Income, Assistant Vice President",
+      "job_id": "104904723232",
+      "url": "https://jobs.citi.com/job/new-york/java-etrading-developer-fixed-income-assistant-vice-president/287/104904723232"
+    },
+    "104904723216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java eTrading Developer, Fixed Income, Assistant Vice President",
+      "job_id": "104904723216",
+      "url": "https://jobs.citi.com/job/new-york/java-etrading-developer-fixed-income-assistant-vice-president/287/104904723216"
+    },
+    "102161061600": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Database Engineering Senior Analyst - Asst. Vice President",
+      "job_id": "102161061600",
+      "url": "https://jobs.citi.com/job/irving/database-engineering-senior-analyst-asst-vice-president/287/102161061600"
+    },
+    "104892127376": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Development Group Manager - Trade Manager Zone Platform - Cash Securities Settlements",
+      "job_id": "104892127376",
+      "url": "https://jobs.citi.com/job/jersey-city/apps-development-group-manager-trade-manager-zone-platform-cash-securities-settlements/287/104892127376"
+    },
+    "104728393840": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Technology Lead Analyst",
+      "job_id": "104728393840",
+      "url": "https://jobs.citi.com/job/irving/applications-development-technology-lead-analyst/287/104728393840"
+    },
+    "104892114336": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Generative AI Engineer, VP",
+      "job_id": "104892114336",
+      "url": "https://jobs.citi.com/job/irving/lead-generative-ai-engineer-vp/287/104892114336"
+    },
+    "104892109536": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Technology Lead - Vice President",
+      "job_id": "104892109536",
+      "url": "https://jobs.citi.com/job/jersey-city/applications-development-technology-lead-vice-president/287/104892109536"
+    },
+    "102161060016": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java Developer, Finance Engine Hedge Fund Billing, Assistant Vice President",
+      "job_id": "102161060016",
+      "url": "https://jobs.citi.com/job/tampa/java-developer-finance-engine-hedge-fund-billing-assistant-vice-president/287/102161060016"
+    },
+    "104879535120": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Tech Lead Analyst",
+      "job_id": "104879535120",
+      "url": "https://jobs.citi.com/job/irving/applications-development-tech-lead-analyst/287/104879535120"
+    },
+    "104875173568": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Project Tech Lead",
+      "job_id": "104875173568",
+      "url": "https://jobs.citi.com/job/irving/it-project-tech-lead/287/104875173568"
+    },
+    "104875171040": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Analytics Senior Manager",
+      "job_id": "104875171040",
+      "url": "https://jobs.citi.com/job/irving/data-analytics-senior-manager/287/104875171040"
+    },
+    "104875170688": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Group Manager",
+      "job_id": "104875170688",
+      "url": "https://jobs.citi.com/job/rutherford/applications-development-group-manager/287/104875170688"
+    },
+    "101394311200": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Technology Program Group Manager (C14)",
+      "job_id": "101394311200",
+      "url": "https://jobs.citi.com/job/irving/digital-technology-program-group-manager-c14/287/101394311200"
+    },
+    "104770979760": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Low Latency Rust Software Engineer",
+      "job_id": "104770979760",
+      "url": "https://jobs.citi.com/job/new-york/low-latency-rust-software-engineer/287/104770979760"
+    },
+    "104770966208": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Developer Equity Finance",
+      "job_id": "104770966208",
+      "url": "https://jobs.citi.com/job/tampa/senior-java-developer-equity-finance/287/104770966208"
+    },
+    "104770965744": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Gen AI Tech Engineering Lead",
+      "job_id": "104770965744",
+      "url": "https://jobs.citi.com/job/irving/gen-ai-tech-engineering-lead/287/104770965744"
+    },
+    "104765098256": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Project Tech Lead",
+      "job_id": "104765098256",
+      "url": "https://jobs.citi.com/job/tampa/it-project-tech-lead/287/104765098256"
+    },
+    "104741435568": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Data Architecture, Quality & Controls",
+      "job_id": "104741435568",
+      "url": "https://jobs.citi.com/job/jersey-city/head-of-data-architecture-quality-and-controls/287/104741435568"
+    },
+    "104741433872": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Engineer",
+      "job_id": "104741433872",
+      "url": "https://jobs.citi.com/job/irving/data-engineer/287/104741433872"
+    },
+    "104741417728": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Developer, Workflow Management AI Native Engineer Engineer - Assistant Vice President",
+      "job_id": "104741417728",
+      "url": "https://jobs.citi.com/job/irving/senior-java-developer-workflow-management-ai-native-engineer-engineer-assistant-vice-president/287/104741417728"
+    },
+    "104741408272": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Java Software Engineer, Workflow Management AI-Native Delivery _ Vice President",
+      "job_id": "104741408272",
+      "url": "https://jobs.citi.com/job/irving/lead-java-software-engineer-workflow-management-ai-native-delivery-vice-president/287/104741408272"
+    },
+    "104735303920": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Product Engineer (AI-first, Forward-Deployed) - Vice President",
+      "job_id": "104735303920",
+      "url": "https://jobs.citi.com/job/rutherford/senior-product-engineer-ai-first-forward-deployed-vice-president/287/104735303920"
+    },
+    "104728368592": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Customer Master Data Management Dev Lead - VP",
+      "job_id": "104728368592",
+      "url": "https://jobs.citi.com/job/irving/customer-master-data-management-dev-lead-vp/287/104728368592"
+    },
+    "104728363584": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Full Stack Developer - Assistant Vice President",
+      "job_id": "104728363584",
+      "url": "https://jobs.citi.com/job/new-castle/senior-full-stack-developer-assistant-vice-president/287/104728363584"
+    },
+    "104712474704": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Java Engineer, Risk & Finance Technology - Vice President",
+      "job_id": "104712474704",
+      "url": "https://jobs.citi.com/job/rutherford/lead-java-engineer-risk-and-finance-technology-vice-president/287/104712474704"
+    },
+    "100084267568": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Data Engineer - AVP",
+      "job_id": "100084267568",
+      "url": "https://jobs.citi.com/job/irving/senior-data-engineer-avp/287/100084267568"
+    },
+    "104687157664": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Design for US Credit Cards",
+      "job_id": "104687157664",
+      "url": "https://jobs.citi.com/job/new-york/head-of-design-for-us-credit-cards/287/104687157664"
+    },
+    "104687157648": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Design for Wealth",
+      "job_id": "104687157648",
+      "url": "https://jobs.citi.com/job/new-york/head-of-design-for-wealth/287/104687157648"
+    },
+    "104687157424": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "CitiFX Velocity Senior C# Developer - C13",
+      "job_id": "104687157424",
+      "url": "https://jobs.citi.com/job/new-york/citifx-velocity-senior-c-developer-c13/287/104687157424"
+    },
+    "104687156512": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Python Development Engineer - Assistant Vice President",
+      "job_id": "104687156512",
+      "url": "https://jobs.citi.com/job/irving/python-development-engineer-assistant-vice-president/287/104687156512"
+    },
+    "104687142288": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "DevOps Engineer (GenAI Platform)",
+      "job_id": "104687142288",
+      "url": "https://jobs.citi.com/job/new-york/devops-engineer-genai-platform/287/104687142288"
+    },
+    "102161057136": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Senior UI Developer - Assistant Vice President",
+      "job_id": "102161057136",
+      "url": "https://jobs.citi.com/job/tampa/applications-development-senior-ui-developer-assistant-vice-president/287/102161057136"
+    },
+    "102161049168": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Backend Developer- Assistant Vice President",
+      "job_id": "102161049168",
+      "url": "https://jobs.citi.com/job/irving/senior-java-backend-developer-assistant-vice-president/287/102161049168"
+    },
+    "104658142736": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java Developer (AI-first, Forward-Deployed) - Assistant Vice President",
+      "job_id": "104658142736",
+      "url": "https://jobs.citi.com/job/irving/java-developer-ai-first-forward-deployed-assistant-vice-president/287/104658142736"
+    },
+    "104658142128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Product Engineer (JAVA BACK- END) (AI-first, Forward-Deployed) - Vice President",
+      "job_id": "104658142128",
+      "url": "https://jobs.citi.com/job/irving/senior-product-engineer-java-back-end-ai-first-forward-deployed-vice-president/287/104658142128"
+    },
+    "104651839056": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Gen Ai - Python Engineer- Assistant Vice President",
+      "job_id": "104651839056",
+      "url": "https://jobs.citi.com/job/new-castle/gen-ai-python-engineer-assistant-vice-president/287/104651839056"
+    },
+    "104651838928": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Senior Business Analyst / Principal Business Analyst, Fraud Risk Technology",
+      "job_id": "104651838928",
+      "url": "https://jobs.citi.com/job/irving/lead-senior-business-analyst-principal-business-analyst-fraud-risk-technology/287/104651838928"
+    },
+    "104651826976": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Sr Lead Analyst - C14 - IRVING",
+      "job_id": "104651826976",
+      "url": "https://jobs.citi.com/job/irving/engineering-sr-lead-analyst-c14-irving/287/104651826976"
+    },
+    "104651825776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Data Engineer- Assistant Vice President",
+      "job_id": "104651825776",
+      "url": "https://jobs.citi.com/job/irving/senior-data-engineer-assistant-vice-president/287/104651825776"
+    },
+    "104638355792": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Treasury and FP&A Technology - Managing Director",
+      "job_id": "104638355792",
+      "url": "https://jobs.citi.com/job/new-york/head-of-treasury-and-fp-and-a-technology-managing-director/287/104638355792"
+    },
+    "104620564368": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Assets Production Support and SRE Analyst Assistant Vice President",
+      "job_id": "104620564368",
+      "url": "https://jobs.citi.com/job/irving/digital-assets-production-support-and-sre-analyst-assistant-vice-president/287/104620564368"
+    },
+    "104620561440": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI and DevOps Application Support Senior Vice President",
+      "job_id": "104620561440",
+      "url": "https://jobs.citi.com/job/new-york/ai-and-devops-application-support-senior-vice-president/287/104620561440"
+    },
+    "104616055296": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Tech Program Lead Analyst Vice President",
+      "job_id": "104616055296",
+      "url": "https://jobs.citi.com/job/irving/digital-tech-program-lead-analyst-vice-president/287/104616055296"
+    },
+    "104616054864": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Tech Program Lead Analyst Vice President",
+      "job_id": "104616054864",
+      "url": "https://jobs.citi.com/job/irving/digital-tech-program-lead-analyst-vice-president/287/104616054864"
+    },
+    "104616052336": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "GenAI/ML Engineer",
+      "job_id": "104616052336",
+      "url": "https://jobs.citi.com/job/irving/genai-ml-engineer/287/104616052336"
+    },
+    "104616052304": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Java and Angular Developer",
+      "job_id": "104616052304",
+      "url": "https://jobs.citi.com/job/irving/full-stack-java-and-angular-developer/287/104616052304"
+    },
+    "104609916992": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Vice President, Forward Deployed Engineer",
+      "job_id": "104609916992",
+      "url": "https://jobs.citi.com/job/new-york/vice-president-forward-deployed-engineer/287/104609916992"
+    },
+    "104609907136": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "VP Technical Business Analyst / Project Manager",
+      "job_id": "104609907136",
+      "url": "https://jobs.citi.com/job/jersey-city/vp-technical-business-analyst-project-manager/287/104609907136"
+    },
+    "104609906528": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "FX Risk Lead Java Developer + GenAI",
+      "job_id": "104609906528",
+      "url": "https://jobs.citi.com/job/new-york/fx-risk-lead-java-developer-genai/287/104609906528"
+    },
+    "104609899280": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Security Operations Center - Digital Asset Security Analyst, Vice President",
+      "job_id": "104609899280",
+      "url": "https://jobs.citi.com/job/irving/security-operations-center-digital-asset-security-analyst-vice-president/287/104609899280"
+    },
+    "104602927264": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Engineer - Assistant Vice President",
+      "job_id": "104602927264",
+      "url": "https://jobs.citi.com/job/tampa/senior-java-engineer-assistant-vice-president/287/104602927264"
+    },
+    "104602923872": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Engineering Lead (Payments Technology) \u2014 Vice President",
+      "job_id": "104602923872",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-java-engineering-lead-payments-technology-vice-president/287/104602923872"
+    },
+    "104598286656": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Python Developer - Quant Models AI Automation - Vice President",
+      "job_id": "104598286656",
+      "url": "https://jobs.citi.com/job/new-york/senior-python-developer-quant-models-ai-automation-vice-president/287/104598286656"
+    },
+    "104598286608": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Python Developer - Quant Models AI Automation - Vice President",
+      "job_id": "104598286608",
+      "url": "https://jobs.citi.com/job/new-york/senior-python-developer-quant-models-ai-automation-vice-president/287/104598286608"
+    },
+    "104596845728": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Electronic Trading, Algo Developer, KDB+/q, Assistant Vice President and Vice President",
+      "job_id": "104596845728",
+      "url": "https://jobs.citi.com/job/new-york/electronic-trading-algo-developer-kdb-q-assistant-vice-president-and-vice-president/287/104596845728"
+    },
+    "104596845584": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java Developer, Assistant Vice President and Vice President",
+      "job_id": "104596845584",
+      "url": "https://jobs.citi.com/job/new-york/java-developer-assistant-vice-president-and-vice-president/287/104596845584"
+    },
+    "104487424144": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technology Lead, Financing and Securitization, Vice President",
+      "job_id": "104487424144",
+      "url": "https://jobs.citi.com/job/new-york/technology-lead-financing-and-securitization-vice-president/287/104487424144"
+    },
+    "104487424112": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Observability & Network Latency Engineer, VP",
+      "job_id": "104487424112",
+      "url": "https://jobs.citi.com/job/irving/senior-observability-and-network-latency-engineer-vp/287/104487424112"
+    },
+    "104487424080": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technology Lead, Financing and Securitization, Senior Vice President",
+      "job_id": "104487424080",
+      "url": "https://jobs.citi.com/job/new-york/technology-lead-financing-and-securitization-senior-vice-president/287/104487424080"
+    },
+    "104487423968": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technology Lead, Financing and Securitization, Senior Vice President",
+      "job_id": "104487423968",
+      "url": "https://jobs.citi.com/job/new-york/technology-lead-financing-and-securitization-senior-vice-president/287/104487423968"
+    },
+    "104479987632": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Fraud Operations Technology Lead Analyst-Vice President",
+      "job_id": "104479987632",
+      "url": "https://jobs.citi.com/job/jacksonville/fraud-operations-technology-lead-analyst-vice-president/287/104479987632"
+    },
+    "104454299760": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Lead Technical Program Manager, Fraud Technology",
+      "job_id": "104454299760",
+      "url": "https://jobs.citi.com/job/irving/senior-lead-technical-program-manager-fraud-technology/287/104454299760"
+    },
+    "104448993440": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Low Latency Network Engineering Lead, SVP",
+      "job_id": "104448993440",
+      "url": "https://jobs.citi.com/job/irving/principal-low-latency-network-engineering-lead-svp/287/104448993440"
+    },
+    "104448992720": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Low Latency Network Engineer, VP",
+      "job_id": "104448992720",
+      "url": "https://jobs.citi.com/job/irving/senior-low-latency-network-engineer-vp/287/104448992720"
+    },
+    "104434846416": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Applications Developer - Salesforce Integration, Assistant Vice President",
+      "job_id": "104434846416",
+      "url": "https://jobs.citi.com/job/irving/senior-applications-developer-salesforce-integration-assistant-vice-president/287/104434846416"
+    },
+    "104434839264": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Support Intermediate Analyst",
+      "job_id": "104434839264",
+      "url": "https://jobs.citi.com/job/tampa/apps-support-intermediate-analyst/287/104434839264"
+    },
+    "104434838816": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Wealth Lending and AI/Marketing Technology Domain (Production Management)",
+      "job_id": "104434838816",
+      "url": "https://jobs.citi.com/job/tampa/head-of-wealth-lending-and-ai-marketing-technology-domain-production-management/287/104434838816"
+    },
+    "104408416704": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Group Manager",
+      "job_id": "104408416704",
+      "url": "https://jobs.citi.com/job/jersey-city/applications-development-group-manager/287/104408416704"
+    },
+    "104408078912": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Platform Engineer, Cybersecurity Operations",
+      "job_id": "104408078912",
+      "url": "https://jobs.citi.com/job/irving/data-platform-engineer-cybersecurity-operations/287/104408078912"
+    },
+    "104408078832": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Threat & Exposure Management Platform Engineer",
+      "job_id": "104408078832",
+      "url": "https://jobs.citi.com/job/irving/threat-and-exposure-management-platform-engineer/287/104408078832"
+    },
+    "104403434512": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Full Stack AI Engineer, Vice President",
+      "job_id": "104403434512",
+      "url": "https://jobs.citi.com/job/jacksonville/lead-full-stack-ai-engineer-vice-president/287/104403434512"
+    },
+    "104397286432": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior AI Solution Engineer (Python)",
+      "job_id": "104397286432",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-ai-solution-engineer-python/287/104397286432"
+    },
+    "104397284064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Agentic AI Developer",
+      "job_id": "104397284064",
+      "url": "https://jobs.citi.com/job/tampa/agentic-ai-developer/287/104397284064"
+    },
+    "104397280064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java Full Stack Developer - Assistant Vice President",
+      "job_id": "104397280064",
+      "url": "https://jobs.citi.com/job/new-castle/java-full-stack-developer-assistant-vice-president/287/104397280064"
+    },
+    "102161047776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Forward Deployed Engineering Lead \u2013 Payments Platform (SVP)",
+      "job_id": "102161047776",
+      "url": "https://jobs.citi.com/job/tampa/forward-deployed-engineering-lead-payments-platform-svp/287/102161047776"
+    },
+    "102161047616": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Forward Deployed Engineering Lead \u2013 Payments Sanctions Platform (SVP)",
+      "job_id": "102161047616",
+      "url": "https://jobs.citi.com/job/tampa/forward-deployed-engineering-lead-payments-sanctions-platform-svp/287/102161047616"
+    },
+    "102161084496": {
+      "first_seen": 0,
+      "posted": "",
+      "title": ".NET Senior Programmer Analyst",
+      "job_id": "102161084496",
+      "url": "https://jobs.citi.com/job/tampa/net-senior-programmer-analyst/287/102161084496"
+    },
+    "104390365792": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Senior Lead Analyst",
+      "job_id": "104390365792",
+      "url": "https://jobs.citi.com/job/tampa/applications-development-senior-lead-analyst/287/104390365792"
+    },
+    "104390361600": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Software Engineer Lead Analyst",
+      "job_id": "104390361600",
+      "url": "https://jobs.citi.com/job/irving/digital-software-engineer-lead-analyst/287/104390361600"
+    },
+    "104390355504": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Technologist \u2013 Equities Cross-Asset OMS-VP",
+      "job_id": "104390355504",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-java-technologist-equities-cross-asset-oms-vp/287/104390355504"
+    },
+    "104383962304": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Software Engineer - Ultra Low Latency Risk Engine Developer - Vice President",
+      "job_id": "104383962304",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-software-engineer-ultra-low-latency-risk-engine-developer-vice-president/287/104383962304"
+    },
+    "104377871856": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Science Senior Analyst",
+      "job_id": "104377871856",
+      "url": "https://jobs.citi.com/job/new-york/data-science-senior-analyst/287/104377871856"
+    },
+    "104361879648": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "CSIS Intelligence Lead Analyst \u2013 Protective Intelligence",
+      "job_id": "104361879648",
+      "url": "https://jobs.citi.com/job/charlotte/csis-intelligence-lead-analyst-protective-intelligence/287/104361879648"
+    },
+    "104361879568": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "CSIS Intelligence Senior Analyst \u2013 Protective Intelligence",
+      "job_id": "104361879568",
+      "url": "https://jobs.citi.com/job/charlotte/csis-intelligence-senior-analyst-protective-intelligence/287/104361879568"
+    },
+    "104361879424": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "CSIS Intelligence Senior Analyst - Risk Operations Center",
+      "job_id": "104361879424",
+      "url": "https://jobs.citi.com/job/new-york/csis-intelligence-senior-analyst-risk-operations-center/287/104361879424"
+    },
+    "104361871824": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Backend Java Developer",
+      "job_id": "104361871824",
+      "url": "https://jobs.citi.com/job/irving/backend-java-developer/287/104361871824"
+    },
+    "104355808064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Software Engineer - Vice President",
+      "job_id": "104355808064",
+      "url": "https://jobs.citi.com/job/irving/full-stack-software-engineer-vice-president/287/104355808064"
+    },
+    "104331632064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Infrastructure Technical Lead Analyst Vice President",
+      "job_id": "104331632064",
+      "url": "https://jobs.citi.com/job/irving/infrastructure-technical-lead-analyst-vice-president/287/104331632064"
+    },
+    "102161058064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Data Platform Engineer",
+      "job_id": "102161058064",
+      "url": "https://jobs.citi.com/job/irving/senior-data-platform-engineer/287/102161058064"
+    },
+    "104313273168": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Sr Programmer Analyst - Assistant Vice President",
+      "job_id": "104313273168",
+      "url": "https://jobs.citi.com/job/tampa/applications-development-sr-programmer-analyst-assistant-vice-president/287/104313273168"
+    },
+    "104313268368": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Enterprise Issue Management (EIM) OMAI Lead Engineer",
+      "job_id": "104313268368",
+      "url": "https://jobs.citi.com/job/tampa/enterprise-issue-management-eim-omai-lead-engineer/287/104313268368"
+    },
+    "104306422592": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Java Software Engineer - Prime Finance Risk & Business Intelligence - Vice President",
+      "job_id": "104306422592",
+      "url": "https://jobs.citi.com/job/new-york/lead-java-software-engineer-prime-finance-risk-and-business-intelligence-vice-president/287/104306422592"
+    },
+    "104302626368": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Technology Senior Lead Analyst",
+      "job_id": "104302626368",
+      "url": "https://jobs.citi.com/job/jersey-city/applications-development-technology-senior-lead-analyst/287/104302626368"
+    },
+    "104300019088": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Agentic Platform Engineering Lead",
+      "job_id": "104300019088",
+      "url": "https://jobs.citi.com/job/tampa/agentic-platform-engineering-lead/287/104300019088"
+    },
+    "104300018960": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Security Data Platform Engineer",
+      "job_id": "104300018960",
+      "url": "https://jobs.citi.com/job/irving/senior-security-data-platform-engineer/287/104300018960"
+    },
+    "104300011728": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Development Group Manager -Senior Vice President",
+      "job_id": "104300011728",
+      "url": "https://jobs.citi.com/job/tampa/apps-development-group-manager-senior-vice-president/287/104300011728"
+    },
+    "104186860064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Lead Analyst, Vice President",
+      "job_id": "104186860064",
+      "url": "https://jobs.citi.com/job/irving/applications-development-lead-analyst-vice-president/287/104186860064"
+    },
+    "104186854752": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Dev Tech Lead Analyst - Vice President",
+      "job_id": "104186854752",
+      "url": "https://jobs.citi.com/job/tampa/apps-dev-tech-lead-analyst-vice-president/287/104186854752"
+    },
+    "104180700368": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Business Lead Analyst - Gen AI Tech Product Manager - Vice President",
+      "job_id": "104180700368",
+      "url": "https://jobs.citi.com/job/jersey-city/it-business-lead-analyst-gen-ai-tech-product-manager-vice-president/287/104180700368"
+    },
+    "102161062048": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Senior Group Manager (C15)",
+      "job_id": "102161062048",
+      "url": "https://jobs.citi.com/job/new-york/applications-development-senior-group-manager-c15/287/102161062048"
+    },
+    "104179670576": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Java Engineer \u2013 Assistant Vice President",
+      "job_id": "104179670576",
+      "url": "https://jobs.citi.com/job/jersey-city/full-stack-java-engineer-assistant-vice-president/287/104179670576"
+    },
+    "104179670032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Senior Android Software Engineer",
+      "job_id": "104179670032",
+      "url": "https://jobs.citi.com/job/irving/digital-senior-android-software-engineer/287/104179670032"
+    },
+    "104179670016": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Android Software Engineer",
+      "job_id": "104179670016",
+      "url": "https://jobs.citi.com/job/irving/digital-android-software-engineer/287/104179670016"
+    },
+    "104173338032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technology Delivery Director",
+      "job_id": "104173338032",
+      "url": "https://jobs.citi.com/job/irving/technology-delivery-director/287/104173338032"
+    },
+    "104158420256": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Mainframe IMS Developer Applications Development Senior Programmer Analyst Con",
+      "job_id": "104158420256",
+      "url": "https://jobs.citi.com/job/jersey-city/mainframe-ims-developer-applications-development-senior-programmer-analyst-con/287/104158420256"
+    },
+    "102161052032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Intelligence Senior Analyst",
+      "job_id": "102161052032",
+      "url": "https://jobs.citi.com/job/tampa/intelligence-senior-analyst/287/102161052032"
+    },
+    "104132483008": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Cyber Threat Hunt Senior Analyst, Vice President",
+      "job_id": "104132483008",
+      "url": "https://jobs.citi.com/job/irving/cyber-threat-hunt-senior-analyst-vice-president/287/104132483008"
+    },
+    "104126294816": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Quality Senior Analyst",
+      "job_id": "104126294816",
+      "url": "https://jobs.citi.com/job/irving/it-quality-senior-analyst/287/104126294816"
+    },
+    "104103563216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Junior Technical Program Manager",
+      "job_id": "104103563216",
+      "url": "https://jobs.citi.com/job/irving/junior-technical-program-manager/287/104103563216"
+    },
+    "104103562032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Project Manager/Business Analyst",
+      "job_id": "104103562032",
+      "url": "https://jobs.citi.com/job/new-york/senior-project-manager-business-analyst/287/104103562032"
+    },
+    "104097371344": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Quality Tech Lead Analyst",
+      "job_id": "104097371344",
+      "url": "https://jobs.citi.com/job/irving/it-quality-tech-lead-analyst/287/104097371344"
+    },
+    "104097353328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Prime Brokerage Technical Development Lead, Senior Vice President",
+      "job_id": "104097353328",
+      "url": "https://jobs.citi.com/job/jersey-city/prime-brokerage-technical-development-lead-senior-vice-president/287/104097353328"
+    },
+    "104097351264": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Java Developer, Equity Finance, Vice President",
+      "job_id": "104097351264",
+      "url": "https://jobs.citi.com/job/tampa/lead-java-developer-equity-finance-vice-president/287/104097351264"
+    },
+    "104097350400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "DevSecOps & Platform Engineering Lead",
+      "job_id": "104097350400",
+      "url": "https://jobs.citi.com/job/irving/devsecops-and-platform-engineering-lead/287/104097350400"
+    },
+    "104097348208": {
+      "first_seen": 0,
+      "posted": "",
+      "title": ".NET Developer Full Stack (Angular, Microservices)",
+      "job_id": "104097348208",
+      "url": "https://jobs.citi.com/job/irving/net-developer-full-stack-angular-microservices/287/104097348208"
+    },
+    "104097347984": {
+      "first_seen": 0,
+      "posted": "",
+      "title": ".NET Application Developer",
+      "job_id": "104097347984",
+      "url": "https://jobs.citi.com/job/irving/net-application-developer/287/104097347984"
+    },
+    "104097347840": {
+      "first_seen": 0,
+      "posted": "",
+      "title": ".NET Developer Full Stack (Angular, Microservices)",
+      "job_id": "104097347840",
+      "url": "https://jobs.citi.com/job/irving/net-developer-full-stack-angular-microservices/287/104097347840"
+    },
+    "104097345936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Python Developer, Analytics",
+      "job_id": "104097345936",
+      "url": "https://jobs.citi.com/job/tampa/python-developer-analytics/287/104097345936"
+    },
+    "104097345888": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Dev Tech Lead Analyst",
+      "job_id": "104097345888",
+      "url": "https://jobs.citi.com/job/tampa/apps-dev-tech-lead-analyst/287/104097345888"
+    },
+    "104090428448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Credit and Risk Decisioning Platforms and Delivery - Managing Director - Irving",
+      "job_id": "104090428448",
+      "url": "https://jobs.citi.com/job/irving/head-of-credit-and-risk-decisioning-platforms-and-delivery-managing-director-irving/287/104090428448"
+    },
+    "102161079520": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Support Sr Analyst - Asst. Vice President",
+      "job_id": "102161079520",
+      "url": "https://jobs.citi.com/job/irving/applications-support-sr-analyst-asst-vice-president/287/102161079520"
+    },
+    "104055815504": {
+      "first_seen": 0,
+      "posted": "",
+      "title": ".NET Application Developer",
+      "job_id": "104055815504",
+      "url": "https://jobs.citi.com/job/irving/net-application-developer/287/104055815504"
+    },
+    "104055784448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Cyber Data & Analytics Platform Engineering",
+      "job_id": "104055784448",
+      "url": "https://jobs.citi.com/job/tampa/director-cyber-data-and-analytics-platform-engineering/287/104055784448"
+    },
+    "104055784384": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Director, Adaptive Defense & Agentic Platform Technology",
+      "job_id": "104055784384",
+      "url": "https://jobs.citi.com/job/new-york/director-adaptive-defense-and-agentic-platform-technology/287/104055784384"
+    },
+    "102473339808": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Engineer \u2013 Vice President",
+      "job_id": "102473339808",
+      "url": "https://jobs.citi.com/job/irving/principal-engineer-vice-president/287/102473339808"
+    },
+    "104013586032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Public Cloud Services \u2013 Engineering Manager - SVP",
+      "job_id": "104013586032",
+      "url": "https://jobs.citi.com/job/irving/public-cloud-services-engineering-manager-svp/287/104013586032"
+    },
+    "104007458448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Fraud Enterprise Architecture Director",
+      "job_id": "104007458448",
+      "url": "https://jobs.citi.com/job/irving/fraud-enterprise-architecture-director/287/104007458448"
+    },
+    "104007458064": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Technologist - Vice President",
+      "job_id": "104007458064",
+      "url": "https://jobs.citi.com/job/new-york/senior-java-technologist-vice-president/287/104007458064"
+    },
+    "102161082000": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Generative AI - Lead Python Developer - Vice President",
+      "job_id": "102161082000",
+      "url": "https://jobs.citi.com/job/jersey-city/generative-ai-lead-python-developer-vice-president/287/102161082000"
+    },
+    "104000645936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Fullstack Java Developer, Assistant Vice President",
+      "job_id": "104000645936",
+      "url": "https://jobs.citi.com/job/tampa/fullstack-java-developer-assistant-vice-president/287/104000645936"
+    },
+    "104000639968": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Dev Tech Lead Analyst - VP",
+      "job_id": "104000639968",
+      "url": "https://jobs.citi.com/job/new-york/apps-dev-tech-lead-analyst-vp/287/104000639968"
+    },
+    "104000639744": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Dev Tech Lead Analyst - VP",
+      "job_id": "104000639744",
+      "url": "https://jobs.citi.com/job/new-york/apps-dev-tech-lead-analyst-vp/287/104000639744"
+    },
+    "104000638656": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Software Engineer - Android Developer",
+      "job_id": "104000638656",
+      "url": "https://jobs.citi.com/job/irving/digital-software-engineer-android-developer/287/104000638656"
+    },
+    "104000638624": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Software Engineer - iOS Developer",
+      "job_id": "104000638624",
+      "url": "https://jobs.citi.com/job/irving/digital-software-engineer-ios-developer/287/104000638624"
+    },
+    "102161063920": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Full Stack .NET Software Engineer",
+      "job_id": "102161063920",
+      "url": "https://jobs.citi.com/job/irving/senior-full-stack-net-software-engineer/287/102161063920"
+    },
+    "102161041056": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Generative AI Python Engineer - Vice President",
+      "job_id": "102161041056",
+      "url": "https://jobs.citi.com/job/jersey-city/lead-generative-ai-python-engineer-vice-president/287/102161041056"
+    },
+    "103833858176": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Group Manager (Infrastructure & Virtualization) - SVP",
+      "job_id": "103833858176",
+      "url": "https://jobs.citi.com/job/irving/engineering-group-manager-infrastructure-and-virtualization-svp/287/103833858176"
+    },
+    "103787628032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technology Product Owner - Senior Vice President",
+      "job_id": "103787628032",
+      "url": "https://jobs.citi.com/job/rutherford/technology-product-owner-senior-vice-president/287/103787628032"
+    },
+    "103787626656": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Cybersecurity Architect - Digital Assets, VP",
+      "job_id": "103787626656",
+      "url": "https://jobs.citi.com/job/new-castle/cybersecurity-architect-digital-assets-vp/287/103787626656"
+    },
+    "103787626416": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior ISO - Digital Assets Security, SVP",
+      "job_id": "103787626416",
+      "url": "https://jobs.citi.com/job/new-castle/senior-iso-digital-assets-security-svp/287/103787626416"
+    },
+    "103787626336": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Cyber Defense Analyst - Digital Assets & Blockchain Security, VP",
+      "job_id": "103787626336",
+      "url": "https://jobs.citi.com/job/new-castle/senior-cyber-defense-analyst-digital-assets-and-blockchain-security-vp/287/103787626336"
+    },
+    "102254518800": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Application Security Engineer (Java), VP",
+      "job_id": "102254518800",
+      "url": "https://jobs.citi.com/job/irving/senior-application-security-engineer-java-vp/287/102254518800"
+    },
+    "103780634560": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Developer",
+      "job_id": "103780634560",
+      "url": "https://jobs.citi.com/job/irving/full-stack-developer/287/103780634560"
+    },
+    "103780633728": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Product Engineer AI-First- Forward-Deployed - Vice President",
+      "job_id": "103780633728",
+      "url": "https://jobs.citi.com/job/irving/senior-product-engineer-ai-first-forward-deployed-vice-president/287/103780633728"
+    },
+    "103780630624": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Lead Credit Risk Markets Technology SVP",
+      "job_id": "103780630624",
+      "url": "https://jobs.citi.com/job/rutherford/engineering-lead-credit-risk-markets-technology-svp/287/103780630624"
+    },
+    "103780608496": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "GenAI/Python Analyst - Assistant Vice President",
+      "job_id": "103780608496",
+      "url": "https://jobs.citi.com/job/tampa/genai-python-analyst-assistant-vice-president/287/103780608496"
+    },
+    "103780608384": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Gen AI/Data Science Senior Analyst - Assistant Vice President",
+      "job_id": "103780608384",
+      "url": "https://jobs.citi.com/job/tampa/gen-ai-data-science-senior-analyst-assistant-vice-president/287/103780608384"
+    },
+    "103744679312": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Developer, FX eCommerce, Vice President",
+      "job_id": "103744679312",
+      "url": "https://jobs.citi.com/job/new-york/senior-java-developer-fx-ecommerce-vice-president/287/103744679312"
+    },
+    "103744679088": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Fraud Fusion Center Intelligence Group Manager",
+      "job_id": "103744679088",
+      "url": "https://jobs.citi.com/job/san-antonio/fraud-fusion-center-intelligence-group-manager/287/103744679088"
+    },
+    "103707172368": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Data Engineering Manager",
+      "job_id": "103707172368",
+      "url": "https://jobs.citi.com/job/irving/senior-data-engineering-manager/287/103707172368"
+    },
+    "103707171264": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Lead Engineer",
+      "job_id": "103707171264",
+      "url": "https://jobs.citi.com/job/tampa/senior-java-lead-engineer/287/103707171264"
+    },
+    "103707168448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Java Engineer Senior Vice President",
+      "job_id": "103707168448",
+      "url": "https://jobs.citi.com/job/jersey-city/principal-java-engineer-senior-vice-president/287/103707168448"
+    },
+    "103700922480": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Eirene Enterprise Technical Change Champion",
+      "job_id": "103700922480",
+      "url": "https://jobs.citi.com/job/new-york/eirene-enterprise-technical-change-champion/287/103700922480"
+    },
+    "103438310496": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Enterprise Technical Change Lead -Enterprise Software Vulnerability Remediation & Rapid Patching",
+      "job_id": "103438310496",
+      "url": "https://jobs.citi.com/job/new-york/enterprise-technical-change-lead-enterprise-software-vulnerability-remediation-and-rapid-patching/287/103438310496"
+    },
+    "103700903840": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Lead Java Engineer Payments - Senior Vice President",
+      "job_id": "103700903840",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-lead-java-engineer-payments-senior-vice-president/287/103700903840"
+    },
+    "103700903328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Engineer",
+      "job_id": "103700903328",
+      "url": "https://jobs.citi.com/job/jersey-city/ai-engineer/287/103700903328"
+    },
+    "103700901552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Java Developer - Credit Risk - Markets Technology",
+      "job_id": "103700901552",
+      "url": "https://jobs.citi.com/job/rutherford/full-stack-java-developer-credit-risk-markets-technology/287/103700901552"
+    },
+    "103700901520": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Java Tech Lead - Credit Risk - Markets Technology VP",
+      "job_id": "103700901520",
+      "url": "https://jobs.citi.com/job/rutherford/full-stack-java-tech-lead-credit-risk-markets-technology-vp/287/103700901520"
+    },
+    "103700901344": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Java Developer - Credit Risk - Markets Technology AVP",
+      "job_id": "103700901344",
+      "url": "https://jobs.citi.com/job/rutherford/full-stack-java-developer-credit-risk-markets-technology-avp/287/103700901344"
+    },
+    "103700901280": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Java Developer - Credit Risk - Markets Technology",
+      "job_id": "103700901280",
+      "url": "https://jobs.citi.com/job/rutherford/full-stack-java-developer-credit-risk-markets-technology/287/103700901280"
+    },
+    "103700899744": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Java Back End Developer Credit Risk Technology - Vice President",
+      "job_id": "103700899744",
+      "url": "https://jobs.citi.com/job/irving/lead-java-back-end-developer-credit-risk-technology-vice-president/287/103700899744"
+    },
+    "103700897680": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Software Engineer-Java",
+      "job_id": "103700897680",
+      "url": "https://jobs.citi.com/job/new-york/full-stack-software-engineer-java/287/103700897680"
+    },
+    "103579444048": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Back End Java Developer",
+      "job_id": "103579444048",
+      "url": "https://jobs.citi.com/job/tampa/senior-back-end-java-developer/287/103579444048"
+    },
+    "102161075520": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Technology Lead Analyst (VP)",
+      "job_id": "102161075520",
+      "url": "https://jobs.citi.com/job/tampa/applications-development-technology-lead-analyst-vp/287/102161075520"
+    },
+    "103573093072": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Business Analyst Group Manager",
+      "job_id": "103573093072",
+      "url": "https://jobs.citi.com/job/irving/senior-business-analyst-group-manager/287/103573093072"
+    },
+    "103573091936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Lead",
+      "job_id": "103573091936",
+      "url": "https://jobs.citi.com/job/new-york/senior-java-lead/287/103573091936"
+    },
+    "103573085632": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Full Stack Java Lead",
+      "job_id": "103573085632",
+      "url": "https://jobs.citi.com/job/tampa/senior-full-stack-java-lead/287/103573085632"
+    },
+    "103573083104": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Python/AI Developer",
+      "job_id": "103573083104",
+      "url": "https://jobs.citi.com/job/tampa/python-ai-developer/287/103573083104"
+    },
+    "103566068928": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Principal AI Engineer - Senior Vice President",
+      "job_id": "103566068928",
+      "url": "https://jobs.citi.com/job/tampa/senior-principal-ai-engineer-senior-vice-president/287/103566068928"
+    },
+    "103566068240": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "SVP Principal AI Transformation Engineer \u2013 Credit Risk Technology",
+      "job_id": "103566068240",
+      "url": "https://jobs.citi.com/job/irving/svp-principal-ai-transformation-engineer-credit-risk-technology/287/103566068240"
+    },
+    "103566066352": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java Developer - Credit Risk Technology - Officer",
+      "job_id": "103566066352",
+      "url": "https://jobs.citi.com/job/irving/java-developer-credit-risk-technology-officer/287/103566066352"
+    },
+    "103559449312": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "VP Senior Java Software Engineer - Prime Brokerage Technology",
+      "job_id": "103559449312",
+      "url": "https://jobs.citi.com/job/tampa/vp-senior-java-software-engineer-prime-brokerage-technology/287/103559449312"
+    },
+    "103559445184": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Low Latency Network Engineer, Vice President",
+      "job_id": "103559445184",
+      "url": "https://jobs.citi.com/job/rutherford/low-latency-network-engineer-vice-president/287/103559445184"
+    },
+    "103535965056": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead IT Business Analyst",
+      "job_id": "103535965056",
+      "url": "https://jobs.citi.com/job/jacksonville/lead-it-business-analyst/287/103535965056"
+    },
+    "103535963360": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Prime Brokerage Client Integration Specialist",
+      "job_id": "103535963360",
+      "url": "https://jobs.citi.com/job/tampa/prime-brokerage-client-integration-specialist/287/103535963360"
+    },
+    "103535948384": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Services AI Lead - Vice President",
+      "job_id": "103535948384",
+      "url": "https://jobs.citi.com/job/jersey-city/services-ai-lead-vice-president/287/103535948384"
+    },
+    "103529627376": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Offensive Security Pentester - Crypto and Digital Assets, Senior Vice President",
+      "job_id": "103529627376",
+      "url": "https://jobs.citi.com/job/tampa/senior-offensive-security-pentester-crypto-and-digital-assets-senior-vice-president/287/103529627376"
+    },
+    "103515333936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of AI Architecture and Engineering (Finance Technology)",
+      "job_id": "103515333936",
+      "url": "https://jobs.citi.com/job/new-york/head-of-ai-architecture-and-engineering-finance-technology/287/103515333936"
+    },
+    "103508772288": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Development Group Manager",
+      "job_id": "103508772288",
+      "url": "https://jobs.citi.com/job/tampa/apps-development-group-manager/287/103508772288"
+    },
+    "103504258032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Technology Lead Analyst",
+      "job_id": "103504258032",
+      "url": "https://jobs.citi.com/job/tampa/applications-development-technology-lead-analyst/287/103504258032"
+    },
+    "103490828016": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Project Managment Tech Lead - VP",
+      "job_id": "103490828016",
+      "url": "https://jobs.citi.com/job/tampa/it-project-managment-tech-lead-vp/287/103490828016"
+    },
+    "103457010576": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Engineering Lead \u2013 Senior Vice President",
+      "job_id": "103457010576",
+      "url": "https://jobs.citi.com/job/rutherford/senior-engineering-lead-senior-vice-president/287/103457010576"
+    },
+    "103457007776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Messaging Compliance Engineering Lead - Vice President",
+      "job_id": "103457007776",
+      "url": "https://jobs.citi.com/job/irving/messaging-compliance-engineering-lead-vice-president/287/103457007776"
+    },
+    "103444577456": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full-Stack & Oracle EBS On-Prem Integration Development Lead",
+      "job_id": "103444577456",
+      "url": "https://jobs.citi.com/job/tampa/full-stack-and-oracle-ebs-on-prem-integration-development-lead/287/103444577456"
+    },
+    "103438290128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Infrastructure Automation Engineer (SRE/AI) - Vice President",
+      "job_id": "103438290128",
+      "url": "https://jobs.citi.com/job/irving/lead-infrastructure-automation-engineer-sre-ai-vice-president/287/103438290128"
+    },
+    "103431179776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "VP Lead Full Stack Software Engineer",
+      "job_id": "103431179776",
+      "url": "https://jobs.citi.com/job/tampa/vp-lead-full-stack-software-engineer/287/103431179776"
+    },
+    "103431165648": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Senior Java Lead",
+      "job_id": "103431165648",
+      "url": "https://jobs.citi.com/job/jersey-city/full-stack-senior-java-lead/287/103431165648"
+    },
+    "103431162048": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "VP ETL Data Quality Lead",
+      "job_id": "103431162048",
+      "url": "https://jobs.citi.com/job/tampa/vp-etl-data-quality-lead/287/103431162048"
+    },
+    "103418101472": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Business Lead Analyst",
+      "job_id": "103418101472",
+      "url": "https://jobs.citi.com/job/jersey-city/it-business-lead-analyst/287/103418101472"
+    },
+    "103413803680": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Tech Lead Analyst",
+      "job_id": "103413803680",
+      "url": "https://jobs.citi.com/job/tampa/applications-development-tech-lead-analyst/287/103413803680"
+    },
+    "103413802576": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Support Tech Lead Analyst",
+      "job_id": "103413802576",
+      "url": "https://jobs.citi.com/job/new-york/applications-support-tech-lead-analyst/287/103413802576"
+    },
+    "103401178608": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Infrastructure Engineer",
+      "job_id": "103401178608",
+      "url": "https://jobs.citi.com/job/irving/lead-infrastructure-engineer/287/103401178608"
+    },
+    "103401178464": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead (Oracle) SaaS Administrator",
+      "job_id": "103401178464",
+      "url": "https://jobs.citi.com/job/tampa/lead-oracle-saas-administrator/287/103401178464"
+    },
+    "103394939952": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Artificial Intelligence (AI) Offensive Security Analyst",
+      "job_id": "103394939952",
+      "url": "https://jobs.citi.com/job/tampa/artificial-intelligence-ai-offensive-security-analyst/287/103394939952"
+    },
+    "103394929440": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Platform Architect & Engineer - Fixed Income Trading Systems - Senior Vice President",
+      "job_id": "103394929440",
+      "url": "https://jobs.citi.com/job/new-york/lead-platform-architect-and-engineer-fixed-income-trading-systems-senior-vice-president/287/103394929440"
+    },
+    "103394927648": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr Python Developer - VP",
+      "job_id": "103394927648",
+      "url": "https://jobs.citi.com/job/tampa/sr-python-developer-vp/287/103394927648"
+    },
+    "102161062736": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Python AI Engineer - Assistant Vice President",
+      "job_id": "102161062736",
+      "url": "https://jobs.citi.com/job/irving/python-ai-engineer-assistant-vice-president/287/102161062736"
+    },
+    "103370639184": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Pega Developer - Vice President",
+      "job_id": "103370639184",
+      "url": "https://jobs.citi.com/job/jersey-city/lead-pega-developer-vice-president/287/103370639184"
+    },
+    "103370637856": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Quality Senior Manager, Test Automation - Vice President",
+      "job_id": "103370637856",
+      "url": "https://jobs.citi.com/job/jersey-city/it-quality-senior-manager-test-automation-vice-president/287/103370637856"
+    },
+    "103253762512": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Salesforce Marketing Cloud \u2013 Application Development Lead Analyst, Vice President",
+      "job_id": "103253762512",
+      "url": "https://jobs.citi.com/job/irving/salesforce-marketing-cloud-application-development-lead-analyst-vice-president/287/103253762512"
+    },
+    "102161060032": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java Developer, Equities Trading, Assistant Vice President",
+      "job_id": "102161060032",
+      "url": "https://jobs.citi.com/job/tampa/java-developer-equities-trading-assistant-vice-president/287/102161060032"
+    },
+    "103221833776": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Full stack Hands on Engineer",
+      "job_id": "103221833776",
+      "url": "https://jobs.citi.com/job/irving/senior-full-stack-hands-on-engineer/287/103221833776"
+    },
+    "103214414048": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Front Office Business Analyst - Fixed Income Technology - Vice President",
+      "job_id": "103214414048",
+      "url": "https://jobs.citi.com/job/new-york/front-office-business-analyst-fixed-income-technology-vice-president/287/103214414048"
+    },
+    "103214413072": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior (AI/ML) Java Engineer",
+      "job_id": "103214413072",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-ai-ml-java-engineer/287/103214413072"
+    },
+    "102161051184": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Sr Supervisor",
+      "job_id": "102161051184",
+      "url": "https://jobs.citi.com/job/irving/applications-development-sr-supervisor/287/102161051184"
+    },
+    "102161040928": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Client Financials Solutions Lead Department, Apps Development - Director",
+      "job_id": "102161040928",
+      "url": "https://jobs.citi.com/job/tampa/client-financials-solutions-lead-department-apps-development-director/287/102161040928"
+    },
+    "102161068528": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Forward Deployed Engineer - Director",
+      "job_id": "102161068528",
+      "url": "https://jobs.citi.com/job/jersey-city/forward-deployed-engineer-director/287/102161068528"
+    },
+    "103154233008": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Business Lead Analyst",
+      "job_id": "103154233008",
+      "url": "https://jobs.citi.com/job/irving/it-business-lead-analyst/287/103154233008"
+    },
+    "103150137152": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Tech Lead Analyst",
+      "job_id": "103150137152",
+      "url": "https://jobs.citi.com/job/tampa/applications-development-tech-lead-analyst/287/103150137152"
+    },
+    "103150136672": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technology Product Management Senior Analyst",
+      "job_id": "103150136672",
+      "url": "https://jobs.citi.com/job/irving/technology-product-management-senior-analyst/287/103150136672"
+    },
+    "103123083632": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Managing Director - Head of Enterprise KYC Client Experience Technology",
+      "job_id": "103123083632",
+      "url": "https://jobs.citi.com/job/jersey-city/managing-director-head-of-enterprise-kyc-client-experience-technology/287/103123083632"
+    },
+    "103116665296": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Full Stack Java Engineer (Agentic AI)",
+      "job_id": "103116665296",
+      "url": "https://jobs.citi.com/job/irving/senior-full-stack-java-engineer-agentic-ai/287/103116665296"
+    },
+    "103092977216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java Big Data Engineering Lead Markets Technology SVP",
+      "job_id": "103092977216",
+      "url": "https://jobs.citi.com/job/rutherford/java-big-data-engineering-lead-markets-technology-svp/287/103092977216"
+    },
+    "103092967104": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Application Support Analyst Officer",
+      "job_id": "103092967104",
+      "url": "https://jobs.citi.com/job/tampa/application-support-analyst-officer/287/103092967104"
+    },
+    "102161048160": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Solutions Architect (VP)",
+      "job_id": "102161048160",
+      "url": "https://jobs.citi.com/job/irving/lead-solutions-architect-vp/287/102161048160"
+    },
+    "103073629488": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applied AI Lead Engineer for Banking Technology",
+      "job_id": "103073629488",
+      "url": "https://jobs.citi.com/job/jersey-city/applied-ai-lead-engineer-for-banking-technology/287/103073629488"
+    },
+    "102960404640": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Cybersecurity Architect, Post-Quantum Cryptography (PQC)",
+      "job_id": "102960404640",
+      "url": "https://jobs.citi.com/job/jacksonville/cybersecurity-architect-post-quantum-cryptography-pqc/287/102960404640"
+    },
+    "102946884208": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Dev Tech Lead Analyst - VP",
+      "job_id": "102946884208",
+      "url": "https://jobs.citi.com/job/tampa/apps-dev-tech-lead-analyst-vp/287/102946884208"
+    },
+    "102946883984": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Support Sr Analyst - Assistant Vice President",
+      "job_id": "102946883984",
+      "url": "https://jobs.citi.com/job/new-york/applications-support-sr-analyst-assistant-vice-president/287/102946883984"
+    },
+    "102946883952": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Sr Programmer Analyst - AVP",
+      "job_id": "102946883952",
+      "url": "https://jobs.citi.com/job/tampa/applications-development-sr-programmer-analyst-avp/287/102946883952"
+    },
+    "102946883552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital S/W Eng Intm Analyst - Officer",
+      "job_id": "102946883552",
+      "url": "https://jobs.citi.com/job/irving/digital-s-w-eng-intm-analyst-officer/287/102946883552"
+    },
+    "102921719536": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior AI Engineer, Banking Technology",
+      "job_id": "102921719536",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-ai-engineer-banking-technology/287/102921719536"
+    },
+    "102916901504": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Architecture Sr Lead Analyst, Senior Vice President",
+      "job_id": "102916901504",
+      "url": "https://jobs.citi.com/job/irving/architecture-sr-lead-analyst-senior-vice-president/287/102916901504"
+    },
+    "102902809312": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Head of Retail and Wealth Risk Technology, MD (C16)",
+      "job_id": "102902809312",
+      "url": "https://jobs.citi.com/job/rutherford/head-of-retail-and-wealth-risk-technology-md-c16/287/102902809312"
+    },
+    "102902808112": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Engineer - Digital Wealth",
+      "job_id": "102902808112",
+      "url": "https://jobs.citi.com/job/irving/principal-engineer-digital-wealth/287/102902808112"
+    },
+    "102902784000": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Public Cloud Network \u2013 Security Engineer - VP",
+      "job_id": "102902784000",
+      "url": "https://jobs.citi.com/job/irving/public-cloud-network-security-engineer-vp/287/102902784000"
+    },
+    "102895889680": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Application Development Group Manager - Senior Vice President",
+      "job_id": "102895889680",
+      "url": "https://jobs.citi.com/job/rutherford/application-development-group-manager-senior-vice-president/287/102895889680"
+    },
+    "102860955152": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Low Latency Trading Infrastructure Engineer",
+      "job_id": "102860955152",
+      "url": "https://jobs.citi.com/job/irving/low-latency-trading-infrastructure-engineer/287/102860955152"
+    },
+    "102822054640": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Engineer, Vice President",
+      "job_id": "102822054640",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-java-engineer-vice-president/287/102822054640"
+    },
+    "102816963472": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Generative AI Engineering Lead - Senior Vice President",
+      "job_id": "102816963472",
+      "url": "https://jobs.citi.com/job/irving/generative-ai-engineering-lead-senior-vice-president/287/102816963472"
+    },
+    "102161066224": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Salesforce Technical Lead",
+      "job_id": "102161066224",
+      "url": "https://jobs.citi.com/job/irving/salesforce-technical-lead/287/102161066224"
+    },
+    "102782070448": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Business Lead Analyst - Vice President",
+      "job_id": "102782070448",
+      "url": "https://jobs.citi.com/job/jacksonville/it-business-lead-analyst-vice-president/287/102782070448"
+    },
+    "102767841680": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Lead Software Engineer",
+      "job_id": "102767841680",
+      "url": "https://jobs.citi.com/job/irving/senior-lead-software-engineer/287/102767841680"
+    },
+    "102659498576": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Generative AI Engineering Lead - Senior Vice President",
+      "job_id": "102659498576",
+      "url": "https://jobs.citi.com/job/irving/principal-generative-ai-engineering-lead-senior-vice-president/287/102659498576"
+    },
+    "102650851760": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Application Development Group Manager - Senior Vice President",
+      "job_id": "102650851760",
+      "url": "https://jobs.citi.com/job/tampa/application-development-group-manager-senior-vice-president/287/102650851760"
+    },
+    "102650417552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java/Big Data Developer - VP",
+      "job_id": "102650417552",
+      "url": "https://jobs.citi.com/job/tampa/senior-java-big-data-developer-vp/287/102650417552"
+    },
+    "102646147536": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Margin Java Tech Lead, Senior Vice President",
+      "job_id": "102646147536",
+      "url": "https://jobs.citi.com/job/tampa/margin-java-tech-lead-senior-vice-president/287/102646147536"
+    },
+    "102646146336": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior AI/AML Engineer, Vice President",
+      "job_id": "102646146336",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-ai-aml-engineer-vice-president/287/102646146336"
+    },
+    "102639519424": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Technology Lead Analyst, Vice President",
+      "job_id": "102639519424",
+      "url": "https://jobs.citi.com/job/jersey-city/applications-development-technology-lead-analyst-vice-president/287/102639519424"
+    },
+    "102624153456": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "DevOps Middleware Infra Engineer - Assistant Vice President",
+      "job_id": "102624153456",
+      "url": "https://jobs.citi.com/job/irving/devops-middleware-infra-engineer-assistant-vice-president/287/102624153456"
+    },
+    "102602563248": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Platform Architect",
+      "job_id": "102602563248",
+      "url": "https://jobs.citi.com/job/irving/senior-platform-architect/287/102602563248"
+    },
+    "102584385120": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Trade Finance Solutions Architect - Senior Vice President",
+      "job_id": "102584385120",
+      "url": "https://jobs.citi.com/job/jersey-city/trade-finance-solutions-architect-senior-vice-president/287/102584385120"
+    },
+    "102566860416": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Low Latency Solutions Architect - VP",
+      "job_id": "102566860416",
+      "url": "https://jobs.citi.com/job/irving/sr-low-latency-solutions-architect-vp/287/102566860416"
+    },
+    "102566857040": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Java/Python Tech Lead - Vice President",
+      "job_id": "102566857040",
+      "url": "https://jobs.citi.com/job/rutherford/full-stack-java-python-tech-lead-vice-president/287/102566857040"
+    },
+    "102566856512": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Development Group Manager - Senior Vice President",
+      "job_id": "102566856512",
+      "url": "https://jobs.citi.com/job/rutherford/apps-development-group-manager-senior-vice-president/287/102566856512"
+    },
+    "102552849072": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Software Engineer (Java/Python) - AVP",
+      "job_id": "102552849072",
+      "url": "https://jobs.citi.com/job/new-york/software-engineer-java-python-avp/287/102552849072"
+    },
+    "102516842176": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Lead Analyst",
+      "job_id": "102516842176",
+      "url": "https://jobs.citi.com/job/irving/engineering-lead-analyst/287/102516842176"
+    },
+    "102509251824": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technical Program Group Manager, Fraud Technology",
+      "job_id": "102509251824",
+      "url": "https://jobs.citi.com/job/irving/technical-program-group-manager-fraud-technology/287/102509251824"
+    },
+    "102480812416": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Sr Programmer Analyst - Assistant Vice President",
+      "job_id": "102480812416",
+      "url": "https://jobs.citi.com/job/tampa/applications-development-sr-programmer-analyst-assistant-vice-president/287/102480812416"
+    },
+    "102480811440": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Software Engineering Lead Analyst",
+      "job_id": "102480811440",
+      "url": "https://jobs.citi.com/job/irving/digital-software-engineering-lead-analyst/287/102480811440"
+    },
+    "102466899216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Support Analyst - Assistant Vice President",
+      "job_id": "102466899216",
+      "url": "https://jobs.citi.com/job/new-york/applications-support-analyst-assistant-vice-president/287/102466899216"
+    },
+    "102348293712": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Business Analyst, Fraud Risk Technology",
+      "job_id": "102348293712",
+      "url": "https://jobs.citi.com/job/irving/it-business-analyst-fraud-risk-technology/287/102348293712"
+    },
+    "102340904128": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Lead Developer",
+      "job_id": "102340904128",
+      "url": "https://jobs.citi.com/job/irving/senior-java-lead-developer/287/102340904128"
+    },
+    "102333956608": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "VP Apps Dev Tech Lead Analyst",
+      "job_id": "102333956608",
+      "url": "https://jobs.citi.com/job/tampa/vp-apps-dev-tech-lead-analyst/287/102333956608"
+    },
+    "102304096672": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technical Program Manager, Fraud Technology",
+      "job_id": "102304096672",
+      "url": "https://jobs.citi.com/job/irving/technical-program-manager-fraud-technology/287/102304096672"
+    },
+    "102296558192": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "USCC Technology Strategy & Operations Lead - Senior Vice President",
+      "job_id": "102296558192",
+      "url": "https://jobs.citi.com/job/irving/uscc-technology-strategy-and-operations-lead-senior-vice-president/287/102296558192"
+    },
+    "102254517648": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Vice President, Business Analyst \u2013 Equities Trading Technology (OMS)",
+      "job_id": "102254517648",
+      "url": "https://jobs.citi.com/job/jersey-city/vice-president-business-analyst-equities-trading-technology-oms/287/102254517648"
+    },
+    "102161084512": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Technology Lead - Vice President",
+      "job_id": "102161084512",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-technology-lead-vice-president/287/102161084512"
+    },
+    "102161084368": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Technology Lead - Vice President",
+      "job_id": "102161084368",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-technology-lead-vice-president/287/102161084368"
+    },
+    "102161084352": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Technology Lead - Vice President",
+      "job_id": "102161084352",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-technology-lead-vice-president/287/102161084352"
+    },
+    "102161083296": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Business Analysis Group Manager, SVP",
+      "job_id": "102161083296",
+      "url": "https://jobs.citi.com/job/irving/business-analysis-group-manager-svp/287/102161083296"
+    },
+    "102161083136": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Full stack Application Developer - Assistant Vice President",
+      "job_id": "102161083136",
+      "url": "https://jobs.citi.com/job/tampa/senior-full-stack-application-developer-assistant-vice-president/287/102161083136"
+    },
+    "102176721248": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java/SQL Developer - Assistant Vice President",
+      "job_id": "102176721248",
+      "url": "https://jobs.citi.com/job/tampa/java-sql-developer-assistant-vice-president/287/102176721248"
+    },
+    "102176721216": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java/SQL Developer - Assistant Vice President",
+      "job_id": "102176721216",
+      "url": "https://jobs.citi.com/job/jersey-city/java-sql-developer-assistant-vice-president/287/102176721216"
+    },
+    "102161078864": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technical Engineering Leader - Director",
+      "job_id": "102161078864",
+      "url": "https://jobs.citi.com/job/jersey-city/technical-engineering-leader-director/287/102161078864"
+    },
+    "102161078832": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java Senior Software Engineer \u2014Vice President",
+      "job_id": "102161078832",
+      "url": "https://jobs.citi.com/job/irving/java-senior-software-engineer-vice-president/287/102161078832"
+    },
+    "102210719888": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Business Analyst, Fraud Risk Technology",
+      "job_id": "102210719888",
+      "url": "https://jobs.citi.com/job/irving/senior-business-analyst-fraud-risk-technology/287/102210719888"
+    },
+    "102248590848": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Technical Program Manager, Fraud Technology",
+      "job_id": "102248590848",
+      "url": "https://jobs.citi.com/job/irving/lead-technical-program-manager-fraud-technology/287/102248590848"
+    },
+    "102161077488": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Fraud Domain Architect",
+      "job_id": "102161077488",
+      "url": "https://jobs.citi.com/job/irving/senior-fraud-domain-architect/287/102161077488"
+    },
+    "102161077248": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Forward Deployed AI Engineer - Vice President",
+      "job_id": "102161077248",
+      "url": "https://jobs.citi.com/job/new-york/senior-forward-deployed-ai-engineer-vice-president/287/102161077248"
+    },
+    "102161077184": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Forward Deployed AI Engineer - Assistant Vice President",
+      "job_id": "102161077184",
+      "url": "https://jobs.citi.com/job/new-york/forward-deployed-ai-engineer-assistant-vice-president/287/102161077184"
+    },
+    "102161077168": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead/Staff Forward Deployed AI Engineer - Senior Vice President",
+      "job_id": "102161077168",
+      "url": "https://jobs.citi.com/job/new-york/lead-staff-forward-deployed-ai-engineer-senior-vice-president/287/102161077168"
+    },
+    "102161077056": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Application Security Penetration Engineer",
+      "job_id": "102161077056",
+      "url": "https://jobs.citi.com/job/irving/application-security-penetration-engineer/287/102161077056"
+    },
+    "102161077040": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Quality Software Engineer Lead - VP",
+      "job_id": "102161077040",
+      "url": "https://jobs.citi.com/job/tampa/quality-software-engineer-lead-vp/287/102161077040"
+    },
+    "102161077024": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Forward Deployed Engineering (FDE) - Director",
+      "job_id": "102161077024",
+      "url": "https://jobs.citi.com/job/new-york/forward-deployed-engineering-fde-director/287/102161077024"
+    },
+    "102161076960": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal AI Architect - Director",
+      "job_id": "102161076960",
+      "url": "https://jobs.citi.com/job/new-york/principal-ai-architect-director/287/102161076960"
+    },
+    "102161076480": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Fraud Solution Architect",
+      "job_id": "102161076480",
+      "url": "https://jobs.citi.com/job/irving/fraud-solution-architect/287/102161076480"
+    },
+    "102224920336": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Product Engineer (AI-first, Forward-Deployed) - Vice President",
+      "job_id": "102224920336",
+      "url": "https://jobs.citi.com/job/irving/senior-product-engineer-ai-first-forward-deployed-vice-president/287/102224920336"
+    },
+    "102224908048": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Production Support Manager \u2013 Senior Vice President",
+      "job_id": "102224908048",
+      "url": "https://jobs.citi.com/job/tampa/production-support-manager-senior-vice-president/287/102224908048"
+    },
+    "102210700880": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Dev Tech Lead Analyst - Vice President",
+      "job_id": "102210700880",
+      "url": "https://jobs.citi.com/job/irving/apps-dev-tech-lead-analyst-vice-president/287/102210700880"
+    },
+    "102205675392": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Sr Programmer Analyst - Assistant Vice President",
+      "job_id": "102205675392",
+      "url": "https://jobs.citi.com/job/irving/applications-development-sr-programmer-analyst-assistant-vice-president/287/102205675392"
+    },
+    "102205675360": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Dev Tech Lead Analyst - Vice President",
+      "job_id": "102205675360",
+      "url": "https://jobs.citi.com/job/irving/apps-dev-tech-lead-analyst-vice-president/287/102205675360"
+    },
+    "102176696480": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Technology Lead PM/BA-Client Integration",
+      "job_id": "102176696480",
+      "url": "https://jobs.citi.com/job/tampa/technology-lead-pm-ba-client-integration/287/102176696480"
+    },
+    "102161070112": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Engineer",
+      "job_id": "102161070112",
+      "url": "https://jobs.citi.com/job/jersey-city/data-engineer/287/102161070112"
+    },
+    "102161068464": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Technology Lead Analyst, Vice President",
+      "job_id": "102161068464",
+      "url": "https://jobs.citi.com/job/jersey-city/applications-development-technology-lead-analyst-vice-president/287/102161068464"
+    },
+    "102161067024": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "AI Engineer \u2013 Startups & Partnerships",
+      "job_id": "102161067024",
+      "url": "https://jobs.citi.com/job/jersey-city/ai-engineer-startups-and-partnerships/287/102161067024"
+    },
+    "102161065344": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Analytics Development Manager - SVP - Hybrid",
+      "job_id": "102161065344",
+      "url": "https://jobs.citi.com/job/tampa/data-analytics-development-manager-svp-hybrid/287/102161065344"
+    },
+    "102161064544": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Full Stack Engineer (M&A Technology & AI)",
+      "job_id": "102161064544",
+      "url": "https://jobs.citi.com/job/irving/lead-full-stack-engineer-m-and-a-technology-and-ai/287/102161064544"
+    },
+    "102161064432": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "NAM and LATAM Wealth Markets Technology Head",
+      "job_id": "102161064432",
+      "url": "https://jobs.citi.com/job/jersey-city/nam-and-latam-wealth-markets-technology-head/287/102161064432"
+    },
+    "102161062720": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "ETL Tech Lead - VP",
+      "job_id": "102161062720",
+      "url": "https://jobs.citi.com/job/tampa/etl-tech-lead-vp/287/102161062720"
+    },
+    "102161061936": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Sr. Data Analytics Developer - VP - Hybrid",
+      "job_id": "102161061936",
+      "url": "https://jobs.citi.com/job/tampa/sr-data-analytics-developer-vp-hybrid/287/102161061936"
+    },
+    "102161061568": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Technology Lead, XVA Data Engineering & AI Enablement - SVP",
+      "job_id": "102161061568",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-technology-lead-xva-data-engineering-and-ai-enablement-svp/287/102161061568"
+    },
+    "102161061328": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Center Service Delivery Infrastructure Technical Analyst Assistant Vice President",
+      "job_id": "102161061328",
+      "url": "https://jobs.citi.com/job/rutherford/data-center-service-delivery-infrastructure-technical-analyst-assistant-vice-president/287/102161061328"
+    },
+    "102161057824": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Application Development Group Manager - Senior Vice President",
+      "job_id": "102161057824",
+      "url": "https://jobs.citi.com/job/jersey-city/application-development-group-manager-senior-vice-president/287/102161057824"
+    },
+    "102161056528": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Developer - Vice President",
+      "job_id": "102161056528",
+      "url": "https://jobs.citi.com/job/new-castle/senior-java-developer-vice-president/287/102161056528"
+    },
+    "102161056400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Low Latency Java Developer, Equities Connectivity, Vice President",
+      "job_id": "102161056400",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-low-latency-java-developer-equities-connectivity-vice-president/287/102161056400"
+    },
+    "102161055264": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Quality Sr Analyst - C12",
+      "job_id": "102161055264",
+      "url": "https://jobs.citi.com/job/irving/it-quality-sr-analyst-c12/287/102161055264"
+    },
+    "102161054816": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Forward Deployed Engineering Lead (SVP - Applied AI & Engineering)",
+      "job_id": "102161054816",
+      "url": "https://jobs.citi.com/job/irving/forward-deployed-engineering-lead-svp-applied-ai-and-engineering/287/102161054816"
+    },
+    "102161054016": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Sr Programmer Analyst - Asst. Vice President",
+      "job_id": "102161054016",
+      "url": "https://jobs.citi.com/job/tampa/applications-development-sr-programmer-analyst-asst-vice-president/287/102161054016"
+    },
+    "102161053968": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "IT Quality Sr Analyst - Assistant Vice President",
+      "job_id": "102161053968",
+      "url": "https://jobs.citi.com/job/tampa/it-quality-sr-analyst-assistant-vice-president/287/102161053968"
+    },
+    "102161053920": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Dev Tech Lead Analyst - Vice President",
+      "job_id": "102161053920",
+      "url": "https://jobs.citi.com/job/irving/apps-dev-tech-lead-analyst-vice-president/287/102161053920"
+    },
+    "102161053904": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Dev Tech Lead Analyst - Vice President",
+      "job_id": "102161053904",
+      "url": "https://jobs.citi.com/job/tampa/apps-dev-tech-lead-analyst-vice-president/287/102161053904"
+    },
+    "102161053840": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Sr Programmer Analyst - Asst Vice President",
+      "job_id": "102161053840",
+      "url": "https://jobs.citi.com/job/irving/applications-development-sr-programmer-analyst-asst-vice-president/287/102161053840"
+    },
+    "102161053824": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Sr Programmer Analyst - Asst Vice President",
+      "job_id": "102161053824",
+      "url": "https://jobs.citi.com/job/irving/applications-development-sr-programmer-analyst-asst-vice-president/287/102161053824"
+    },
+    "102161053088": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Lead Analyst \u2013 Test Automation Platform Engineering - VP",
+      "job_id": "102161053088",
+      "url": "https://jobs.citi.com/job/tampa/engineering-lead-analyst-test-automation-platform-engineering-vp/287/102161053088"
+    },
+    "102161053024": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Sup Tech Lead Analyst - VP",
+      "job_id": "102161053024",
+      "url": "https://jobs.citi.com/job/tampa/apps-sup-tech-lead-analyst-vp/287/102161053024"
+    },
+    "102161052944": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Engineering Lead Analyst \u2013 Code Quality Engineer - VP",
+      "job_id": "102161052944",
+      "url": "https://jobs.citi.com/job/tampa/engineering-lead-analyst-code-quality-engineer-vp/287/102161052944"
+    },
+    "102161052784": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Gen AI Engineering Analyst - Vice President",
+      "job_id": "102161052784",
+      "url": "https://jobs.citi.com/job/jacksonville/gen-ai-engineering-analyst-vice-president/287/102161052784"
+    },
+    "102161052544": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Gen AI Engineering Analyst - Vice President",
+      "job_id": "102161052544",
+      "url": "https://jobs.citi.com/job/jacksonville/gen-ai-engineering-analyst-vice-president/287/102161052544"
+    },
+    "102161052528": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Software Fullstack Engineer SDET Assistant Vice President",
+      "job_id": "102161052528",
+      "url": "https://jobs.citi.com/job/irving/digital-software-fullstack-engineer-sdet-assistant-vice-president/287/102161052528"
+    },
+    "102161052400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java Development Sr Programmer Analyst - Equity Finance - AVP",
+      "job_id": "102161052400",
+      "url": "https://jobs.citi.com/job/tampa/java-development-sr-programmer-analyst-equity-finance-avp/287/102161052400"
+    },
+    "102161052272": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Oracle SaaS Reference Data Integration Analyst - AVP",
+      "job_id": "102161052272",
+      "url": "https://jobs.citi.com/job/tampa/oracle-saas-reference-data-integration-analyst-avp/287/102161052272"
+    },
+    "102161052176": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Java Big Data Developer - AVP",
+      "job_id": "102161052176",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-java-big-data-developer-avp/287/102161052176"
+    },
+    "102161051824": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Gen AI - Python Engineer - Assistant Vice President",
+      "job_id": "102161051824",
+      "url": "https://jobs.citi.com/job/tampa/gen-ai-python-engineer-assistant-vice-president/287/102161051824"
+    },
+    "102161051712": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Gen AI - Python Developer - Assistant Vice President",
+      "job_id": "102161051712",
+      "url": "https://jobs.citi.com/job/tampa/gen-ai-python-developer-assistant-vice-president/287/102161051712"
+    },
+    "102161051616": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Lead Python Engineer-Senior Vice President",
+      "job_id": "102161051616",
+      "url": "https://jobs.citi.com/job/rutherford/lead-python-engineer-senior-vice-president/287/102161051616"
+    },
+    "102161051584": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Gen AI Engineer - Python - Vice President",
+      "job_id": "102161051584",
+      "url": "https://jobs.citi.com/job/tampa/gen-ai-engineer-python-vice-president/287/102161051584"
+    },
+    "102161051152": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Java & Microservices Development Lead \u2013 Vice President",
+      "job_id": "102161051152",
+      "url": "https://jobs.citi.com/job/jersey-city/java-and-microservices-development-lead-vice-president/287/102161051152"
+    },
+    "102161050208": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Development Programmer Analyst - C12",
+      "job_id": "102161050208",
+      "url": "https://jobs.citi.com/job/jersey-city/applications-development-programmer-analyst-c12/287/102161050208"
+    },
+    "102161050080": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Database Developer - C13",
+      "job_id": "102161050080",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-database-developer-c13/287/102161050080"
+    },
+    "102161049456": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Public Cloud Network - Engineering Manager - Senior Vice President",
+      "job_id": "102161049456",
+      "url": "https://jobs.citi.com/job/irving/public-cloud-network-engineering-manager-senior-vice-president/287/102161049456"
+    },
+    "102161047808": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Cybersecurity Insider Threat Lead",
+      "job_id": "102161047808",
+      "url": "https://jobs.citi.com/job/tampa/cybersecurity-insider-threat-lead/287/102161047808"
+    },
+    "102161047248": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Development Group Manager - Senior Vice President",
+      "job_id": "102161047248",
+      "url": "https://jobs.citi.com/job/jersey-city/apps-development-group-manager-senior-vice-president/287/102161047248"
+    },
+    "102161046880": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Applications Senior Technical Specialist - Assistant Vice President",
+      "job_id": "102161046880",
+      "url": "https://jobs.citi.com/job/tampa/applications-senior-technical-specialist-assistant-vice-president/287/102161046880"
+    },
+    "102161046656": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Digital Software Mobile Developer, iOS, Android",
+      "job_id": "102161046656",
+      "url": "https://jobs.citi.com/job/irving/digital-software-mobile-developer-ios-android/287/102161046656"
+    },
+    "102161045872": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Full Stack Java/React Technical Lead - Vice President",
+      "job_id": "102161045872",
+      "url": "https://jobs.citi.com/job/irving/full-stack-java-react-technical-lead-vice-president/287/102161045872"
+    },
+    "102161045792": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Data Engineering Application Support Sr Analyst - ETL - Assistant Vice President",
+      "job_id": "102161045792",
+      "url": "https://jobs.citi.com/job/tampa/data-engineering-application-support-sr-analyst-etl-assistant-vice-president/287/102161045792"
+    },
+    "102161044912": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Agentic AI Engineer (VP)",
+      "job_id": "102161044912",
+      "url": "https://jobs.citi.com/job/tampa/senior-agentic-ai-engineer-vp/287/102161044912"
+    },
+    "102161044720": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Principal Engineer - Vice President",
+      "job_id": "102161044720",
+      "url": "https://jobs.citi.com/job/jersey-city/principal-engineer-vice-president/287/102161044720"
+    },
+    "102161043600": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior KDB+ Engineer, Vice President",
+      "job_id": "102161043600",
+      "url": "https://jobs.citi.com/job/jersey-city/senior-kdb-engineer-vice-president/287/102161043600"
+    },
+    "102161041552": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Test Data Mgmt / Sr App Development Engineer - VP",
+      "job_id": "102161041552",
+      "url": "https://jobs.citi.com/job/irving/test-data-mgmt-sr-app-development-engineer-vp/287/102161041552"
+    },
+    "102161040480": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Senior Lead Python Engineer - Applications Development Group Manager - Senior Vice President",
+      "job_id": "102161040480",
+      "url": "https://jobs.citi.com/job/rutherford/senior-lead-python-engineer-applications-development-group-manager-senior-vice-president/287/102161040480"
+    },
+    "102161040400": {
+      "first_seen": 0,
+      "posted": "",
+      "title": "Apps Development Group Manager - Sr. Vice President",
+      "job_id": "102161040400",
+      "url": "https://jobs.citi.com/job/rutherford/apps-development-group-manager-sr-vice-president/287/102161040400"
+    }
+  }
+}

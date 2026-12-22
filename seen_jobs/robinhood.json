@@ -1,0 +1,1338 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "robinhood"
+  },
+  "jobs": {
+    "8379685": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Accounts Receivable Operations Analyst",
+      "job_id": "8379685",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8379685?t=gh_src=&gh_jid=8379685"
+    },
+    "8259642": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "AML Investigator",
+      "job_id": "8259642",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8259642?t=gh_src=&gh_jid=8259642"
+    },
+    "8464636": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Analytics Engineer, Finance & Strategy",
+      "job_id": "8464636",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636"
+    },
+    "8477674": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Android Engineer, Crypto Core Trading",
+      "job_id": "8477674",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674"
+    },
+    "8486131": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Android Engineer II, Government Products",
+      "job_id": "8486131",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8486131?t=gh_src=&gh_jid=8486131"
+    },
+    "8477799": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Android Engineer II, Money Experience",
+      "job_id": "8477799",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477799?t=gh_src=&gh_jid=8477799"
+    },
+    "8477801": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Android Engineer II, Social",
+      "job_id": "8477801",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477801?t=gh_src=&gh_jid=8477801"
+    },
+    "8348044": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Applications Engineer, Corporate Systems",
+      "job_id": "8348044",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8348044?t=gh_src=&gh_jid=8348044"
+    },
+    "7997547": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Assistant General Counsel, Derivatives",
+      "job_id": "7997547",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7997547?t=gh_src=&gh_jid=7997547"
+    },
+    "8469693": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Associate Product Design",
+      "job_id": "8469693",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469693?t=gh_src=&gh_jid=8469693"
+    },
+    "8469698": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Associate Product Manager",
+      "job_id": "8469698",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698"
+    },
+    "8379150": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Benefits Partner",
+      "job_id": "8379150",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8379150?t=gh_src=&gh_jid=8379150"
+    },
+    "8469362": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Brokerage Risk, Senior Program Manager",
+      "job_id": "8469362",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469362?t=gh_src=&gh_jid=8469362"
+    },
+    "8417892": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Capital Markets Intern (Summer 2027)",
+      "job_id": "8417892",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892"
+    },
+    "8430135": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Compliance Testing & Monitoring Senior Specialist",
+      "job_id": "8430135",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8430135?t=gh_src=&gh_jid=8430135"
+    },
+    "8415840": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Corporate and Commercial Legal Intern (Summer 2027)",
+      "job_id": "8415840",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840"
+    },
+    "8357464": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Corporate Finance Intern (Summer 2027)",
+      "job_id": "8357464",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464"
+    },
+    "8383411": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Corporate Systems Intern (Summer 2027)",
+      "job_id": "8383411",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411"
+    },
+    "8417835": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Corporate Treasury Operations Intern (Summer 2027)",
+      "job_id": "8417835",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835"
+    },
+    "8346570": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Creative Director, Brand (Art)",
+      "job_id": "8346570",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8346570?t=gh_src=&gh_jid=8346570"
+    },
+    "8346575": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Creative Director, Brand (Copy)",
+      "job_id": "8346575",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8346575?t=gh_src=&gh_jid=8346575"
+    },
+    "8435003": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Creative Director, Performance Marketing",
+      "job_id": "8435003",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8435003?t=gh_src=&gh_jid=8435003"
+    },
+    "8421058": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Crypto Compliance Intern (Summer 2027)",
+      "job_id": "8421058",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058"
+    },
+    "8331424": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Crypto Compliance Lead, DeFi",
+      "job_id": "8331424",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8331424?t=gh_src=&gh_jid=8331424"
+    },
+    "8508235": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Crypto Compliance Lead, Marketing Communications",
+      "job_id": "8508235",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8508235?t=gh_src=&gh_jid=8508235"
+    },
+    "8399778": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Crypto Compliance Senior Lead",
+      "job_id": "8399778",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8399778?t=gh_src=&gh_jid=8399778"
+    },
+    "8417792": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Crypto Legal Intern (Summer 2027)",
+      "job_id": "8417792",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792"
+    },
+    "8417407": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Crypto Operations Specialist",
+      "job_id": "8417407",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407"
+    },
+    "8193710": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Crypto Partnership Intern (Summer 2027)",
+      "job_id": "8193710",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710"
+    },
+    "8226689": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Crypto Product Compliance Lead",
+      "job_id": "8226689",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8226689?t=gh_src=&gh_jid=8226689"
+    },
+    "8327450": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Customer Experience Associate, Money",
+      "job_id": "8327450",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8327450?t=gh_src=&gh_jid=8327450"
+    },
+    "8329280": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Customer Experience Associate, Pathway",
+      "job_id": "8329280",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8329280?t=gh_src=&gh_jid=8329280"
+    },
+    "8415814": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Customer Experience Lead, Resolution Desk",
+      "job_id": "8415814",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8415814?t=gh_src=&gh_jid=8415814"
+    },
+    "8374634": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Customer Experience Manager, Brokerage Services",
+      "job_id": "8374634",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8374634?t=gh_src=&gh_jid=8374634"
+    },
+    "8436046": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Customer Experience Manager, Brokerage Services",
+      "job_id": "8436046",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8436046?t=gh_src=&gh_jid=8436046"
+    },
+    "8495265": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Customer Experience Manager, Core Services",
+      "job_id": "8495265",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8495265?t=gh_src=&gh_jid=8495265"
+    },
+    "8232331": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Customer Experience Manager, Money",
+      "job_id": "8232331",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8232331?t=gh_src=&gh_jid=8232331"
+    },
+    "8011599": {
+      "first_seen": 0,
+      "posted": "2026-06-16",
+      "title": "Customer Experience Representative, Active Trader",
+      "job_id": "8011599",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8011599?t=gh_src=&gh_jid=8011599"
+    },
+    "7580272": {
+      "first_seen": 0,
+      "posted": "2026-02-02",
+      "title": "Customer Experience Representative, Advanced Services",
+      "job_id": "7580272",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7580272?t=gh_src=&gh_jid=7580272"
+    },
+    "7958750": {
+      "first_seen": 0,
+      "posted": "2026-05-26",
+      "title": "Customer Experience Representative, Brokerage Services",
+      "job_id": "7958750",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7958750?t=gh_src=&gh_jid=7958750"
+    },
+    "7958748": {
+      "first_seen": 0,
+      "posted": "2026-05-27",
+      "title": "Customer Experience Representative, Concierge",
+      "job_id": "7958748",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7958748?t=gh_src=&gh_jid=7958748"
+    },
+    "7982916": {
+      "first_seen": 0,
+      "posted": "2026-06-23",
+      "title": "Customer Experience Representative, Executive Office",
+      "job_id": "7982916",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7982916?t=gh_src=&gh_jid=7982916"
+    },
+    "8209838": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Customer Experience Team Lead",
+      "job_id": "8209838",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8209838?t=gh_src=&gh_jid=8209838"
+    },
+    "8477149": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Data Scientist Product, Corporate Strategy",
+      "job_id": "8477149",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149"
+    },
+    "8469677": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Data Solutions & Analytics Senior Analyst",
+      "job_id": "8469677",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469677?t=gh_src=&gh_jid=8469677"
+    },
+    "8356383": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Director, AI Compliance",
+      "job_id": "8356383",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8356383?t=gh_src=&gh_jid=8356383"
+    },
+    "8379461": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Director and Associate General Counsel, Banking and Credit Cards",
+      "job_id": "8379461",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8379461?t=gh_src=&gh_jid=8379461"
+    },
+    "8474035": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Director of Engineering, Infrastructure",
+      "job_id": "8474035",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8474035?t=gh_src=&gh_jid=8474035"
+    },
+    "8404475": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Education Lead",
+      "job_id": "8404475",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8404475?t=gh_src=&gh_jid=8404475"
+    },
+    "8051290": {
+      "first_seen": 0,
+      "posted": "2026-07-14",
+      "title": "Employee Relations Business Partner",
+      "job_id": "8051290",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8051290?t=gh_src=&gh_jid=8051290"
+    },
+    "8205579": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Engineering Manager, AI SDLC",
+      "job_id": "8205579",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8205579?t=gh_src=&gh_jid=8205579"
+    },
+    "8421861": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Enterprise Risk Management Intern (Summer 2027)",
+      "job_id": "8421861",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861"
+    },
+    "8383312": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Enterprise Security Intern (Summer 2027)",
+      "job_id": "8383312",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312"
+    },
+    "8400286": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Events Marketing Manager",
+      "job_id": "8400286",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8400286?t=gh_src=&gh_jid=8400286"
+    },
+    "8430292": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "External Affairs Intern (Summer 2027)",
+      "job_id": "8430292",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292"
+    },
+    "8421830": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Finance and Strategy Intern (Summer 2027)",
+      "job_id": "8421830",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830"
+    },
+    "8469660": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Finance & Strategy Analyst",
+      "job_id": "8469660",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660"
+    },
+    "8448776": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Finance & Strategy Manager",
+      "job_id": "8448776",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8448776?t=gh_src=&gh_jid=8448776"
+    },
+    "8404511": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Finance & Strategy Senior Manager",
+      "job_id": "8404511",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8404511?t=gh_src=&gh_jid=8404511"
+    },
+    "8430220": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Financial Analyst Intern (Summer 2027)",
+      "job_id": "8430220",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220"
+    },
+    "8164884": {
+      "first_seen": 0,
+      "posted": "2026-09-01",
+      "title": "Financial Operations Manager",
+      "job_id": "8164884",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8164884?t=gh_src=&gh_jid=8164884"
+    },
+    "8475675": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Financial Reporting Intern (Summer 2027)",
+      "job_id": "8475675",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675"
+    },
+    "8477226": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Fraud Investigator",
+      "job_id": "8477226",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477226?t=gh_src=&gh_jid=8477226"
+    },
+    "8008723": {
+      "first_seen": 0,
+      "posted": "2026-06-17",
+      "title": "Full Stack Software Engineer, Credit Cards & Banking",
+      "job_id": "8008723",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8008723?t=gh_src=&gh_jid=8008723"
+    },
+    "8415762": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Government Affairs Intern (Summer 2027)",
+      "job_id": "8415762",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762"
+    },
+    "8179979": {
+      "first_seen": 0,
+      "posted": "2026-10-12",
+      "title": "Indirect Tax Senior Manager",
+      "job_id": "8179979",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8179979?t=gh_src=&gh_jid=8179979"
+    },
+    "8412547": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Internal Audit Intern (Summer 2027)",
+      "job_id": "8412547",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547"
+    },
+    "8477154": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Internal Audit Senior Associate",
+      "job_id": "8477154",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477154?t=gh_src=&gh_jid=8477154"
+    },
+    "8250286": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Internal Audit Senior Manager, Crypto",
+      "job_id": "8250286",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8250286?t=gh_src=&gh_jid=8250286"
+    },
+    "8412429": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Internal Communications Intern (Summer 2027)",
+      "job_id": "8412429",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429"
+    },
+    "8198187": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)",
+      "job_id": "8198187",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187"
+    },
+    "8421891": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Investor Relations Intern (Summer 2027)",
+      "job_id": "8421891",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891"
+    },
+    "8447883": {
+      "first_seen": 0,
+      "posted": "2026-12-04",
+      "title": "Investor Relations, Senior Manager",
+      "job_id": "8447883",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8447883?t=gh_src=&gh_jid=8447883"
+    },
+    "8477846": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "iOS Engineer II, Government Products",
+      "job_id": "8477846",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477846?t=gh_src=&gh_jid=8477846"
+    },
+    "8473628": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Manager, Global Mobility & Immigration",
+      "job_id": "8473628",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8473628?t=gh_src=&gh_jid=8473628"
+    },
+    "8435532": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Manager of Cashiering",
+      "job_id": "8435532",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8435532?t=gh_src=&gh_jid=8435532"
+    },
+    "8402660": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Manager of Crypto Accounting",
+      "job_id": "8402660",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8402660?t=gh_src=&gh_jid=8402660"
+    },
+    "8457759": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Manager of Quality & Supervision",
+      "job_id": "8457759",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8457759?t=gh_src=&gh_jid=8457759"
+    },
+    "8458813": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Network Engineer",
+      "job_id": "8458813",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8458813?t=gh_src=&gh_jid=8458813"
+    },
+    "8224751": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Overnight Customer Experience Representative, Active Trader",
+      "job_id": "8224751",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8224751?t=gh_src=&gh_jid=8224751"
+    },
+    "8224813": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Overnight Customer Experience Representative, Advanced Services",
+      "job_id": "8224813",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8224813?t=gh_src=&gh_jid=8224813"
+    },
+    "8224764": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Overnight Customer Experience Representative, Brokerage Services",
+      "job_id": "8224764",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8224764?t=gh_src=&gh_jid=8224764"
+    },
+    "8224805": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Overnight Customer Experience Representative, Concierge",
+      "job_id": "8224805",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8224805?t=gh_src=&gh_jid=8224805"
+    },
+    "8202183": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "People Partner",
+      "job_id": "8202183",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8202183?t=gh_src=&gh_jid=8202183"
+    },
+    "8197614": {
+      "first_seen": 0,
+      "posted": "2026-09-14",
+      "title": "People Partner Intern (Summer 2027)",
+      "job_id": "8197614",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614"
+    },
+    "8430344": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "PeopleX Operations Specialist",
+      "job_id": "8430344",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8430344?t=gh_src=&gh_jid=8430344"
+    },
+    "8350199": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "PeopleX Transformation Manager",
+      "job_id": "8350199",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8350199?t=gh_src=&gh_jid=8350199"
+    },
+    "8265130": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Principal Creative Director, Design Systems",
+      "job_id": "8265130",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8265130?t=gh_src=&gh_jid=8265130"
+    },
+    "8406644": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Product Design Intern (Summer 2027)",
+      "job_id": "8406644",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644"
+    },
+    "8422091": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Product Regulatory and Privacy Intern (Summer 2027)",
+      "job_id": "8422091",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091"
+    },
+    "8469234": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Quality Engineer",
+      "job_id": "8469234",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469234?t=gh_src=&gh_jid=8469234"
+    },
+    "8356970": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Registration and Onboarding Specialist",
+      "job_id": "8356970",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8356970?t=gh_src=&gh_jid=8356970"
+    },
+    "8435401": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Regulatory Management Senior Specialist",
+      "job_id": "8435401",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8435401?t=gh_src=&gh_jid=8435401"
+    },
+    "8334344": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Risk Specialist",
+      "job_id": "8334344",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8334344?t=gh_src=&gh_jid=8334344"
+    },
+    "8162450": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Sanctions Crypto Investigator",
+      "job_id": "8162450",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8162450?t=gh_src=&gh_jid=8162450"
+    },
+    "8469602": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Accountant, Financial Reporting",
+      "job_id": "8469602",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469602?t=gh_src=&gh_jid=8469602"
+    },
+    "8348038": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Senior AI Operations Engineer, Enterprise Tech",
+      "job_id": "8348038",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8348038?t=gh_src=&gh_jid=8348038"
+    },
+    "8477813": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Android Engineer, Crypto Expansion",
+      "job_id": "8477813",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477813?t=gh_src=&gh_jid=8477813"
+    },
+    "8477820": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Android Engineer, Event Contracts",
+      "job_id": "8477820",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477820?t=gh_src=&gh_jid=8477820"
+    },
+    "8477816": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Android Engineer, Government Products",
+      "job_id": "8477816",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477816?t=gh_src=&gh_jid=8477816"
+    },
+    "8346036": {
+      "first_seen": 0,
+      "posted": "2026-11-05",
+      "title": "Senior Backend Engineer, Growth",
+      "job_id": "8346036",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8346036?t=gh_src=&gh_jid=8346036"
+    },
+    "8354333": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Senior Client Platform Engineer",
+      "job_id": "8354333",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8354333?t=gh_src=&gh_jid=8354333"
+    },
+    "8464435": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Counsel, Product",
+      "job_id": "8464435",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8464435?t=gh_src=&gh_jid=8464435"
+    },
+    "8469578": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Credit Business Analyst",
+      "job_id": "8469578",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469578?t=gh_src=&gh_jid=8469578"
+    },
+    "8436120": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Customer Experience Representative, Social",
+      "job_id": "8436120",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8436120?t=gh_src=&gh_jid=8436120"
+    },
+    "8502577": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Senior Data Scientist, Brokerage",
+      "job_id": "8502577",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8502577?t=gh_src=&gh_jid=8502577"
+    },
+    "8356065": {
+      "first_seen": 0,
+      "posted": "2026-11-13",
+      "title": "Senior Data Scientist, Experimentation",
+      "job_id": "8356065",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8356065?t=gh_src=&gh_jid=8356065"
+    },
+    "8080893": {
+      "first_seen": 0,
+      "posted": "2026-08-04",
+      "title": "Senior Data Scientist, Product",
+      "job_id": "8080893",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8080893?t=gh_src=&gh_jid=8080893"
+    },
+    "8438502": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Full Stack Engineer, Credit Cards",
+      "job_id": "8438502",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502"
+    },
+    "8469457": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "8469457",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469457?t=gh_src=&gh_jid=8469457"
+    },
+    "8506828": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Senior Manager of Design, Brokerage",
+      "job_id": "8506828",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8506828?t=gh_src=&gh_jid=8506828"
+    },
+    "8303985": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Senior Manager, Strategic Partnerships & Integrations",
+      "job_id": "8303985",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8303985?t=gh_src=&gh_jid=8303985"
+    },
+    "8202858": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Senior Offensive Security Engineer",
+      "job_id": "8202858",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8202858?t=gh_src=&gh_jid=8202858"
+    },
+    "8324648": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Senior Payroll Tax Specialist",
+      "job_id": "8324648",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8324648?t=gh_src=&gh_jid=8324648"
+    },
+    "8464138": {
+      "first_seen": 0,
+      "posted": "2026-12-08",
+      "title": "Senior Performance Marketing Manager, Paid Social",
+      "job_id": "8464138",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8464138?t=gh_src=&gh_jid=8464138"
+    },
+    "8411973": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Senior Performance Marketing Manager, SEM",
+      "job_id": "8411973",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8411973?t=gh_src=&gh_jid=8411973"
+    },
+    "8259652": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Senior Physical Security Operations Manager",
+      "job_id": "8259652",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8259652?t=gh_src=&gh_jid=8259652"
+    },
+    "8469765": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Product Designer",
+      "job_id": "8469765",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469765?t=gh_src=&gh_jid=8469765"
+    },
+    "8469741": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Product Designer",
+      "job_id": "8469741",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469741?t=gh_src=&gh_jid=8469741"
+    },
+    "8457531": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Senior Product Designer, Banking",
+      "job_id": "8457531",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8457531?t=gh_src=&gh_jid=8457531"
+    },
+    "8333782": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Product Designer, Prediction Markets",
+      "job_id": "8333782",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8333782?t=gh_src=&gh_jid=8333782"
+    },
+    "8457021": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Senior Product Designer, Trading",
+      "job_id": "8457021",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8457021?t=gh_src=&gh_jid=8457021"
+    },
+    "8265728": {
+      "first_seen": 0,
+      "posted": "2026-10-20",
+      "title": "Senior Product Manager, Advisor Marketplace",
+      "job_id": "8265728",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8265728?t=gh_src=&gh_jid=8265728"
+    },
+    "8346658": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Senior Product Manager, Brokerage Platform",
+      "job_id": "8346658",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8346658?t=gh_src=&gh_jid=8346658"
+    },
+    "8204521": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Senior Product Manager, Capital Markets",
+      "job_id": "8204521",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8204521?t=gh_src=&gh_jid=8204521"
+    },
+    "8082718": {
+      "first_seen": 0,
+      "posted": "2026-07-30",
+      "title": "Senior Product Manager, Crypto Wallet",
+      "job_id": "8082718",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8082718?t=gh_src=&gh_jid=8082718"
+    },
+    "8257636": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Senior Product Manager, Money Movement Experiences",
+      "job_id": "8257636",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8257636?t=gh_src=&gh_jid=8257636"
+    },
+    "8334663": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Product Manager, Share of Wallet",
+      "job_id": "8334663",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8334663?t=gh_src=&gh_jid=8334663"
+    },
+    "8257655": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Senior Product Manager, Trading Tools",
+      "job_id": "8257655",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8257655?t=gh_src=&gh_jid=8257655"
+    },
+    "8404508": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Product Marketing Manager, National Impact",
+      "job_id": "8404508",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8404508?t=gh_src=&gh_jid=8404508"
+    },
+    "8329677": {
+      "first_seen": 0,
+      "posted": "2026-10-27",
+      "title": "Senior Quality Engineer",
+      "job_id": "8329677",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8329677?t=gh_src=&gh_jid=8329677"
+    },
+    "8202863": {
+      "first_seen": 0,
+      "posted": "2026-09-21",
+      "title": "Senior Security Engineer, Detection & Response",
+      "job_id": "8202863",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8202863?t=gh_src=&gh_jid=8202863"
+    },
+    "8477118": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Software Engineer",
+      "job_id": "8477118",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477118?t=gh_src=&gh_jid=8477118"
+    },
+    "8469593": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer",
+      "job_id": "8469593",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469593?t=gh_src=&gh_jid=8469593"
+    },
+    "8469647": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer",
+      "job_id": "8469647",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469647?t=gh_src=&gh_jid=8469647"
+    },
+    "8488643": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Software Engineer, Agentic Trading.",
+      "job_id": "8488643",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8488643?t=gh_src=&gh_jid=8488643"
+    },
+    "8189874": {
+      "first_seen": 0,
+      "posted": "2026-09-19",
+      "title": "Senior Software Engineer, AI Infra",
+      "job_id": "8189874",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8189874?t=gh_src=&gh_jid=8189874"
+    },
+    "8477909": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Software Engineer, Backend",
+      "job_id": "8477909",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477909?t=gh_src=&gh_jid=8477909"
+    },
+    "8331571": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Senior Software Engineer, Capacity & Efficiency",
+      "job_id": "8331571",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8331571?t=gh_src=&gh_jid=8331571"
+    },
+    "8355584": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Senior Software Engineer, Full Stack, Government Products",
+      "job_id": "8355584",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8355584?t=gh_src=&gh_jid=8355584"
+    },
+    "8384669": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Senior Software Engineer,  Government Products",
+      "job_id": "8384669",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8384669?t=gh_src=&gh_jid=8384669"
+    },
+    "8265786": {
+      "first_seen": 0,
+      "posted": "2026-10-29",
+      "title": "Senior Software Engineer, Observability",
+      "job_id": "8265786",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8265786?t=gh_src=&gh_jid=8265786"
+    },
+    "7729019": {
+      "first_seen": 0,
+      "posted": "2026-04-06",
+      "title": "Senior Software Engineer, Storage Platform",
+      "job_id": "7729019",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7729019?t=gh_src=&gh_jid=7729019"
+    },
+    "8255840": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Senior Software Engineer, Web3 Backend",
+      "job_id": "8255840",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840"
+    },
+    "8476413": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Senior Software Engineer Web, Crypto Transfers",
+      "job_id": "8476413",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8476413?t=gh_src=&gh_jid=8476413"
+    },
+    "8211219": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Senior Sourcing Manager",
+      "job_id": "8211219",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8211219?t=gh_src=&gh_jid=8211219"
+    },
+    "8189867": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Senior Staff Software Engineer, Developer Infrastructure",
+      "job_id": "8189867",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8189867?t=gh_src=&gh_jid=8189867"
+    },
+    "8382041": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Senior Trump Accounts Representative, Social",
+      "job_id": "8382041",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8382041?t=gh_src=&gh_jid=8382041"
+    },
+    "7979657": {
+      "first_seen": 0,
+      "posted": "2026-06-08",
+      "title": "Senior Underwriting Associate",
+      "job_id": "7979657",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7979657?t=gh_src=&gh_jid=7979657"
+    },
+    "8248320": {
+      "first_seen": 0,
+      "posted": "2026-10-28",
+      "title": "Senior Web Engineer, Options",
+      "job_id": "8248320",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8248320?t=gh_src=&gh_jid=8248320"
+    },
+    "8211366": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Social Media Manager, Brand & Influencers",
+      "job_id": "8211366",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8211366?t=gh_src=&gh_jid=8211366"
+    },
+    "8477136": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Software Engineer",
+      "job_id": "8477136",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136"
+    },
+    "8469412": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Software Engineer",
+      "job_id": "8469412",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412"
+    },
+    "8477099": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Software Engineer",
+      "job_id": "8477099",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099"
+    },
+    "8477132": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Software Engineer",
+      "job_id": "8477132",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132"
+    },
+    "8477126": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Software Engineer",
+      "job_id": "8477126",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126"
+    },
+    "8469139": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Software Engineer",
+      "job_id": "8469139",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139"
+    },
+    "8469242": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Software Engineer",
+      "job_id": "8469242",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242"
+    },
+    "8469399": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Software Engineer",
+      "job_id": "8469399",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399"
+    },
+    "8385931": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Software Engineer, Backend - Government Products",
+      "job_id": "8385931",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931"
+    },
+    "8469448": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Software Engineer, Credit Cards & Banking Platform",
+      "job_id": "8469448",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469448?t=gh_src=&gh_jid=8469448"
+    },
+    "8329091": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Software Engineer, Developer Infrastructure",
+      "job_id": "8329091",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091"
+    },
+    "8355591": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Software Engineer, Full Stack, Government Products",
+      "job_id": "8355591",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591"
+    },
+    "8477890": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Software Engineer II, Backend",
+      "job_id": "8477890",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890"
+    },
+    "8417735": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Software Engineering Intern, iOS (Summer 2027)",
+      "job_id": "8417735",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
+    },
+    "8258305": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Software Engineer, Web3 Backend",
+      "job_id": "8258305",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305"
+    },
+    "8355577": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Software Engineer, Web, Government Products",
+      "job_id": "8355577",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577"
+    },
+    "8114730": {
+      "first_seen": 0,
+      "posted": "2026-08-12",
+      "title": "Staff Android Engineer",
+      "job_id": "8114730",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8114730?t=gh_src=&gh_jid=8114730"
+    },
+    "8333757": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Staff Backend Software Engineer, Government Products",
+      "job_id": "8333757",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8333757?t=gh_src=&gh_jid=8333757"
+    },
+    "8107212": {
+      "first_seen": 0,
+      "posted": "2026-09-19",
+      "title": "Staff Machine Learning Engineer, AI Platform & Agentic Apps",
+      "job_id": "8107212",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8107212?t=gh_src=&gh_jid=8107212"
+    },
+    "8060585": {
+      "first_seen": 0,
+      "posted": "2026-07-23",
+      "title": "Staff PM, International Growth & Expansion",
+      "job_id": "8060585",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8060585?t=gh_src=&gh_jid=8060585"
+    },
+    "6494244": {
+      "first_seen": 0,
+      "posted": "2025-02-03",
+      "title": "Staff Product Designer, App Experience & Vision",
+      "job_id": "6494244",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/6494244?t=gh_src=&gh_jid=6494244"
+    },
+    "8241579": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Staff Product Manager, AI",
+      "job_id": "8241579",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8241579?t=gh_src=&gh_jid=8241579"
+    },
+    "8384079": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Staff Product Manager, Prediction Markets",
+      "job_id": "8384079",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8384079?t=gh_src=&gh_jid=8384079"
+    },
+    "8469740": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer",
+      "job_id": "8469740",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469740?t=gh_src=&gh_jid=8469740"
+    },
+    "8214383": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Staff Software Engineer, AI Security",
+      "job_id": "8214383",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8214383?t=gh_src=&gh_jid=8214383"
+    },
+    "8266107": {
+      "first_seen": 0,
+      "posted": "2026-10-08",
+      "title": "Staff Software Engineer, Backend Platform",
+      "job_id": "8266107",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8266107?t=gh_src=&gh_jid=8266107"
+    },
+    "8381244": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Staff Software Engineer, Customer Care Platforms (SupportX & Agentic Systems)",
+      "job_id": "8381244",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8381244?t=gh_src=&gh_jid=8381244"
+    },
+    "8412800": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Staff Software Engineer, Observability",
+      "job_id": "8412800",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8412800?t=gh_src=&gh_jid=8412800"
+    },
+    "8036506": {
+      "first_seen": 0,
+      "posted": "2026-09-28",
+      "title": "Staff Software Engineer, Robinhood Command Center",
+      "job_id": "8036506",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8036506?t=gh_src=&gh_jid=8036506"
+    },
+    "8167546": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Staff Software Engineer, Security Platform",
+      "job_id": "8167546",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8167546?t=gh_src=&gh_jid=8167546"
+    },
+    "7489950": {
+      "first_seen": 0,
+      "posted": "2026-02-06",
+      "title": "Staff Software Engineer, Tokenization",
+      "job_id": "7489950",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950"
+    },
+    "8500641": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Staff Software Engineer, Trading Tools",
+      "job_id": "8500641",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8500641?t=gh_src=&gh_jid=8500641"
+    },
+    "8476404": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Staff Software Engineer Web, Crypto Transfers",
+      "job_id": "8476404",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8476404?t=gh_src=&gh_jid=8476404"
+    },
+    "8070690": {
+      "first_seen": 0,
+      "posted": "2026-11-04",
+      "title": "Staff Visual Designer, Product Creative",
+      "job_id": "8070690",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8070690?t=gh_src=&gh_jid=8070690"
+    },
+    "8302244": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Staff Web Engineer, Advisory Products",
+      "job_id": "8302244",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8302244?t=gh_src=&gh_jid=8302244"
+    },
+    "8469689": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Strategy and Operations Manager",
+      "job_id": "8469689",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469689?t=gh_src=&gh_jid=8469689"
+    },
+    "8498950": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Support Engineer",
+      "job_id": "8498950",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950"
+    },
+    "8469737": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Trading Specialist",
+      "job_id": "8469737",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8469737?t=gh_src=&gh_jid=8469737"
+    },
+    "8477277": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Workplace Operations Specialist",
+      "job_id": "8477277",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477277?t=gh_src=&gh_jid=8477277"
+    }
+  }
+}

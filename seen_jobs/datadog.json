@@ -1,0 +1,337 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "datadog"
+  },
+  "jobs": {
+    "6572669": {
+      "first_seen": 0,
+      "posted": "2025-01-24",
+      "title": "AI Research Scientist \u2013 Datadog AI Research",
+      "job_id": "6572669",
+      "url": "https://careers.datadoghq.com/detail/6572669/?gh_jid=6572669"
+    },
+    "8139662": {
+      "first_seen": 0,
+      "posted": "2026-08-18",
+      "title": "Developer Advocate - Service Management",
+      "job_id": "8139662",
+      "url": "https://careers.datadoghq.com/detail/8139662/?gh_jid=8139662"
+    },
+    "8103045": {
+      "first_seen": 0,
+      "posted": "2026-08-03",
+      "title": "Developer Engagement Lead",
+      "job_id": "8103045",
+      "url": "https://careers.datadoghq.com/detail/8103045/?gh_jid=8103045"
+    },
+    "8359339": {
+      "first_seen": 0,
+      "posted": "2026-11-06",
+      "title": "Director, Engineering - Graphing and Visualization",
+      "job_id": "8359339",
+      "url": "https://careers.datadoghq.com/detail/8359339/?gh_jid=8359339"
+    },
+    "8496703": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Director, Product Design - Application Observability",
+      "job_id": "8496703",
+      "url": "https://careers.datadoghq.com/detail/8496703/?gh_jid=8496703"
+    },
+    "8443296": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Director, Product Design - Cloud Security",
+      "job_id": "8443296",
+      "url": "https://careers.datadoghq.com/detail/8443296/?gh_jid=8443296"
+    },
+    "8098939": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Engineering Manager I, Commercial Audit",
+      "job_id": "8098939",
+      "url": "https://careers.datadoghq.com/detail/8098939/?gh_jid=8098939"
+    },
+    "8003181": {
+      "first_seen": 0,
+      "posted": "2026-06-24",
+      "title": "Forward Deployed Engineering Manager - Datadog for Startups",
+      "job_id": "8003181",
+      "url": "https://careers.datadoghq.com/detail/8003181/?gh_jid=8003181"
+    },
+    "8314006": {
+      "first_seen": 0,
+      "posted": "2026-10-22",
+      "title": "Group Product Manager - Code Security",
+      "job_id": "8314006",
+      "url": "https://careers.datadoghq.com/detail/8314006/?gh_jid=8314006"
+    },
+    "8054420": {
+      "first_seen": 0,
+      "posted": "2026-07-10",
+      "title": "Head of Competitive Intelligence",
+      "job_id": "8054420",
+      "url": "https://careers.datadoghq.com/detail/8054420/?gh_jid=8054420"
+    },
+    "7560494": {
+      "first_seen": 0,
+      "posted": "2026-01-23",
+      "title": "Manager I, Applied Science - Frontier Agentic Models",
+      "job_id": "7560494",
+      "url": "https://careers.datadoghq.com/detail/7560494/?gh_jid=7560494"
+    },
+    "8259839": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Manager I, Engineering - Anomaly Detection",
+      "job_id": "8259839",
+      "url": "https://careers.datadoghq.com/detail/8259839/?gh_jid=8259839"
+    },
+    "8378768": {
+      "first_seen": 0,
+      "posted": "2026-11-11",
+      "title": "Manager I, Engineering - Observability Pipelines",
+      "job_id": "8378768",
+      "url": "https://careers.datadoghq.com/detail/8378768/?gh_jid=8378768"
+    },
+    "8473350": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Manager I, Engineering - Portal",
+      "job_id": "8473350",
+      "url": "https://careers.datadoghq.com/detail/8473350/?gh_jid=8473350"
+    },
+    "8350419": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Manager I, Engineering - Zero Trust Networking",
+      "job_id": "8350419",
+      "url": "https://careers.datadoghq.com/detail/8350419/?gh_jid=8350419"
+    },
+    "8212114": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Manager II, Engineering - AI DBM",
+      "job_id": "8212114",
+      "url": "https://careers.datadoghq.com/detail/8212114/?gh_jid=8212114"
+    },
+    "8261861": {
+      "first_seen": 0,
+      "posted": "2026-10-13",
+      "title": "Manager II, Engineering - Datadog Agent SDLC",
+      "job_id": "8261861",
+      "url": "https://careers.datadoghq.com/detail/8261861/?gh_jid=8261861"
+    },
+    "8128810": {
+      "first_seen": 0,
+      "posted": "2026-08-13",
+      "title": "Manager, Internal Product Analytics",
+      "job_id": "8128810",
+      "url": "https://careers.datadoghq.com/detail/8128810/?gh_jid=8128810"
+    },
+    "8438412": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Product Manager II, OpenTelemetry",
+      "job_id": "8438412",
+      "url": "https://careers.datadoghq.com/detail/8438412/?gh_jid=8438412"
+    },
+    "8011158": {
+      "first_seen": 0,
+      "posted": "2026-06-30",
+      "title": "Product Strategy and Corporate Development Lead, AI",
+      "job_id": "8011158",
+      "url": "https://careers.datadoghq.com/detail/8011158/?gh_jid=8011158"
+    },
+    "7555575": {
+      "first_seen": 0,
+      "posted": "2026-02-13",
+      "title": "Product Strategy and Corporate Development Lead, AI",
+      "job_id": "7555575",
+      "url": "https://careers.datadoghq.com/detail/7555575/?gh_jid=7555575"
+    },
+    "8288916": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Research Science Intern (PhD)",
+      "job_id": "8288916",
+      "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
+    },
+    "8203657": {
+      "first_seen": 0,
+      "posted": "2026-09-15",
+      "title": "Research Science Intern (PhD)",
+      "job_id": "8203657",
+      "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657"
+    },
+    "8404061": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Automation Engineer",
+      "job_id": "8404061",
+      "url": "https://careers.datadoghq.com/detail/8404061/?gh_jid=8404061"
+    },
+    "8231811": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Senior Business Systems Analyst",
+      "job_id": "8231811",
+      "url": "https://careers.datadoghq.com/detail/8231811/?gh_jid=8231811"
+    },
+    "8223855": {
+      "first_seen": 0,
+      "posted": "2026-09-22",
+      "title": "Senior Design Manager - Design Systems",
+      "job_id": "8223855",
+      "url": "https://careers.datadoghq.com/detail/8223855/?gh_jid=8223855"
+    },
+    "7583609": {
+      "first_seen": 0,
+      "posted": "2026-02-02",
+      "title": "Senior Director, Product Management - Platforms",
+      "job_id": "7583609",
+      "url": "https://careers.datadoghq.com/detail/7583609/?gh_jid=7583609"
+    },
+    "8267561": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Senior Network Engineer, Office Technology",
+      "job_id": "8267561",
+      "url": "https://careers.datadoghq.com/detail/8267561/?gh_jid=8267561"
+    },
+    "7947683": {
+      "first_seen": 0,
+      "posted": "2026-05-21",
+      "title": "Senior Platform Product Manager - AI SDLC Trusted Throughput",
+      "job_id": "7947683",
+      "url": "https://careers.datadoghq.com/detail/7947683/?gh_jid=7947683"
+    },
+    "8414413": {
+      "first_seen": 0,
+      "posted": "2026-11-24",
+      "title": "Senior Platform Product Manager, FinOps",
+      "job_id": "8414413",
+      "url": "https://careers.datadoghq.com/detail/8414413/?gh_jid=8414413"
+    },
+    "8335047": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Senior Product Manager, Chat, Video, and Collaboration Integrations",
+      "job_id": "8335047",
+      "url": "https://careers.datadoghq.com/detail/8335047/?gh_jid=8335047"
+    },
+    "8485523": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Security Engineer, Security Incident Response Team (SIRT)",
+      "job_id": "8485523",
+      "url": "https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523"
+    },
+    "3851935": {
+      "first_seen": 0,
+      "posted": "2022-08-03",
+      "title": "Senior Software Engineer",
+      "job_id": "3851935",
+      "url": "https://careers.datadoghq.com/detail/3851935/?gh_jid=3851935"
+    },
+    "3851927": {
+      "first_seen": 0,
+      "posted": "2022-01-27",
+      "title": "Senior Software Engineer - Distributed Systems",
+      "job_id": "3851927",
+      "url": "https://careers.datadoghq.com/detail/3851927/?gh_jid=3851927"
+    },
+    "8100001": {
+      "first_seen": 0,
+      "posted": "2026-07-31",
+      "title": "Senior Staff Product Designer, Design Lab",
+      "job_id": "8100001",
+      "url": "https://careers.datadoghq.com/detail/8100001/?gh_jid=8100001"
+    },
+    "8141670": {
+      "first_seen": 0,
+      "posted": "2026-08-19",
+      "title": "Senior Technical Program Manager",
+      "job_id": "8141670",
+      "url": "https://careers.datadoghq.com/detail/8141670/?gh_jid=8141670"
+    },
+    "8247686": {
+      "first_seen": 0,
+      "posted": "2026-10-02",
+      "title": "Senior Technology Partner Engineer",
+      "job_id": "8247686",
+      "url": "https://careers.datadoghq.com/detail/8247686/?gh_jid=8247686"
+    },
+    "7536402": {
+      "first_seen": 0,
+      "posted": "2026-01-14",
+      "title": "Solution Architect, Datadog for Startups",
+      "job_id": "7536402",
+      "url": "https://careers.datadoghq.com/detail/7536402/?gh_jid=7536402"
+    },
+    "8128450": {
+      "first_seen": 0,
+      "posted": "2026-08-13",
+      "title": "Staff Engineer - Cloud Networks",
+      "job_id": "8128450",
+      "url": "https://careers.datadoghq.com/detail/8128450/?gh_jid=8128450"
+    },
+    "8442831": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Staff Product Manager, Developer Products",
+      "job_id": "8442831",
+      "url": "https://careers.datadoghq.com/detail/8442831/?gh_jid=8442831"
+    },
+    "8337954": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Staff Product Manager, Metering and Attribution",
+      "job_id": "8337954",
+      "url": "https://careers.datadoghq.com/detail/8337954/?gh_jid=8337954"
+    },
+    "8174592": {
+      "first_seen": 0,
+      "posted": "2026-09-02",
+      "title": "Staff Product Manager - Self Improving Software",
+      "job_id": "8174592",
+      "url": "https://careers.datadoghq.com/detail/8174592/?gh_jid=8174592"
+    },
+    "8261937": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Staff Research Scientist - Foundation & World Models",
+      "job_id": "8261937",
+      "url": "https://careers.datadoghq.com/detail/8261937/?gh_jid=8261937"
+    },
+    "8261934": {
+      "first_seen": 0,
+      "posted": "2026-10-07",
+      "title": "Staff Research Scientist - Post-Training for Observability Native Models",
+      "job_id": "8261934",
+      "url": "https://careers.datadoghq.com/detail/8261934/?gh_jid=8261934"
+    },
+    "8501791": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Staff Software Engineer - Infrastructure Experiences",
+      "job_id": "8501791",
+      "url": "https://careers.datadoghq.com/detail/8501791/?gh_jid=8501791"
+    },
+    "8144018": {
+      "first_seen": 0,
+      "posted": "2026-08-20",
+      "title": "Technical Program Manager II",
+      "job_id": "8144018",
+      "url": "https://careers.datadoghq.com/detail/8144018/?gh_jid=8144018"
+    },
+    "8346246": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Video Script Writer",
+      "job_id": "8346246",
+      "url": "https://careers.datadoghq.com/detail/8346246/?gh_jid=8346246"
+    }
+  }
+}

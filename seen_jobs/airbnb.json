@@ -1,0 +1,624 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "airbnb"
+  },
+  "jobs": {
+    "8474208": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Business Operations and Growth Lead",
+      "job_id": "8474208",
+      "url": "https://careers.airbnb.com/positions/8474208?gh_jid=8474208"
+    },
+    "8474214": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Business Operations and Growth Lead",
+      "job_id": "8474214",
+      "url": "https://careers.airbnb.com/positions/8474214?gh_jid=8474214"
+    },
+    "8381807": {
+      "first_seen": 0,
+      "posted": "2026-11-12",
+      "title": "Category Lead, Airbnb Services",
+      "job_id": "8381807",
+      "url": "https://careers.airbnb.com/positions/8381807?gh_jid=8381807"
+    },
+    "8385577": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Communications Manager, Trust",
+      "job_id": "8385577",
+      "url": "https://careers.airbnb.com/positions/8385577?gh_jid=8385577"
+    },
+    "8495284": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Complex Claims Manager",
+      "job_id": "8495284",
+      "url": "https://careers.airbnb.com/positions/8495284?gh_jid=8495284"
+    },
+    "8316843": {
+      "first_seen": 0,
+      "posted": "2026-10-23",
+      "title": "Connectivity Partner Manager",
+      "job_id": "8316843",
+      "url": "https://careers.airbnb.com/positions/8316843?gh_jid=8316843"
+    },
+    "8394407": {
+      "first_seen": 0,
+      "posted": "2026-11-17",
+      "title": "Creative Director Copy, Social",
+      "job_id": "8394407",
+      "url": "https://careers.airbnb.com/positions/8394407?gh_jid=8394407"
+    },
+    "8360678": {
+      "first_seen": 0,
+      "posted": "2026-11-25",
+      "title": "Creative Lead, Design",
+      "job_id": "8360678",
+      "url": "https://careers.airbnb.com/positions/8360678?gh_jid=8360678"
+    },
+    "8367920": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Creative Production Lead",
+      "job_id": "8367920",
+      "url": "https://careers.airbnb.com/positions/8367920?gh_jid=8367920"
+    },
+    "8506861": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Data Science Intern, Guest & Host (PhD)",
+      "job_id": "8506861",
+      "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
+    },
+    "8394382": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Engineering Manager, External Search & AI Optimization",
+      "job_id": "8394382",
+      "url": "https://careers.airbnb.com/positions/8394382?gh_jid=8394382"
+    },
+    "8238604": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Engineering Manager, Guest & Host - Insights Platform",
+      "job_id": "8238604",
+      "url": "https://careers.airbnb.com/positions/8238604?gh_jid=8238604"
+    },
+    "8393726": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Engineering Manager, Machine Learning",
+      "job_id": "8393726",
+      "url": "https://careers.airbnb.com/positions/8393726?gh_jid=8393726"
+    },
+    "8374941": {
+      "first_seen": 0,
+      "posted": "2026-11-10",
+      "title": "Engineering Manager, Marketing Technology",
+      "job_id": "8374941",
+      "url": "https://careers.airbnb.com/positions/8374941?gh_jid=8374941"
+    },
+    "8259504": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Engineering Manager, Payments",
+      "job_id": "8259504",
+      "url": "https://careers.airbnb.com/positions/8259504?gh_jid=8259504"
+    },
+    "8407574": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Engineering Manager, Profile & Community",
+      "job_id": "8407574",
+      "url": "https://careers.airbnb.com/positions/8407574?gh_jid=8407574"
+    },
+    "8330153": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Engineering Manager, Streaming Infrastructure",
+      "job_id": "8330153",
+      "url": "https://careers.airbnb.com/positions/8330153?gh_jid=8330153"
+    },
+    "8434756": {
+      "first_seen": 0,
+      "posted": "2026-12-02",
+      "title": "Lead, AML Risk Assessment & Product Governance",
+      "job_id": "8434756",
+      "url": "https://careers.airbnb.com/positions/8434756?gh_jid=8434756"
+    },
+    "8211765": {
+      "first_seen": 0,
+      "posted": "2026-09-17",
+      "title": "Lead Platform Manager, Tech Foundations",
+      "job_id": "8211765",
+      "url": "https://careers.airbnb.com/positions/8211765?gh_jid=8211765"
+    },
+    "8431597": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Legal Intern, General Counsel",
+      "job_id": "8431597",
+      "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597"
+    },
+    "8501658": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Legal Intern, Policy",
+      "job_id": "8501658",
+      "url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658"
+    },
+    "8431495": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Legal Intern, Privacy",
+      "job_id": "8431495",
+      "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495"
+    },
+    "8360382": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Legal Intern, Tax",
+      "job_id": "8360382",
+      "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382"
+    },
+    "7826337": {
+      "first_seen": 0,
+      "posted": "2026-04-20",
+      "title": "Machine Learning Engineer, Assistance Engineering",
+      "job_id": "7826337",
+      "url": "https://careers.airbnb.com/positions/7826337?gh_jid=7826337"
+    },
+    "8393942": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Manager, Data Science - Marketplace Intelligence & Forecasting (Inference)",
+      "job_id": "8393942",
+      "url": "https://careers.airbnb.com/positions/8393942?gh_jid=8393942"
+    },
+    "8474317": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Manager, Engineering - Tech Foundations",
+      "job_id": "8474317",
+      "url": "https://careers.airbnb.com/positions/8474317?gh_jid=8474317"
+    },
+    "8496231": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Market Associate",
+      "job_id": "8496231",
+      "url": "https://careers.airbnb.com/positions/8496231?gh_jid=8496231"
+    },
+    "8056124": {
+      "first_seen": 0,
+      "posted": "2026-07-22",
+      "title": "Marketing Operations Lead",
+      "job_id": "8056124",
+      "url": "https://careers.airbnb.com/positions/8056124?gh_jid=8056124"
+    },
+    "8485894": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Market Manager",
+      "job_id": "8485894",
+      "url": "https://careers.airbnb.com/positions/8485894?gh_jid=8485894"
+    },
+    "8485832": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Market Manager",
+      "job_id": "8485832",
+      "url": "https://careers.airbnb.com/positions/8485832?gh_jid=8485832"
+    },
+    "8412322": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Policy Lead, California",
+      "job_id": "8412322",
+      "url": "https://careers.airbnb.com/positions/8412322?gh_jid=8412322"
+    },
+    "7955579": {
+      "first_seen": 0,
+      "posted": "2026-05-24",
+      "title": "Principal Machine Learning Engineer- LLM Fine-tuning and Optimization",
+      "job_id": "7955579",
+      "url": "https://careers.airbnb.com/positions/7955579?gh_jid=7955579"
+    },
+    "8231431": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Product Manager, AI Trip Planning",
+      "job_id": "8231431",
+      "url": "https://careers.airbnb.com/positions/8231431?gh_jid=8231431"
+    },
+    "8262207": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Product Manager, API Platform",
+      "job_id": "8262207",
+      "url": "https://careers.airbnb.com/positions/8262207?gh_jid=8262207"
+    },
+    "8303047": {
+      "first_seen": 0,
+      "posted": "2026-10-21",
+      "title": "Product Manager, LATAM (Miami or San Francisco)",
+      "job_id": "8303047",
+      "url": "https://careers.airbnb.com/positions/8303047?gh_jid=8303047"
+    },
+    "8393253": {
+      "first_seen": 0,
+      "posted": "2026-11-16",
+      "title": "Program Manager, North America Policy",
+      "job_id": "8393253",
+      "url": "https://careers.airbnb.com/positions/8393253?gh_jid=8393253"
+    },
+    "8431393": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Programs and Business Operations Lead",
+      "job_id": "8431393",
+      "url": "https://careers.airbnb.com/positions/8431393?gh_jid=8431393"
+    },
+    "8431335": {
+      "first_seen": 0,
+      "posted": "2026-12-01",
+      "title": "Programs and Business Operations Lead",
+      "job_id": "8431335",
+      "url": "https://careers.airbnb.com/positions/8431335?gh_jid=8431335"
+    },
+    "8485956": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Programs and Business Operations Lead, Partnerships",
+      "job_id": "8485956",
+      "url": "https://careers.airbnb.com/positions/8485956?gh_jid=8485956"
+    },
+    "8401203": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior AI Enablement Lead",
+      "job_id": "8401203",
+      "url": "https://careers.airbnb.com/positions/8401203?gh_jid=8401203"
+    },
+    "8502470": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Senior Backend Engineer, GraphQL",
+      "job_id": "8502470",
+      "url": "https://careers.airbnb.com/positions/8502470?gh_jid=8502470"
+    },
+    "8383877": {
+      "first_seen": 0,
+      "posted": "2026-11-18",
+      "title": "Senior Connectivity Partner Manager",
+      "job_id": "8383877",
+      "url": "https://careers.airbnb.com/positions/8383877?gh_jid=8383877"
+    },
+    "7662244": {
+      "first_seen": 0,
+      "posted": "2026-02-27",
+      "title": "Senior Data Scientist, Guest & Host",
+      "job_id": "7662244",
+      "url": "https://careers.airbnb.com/positions/7662244?gh_jid=7662244"
+    },
+    "8301515": {
+      "first_seen": 0,
+      "posted": "2026-10-19",
+      "title": "Senior Data Scientist, People Analytics & Research",
+      "job_id": "8301515",
+      "url": "https://careers.airbnb.com/positions/8301515?gh_jid=8301515"
+    },
+    "8325761": {
+      "first_seen": 0,
+      "posted": "2026-11-09",
+      "title": "Senior Enablement Manager - API",
+      "job_id": "8325761",
+      "url": "https://careers.airbnb.com/positions/8325761?gh_jid=8325761"
+    },
+    "8214375": {
+      "first_seen": 0,
+      "posted": "2026-09-18",
+      "title": "Senior Executive IT Support Engineer, Tech Foundations",
+      "job_id": "8214375",
+      "url": "https://careers.airbnb.com/positions/8214375?gh_jid=8214375"
+    },
+    "8402949": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Financial Operations Manager, Vendor Operations",
+      "job_id": "8402949",
+      "url": "https://careers.airbnb.com/positions/8402949?gh_jid=8402949"
+    },
+    "8438314": {
+      "first_seen": 0,
+      "posted": "2026-12-03",
+      "title": "Senior Integration Engineer",
+      "job_id": "8438314",
+      "url": "https://careers.airbnb.com/positions/8438314?gh_jid=8438314"
+    },
+    "8486645": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Lead Program Manager, In House",
+      "job_id": "8486645",
+      "url": "https://careers.airbnb.com/positions/8486645?gh_jid=8486645"
+    },
+    "8411254": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Senior Machine Learning Engineer, Assistance Foundations",
+      "job_id": "8411254",
+      "url": "https://careers.airbnb.com/positions/8411254?gh_jid=8411254"
+    },
+    "8065789": {
+      "first_seen": 0,
+      "posted": "2026-07-14",
+      "title": "Senior Machine Learning Engineer, Query Intelligence",
+      "job_id": "8065789",
+      "url": "https://careers.airbnb.com/positions/8065789?gh_jid=8065789"
+    },
+    "8351417": {
+      "first_seen": 0,
+      "posted": "2026-11-03",
+      "title": "Senior Machine Learning Engineer, Relevance",
+      "job_id": "8351417",
+      "url": "https://careers.airbnb.com/positions/8351417?gh_jid=8351417"
+    },
+    "8232153": {
+      "first_seen": 0,
+      "posted": "2026-09-24",
+      "title": "Senior Machine Learning Engineer, Trust",
+      "job_id": "8232153",
+      "url": "https://careers.airbnb.com/positions/8232153?gh_jid=8232153"
+    },
+    "8337229": {
+      "first_seen": 0,
+      "posted": "2026-10-30",
+      "title": "Senior Manager, Community Policy",
+      "job_id": "8337229",
+      "url": "https://careers.airbnb.com/positions/8337229?gh_jid=8337229"
+    },
+    "8438204": {
+      "first_seen": 0,
+      "posted": "2026-12-10",
+      "title": "Senior Manager, Global Investigations",
+      "job_id": "8438204",
+      "url": "https://careers.airbnb.com/positions/8438204?gh_jid=8438204"
+    },
+    "8499353": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Senior Manager, Partner Service Delivery",
+      "job_id": "8499353",
+      "url": "https://careers.airbnb.com/positions/8499353?gh_jid=8499353"
+    },
+    "8506360": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Senior Manager, Partner Service Delivery",
+      "job_id": "8506360",
+      "url": "https://careers.airbnb.com/positions/8506360?gh_jid=8506360"
+    },
+    "8259671": {
+      "first_seen": 0,
+      "posted": "2026-10-06",
+      "title": "Senior Manager, Technical Brand & Content",
+      "job_id": "8259671",
+      "url": "https://careers.airbnb.com/positions/8259671?gh_jid=8259671"
+    },
+    "8501266": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Senior Performance and Rewards Manager",
+      "job_id": "8501266",
+      "url": "https://careers.airbnb.com/positions/8501266?gh_jid=8501266"
+    },
+    "8497123": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Platform Manager, API Supply",
+      "job_id": "8497123",
+      "url": "https://careers.airbnb.com/positions/8497123?gh_jid=8497123"
+    },
+    "8497092": {
+      "first_seen": 0,
+      "posted": "2026-12-18",
+      "title": "Senior Platform Manager, Luxe Supply",
+      "job_id": "8497092",
+      "url": "https://careers.airbnb.com/positions/8497092?gh_jid=8497092"
+    },
+    "8053756": {
+      "first_seen": 0,
+      "posted": "2026-07-09",
+      "title": "Senior Principal, Competitive Intelligence",
+      "job_id": "8053756",
+      "url": "https://careers.airbnb.com/positions/8053756?gh_jid=8053756"
+    },
+    "8412834": {
+      "first_seen": 0,
+      "posted": "2026-11-30",
+      "title": "Senior Program Operations Manager",
+      "job_id": "8412834",
+      "url": "https://careers.airbnb.com/positions/8412834?gh_jid=8412834"
+    },
+    "8262812": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Senior Software Engineer, iOS Platform",
+      "job_id": "8262812",
+      "url": "https://careers.airbnb.com/positions/8262812?gh_jid=8262812"
+    },
+    "8347087": {
+      "first_seen": 0,
+      "posted": "2026-11-02",
+      "title": "Senior Software Engineer, Marketing Technology",
+      "job_id": "8347087",
+      "url": "https://careers.airbnb.com/positions/8347087?gh_jid=8347087"
+    },
+    "7998356": {
+      "first_seen": 0,
+      "posted": "2026-06-10",
+      "title": "Senior Staff Data Engineer, Data Stewardship",
+      "job_id": "7998356",
+      "url": "https://careers.airbnb.com/positions/7998356?gh_jid=7998356"
+    },
+    "8407159": {
+      "first_seen": 0,
+      "posted": "2026-11-22",
+      "title": "Senior Staff Data Scientist - Community Engagement (Inference)",
+      "job_id": "8407159",
+      "url": "https://careers.airbnb.com/positions/8407159?gh_jid=8407159"
+    },
+    "8238592": {
+      "first_seen": 0,
+      "posted": "2026-09-29",
+      "title": "Senior Staff Engineer, Guest & Host (Host Listings & Quality)",
+      "job_id": "8238592",
+      "url": "https://careers.airbnb.com/positions/8238592?gh_jid=8238592"
+    },
+    "6757302": {
+      "first_seen": 0,
+      "posted": "2025-03-30",
+      "title": "Senior Staff Machine Learning Engineer, Data & Eval",
+      "job_id": "6757302",
+      "url": "https://careers.airbnb.com/positions/6757302?gh_jid=6757302"
+    },
+    "7858738": {
+      "first_seen": 0,
+      "posted": "2026-05-05",
+      "title": "Senior Staff Machine Learning Engineer, Post Training",
+      "job_id": "7858738",
+      "url": "https://careers.airbnb.com/positions/7858738?gh_jid=7858738"
+    },
+    "7592146": {
+      "first_seen": 0,
+      "posted": "2026-02-05",
+      "title": "Senior Staff Machine Learning Engineer, Trust",
+      "job_id": "7592146",
+      "url": "https://careers.airbnb.com/positions/7592146?gh_jid=7592146"
+    },
+    "8095365": {
+      "first_seen": 0,
+      "posted": "2026-07-29",
+      "title": "Senior Staff Software Engineer, Marketing Technology",
+      "job_id": "8095365",
+      "url": "https://careers.airbnb.com/positions/8095365?gh_jid=8095365"
+    },
+    "8507536": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Senior Staff Software Engineer, Services & Experiences",
+      "job_id": "8507536",
+      "url": "https://careers.airbnb.com/positions/8507536?gh_jid=8507536"
+    },
+    "8403001": {
+      "first_seen": 0,
+      "posted": "2026-11-19",
+      "title": "Senior Vendor Operations Manager",
+      "job_id": "8403001",
+      "url": "https://careers.airbnb.com/positions/8403001?gh_jid=8403001"
+    },
+    "8207095": {
+      "first_seen": 0,
+      "posted": "2026-09-16",
+      "title": "Staff Advanced Analytics, Community Blueprint Quality",
+      "job_id": "8207095",
+      "url": "https://careers.airbnb.com/positions/8207095?gh_jid=8207095"
+    },
+    "8469738": {
+      "first_seen": 0,
+      "posted": "2026-12-11",
+      "title": "Staff Client Platform Engineer, Tech Foundations",
+      "job_id": "8469738",
+      "url": "https://careers.airbnb.com/positions/8469738?gh_jid=8469738"
+    },
+    "8470346": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Staff Data Scientist, Marketplace Intelligence and Forecasting",
+      "job_id": "8470346",
+      "url": "https://careers.airbnb.com/positions/8470346?gh_jid=8470346"
+    },
+    "8350696": {
+      "first_seen": 0,
+      "posted": "2026-11-20",
+      "title": "Staff Data Scientist - Martech Platform (ML/Algos)",
+      "job_id": "8350696",
+      "url": "https://careers.airbnb.com/positions/8350696?gh_jid=8350696"
+    },
+    "8024316": {
+      "first_seen": 0,
+      "posted": "2026-06-23",
+      "title": "Staff Machine Learning Engineer, Assistance Engineering",
+      "job_id": "8024316",
+      "url": "https://careers.airbnb.com/positions/8024316?gh_jid=8024316"
+    },
+    "8129371": {
+      "first_seen": 0,
+      "posted": "2026-08-13",
+      "title": "Staff Machine Learning Engineer, Traffic Intelligence",
+      "job_id": "8129371",
+      "url": "https://careers.airbnb.com/positions/8129371?gh_jid=8129371"
+    },
+    "8257909": {
+      "first_seen": 0,
+      "posted": "2026-10-05",
+      "title": "Staff Software Engineer, Cloud Infrastructure",
+      "job_id": "8257909",
+      "url": "https://careers.airbnb.com/positions/8257909?gh_jid=8257909"
+    },
+    "8242248": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Staff Software Engineer, Data Authoring",
+      "job_id": "8242248",
+      "url": "https://careers.airbnb.com/positions/8242248?gh_jid=8242248"
+    },
+    "8197715": {
+      "first_seen": 0,
+      "posted": "2026-09-11",
+      "title": "Staff Software Engineer, Data Warehouse",
+      "job_id": "8197715",
+      "url": "https://careers.airbnb.com/positions/8197715?gh_jid=8197715"
+    },
+    "8262769": {
+      "first_seen": 0,
+      "posted": "2026-10-09",
+      "title": "Staff Software Engineer, iOS Platform",
+      "job_id": "8262769",
+      "url": "https://careers.airbnb.com/positions/8262769?gh_jid=8262769"
+    },
+    "8325753": {
+      "first_seen": 0,
+      "posted": "2026-10-26",
+      "title": "Staff Software Engineer, Prototyping Platform (Full Stack)",
+      "job_id": "8325753",
+      "url": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753"
+    },
+    "8506464": {
+      "first_seen": 0,
+      "posted": "2026-12-21",
+      "title": "Staff Software Engineer, Services and Experiences",
+      "job_id": "8506464",
+      "url": "https://careers.airbnb.com/positions/8506464?gh_jid=8506464"
+    },
+    "8458256": {
+      "first_seen": 0,
+      "posted": "2026-12-07",
+      "title": "Staff Technical Program Manager, App & Cloud Infrastructure",
+      "job_id": "8458256",
+      "url": "https://careers.airbnb.com/positions/8458256?gh_jid=8458256"
+    },
+    "8411290": {
+      "first_seen": 0,
+      "posted": "2026-11-23",
+      "title": "Tax Senior Principal, New Business Initiatives",
+      "job_id": "8411290",
+      "url": "https://careers.airbnb.com/positions/8411290?gh_jid=8411290"
+    }
+  }
+}

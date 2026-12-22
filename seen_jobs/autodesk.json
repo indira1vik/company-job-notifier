@@ -1,0 +1,232 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "autodesk"
+  },
+  "jobs": {
+    "1443155005085": {
+      "first_seen": 0,
+      "posted": "2026-12-19",
+      "title": "Technical Adoption Specialist, Autodesk Flow Production Tracking",
+      "job_id": "26WD102763",
+      "url": "https://jobs.autodesk.com/careers/job/1443155005085"
+    },
+    "1443155012042": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Director, Technical Program Management",
+      "job_id": "26WD102715",
+      "url": "https://jobs.autodesk.com/careers/job/1443155012042"
+    },
+    "1443154825626": {
+      "first_seen": 0,
+      "posted": "2026-12-17",
+      "title": "Principal Developer, Agentic Platform",
+      "job_id": "26WD102547",
+      "url": "https://jobs.autodesk.com/careers/job/1443154825626"
+    },
+    "1443155011619": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Software Architect, Agentic Experience Platform",
+      "job_id": "26WD102841",
+      "url": "https://jobs.autodesk.com/careers/job/1443155011619"
+    },
+    "1443155037972": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Distinguished Engineer, Data and Distributed Systems",
+      "job_id": "26WD102762",
+      "url": "https://jobs.autodesk.com/careers/job/1443155037972"
+    },
+    "1443155121187": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Legal Intern",
+      "job_id": "26WD101173",
+      "url": "https://jobs.autodesk.com/careers/job/1443155121187"
+    },
+    "1443155121202": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Legal Intern",
+      "job_id": "26WD101170",
+      "url": "https://jobs.autodesk.com/careers/job/1443155121202"
+    },
+    "1443155121223": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Legal Intern",
+      "job_id": "26WD101172",
+      "url": "https://jobs.autodesk.com/careers/job/1443155121223"
+    },
+    "1443155097801": {
+      "first_seen": 0,
+      "posted": "2026-12-16",
+      "title": "Digital Workplace Services Specialist",
+      "job_id": "26WD102964",
+      "url": "https://jobs.autodesk.com/careers/job/1443155097801"
+    },
+    "1443155099154": {
+      "first_seen": 0,
+      "posted": "2026-12-15",
+      "title": "Senior Product Manager - Flow Studio",
+      "job_id": "26WD102932",
+      "url": "https://jobs.autodesk.com/careers/job/1443155099154"
+    },
+    "1443154319516": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior DevOps Engineer",
+      "job_id": "26WD101941",
+      "url": "https://jobs.autodesk.com/careers/job/1443154319516"
+    },
+    "1443154418600": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Director, Enterprise AI Security",
+      "job_id": "26WD101647",
+      "url": "https://jobs.autodesk.com/careers/job/1443154418600"
+    },
+    "1443154494582": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Business Analytics Manager, Corporate & Product Finance",
+      "job_id": "26WD101951",
+      "url": "https://jobs.autodesk.com/careers/job/1443154494582"
+    },
+    "1443153475168": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "PhD Researcher, HCI & Visualization Research",
+      "job_id": "26WD101057",
+      "url": "https://jobs.autodesk.com/careers/job/1443153475168"
+    },
+    "1443153781895": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Data Scientist",
+      "job_id": "26WD101425",
+      "url": "https://jobs.autodesk.com/careers/job/1443153781895"
+    },
+    "1443153850250": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "PhD Researcher, AI Research",
+      "job_id": "26WD101373",
+      "url": "https://jobs.autodesk.com/careers/job/1443153850250"
+    },
+    "1443154006372": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Sr. Technical Support Specialist- Autodesk Moldflow",
+      "job_id": "26WD101523",
+      "url": "https://jobs.autodesk.com/careers/job/1443154006372"
+    },
+    "1443153902328": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Software Applications Engineer",
+      "job_id": "26WD101503",
+      "url": "https://jobs.autodesk.com/careers/job/1443153902328"
+    },
+    "1443154034919": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "PhD Researcher, Predictive Agentic Systems for Building Design",
+      "job_id": "26WD101631",
+      "url": "https://jobs.autodesk.com/careers/job/1443154034919"
+    },
+    "1443153040334": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Principal Product Manager, Flow Studio (GenAI Products)",
+      "job_id": "25WD92702",
+      "url": "https://jobs.autodesk.com/careers/job/1443153040334"
+    },
+    "1443152973758": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Principal Engineer",
+      "job_id": "26WD100374",
+      "url": "https://jobs.autodesk.com/careers/job/1443152973758"
+    },
+    "1443153475673": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "FP&A Solutions Analyst, Adaptive Planning",
+      "job_id": "26WD100654",
+      "url": "https://jobs.autodesk.com/careers/job/1443153475673"
+    },
+    "1443153475765": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Technical Account Specialist",
+      "job_id": "26WD98339",
+      "url": "https://jobs.autodesk.com/careers/job/1443153475765"
+    },
+    "1443154729042": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Software Engineering Manager",
+      "job_id": "26WD101819",
+      "url": "https://jobs.autodesk.com/careers/job/1443154729042"
+    },
+    "1443154838539": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Director of Applied AI - Product & Engineering",
+      "job_id": "26WD102433",
+      "url": "https://jobs.autodesk.com/careers/job/1443154838539"
+    },
+    "1443154899966": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Site Reliability Engineer",
+      "job_id": "26WD102675",
+      "url": "https://jobs.autodesk.com/careers/job/1443154899966"
+    },
+    "1443154611816": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Business Analytics Manager, Corporate FP&A",
+      "job_id": "26WD102356",
+      "url": "https://jobs.autodesk.com/careers/job/1443154611816"
+    },
+    "1443154288034": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Principal Embedded Engineer, AI Solutions",
+      "job_id": "26WD101848",
+      "url": "https://jobs.autodesk.com/careers/job/1443154288034"
+    },
+    "1443154611817": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Business Analytics Manager, Product & Platform Finance",
+      "job_id": "26WD102208",
+      "url": "https://jobs.autodesk.com/careers/job/1443154611817"
+    },
+    "1443154919386": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Principal Software Engineer, AEC Data",
+      "job_id": "26WD102411",
+      "url": "https://jobs.autodesk.com/careers/job/1443154919386"
+    },
+    "1443154887972": {
+      "first_seen": 0,
+      "posted": "2026-12-14",
+      "title": "Senior Product Manager, Project Intelligence - Autodesk Assistant",
+      "job_id": "26WD102633",
+      "url": "https://jobs.autodesk.com/careers/job/1443154887972"
+    },
+    "1443154589763": {
+      "first_seen": 0,
+      "posted": "2026-12-09",
+      "title": "Network Engineering Professional 4",
+      "job_id": "26WD102244",
+      "url": "https://jobs.autodesk.com/careers/job/1443154589763"
+    }
+  }
+}
