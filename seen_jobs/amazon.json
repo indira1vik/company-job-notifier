@@ -3413,13 +3413,6 @@
       "job_id": "10612959",
       "url": "https://www.amazon.jobs/en/jobs/10612959/senior-software-development-engineer"
     },
-    "10612960": {
-      "first_seen": 0,
-      "posted": "November 24, 2026",
-      "title": "Senior Software Development Engineer, Leo AI Foundations",
-      "job_id": "10612960",
-      "url": "https://www.amazon.jobs/en/jobs/10612960/senior-software-development-engineer-leo-ai-foundations"
-    },
     "10614001": {
       "first_seen": 0,
       "posted": "November 25, 2026",
@@ -12548,13 +12541,6 @@
       "job_id": "10591089",
       "url": "https://www.amazon.jobs/en/jobs/10591089/senior-proserve-cloud-architect-strategic-accounts"
     },
-    "10539109": {
-      "first_seen": 0,
-      "posted": "September 14, 2026",
-      "title": "Senior Software Engineer, AWS Metering",
-      "job_id": "10539109",
-      "url": "https://www.amazon.jobs/en/jobs/10539109/senior-software-engineer-aws-metering"
-    },
     "10544656": {
       "first_seen": 0,
       "posted": "September 16, 2026",
@@ -20786,13 +20772,6 @@
       "title": "Sr. NPI Sourcing Manager, AWS Power & Cooling Procurement",
       "job_id": "10630317",
       "url": "https://www.amazon.jobs/en/jobs/10630317/sr-npi-sourcing-manager-aws-power-cooling-procurement"
-    },
-    "10633695": {
-      "first_seen": 1797843840.3125477,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician",
-      "job_id": "10633695",
-      "url": "https://www.amazon.jobs/en/jobs/10633695/data-center-technician"
     },
     "10628493": {
       "first_seen": 1797843840.3125484,
@@ -30887,13 +30866,6 @@
       "title": "Finance Manager, E2E North America FP&A",
       "job_id": "10610499",
       "url": "https://www.amazon.jobs/en/jobs/10610499/finance-manager-e2e-north-america-fp-a"
-    },
-    "10610070": {
-      "first_seen": 1797843840.3137538,
-      "posted": "2026-12-21",
-      "title": "Executive Assistant II, Prime Video Experience Technology",
-      "job_id": "10610070",
-      "url": "https://www.amazon.jobs/en/jobs/10610070/executive-assistant-ii-prime-video-experience-technology"
     },
     "10610028": {
       "first_seen": 1797843840.3137543,
@@ -66924,13 +66896,6 @@
       "job_id": "10631395",
       "url": "https://www.amazon.jobs/en/jobs/10631395/senior-software-development-manager-ran-software-amazon-leo-d2d-software-satellite-software-amazon-leo-d2d-software"
     },
-    "10632476": {
-      "first_seen": 1797843840.317803,
-      "posted": "2026-12-21",
-      "title": "Data Center Manager, DCO",
-      "job_id": "10632476",
-      "url": "https://www.amazon.jobs/en/jobs/10632476/data-center-manager-dco"
-    },
     "10631296": {
       "first_seen": 1797843840.3178043,
       "posted": "2026-12-21",
@@ -73846,6 +73811,13 @@
       "title": "Software Development Engineer, Data Analytics Integration AI and Platform Excellence",
       "job_id": "10634917",
       "url": "https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence"
+    },
+    "10634952": {
+      "first_seen": 1797908509.4708636,
+      "posted": "2026-12-22",
+      "title": "ProServe Partner Manager, NAMER, ProServe Partner and Delivery",
+      "job_id": "10634952",
+      "url": "https://www.amazon.jobs/en/jobs/10634952/proserve-partner-manager-namer-proserve-partner-and-delivery"
     }
   }
 }
