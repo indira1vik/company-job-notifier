@@ -32,6 +32,40 @@
         "years": "4+ yrs"
       },
       "slug": "paramount"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "97472707926336198",
+        "key": "97472707926336198",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Search Decision Model Infrastructure",
+        "title": "Software Engineer, Search Decision Model Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/97472707926336198",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "T-Mobile",
+      "job": {
+        "job_id": "REQ381762",
+        "key": "REQ381762",
+        "location": "Atlanta, GA; +1 more",
+        "posted": "2026-12-22",
+        "salary": "$92K\u2013$192K",
+        "source_posted": "",
+        "title": "Software Engineer - AI/ML Platform Engineering",
+        "url": "https://careers.t-mobile.com/software-engineer-ai-ml-platform-engineering/job/6E3D1AC42E7368FF0BA0F5D16ABE68AC",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "tmobile"
     }
   ],
   "last_sent": "2026-12-21T21"
