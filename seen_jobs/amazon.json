@@ -3987,13 +3987,6 @@
       "job_id": "10609728",
       "url": "https://www.amazon.jobs/en/jobs/10609728/sr-applied-scientist-prime-video-personalization-and-discovery-science"
     },
-    "10609514": {
-      "first_seen": 0,
-      "posted": "November 19, 2026",
-      "title": "Senior Applied Scientist, Fauna",
-      "job_id": "10609514",
-      "url": "https://www.amazon.jobs/en/jobs/10609514/senior-applied-scientist-fauna"
-    },
     "10617727": {
       "first_seen": 0,
       "posted": "December 8, 2026",
@@ -58139,13 +58132,6 @@
       "job_id": "10487506",
       "url": "https://www.amazon.jobs/en/jobs/10487506/principal-product-manager-tech-quality-of-service-amazon-customer-service"
     },
-    "10487861": {
-      "first_seen": 1797843840.3167844,
-      "posted": "2026-12-21",
-      "title": "DC Construction Manager",
-      "job_id": "10487861",
-      "url": "https://www.amazon.jobs/en/jobs/10487861/dc-construction-manager"
-    },
     "10486420": {
       "first_seen": 1797843840.3167846,
       "posted": "2026-12-21",
@@ -73749,13 +73735,6 @@
       "job_id": "10634915",
       "url": "https://www.amazon.jobs/en/jobs/10634915/design-change-manager-design-center-engineering"
     },
-    "10634904": {
-      "first_seen": 1797901327.6768017,
-      "posted": "2026-12-22",
-      "title": "Mission Operations Engineer I, Amazon Leo Government",
-      "job_id": "10634904",
-      "url": "https://www.amazon.jobs/en/jobs/10634904/mission-operations-engineer-i-amazon-leo-government"
-    },
     "10634284": {
       "first_seen": 1797901327.6768029,
       "posted": "2026-12-22",
@@ -73797,6 +73776,20 @@
       "title": "ProServe Partner Manager, NAMER, ProServe Partner and Delivery",
       "job_id": "10634952",
       "url": "https://www.amazon.jobs/en/jobs/10634952/proserve-partner-manager-namer-proserve-partner-and-delivery"
+    },
+    "10634976": {
+      "first_seen": 1797915713.1302595,
+      "posted": "2026-12-22",
+      "title": "Business Developer, Business Strategy",
+      "job_id": "10634976",
+      "url": "https://www.amazon.jobs/en/jobs/10634976/business-developer-business-strategy"
+    },
+    "10634977": {
+      "first_seen": 1797915713.1302652,
+      "posted": "2026-12-22",
+      "title": "Sr. Business Developer, Business Strategy",
+      "job_id": "10634977",
+      "url": "https://www.amazon.jobs/en/jobs/10634977/sr-business-developer-business-strategy"
     }
   }
 }
