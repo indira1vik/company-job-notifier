@@ -11,10 +11,6 @@
     "last_error": "Timeout on page 1: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://careers.amd.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false&country=United+States\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Ge",
     "status": "broken"
   },
-  "apple": {
-    "consecutive_failures": 1,
-    "last_error": "Only part of the list was read. Error on page 2: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&page=2\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/"
-  },
   "cvs_wd": {
     "broken_since": "2026-12-21T21:06:56+00:00",
     "consecutive_failures": 3,
@@ -46,12 +42,14 @@
     "status": "broken"
   },
   "statestreet": {
-    "consecutive_failures": 2,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    "broken_since": "2026-12-22T11:08:26+00:00",
+    "consecutive_failures": 3,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
+    "status": "broken"
   },
   "voya": {
-    "consecutive_failures": 1,
-    "last_error": "No successful read for over 24 hours. Page 1: Workday refused the request (status 429)"
+    "consecutive_failures": 2,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   },
   "yahoo": {
     "broken_since": "2026-12-22T02:07:47+00:00",
