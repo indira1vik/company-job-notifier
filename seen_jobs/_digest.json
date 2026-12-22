@@ -222,6 +222,151 @@
         "years": ""
       },
       "slug": "comcast"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702572-3401",
+        "key": "200702572-3401",
+        "location": "San Francisco Bay Area",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Computational Photography/Computer Vision Machine Learning Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200702572-3401/computational-photography-computer-vision-machine-learning-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623996",
+        "key": "10623996",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Software Development Engineer II, EC2 UltraServer Availability",
+        "url": "https://www.amazon.jobs/en/jobs/10623996/software-development-engineer-ii-ec2-ultraserver-availability",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10635957",
+        "key": "10635957",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Applied Scientist, WWGS Data and Science",
+        "url": "https://www.amazon.jobs/en/jobs/10635957/applied-scientist-wwgs-data-and-science",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355161",
+        "key": "355161",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "title": "Software Developer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355161",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355168",
+        "key": "355168",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355168",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Deloitte",
+      "job": {
+        "job_id": "379257",
+        "key": "379257",
+        "location": "Multiple Locations",
+        "posted": "2026-12-22",
+        "salary": "$102K\u2013$189K",
+        "source_posted": "",
+        "title": "AI Software Engineer",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-Software-Engineer/379257",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "deloitte"
+    },
+    {
+      "company": "Deloitte",
+      "job": {
+        "job_id": "379250",
+        "key": "379250",
+        "location": "Multiple Locations",
+        "posted": "2026-12-22",
+        "salary": "$88K\u2013$163K",
+        "source_posted": "",
+        "title": "AI Software Engineer II",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-Software-Engineer-II/379250",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "deloitte"
+    },
+    {
+      "company": "Deloitte",
+      "job": {
+        "job_id": "379248",
+        "key": "379248",
+        "location": "Multiple Locations",
+        "posted": "2026-12-22",
+        "salary": "$137K\u2013$253K",
+        "source_posted": "",
+        "title": "AI Product Software Engineer",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-Product-Software-Engineer/379248",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "deloitte"
+    },
+    {
+      "company": "Deloitte",
+      "job": {
+        "job_id": "379244",
+        "key": "379244",
+        "location": "Multiple Locations",
+        "posted": "2026-12-22",
+        "salary": "$102K\u2013$189K",
+        "source_posted": "",
+        "title": "AI Product Software Engineer",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/AI-Product-Software-Engineer/379244",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "deloitte"
     }
   ],
   "last_sent": "2026-12-22T09"

@@ -60,7 +60,7 @@
     "status": "broken"
   },
   "workiva": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   },
   "yahoo": {
