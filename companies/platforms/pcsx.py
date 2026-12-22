@@ -20,12 +20,15 @@ from core.filters import (
 )
 
 PAGE_SIZE = 10  # fixed by the API
+COUNTRY_NAMES = ("United States", "United States of America")
 
 
 def _format_location(location: str) -> str:
-    """"United States, Washington, Redmond" -> "Redmond, Washington"."""
+    """"United States, Washington, Redmond" or "Redmond, Washington, United States of America" -> "Redmond, Washington"."""
     parts = [part.strip() for part in location.split(",") if part.strip()]
-    if parts and parts[0] == "United States":
+    if len(parts) > 1 and parts[-1] in COUNTRY_NAMES:
+        return ", ".join(dict.fromkeys(parts[:-1]))
+    if parts and parts[0] in COUNTRY_NAMES:
         parts = parts[1:]
     return ", ".join(dict.fromkeys(reversed(parts)))
 

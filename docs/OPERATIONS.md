@@ -89,7 +89,7 @@ To get a digest early (e.g. testing), lower `last_sent` in `seen_jobs/_digest.js
 | Telegram reply lost after posting | Read timeout counts as sent; only connect errors are retried |
 | Queued run uses stale state | Checkout uses `ref: ${{ github.ref_name }}` (branch tip); concurrency group `seen-jobs-state` |
 | Seeding during an outage wipes state | `tools/full_scrape.py` merges into the store and skips companies that return 0 jobs |
-| Old entries pruned then re-seen | Only jobs no longer listed are dropped, and only after a complete read (`MAX_SEEN_JOBS` = 5000) |
+| Old entries pruned then re-seen | Only jobs no longer listed are dropped, and only after a complete read (`MAX_SEEN_JOBS` = 7500) |
 | Site changes its job IDs | Flood guard: saved without alerts, one warning in the digest |
 | Same job on both CVS feeds in one run | Companies run one at a time, and the second feed checks the first one's saved jobs |
 
@@ -97,7 +97,7 @@ In the week before these fixes, 1 duplicate was found in 958 alerts; it was caus
 
 ## Filters (`core/filters.py`)
 
-Target: **US only**, **early-career software, mobile, FDE, AI/ML and support roles, plus junior data roles**,
+Target: **US only**, **early-career software, mobile, FDE, AI/ML, data engineer and support roles, plus junior data roles**,
 individual contributors. To change what you get, edit the lists at the top of `core/filters.py`.
 
 - **Wanted titles** (whole words, any case, plurals count), `WANTED_TITLE_KEYWORDS`:
@@ -107,12 +107,14 @@ individual contributors. To change what you get, edit the lists at the top of `c
   - AI and ML: AI engineer/developer/software/research/researcher/scientist, applied AI, AI/ML, agentic, AI agent, LLM,
     GenAI, generative AI, machine learning, ML engineer, MLE, deep learning, applied scientist. Plain "AI" is not
     used: it also matched HR, legal and design jobs (about 200 such titles in the saved jobs);
+  - data engineer (data analysts and data scientists only with an early-career level, below);
   - IT help desk, helpdesk, IT support, technical support, tech support.
   - Common typos ("Enginner") and joined levels ("SWE2") are normalized first.
 - **Early-career titles** (`EARLY_CAREER_KEYWORDS` + `EARLY_CAREER_ROLE_KEYWORDS`): a title with new grad, graduate,
-  entry level, early career, junior, jr, associate or level one ("Engineer I", "Analyst 1") is also kept when it names
+  entry level, early career, early in career, junior, jr, associate or level one ("Engineer I", "Analyst 1") is also kept when it names
   tech work (software, developer, data, analytics, BI, business/systems analyst, AI, ML, IT, cyber, security engineer,
-  cloud, DevOps, SRE). This covers junior data roles ("Junior Data Analyst", "Data Engineer I", "Associate, Data
+  cloud, DevOps, SRE, systems development engineer, network engineer; "technology" too, but not next to just
+  "associate"). This covers junior data roles ("Junior Data Analyst", "Data Engineer I", "Associate, Data
   Scientist"). Early-career titles without tech work ("Junior Territory Sales Executive", "Quality Engineer 1") are not.
 - **Levels:** a title naming one of `EXCLUDED_LEVEL_KEYWORDS` (senior, sr, staff, principal, lead, distinguished,
   fellow, vice president, SMTS/LMTS/PMTS) is dropped, unless it also names an early-career level
@@ -141,7 +143,7 @@ individual contributors. To change what you get, edit the lists at the top of `c
 Widening a filter does not resend old jobs: every listed job is already saved as seen, matching or not. It
 applies to new postings from then on. To also get recent jobs the old filter dropped, see "Widen filters" below.
 
-## Companies (73)
+## Companies (101)
 
 Every run reads each company's full listing; the page limits in each company file only need to exceed the site's page count.
 
@@ -220,8 +222,36 @@ Every run reads each company's full listing; the page limits in each company fil
 | `mozilla` | Mozilla | Greenhouse | all | office: Remote US |
 | `hudl` | Hudl | Greenhouse | all | office group: USA - All Locations |
 | `bestbuy` | Best Buy | BrassRing search API (token from the home page) | all | Digital and Technology category; date is "last updated" |
+| `workday` | Workday | Workday | 3 / 200 | US |
+| `visa` | Visa | Workday | 3 / 200 | US, Engineering & Technology + Data Science & Analytics |
+| `invesco` | Invesco | Workday | 3 / 200 | Technology job family; US from job path |
+| `verizon` | Verizon | Workday (wd12, not limited) | all | Technology + Campus & Apprenticeships; US from job path. mycareer.verizon.com has a bot check, so it is not used |
+| `qualcomm` | Qualcomm | Eightfold PCSX (in-page fetch) | all | US |
+| `autodesk` | Autodesk | Eightfold PCSX (in-page fetch) | all | US, six tech categories, remote included |
+| `bloomberg` | Bloomberg | bloomberg.avature.net HTML | all (12 a page) | US offices, technology/engineering/data; no posting dates |
+| `target` | Target | corporate.target.com job search API | all (15 a page) | US, Corporate |
+| `citi` | Citi | jobs.citi.com category pages (Radancy) | all (~65) | Technology category; US kept locally; no posting dates. robots.txt disallows /search-jobs/, so it is not used |
+| `homedepot` | Home Depot | Job feed behind careers.homedepot.com (m-cloud.io) | all (100 a page) | US, corporate Technology |
+| `lowes` | Lowe's | Phenom search data feed | all | US, Technology category |
+| `tmobile` | T-Mobile | careers.t-mobile.com page data | all (10 a page) | Technology + Information Technology; no posting dates |
+| `openai` | OpenAI | Ashby API | all | US kept locally. openai.com blocks bots, so the link's 5 locations are not applied |
+| `datadog` | Datadog | Greenhouse API | all | Engineering department and its teams; US kept locally |
+| `mongodb` | MongoDB | Greenhouse API | all | US cities recognised by name (list in `companies/mongodb.py`) |
+| `figma` | Figma | Greenhouse API | all | US kept locally |
+| `notion` | Notion | Ashby API | all | US kept locally |
+| `ramp` | Ramp | Ashby API | all | US kept locally |
+| `plaid` | Plaid | Ashby API | all | US kept locally |
+| `robinhood` | Robinhood | Greenhouse API | all | US kept locally |
+| `airbnb` | Airbnb | Greenhouse API | all | US kept locally |
+| `roblox` | Roblox | Greenhouse API | all | Engineering + Early Career departments; US kept locally |
+| `deloitte` | Deloitte | apply.deloitte.com HTML (Avature) | all (10 a page) | Technology and engineering areas; US kept locally; no posting dates |
+| `axon` | Axon | Greenhouse API | all | Five job family groups; US kept locally |
+| `carvana` | Carvana | Greenhouse API | all | Job pages are never opened (carvana.com has a bot check), so messages have no pay or years |
+| `nextiva` | Nextiva | Greenhouse API | all | US kept locally (Scottsdale, Phoenix and Dallas recognised by name) |
+| `onsemi` | onsemi | Oracle HCM REST API | all | US, posted in the last 7 days |
+| `smartrent` | SmartRent | Greenhouse API | all | US kept locally |
 
-**Not possible:** Tesla. Its careers site returns 403 Access Denied to automation.
+**Not possible:** Tesla (403 Access Denied to automation), Fidelity (bot check), Walmart (robots.txt disallows its job search), LinkedIn (terms do not allow bots).
 
 **Known behaviour:**
 - Workday's wd1/wd5 data centers have maintenance windows (seen Saturday around 06:00 UTC).
@@ -258,10 +288,10 @@ Turns are saved in `seen_jobs/_workday.json`. wd12 (Capital One, Salesforce) has
 | Variable | Default | Meaning |
 |---|---|---|
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | — | Telegram destination (required) |
-| `COMPANIES` | `apple` locally; all 73 in the workflows | Comma-separated slugs to scrape |
+| `COMPANIES` | `apple` locally; all 101 in the workflows | Comma-separated slugs to scrape |
 | `ALERT_TIMEZONE` | `America/Phoenix` | Time zone for the digest hour and dates |
 | `DIGEST_HOURS` | `9,15,18,21` | Hours (0–23) after which a digest is sent |
-| `MAX_SEEN_JOBS` | `5000` | Saved jobs per company. Above it, the oldest jobs no longer listed are dropped after a complete read; listed jobs are never dropped (JPMorgan alone lists about 4,700) |
+| `MAX_SEEN_JOBS` | `7500` | Saved jobs per company. Above it, the oldest jobs no longer listed are dropped after a complete read; listed jobs are never dropped (JPMorgan alone lists about 4,700) |
 | `HEALTH_FAILURE_THRESHOLD` | `3` | Consecutive failures before a company is listed as broken in the digest |
 | `PAGE_LOAD_TIMEOUT` | `30000` | Playwright page load timeout (ms) |
 | `JOB_CARD_TIMEOUT` | `8000` | Selector wait timeout (ms) |
@@ -370,7 +400,7 @@ python tools/send_recent.py --company microsoft --posted-on 2026-10-23
   - Companies run one at a time, 10 minutes each; results are saved after every company.
   - Workday: far fewer requests, read in turns, stops when refused.
   - Meta (renamed data field: 10 of 865 jobs were read), Atlassian (jobs moved into the page) and Disney (moved to disneycareers.com) repaired.
-  - Digests at 9 AM, 3 PM, 6 PM and 9 PM. Saved jobs capped at 5,000 per company. Partial reads count as failures.
+  - Digests at 9 AM, 3 PM, 6 PM and 9 PM. Saved jobs capped at 7,500 per company. Partial reads count as failures.
   - Added `tools/check_companies.py`.
 - **2026-09-27:**
   - Revived the original 10 companies.

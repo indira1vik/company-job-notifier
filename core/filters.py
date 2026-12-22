@@ -64,6 +64,8 @@ WANTED_TITLE_KEYWORDS = (
     "mle",
     "deep learning",
     "applied scientist",
+    # Data engineering. Analyst and data scientist jobs need an early-career level (list 2).
+    "data engineer",
     # IT and technical support
     "it help desk",
     "help desk",
@@ -87,6 +89,9 @@ EARLY_CAREER_KEYWORDS = (
     "entry level",
     "entry-level",
     "early career",
+    "early-career",
+    "early in career",
+    "early-in-career",
     "junior",
     "jr",
     "associate",
@@ -116,7 +121,12 @@ EARLY_CAREER_ROLE_KEYWORDS = (
     "devops",
     "site reliability",
     "sre",
+    "systems development engineer",
+    "network engineer",
 )
+# Broad words that count as tech work only next to a clear early-career level, not next to
+# "associate": "Early Careers Technology Analyst", but not "Treasury Sales Associate - Technology".
+BROAD_EARLY_CAREER_ROLE_KEYWORDS = ("technology",)
 
 # 3. UNWANTED LEVELS. A title naming one of these is dropped, unless it also names an
 # early-career level (multi-level posts such as "Software Engineer, New Grad / Senior").
@@ -254,6 +264,7 @@ NON_SOFTWARE_ROLE_PHRASES = (
     "chemist",
     # Sales, research-analyst and support titles that only mention "software".
     "sales representative",
+    "technology seller",
     "pre-sales",
     "presales",
     "account executive",

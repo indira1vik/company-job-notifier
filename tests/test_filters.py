@@ -47,6 +47,9 @@ KEEP = [
     "Applied Scientist, RL post-training, AWS",
     "Technical Support Engineer",
     "IT Helpdesk Specialist II",
+    # Data engineering
+    "Data Engineer",
+    "Data Engineer II, DSP Analytics",
     # Early-career tech and junior data roles
     "Junior Data Analyst",
     "Data Engineer I",
@@ -55,6 +58,15 @@ KEEP = [
     "2027 University Graduate - Data Engineer",
     "Entry Level Back End Developer 2026",
     "Security Engineer, 2027 Graduate U.S.",
+    "Systems Development Engineer, Early Career \u2013 2027 (US)",
+    "Network Engineer - Infrastructure Services, IS&T Early Career",
+    "Early in Career - AI Test Engineer",
+    "Early Careers Technology Analyst",
+    "Early Careers Program - Technology",
+    "Early-Career Data Analyst",
+    "Early-Careers Technology Analyst",
+    "Early in Careers - Data Analyst",
+    "Early-in-Career Network Engineer",
 ]
 
 DROP = [
@@ -77,7 +89,9 @@ DROP = [
     "Senior Member of Technical Staff, Software Engineer",
     # Roles not in the wanted list
     "Data Scientist",
-    "Data Engineer II, DSP Analytics",
+    "Data Analyst",
+    "Senior Data Engineer",
+    "Data Engineering Manager",
     "Staff Site Reliability Engineer (Hybrid)",
     "Product Manager, Data Platform",
     # Managers, interns, executives, sales, hardware
@@ -97,6 +111,10 @@ DROP = [
     "Senior Technology Vendor Associate - IT Labor",
     # Early career, but not tech work
     "Junior Territory Sales Executive",
+    "Early Career Recruiter",
+    "Treasury Sales Associate - Technology and Disruptive Commerce",
+    "Technology Seller \u2013 Entry Level Sales Program 2027",
+    "Senior Network Engineer",
     "Food Retail Host/Hostess (Entry Level) - Full Time, $29.15/Hour",
     "Business Development Associate (Early Career)",
     "J.P. Morgan Wealth Management \u2013 Private Client Advisor - Seattle, WA (Martin Luther King Jr)",

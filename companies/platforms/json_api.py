@@ -58,7 +58,7 @@ def is_us_location(location: str) -> bool:
         if any(code in US_STATE_CODES for code in _STATE_CODE_RE.findall(part)):
             return True
         # Full state names, e.g. "San Francisco, California" or "Remote - California".
-        if _US_STATE_NAME_RE.search(part) and not re.search(r"\b(canada|australia|mexico)\b", part, re.I):
+        if _US_STATE_NAME_RE.search(part) and not re.search(r"\b(canada|australia|(?<!new )mexico)\b", part, re.I):
             return True
     return False
 

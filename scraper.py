@@ -164,11 +164,12 @@ async def _queue_new_jobs(browser, slug: str, jobs: list[dict]) -> None:
     """Add a company's new jobs to the digest queue and mark them seen."""
     if not jobs:
         return
-    try:
-        await add_job_details(browser, jobs)
-    except Exception as exc:
-        print(f"[details] Skipped job details: {exc}")
     runtime_config = config.get_company_runtime(slug)
+    if runtime_config.definition.reads_job_pages:
+        try:
+            await add_job_details(browser, jobs)
+        except Exception as exc:
+            print(f"[details] Skipped job details: {exc}")
     # Queue first, then mark seen: a run that dies in between re-finds the job
     # next run, and queue_jobs ignores a job that is already queued.
     queue_jobs(runtime_config.display_name, slug, jobs)

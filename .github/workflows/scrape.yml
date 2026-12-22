@@ -8,7 +8,7 @@ on:
       companies:
         description: Comma-separated company slugs to scrape
         required: false
-        default: apple,amazon,cvs,cvs_wd,goldman-sachs,google,lyft,meta,salesforce,uber,nvidia,hp,samsung,cisco,jpmc,dell,doordash,ibm,disney,paramount,ford,paypal,intel,yahoo,reddit,redhat,capitalone,amex,stripe,netflix,microsoft,databricks,zscaler,snowflake,godaddy,spotify,pinterest,paloalto,adobe,oracle,cerebras,atlassian,intuit,starbucks,marykay,plexus,verkada,barclays,seekout,statestreet,workiva,voya,mastercard,capitalg,whitepages,comcast,bytedance,honeycomb,accenture,coinbase,terzo,samsara,fanatics,grafana,affirm,cloudflare,twilio,tailscale,gitlab,dropbox,mozilla,hudl,bestbuy
+        default: apple,amazon,cvs,cvs_wd,goldman-sachs,google,lyft,meta,salesforce,uber,nvidia,hp,samsung,cisco,jpmc,dell,doordash,ibm,disney,paramount,ford,paypal,intel,yahoo,reddit,redhat,capitalone,amex,stripe,netflix,microsoft,databricks,zscaler,snowflake,godaddy,spotify,pinterest,paloalto,adobe,oracle,cerebras,atlassian,intuit,starbucks,marykay,plexus,verkada,barclays,seekout,statestreet,workiva,voya,mastercard,capitalg,whitepages,comcast,bytedance,honeycomb,accenture,coinbase,terzo,samsara,fanatics,grafana,affirm,cloudflare,twilio,tailscale,gitlab,dropbox,mozilla,hudl,bestbuy,workday,visa,invesco,verizon,qualcomm,autodesk,bloomberg,target,citi,homedepot,lowes,tmobile,openai,datadog,mongodb,figma,notion,ramp,plaid,robinhood,airbnb,roblox,deloitte,axon,carvana,nextiva,onsemi,smartrent
 
 permissions:
   contents: write
@@ -57,7 +57,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          COMPANIES: ${{ inputs.companies || 'apple,amazon,cvs,cvs_wd,goldman-sachs,google,lyft,meta,salesforce,uber,nvidia,hp,samsung,cisco,jpmc,dell,doordash,ibm,disney,paramount,ford,paypal,intel,yahoo,reddit,redhat,capitalone,amex,stripe,netflix,microsoft,databricks,zscaler,snowflake,godaddy,spotify,pinterest,paloalto,adobe,oracle,cerebras,atlassian,intuit,starbucks,marykay,plexus,verkada,barclays,seekout,statestreet,workiva,voya,mastercard,capitalg,whitepages,comcast,bytedance,honeycomb,accenture,coinbase,terzo,samsara,fanatics,grafana,affirm,cloudflare,twilio,tailscale,gitlab,dropbox,mozilla,hudl,bestbuy' }}
+          COMPANIES: ${{ inputs.companies || 'apple,amazon,cvs,cvs_wd,goldman-sachs,google,lyft,meta,salesforce,uber,nvidia,hp,samsung,cisco,jpmc,dell,doordash,ibm,disney,paramount,ford,paypal,intel,yahoo,reddit,redhat,capitalone,amex,stripe,netflix,microsoft,databricks,zscaler,snowflake,godaddy,spotify,pinterest,paloalto,adobe,oracle,cerebras,atlassian,intuit,starbucks,marykay,plexus,verkada,barclays,seekout,statestreet,workiva,voya,mastercard,capitalg,whitepages,comcast,bytedance,honeycomb,accenture,coinbase,terzo,samsara,fanatics,grafana,affirm,cloudflare,twilio,tailscale,gitlab,dropbox,mozilla,hudl,bestbuy,workday,visa,invesco,verizon,qualcomm,autodesk,bloomberg,target,citi,homedepot,lowes,tmobile,openai,datadog,mongodb,figma,notion,ramp,plaid,robinhood,airbnb,roblox,deloitte,axon,carvana,nextiva,onsemi,smartrent' }}
         run: python scraper.py
 
       - name: Upload scraper diagnostics

@@ -41,7 +41,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEEN_JOBS_DIR = os.path.join(BASE_DIR, "seen_jobs")
 # Saved jobs per company. Above this, the oldest jobs the site no longer lists are dropped.
 # Jobs still listed are always kept (even over the limit), or they would be alerted again.
-MAX_SEEN_JOBS = int(os.getenv("MAX_SEEN_JOBS", "5000"))
+MAX_SEEN_JOBS = int(os.getenv("MAX_SEEN_JOBS", "7500"))
 
 # Diagnostics
 SCRAPE_ARTIFACTS_DIR = Path(

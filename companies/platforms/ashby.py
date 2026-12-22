@@ -20,8 +20,13 @@ def _is_us(job: dict) -> bool:
     return any(loc.startswith(("US-", "US,", "US ")) or json_api.is_us_location(loc) for loc in locations)
 
 
-def ashby_company(*, slug: str, display_name: str, board: str) -> CompanyDefinition:
-    """Build a company from an Ashby job board name; keeps listed US jobs only."""
+def ashby_company(*, slug: str, display_name: str, board: str, search_url: str = "") -> CompanyDefinition:
+    """
+    Build a company from an Ashby job board name; keeps listed US jobs only.
+
+    search_url: the company's own careers page with the same jobs, to open in a browser
+    (default: the Ashby board).
+    """
     api_url = f"https://api.ashbyhq.com/posting-api/job-board/{board}"
     board_url = f"https://jobs.ashbyhq.com/{board}"
 
@@ -58,7 +63,7 @@ def ashby_company(*, slug: str, display_name: str, board: str) -> CompanyDefinit
     return CompanyDefinition(
         slug=slug,
         display_name=display_name,
-        default_search_url=board_url,
+        default_search_url=search_url or board_url,
         default_max_pages=1,
         default_full_scrape_max_pages=1,
         wait_selectors=(),

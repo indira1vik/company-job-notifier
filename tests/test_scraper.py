@@ -242,3 +242,17 @@ def test_waiting_clock_is_not_a_read(seen_dir):
     assert workday_schedule.waited_too_long("nvidia")
     workday_schedule.record_read("nvidia")
     assert not workday_schedule.waited_too_long("nvidia")
+
+
+@pytest.mark.parametrize("slug, opened", [("carvana", False), ("figma", True)])
+def test_job_pages_on_a_blocked_site_are_not_opened(monkeypatch, slug, opened):
+    calls = []
+
+    async def record(browser, jobs):
+        calls.append(jobs)
+
+    monkeypatch.setattr(scraper, "add_job_details", record)
+    monkeypatch.setattr(scraper, "queue_jobs", lambda *args: None)
+    monkeypatch.setattr(scraper, "mark_jobs_seen", lambda *args: None)
+    asyncio.run(scraper._queue_new_jobs(None, slug, [job("1")]))
+    assert bool(calls) is opened

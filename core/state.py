@@ -9,6 +9,7 @@ from typing import Any, Sequence
 
 from core import config
 from core.filters import (
+    BROAD_EARLY_CAREER_ROLE_KEYWORDS,
     CORE_ROLE_PHRASES,
     EARLY_CAREER_KEYWORDS,
     EARLY_CAREER_ROLE_KEYWORDS,
@@ -177,8 +178,12 @@ def matches_wanted_title(text: str, included: Sequence[str]) -> bool:
     """A wanted role, or an early-career level together with tech work (see core/filters.py)."""
     if not included or any(_contains_term(text, keyword) for keyword in included):
         return True
-    return any(_contains_term(text, word) for word in EARLY_CAREER_KEYWORDS) and any(
-        _contains_term(text, word) for word in EARLY_CAREER_ROLE_KEYWORDS
+
+    def names(words: Sequence[str]) -> bool:
+        return any(_contains_term(text, word) for word in words)
+
+    return (names(EARLY_CAREER_KEYWORDS) and names(EARLY_CAREER_ROLE_KEYWORDS)) or (
+        names(TARGET_LEVEL_KEYWORDS) and names(BROAD_EARLY_CAREER_ROLE_KEYWORDS)
     )
 
 

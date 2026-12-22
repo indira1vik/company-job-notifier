@@ -8,9 +8,9 @@ import pytest
 from core import config
 from companies.parsers import meta as meta_parser
 from core import runner
-from companies import atlassian, bestbuy
+from companies import atlassian, bestbuy, bloomberg, citi, deloitte, homedepot, mongodb, nextiva, target, tmobile
 from companies.platforms import radancy
-from companies.platforms import json_api, workday
+from companies.platforms import json_api, pcsx, workday
 from companies.registry import COMPANIES
 
 
@@ -218,3 +218,126 @@ def test_best_buy_results():
             "url": "https://x/1",
         }
     ]
+
+
+@pytest.mark.parametrize(
+    "location",
+    ["United States, California, San Diego", "San Diego, California, United States of America"],
+)
+def test_pcsx_locations_read_the_same_in_both_orders(location):
+    assert pcsx._format_location(location) == "San Diego, California"
+
+
+def test_bloomberg_results():
+    html = """
+    <div>1-12 of 49 results</div>
+    <article class="article article--result"><h3><a href="https://bloomberg.avature.net/careers/JobDetail/ML-Engineer/46666">
+      ML Engineer </a></h3><span class="list-item-location">New York, New York, United States of America</span></article>
+    """
+    jobs, total = bloomberg.parse_results(html)
+    assert total == 49
+    assert (jobs[0]["key"], jobs[0]["title"], jobs[0]["location"]) == ("46666", "ML Engineer", "New York, New York")
+
+
+def test_target_results():
+    document = {
+        "requisitionid": "R1",
+        "title": "Android Engineer",
+        "city": "Brooklyn Park",
+        "stateabbreviated": "MN",
+        "dateposted": "2026-12-21T00:00:00Z",
+        "url": "/jobs/w41/93/android-engineer",
+    }
+    job = target.parse_results({"results": [{"document": document}]})[0]
+    assert (job["key"], job["location"], job["posted"]) == ("R1", "Brooklyn Park, MN", "2026-12-21")
+    assert job["url"] == "https://corporate.target.com/jobs/w41/93/android-engineer"
+
+
+def test_citi_keeps_us_jobs_only():
+    def row(job_id, city, location):
+        return (
+            f'<li><h3><a class="sr-job-item__link" href="/job/{city}/developer/287/{job_id}" data-job-id="{job_id}">'
+            f'Developer</a></h3><span class="sr-job-location">{location}</span></li>'
+        )
+
+    html = (
+        '<input data-display="Jersey City, New Jersey, United States"><input data-display="Pune, Maharashtra, India">'
+        '<section data-total-results="970">'
+        + row(1, "tampa", "Tampa, Florida, United States")
+        + row(2, "pune", "Pune, Maharashtra, India")
+        + row(3, "jersey-city", "Multiple Locations")
+        + row(4, "pune", "Multiple Locations")
+        + "</section>"
+    )
+    jobs, total = citi.parse_page(html)
+    assert total == 970
+    assert [(job["key"], job["location"]) for job in jobs] == [("1", "Tampa, Florida"), ("3", "Jersey City; more")]
+
+
+def test_tmobile_keeps_us_jobs_from_the_page_data():
+    def job(ref, country):
+        return {
+            "requisitionID": ref,
+            "title": "Software Engineer",
+            "originalURL": f"software-engineer/job/{ref}",
+            "locations": [{"countryAbbr": country, "cityStateAbbr": "Bellevue, WA"}],
+        }
+
+    state = {"jobSearch": {"totalJob": 27, "jobs": [job("REQ1", "US"), job("REQ2", "IN")]}}
+    jobs, total = tmobile.parse_page(f"<script>window.__PRELOAD_STATE__ = {json.dumps(state)};</script>")
+    assert total == 27
+    assert [(j["key"], j["location"], j["url"]) for j in jobs] == [
+        ("REQ1", "Bellevue, WA", "https://careers.t-mobile.com/software-engineer/job/REQ1")
+    ]
+    with pytest.raises(RuntimeError):
+        tmobile.parse_page("<html></html>")
+
+
+def test_homedepot_results():
+    job = {
+        "id": 24336347,
+        "ref": "Req201409",
+        "title": "Machine Learning Engineer II (Remote)",
+        "primary_city": "Atlanta",
+        "primary_state": "GA",
+        "location_type": "Remote",
+        "open_date": "2026-12-21T10:05:39",
+        "url": "https://careers.homedepot.com/job/24336347/x/",
+    }
+    parsed = homedepot.parse_results({"searchResults": [{"job": job}]})[0]
+    assert (parsed["key"], parsed["location"], parsed["posted"]) == ("24336347", "Atlanta, GA (Remote)", "2026-12-21")
+
+
+@pytest.mark.parametrize(
+    "location, expected",
+    [("Palo Alto", True), ("Austin; Boston", True), ("Mexico City", False), ("Ontario; Toronto", False), ("Dublin, Ireland", False)],
+)
+def test_mongodb_us_cities(location, expected):
+    assert mongodb.is_us(location) is expected
+
+
+def test_deloitte_results():
+    def card(job_id, location):
+        return (
+            f'<article class="article--result" data-total="353"><h3><a href="https://apply.deloitte.com/en_US/careers/JobDetail/'
+            f'Data-Engineer/{job_id}"> Data Engineer </a></h3><div class="article__header__text__subtitle">'
+            f"<span>Deloitte US</span> | <span>Deloitte Consulting LLP</span> | <span>{location}</span></div></article>"
+        )
+
+    html = card(1, "Hartford, Connecticut, United States") + card(2, "Multiple Locations") + card(3, "Pune, India")
+    jobs, total = deloitte.parse_results(html)
+    assert total == 353
+    assert [(job["key"], job["location"]) for job in jobs] == [("1", "Hartford, Connecticut"), ("2", "Multiple Locations")]
+
+
+@pytest.mark.parametrize("location, expected", [("New Mexico - Onsite", True), ("Mexico City, Mexico", False)])
+def test_new_mexico_is_in_the_us(location, expected):
+    assert json_api.is_us_location(location) is expected
+
+
+@pytest.mark.parametrize(
+    "location, expected",
+    [("Scottsdale, Onsite", True), ("United States, Remote", True), ("Guadalajara, Onsite", False), ("Mexico, Remote", False)],
+)
+def test_nextiva_us_offices(location, expected):
+    assert nextiva.is_us(location) is expected

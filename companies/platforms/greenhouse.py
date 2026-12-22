@@ -21,14 +21,17 @@ def greenhouse_company(
     departments: tuple[int, ...] = (),
     categories: dict[str, set[str]] | None = None,
     location_from_offices: bool = False,
+    us_location: Callable[[str], bool] = json_api.is_us_location,
     search_url: str = "",
+    reads_job_pages: bool = True,
 ) -> CompanyDefinition:
     """
     Build a company from a Greenhouse board token; keeps US jobs only.
 
     US is read from the location text, or from office names when us_office is
     given (for boards whose locations are bare city names). Office names need
-    the full job payload (content=true). search_url: the company's own careers page with
+    the full job payload (content=true). us_location: replaces the usual check of the
+    location text, for boards that write bare city names there. search_url: the company's own careers page with
     the same jobs, to open in a browser (default: the Greenhouse board).
 
     The board page's own filters, as in its address:
@@ -38,6 +41,7 @@ def greenhouse_company(
     - categories: custom-field filters (`field_<id>[]=`), as {field name: allowed values}.
     location_from_offices: show the US office names as the location, for boards whose location
     is a work style ("Hybrid", "Distributed").
+    reads_job_pages: see CompanyDefinition.
     """
     api_base = f"https://boards-api.greenhouse.io/v1/boards/{board}"
     api_url = f"{api_base}/jobs"
@@ -97,7 +101,7 @@ def greenhouse_company(
                     continue
                 if location_from_offices:
                     location = "; ".join(name.strip() for name in us_names)
-            elif not json_api.is_us_location(location):
+            elif not us_location(location):
                 continue
             job_id = str(posting.get("id") or "").strip()
             title = str(posting.get("title") or "").strip()
@@ -132,4 +136,5 @@ def greenhouse_company(
         excluded_role_keywords=EXCLUDED_LEVEL_KEYWORDS,
         excluded_title_phrases=DEFAULT_EXCLUDED_TITLE_PHRASES,
         included_title_keywords=WANTED_TITLE_KEYWORDS,
+        reads_job_pages=reads_job_pages,
     )

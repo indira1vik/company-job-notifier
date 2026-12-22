@@ -72,6 +72,34 @@ from companies.dropbox import COMPANY as DROPBOX
 from companies.mozilla import COMPANY as MOZILLA
 from companies.hudl import COMPANY as HUDL
 from companies.bestbuy import COMPANY as BESTBUY
+from companies.workday import COMPANY as WORKDAY
+from companies.visa import COMPANY as VISA
+from companies.invesco import COMPANY as INVESCO
+from companies.verizon import COMPANY as VERIZON
+from companies.qualcomm import COMPANY as QUALCOMM
+from companies.autodesk import COMPANY as AUTODESK
+from companies.bloomberg import COMPANY as BLOOMBERG
+from companies.target import COMPANY as TARGET
+from companies.citi import COMPANY as CITI
+from companies.homedepot import COMPANY as HOMEDEPOT
+from companies.lowes import COMPANY as LOWES
+from companies.tmobile import COMPANY as TMOBILE
+from companies.openai import COMPANY as OPENAI
+from companies.datadog import COMPANY as DATADOG
+from companies.mongodb import COMPANY as MONGODB
+from companies.figma import COMPANY as FIGMA
+from companies.notion import COMPANY as NOTION
+from companies.ramp import COMPANY as RAMP
+from companies.plaid import COMPANY as PLAID
+from companies.robinhood import COMPANY as ROBINHOOD
+from companies.airbnb import COMPANY as AIRBNB
+from companies.roblox import COMPANY as ROBLOX
+from companies.deloitte import COMPANY as DELOITTE
+from companies.axon import COMPANY as AXON
+from companies.carvana import COMPANY as CARVANA
+from companies.nextiva import COMPANY as NEXTIVA
+from companies.onsemi import COMPANY as ONSEMI
+from companies.smartrent import COMPANY as SMARTRENT
 
 COMPANIES: dict[str, CompanyDefinition] = {
     AMAZON.slug: AMAZON,
@@ -147,6 +175,34 @@ COMPANIES: dict[str, CompanyDefinition] = {
     MOZILLA.slug: MOZILLA,
     HUDL.slug: HUDL,
     BESTBUY.slug: BESTBUY,
+    WORKDAY.slug: WORKDAY,
+    VISA.slug: VISA,
+    INVESCO.slug: INVESCO,
+    VERIZON.slug: VERIZON,
+    QUALCOMM.slug: QUALCOMM,
+    AUTODESK.slug: AUTODESK,
+    BLOOMBERG.slug: BLOOMBERG,
+    TARGET.slug: TARGET,
+    CITI.slug: CITI,
+    HOMEDEPOT.slug: HOMEDEPOT,
+    LOWES.slug: LOWES,
+    TMOBILE.slug: TMOBILE,
+    OPENAI.slug: OPENAI,
+    DATADOG.slug: DATADOG,
+    MONGODB.slug: MONGODB,
+    FIGMA.slug: FIGMA,
+    NOTION.slug: NOTION,
+    RAMP.slug: RAMP,
+    PLAID.slug: PLAID,
+    ROBINHOOD.slug: ROBINHOOD,
+    AIRBNB.slug: AIRBNB,
+    ROBLOX.slug: ROBLOX,
+    DELOITTE.slug: DELOITTE,
+    AXON.slug: AXON,
+    CARVANA.slug: CARVANA,
+    NEXTIVA.slug: NEXTIVA,
+    ONSEMI.slug: ONSEMI,
+    SMARTRENT.slug: SMARTRENT,
 }
 
 

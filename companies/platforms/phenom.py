@@ -31,6 +31,7 @@ def phenom_company(
     ref_num: str,
     country: str,
     search_url: str,
+    category: str = "",
     shares_jobs_with: tuple[str, ...] = (),
     default_full_scrape_max_pages: int = 30,
 ) -> CompanyDefinition:
@@ -39,6 +40,7 @@ def phenom_company(
     ref_num: the site's Phenom ID ("refNum" in the page's requests), e.g. "CVSCHLUS".
     country: the site's name for the country to keep, e.g. "United States".
     search_url: the search page; its "keywords=" (if any) is the keyword searched.
+    category: the site's name for the one job category to keep (default: all).
     """
     api_url = f"{base_url}/widgets"
 
@@ -51,13 +53,13 @@ def phenom_company(
         body = {
             "ddoKey": "refineSearch",
             "keywords": _keyword(runtime_config.search_url),
-            "selected_fields": {"country": [country]},
+            "selected_fields": {"country": [country], **({"category": [category]} if category else {})},
             "sortBy": "Most recent",
             "from": (page_num - 1) * PAGE_SIZE,
             "size": PAGE_SIZE,
             "jobs": True,
             "counts": True,
-            "all_fields": ["country"],
+            "all_fields": ["country", "category"] if category else ["country"],
             "subsearch": "",
             "clearAll": False,
             "jdsource": "facets",

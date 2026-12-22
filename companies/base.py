@@ -43,3 +43,6 @@ class CompanyDefinition:
     # The host allows only a few requests per machine (Workday behind Cloudflare):
     # these companies take turns for a full read instead of all being read in full.
     limited_requests: bool = False
+    # Open each new job's page for its pay, years and work type. Off when the jobs come from
+    # an open feed but the job pages are on a site that blocks bots.
+    reads_job_pages: bool = True

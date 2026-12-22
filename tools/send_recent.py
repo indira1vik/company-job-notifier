@@ -79,7 +79,8 @@ async def main() -> None:
                     job.setdefault("source_posted", job.get("posted", ""))
                 if not matches:
                     continue
-                await add_job_details(browser, matches)
+                if runtime_config.definition.reads_job_pages:
+                    await add_job_details(browser, matches)
                 on_delivered = (lambda name, sent, rc=runtime_config: mark_jobs_seen(rc, sent)) if args.unseen else None
                 delivered = await send_run_summary([(runtime_config.display_name, matches)], on_delivered)
                 print(f"[send-recent] Delivered {delivered}/{len(matches)}")
