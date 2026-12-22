@@ -1,13 +1,13 @@
 {
+  "adobe": {
+    "consecutive_failures": 1,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+  },
   "amd": {
     "broken_since": "2026-12-20T22:08:01+00:00",
     "consecutive_failures": 3,
     "last_error": "Timeout on page 1: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://careers.amd.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false&country=United+States\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Ge",
     "status": "broken"
-  },
-  "apple": {
-    "consecutive_failures": 1,
-    "last_error": "Only part of the list was read. Error on page 166: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&page=166\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chr"
   },
   "cvs_wd": {
     "broken_since": "2026-12-21T21:06:56+00:00",
@@ -15,10 +15,26 @@
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
   },
+  "intel": {
+    "consecutive_failures": 1,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+  },
   "nvidia": {
     "broken_since": "2026-12-21T22:07:16+00:00",
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
+  },
+  "paloalto": {
+    "consecutive_failures": 1,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+  },
+  "redhat": {
+    "consecutive_failures": 1,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+  },
+  "yahoo": {
+    "consecutive_failures": 1,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   }
 }
