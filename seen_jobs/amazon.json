@@ -837,13 +837,6 @@
       "job_id": "10632670",
       "url": "https://www.amazon.jobs/en/jobs/10632670/research-scientist-loads-dynamics-lead-prime-air-structures"
     },
-    "10633369": {
-      "first_seen": 0,
-      "posted": "December 18, 2026",
-      "title": "Senior Software Engineer, Worldwide Amazon Stores Finance Technology",
-      "job_id": "10633369",
-      "url": "https://www.amazon.jobs/en/jobs/10633369/senior-software-engineer-worldwide-amazon-stores-finance-technology"
-    },
     "10631433": {
       "first_seen": 0,
       "posted": "December 16, 2026",
@@ -6170,13 +6163,6 @@
       "title": "Software Development Engineer II, EC2 Core Platform",
       "job_id": "10603759",
       "url": "https://www.amazon.jobs/en/jobs/10603759/software-development-engineer-ii-ec2-core-platform"
-    },
-    "10601355": {
-      "first_seen": 0,
-      "posted": "November 10, 2026",
-      "title": "Software Development Engineer II, Teleoperation",
-      "job_id": "10601355",
-      "url": "https://www.amazon.jobs/en/jobs/10601355/software-development-engineer-ii-teleoperation"
     },
     "10601927": {
       "first_seen": 0,
@@ -16538,13 +16524,6 @@
       "job_id": "10458849",
       "url": "https://www.amazon.jobs/en/jobs/10458849/senior-applied-scientist-fault-tolerant-quantum-computing-amazon-braket"
     },
-    "10446961": {
-      "first_seen": 0,
-      "posted": "June 11, 2026",
-      "title": "Delivery Consultant- GenAI/ML & Data Science, Professional Services, AWS Industries",
-      "job_id": "10446961",
-      "url": "https://www.amazon.jobs/en/jobs/10446961/delivery-consultant-genai-ml-data-science-professional-services-aws-industries"
-    },
     "10460353": {
       "first_seen": 0,
       "posted": "June 26, 2026",
@@ -19982,13 +19961,6 @@
       "job_id": "10630387",
       "url": "https://www.amazon.jobs/en/jobs/10630387/risk-manager-ii"
     },
-    "10630896": {
-      "first_seen": 1797843840.3124683,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician, DCC Communities",
-      "job_id": "10630896",
-      "url": "https://www.amazon.jobs/en/jobs/10630896/data-center-technician-dcc-communities"
-    },
     "10633489": {
       "first_seen": 1797843840.312469,
       "posted": "2026-12-21",
@@ -21759,13 +21731,6 @@
       "title": "Senior Engagement Manager, AWS ProServe",
       "job_id": "10630552",
       "url": "https://www.amazon.jobs/en/jobs/10630552/senior-engagement-manager-aws-proserve"
-    },
-    "10625020": {
-      "first_seen": 1797843840.3126543,
-      "posted": "2026-12-21",
-      "title": "Sr. DC Project Engineer",
-      "job_id": "10625020",
-      "url": "https://www.amazon.jobs/en/jobs/10625020/sr-dc-project-engineer"
     },
     "10628964": {
       "first_seen": 1797843840.3126547,
@@ -32329,13 +32294,6 @@
       "title": "Content Security Specialist, GME Content Security",
       "job_id": "10610419",
       "url": "https://www.amazon.jobs/en/jobs/10610419/content-security-specialist-gme-content-security"
-    },
-    "10610418": {
-      "first_seen": 1797843840.3138764,
-      "posted": "2026-12-21",
-      "title": "Content Security Specialist, GME Content Security",
-      "job_id": "10610418",
-      "url": "https://www.amazon.jobs/en/jobs/10610418/content-security-specialist-gme-content-security"
     },
     "10624002": {
       "first_seen": 1797843840.313877,
@@ -50361,13 +50319,6 @@
       "title": "Sr Program Manager, AI + Analytics, Rapid & Rural Logistics (R2L)",
       "job_id": "10558314",
       "url": "https://www.amazon.jobs/en/jobs/10558314/sr-program-manager-ai-analytics-rapid-rural-logistics-r2l"
-    },
-    "10552586": {
-      "first_seen": 1797843840.3158948,
-      "posted": "2026-12-21",
-      "title": "Senior Development Manager, Global Realty, NA RE",
-      "job_id": "10552586",
-      "url": "https://www.amazon.jobs/en/jobs/10552586/senior-development-manager-global-realty-na-re"
     },
     "10564531": {
       "first_seen": 1797843840.3158958,
@@ -73874,6 +73825,27 @@
       "title": "Hardware Development Engineer II",
       "job_id": "10633780",
       "url": "https://www.amazon.jobs/en/jobs/10633780/hardware-development-engineer-ii"
+    },
+    "10634929": {
+      "first_seen": 1797904932.7064273,
+      "posted": "2026-12-22",
+      "title": "Principal Strategist, Amazon Freight, Amazon Freight Strategy",
+      "job_id": "10634929",
+      "url": "https://www.amazon.jobs/en/jobs/10634929/principal-strategist-amazon-freight-amazon-freight-strategy"
+    },
+    "10634916": {
+      "first_seen": 1797904932.706432,
+      "posted": "2026-12-22",
+      "title": "Senior Fraud Investigator, Fraud Investigations, Recovery & Enforcement",
+      "job_id": "10634916",
+      "url": "https://www.amazon.jobs/en/jobs/10634916/senior-fraud-investigator-fraud-investigations-recovery-enforcement"
+    },
+    "10634917": {
+      "first_seen": 1797904942.2621925,
+      "posted": "2026-12-22",
+      "title": "Software Development Engineer, Data Analytics Integration AI and Platform Excellence",
+      "job_id": "10634917",
+      "url": "https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence"
     }
   }
 }

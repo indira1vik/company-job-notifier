@@ -1,5 +1,66 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 21 07:07 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 21 07:07 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 21 07:08 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 21 07:08 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 21 07:08 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634917",
+        "key": "10634917",
+        "location": "New York, New York",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Software Development Engineer, Data Analytics Integration AI and Platform Excellence",
+        "url": "https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role and team Engineering at Uber means building for real world impact under real world constraints. As a L4 Backend on the Pricing & Incentives team, you will build innovative products and scalable systems that power our global marketplace. Our systems produce real tim",
+        "job_id": "302442",
+        "key": "302442",
+        "location": "San Francisco, California",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-21",
+        "team": "Engineer",
+        "title": "Software Engineer II - Backend",
+        "url": "https://jobs.uber.com/en/jobs/302442/",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "uber"
+    }
+  ],
   "last_sent": "2026-12-21T18"
 }
