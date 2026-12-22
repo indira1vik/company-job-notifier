@@ -6,7 +6,7 @@
     "status": "broken"
   },
   "cisco": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   },
   "cvs_wd": {
@@ -16,7 +16,7 @@
     "status": "broken"
   },
   "hp": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   },
   "intel": {
@@ -32,8 +32,8 @@
     "status": "broken"
   },
   "oracle": {
-    "consecutive_failures": 1,
-    "last_error": "Timeout on page 1: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_45001,limit=25,offset=0,sortBy=POS"
+    "consecutive_failures": 2,
+    "last_error": "Only part of the list was read. Error on page 7: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_4500"
   },
   "paloalto": {
     "broken_since": "2026-12-22T02:08:24+00:00",

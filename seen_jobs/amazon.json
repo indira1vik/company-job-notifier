@@ -4064,13 +4064,6 @@
       "job_id": "10610226",
       "url": "https://www.amazon.jobs/en/jobs/10610226/research-scientist-special-projects"
     },
-    "10608480": {
-      "first_seen": 0,
-      "posted": "November 18, 2026",
-      "title": "Software Development Engineer, Region Reliability Engineering",
-      "job_id": "10608480",
-      "url": "https://www.amazon.jobs/en/jobs/10608480/software-development-engineer-region-reliability-engineering"
-    },
     "10609629": {
       "first_seen": 0,
       "posted": "November 19, 2026",
@@ -13822,13 +13815,6 @@
       "job_id": "10524231",
       "url": "https://www.amazon.jobs/en/jobs/10524231/senior-business-intelligence-engineer-shiptech-analytics"
     },
-    "10518451": {
-      "first_seen": 0,
-      "posted": "August 28, 2026",
-      "title": "Applied Scientist, AWS Science of Security",
-      "job_id": "10518451",
-      "url": "https://www.amazon.jobs/en/jobs/10518451/applied-scientist-aws-science-of-security"
-    },
     "10513110": {
       "first_seen": 0,
       "posted": "August 25, 2026",
@@ -19673,13 +19659,6 @@
       "title": "Supply Chain Mgr III - AMZ10563774",
       "job_id": "10630078",
       "url": "https://www.amazon.jobs/en/jobs/10630078/supply-chain-mgr-iii-amz10563774"
-    },
-    "10630979": {
-      "first_seen": 1797843840.3124516,
-      "posted": "2026-12-21",
-      "title": "Prop Load Processing Lead Tech - PPF SAT Zone, Amazon Leo",
-      "job_id": "10630979",
-      "url": "https://www.amazon.jobs/en/jobs/10630979/prop-load-processing-lead-tech-ppf-sat-zone-amazon-leo"
     },
     "10629385": {
       "first_seen": 1797843840.312452,
@@ -31706,13 +31685,6 @@
       "title": "SOC Top Level Physical Design Engineer, Annapurna Labs",
       "job_id": "10608593",
       "url": "https://www.amazon.jobs/en/jobs/10608593/soc-top-level-physical-design-engineer-annapurna-labs"
-    },
-    "10608482": {
-      "first_seen": 1797843840.313847,
-      "posted": "2026-12-21",
-      "title": "Principal PMT, Amazon Customer Service",
-      "job_id": "10608482",
-      "url": "https://www.amazon.jobs/en/jobs/10608482/principal-pmt-amazon-customer-service"
     },
     "10616465": {
       "first_seen": 1797843840.3138475,
@@ -46505,13 +46477,6 @@
       "job_id": "10591931",
       "url": "https://www.amazon.jobs/en/jobs/10591931/sr-sales-representative-sales-amazon-one-medical"
     },
-    "10572024": {
-      "first_seen": 1797843840.315469,
-      "posted": "2026-12-21",
-      "title": "Manager I, Data Center Operations, Data Center Operations",
-      "job_id": "10572024",
-      "url": "https://www.amazon.jobs/en/jobs/10572024/manager-i-data-center-operations-data-center-operations"
-    },
     "10571792": {
       "first_seen": 1797843840.31547,
       "posted": "2026-12-21",
@@ -47120,13 +47085,6 @@
       "title": "Associate Contracts Manager, Amazon Leo",
       "job_id": "10581697",
       "url": "https://www.amazon.jobs/en/jobs/10581697/associate-contracts-manager-amazon-leo"
-    },
-    "10569723": {
-      "first_seen": 1797843840.3155384,
-      "posted": "2026-12-21",
-      "title": "Paid Media Manager, Amazon Music",
-      "job_id": "10569723",
-      "url": "https://www.amazon.jobs/en/jobs/10569723/paid-media-manager-amazon-music"
     },
     "10592309": {
       "first_seen": 1797843840.3155391,
@@ -63564,20 +63522,6 @@
       "job_id": "10410438",
       "url": "https://www.amazon.jobs/en/jobs/10410438/sr-rfic-design-engineer-amazon-leo"
     },
-    "10408378": {
-      "first_seen": 1797843840.317443,
-      "posted": "2026-12-21",
-      "title": "Engineering Operation Technician MAF Hiring Event",
-      "job_id": "10408378",
-      "url": "https://www.amazon.jobs/en/jobs/10408378/engineering-operation-technician-maf-hiring-event"
-    },
-    "10408376": {
-      "first_seen": 1797843840.3174438,
-      "posted": "2026-12-21",
-      "title": "Engineering Operation Technician MAF Hiring Event",
-      "job_id": "10408376",
-      "url": "https://www.amazon.jobs/en/jobs/10408376/engineering-operation-technician-maf-hiring-event"
-    },
     "10408361": {
       "first_seen": 1797843840.3174446,
       "posted": "2026-12-21",
@@ -66230,13 +66174,6 @@
       "title": "DCO Tech",
       "job_id": "3167705",
       "url": "https://www.amazon.jobs/en/jobs/3167705/dco-tech"
-    },
-    "3167700": {
-      "first_seen": 1797843840.3177524,
-      "posted": "2026-12-21",
-      "title": "DCO Tech",
-      "job_id": "3167700",
-      "url": "https://www.amazon.jobs/en/jobs/3167700/dco-tech"
     },
     "3168187": {
       "first_seen": 1797843840.3177533,
@@ -74056,6 +73993,153 @@
       "title": "Software Development Engineer II, SBS Specialized Detections Team",
       "job_id": "10635312",
       "url": "https://www.amazon.jobs/en/jobs/10635312/software-development-engineer-ii-sbs-specialized-detections-team"
+    },
+    "10635377": {
+      "first_seen": 1797958910.617466,
+      "posted": "2026-12-22",
+      "title": "Infra Delivery Install Technician",
+      "job_id": "10635377",
+      "url": "https://www.amazon.jobs/en/jobs/10635377/infra-delivery-install-technician"
+    },
+    "10635192": {
+      "first_seen": 1797958910.617469,
+      "posted": "2026-12-22",
+      "title": "Senior WWPS Marketing Programs Manager, Worldwide Public Sector Marketing",
+      "job_id": "10635192",
+      "url": "https://www.amazon.jobs/en/jobs/10635192/senior-wwps-marketing-programs-manager-worldwide-public-sector-marketing"
+    },
+    "10635376": {
+      "first_seen": 1797958910.617471,
+      "posted": "2026-12-22",
+      "title": "Dynamics Test Engineer, Dynamic Testing",
+      "job_id": "10635376",
+      "url": "https://www.amazon.jobs/en/jobs/10635376/dynamics-test-engineer-dynamic-testing"
+    },
+    "10635353": {
+      "first_seen": 1797958910.6174724,
+      "posted": "2026-12-22",
+      "title": "Principal Accounting Manager, AWS Infrastructure & Supply Chain",
+      "job_id": "10635353",
+      "url": "https://www.amazon.jobs/en/jobs/10635353/principal-accounting-manager-aws-infrastructure-supply-chain"
+    },
+    "10635385": {
+      "first_seen": 1797958910.6174738,
+      "posted": "2026-12-22",
+      "title": "Senior Program Manager, Home & Kitchen",
+      "job_id": "10635385",
+      "url": "https://www.amazon.jobs/en/jobs/10635385/senior-program-manager-home-kitchen"
+    },
+    "10635384": {
+      "first_seen": 1797958910.6174746,
+      "posted": "2026-12-22",
+      "title": "Sr Business Development Manager, Home & Kitchen",
+      "job_id": "10635384",
+      "url": "https://www.amazon.jobs/en/jobs/10635384/sr-business-development-manager-home-kitchen"
+    },
+    "10635370": {
+      "first_seen": 1797958910.6174755,
+      "posted": "2026-12-22",
+      "title": "Principal Technical Business Development, Special Projects",
+      "job_id": "10635370",
+      "url": "https://www.amazon.jobs/en/jobs/10635370/principal-technical-business-development-special-projects"
+    },
+    "10635360": {
+      "first_seen": 1797958910.617476,
+      "posted": "2026-12-22",
+      "title": "Principal Agency Partnerships Lead, Local Ads",
+      "job_id": "10635360",
+      "url": "https://www.amazon.jobs/en/jobs/10635360/principal-agency-partnerships-lead-local-ads"
+    },
+    "10635387": {
+      "first_seen": 1797958910.617478,
+      "posted": "2026-12-22",
+      "title": "Vendor Manager, Home & Kitchen",
+      "job_id": "10635387",
+      "url": "https://www.amazon.jobs/en/jobs/10635387/vendor-manager-home-kitchen"
+    },
+    "10635358": {
+      "first_seen": 1797958910.6174793,
+      "posted": "2026-12-22",
+      "title": "Senior Account Executive, Live Sports Sales, Live Sports Sales",
+      "job_id": "10635358",
+      "url": "https://www.amazon.jobs/en/jobs/10635358/senior-account-executive-live-sports-sales-live-sports-sales"
+    },
+    "10635356": {
+      "first_seen": 1797958910.6174808,
+      "posted": "2026-12-22",
+      "title": "Sr. Applied Scientist, Agent Evaluation and Experimentation, DTx Science",
+      "job_id": "10635356",
+      "url": "https://www.amazon.jobs/en/jobs/10635356/sr-applied-scientist-agent-evaluation-and-experimentation-dtx-science"
+    },
+    "10633503": {
+      "first_seen": 1797958910.617482,
+      "posted": "2026-12-22",
+      "title": "Ontologist, Product Knowledge, Ontology",
+      "job_id": "10633503",
+      "url": "https://www.amazon.jobs/en/jobs/10633503/ontologist-product-knowledge-ontology"
+    },
+    "10635359": {
+      "first_seen": 1797958910.6174836,
+      "posted": "2026-12-22",
+      "title": "Sr Twitch Account Executive, Twitch Ad Sales",
+      "job_id": "10635359",
+      "url": "https://www.amazon.jobs/en/jobs/10635359/sr-twitch-account-executive-twitch-ad-sales"
+    },
+    "10634421": {
+      "first_seen": 1797958910.6174846,
+      "posted": "2026-12-22",
+      "title": "Senior Applied Scientist, Rapid & Rural Logistics (R2L) Analytics",
+      "job_id": "10634421",
+      "url": "https://www.amazon.jobs/en/jobs/10634421/senior-applied-scientist-rapid-rural-logistics-r2l-analytics"
+    },
+    "10605083": {
+      "first_seen": 1797958910.6174858,
+      "posted": "2026-12-22",
+      "title": "Forecasting Manager, Amazon Advertising",
+      "job_id": "10605083",
+      "url": "https://www.amazon.jobs/en/jobs/10605083/forecasting-manager-amazon-advertising"
+    },
+    "10635371": {
+      "first_seen": 1797958910.6174874,
+      "posted": "2026-12-22",
+      "title": "Business Intelligence Engineer III, SCOT-FO",
+      "job_id": "10635371",
+      "url": "https://www.amazon.jobs/en/jobs/10635371/business-intelligence-engineer-iii-scot-fo"
+    },
+    "10599230": {
+      "first_seen": 1797958910.6174884,
+      "posted": "2026-12-22",
+      "title": "MHLS Advisor, WF",
+      "job_id": "10599230",
+      "url": "https://www.amazon.jobs/en/jobs/10599230/mhls-advisor-wf"
+    },
+    "10599229": {
+      "first_seen": 1797958910.6174893,
+      "posted": "2026-12-22",
+      "title": "MHLS Advisor, WF",
+      "job_id": "10599229",
+      "url": "https://www.amazon.jobs/en/jobs/10599229/mhls-advisor-wf"
+    },
+    "10627447": {
+      "first_seen": 1797958910.6174908,
+      "posted": "2026-12-22",
+      "title": "Solutions Architect, Hi-Tech, Hi-Tech Electronics and Semiconductor",
+      "job_id": "10627447",
+      "url": "https://www.amazon.jobs/en/jobs/10627447/solutions-architect-hi-tech-hi-tech-electronics-and-semiconductor"
+    },
+    "10635367": {
+      "first_seen": 1797958923.9956741,
+      "posted": "2026-12-22",
+      "title": "Robotics Data Engineer, Frontier AI & Robotics (FAR)",
+      "job_id": "10635367",
+      "url": "https://www.amazon.jobs/en/jobs/10635367/robotics-data-engineer-frontier-ai-robotics-far"
+    },
+    "10631665": {
+      "first_seen": 1797958923.9956768,
+      "posted": "2026-12-22",
+      "title": "Software Development Engineer II, Video Edge, Amazon Interactive Video Service",
+      "job_id": "10631665",
+      "url": "https://www.amazon.jobs/en/jobs/10631665/software-development-engineer-ii-video-edge-amazon-interactive-video-service"
     }
   }
 }
