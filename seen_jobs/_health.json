@@ -64,11 +64,5 @@
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
-  },
-  "yahoo": {
-    "broken_since": "2026-12-22T02:07:47+00:00",
-    "consecutive_failures": 3,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
-    "status": "broken"
   }
 }
