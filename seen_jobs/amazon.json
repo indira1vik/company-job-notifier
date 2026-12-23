@@ -4036,13 +4036,6 @@
       "job_id": "10631474",
       "url": "https://www.amazon.jobs/en/jobs/10631474/security-industry-specialist-subsidiary-acquisition-grc"
     },
-    "10610227": {
-      "first_seen": 0,
-      "posted": "November 23, 2026",
-      "title": "Research Scientist , Special Projects",
-      "job_id": "10610227",
-      "url": "https://www.amazon.jobs/en/jobs/10610227/research-scientist-special-projects"
-    },
     "10610226": {
       "first_seen": 0,
       "posted": "November 23, 2026",
@@ -29782,13 +29775,6 @@
       "job_id": "10611850",
       "url": "https://www.amazon.jobs/en/jobs/10611850/quality-assurance-engineer-ii-amz9803590"
     },
-    "10613551": {
-      "first_seen": 1797843840.3136773,
-      "posted": "2026-12-21",
-      "title": "Financial Analyst, Marketing Finance, Amazon Leo",
-      "job_id": "10613551",
-      "url": "https://www.amazon.jobs/en/jobs/10613551/financial-analyst-marketing-finance-amazon-leo"
-    },
     "10611655": {
       "first_seen": 1797843840.313678,
       "posted": "2026-12-21",
@@ -33113,13 +33099,6 @@
       "title": "Data Center Technician",
       "job_id": "10608610",
       "url": "https://www.amazon.jobs/en/jobs/10608610/data-center-technician"
-    },
-    "10608609": {
-      "first_seen": 1797843840.3139632,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician",
-      "job_id": "10608609",
-      "url": "https://www.amazon.jobs/en/jobs/10608609/data-center-technician"
     },
     "10608598": {
       "first_seen": 1797843840.3139644,
@@ -68450,13 +68429,6 @@
       "job_id": "10594818",
       "url": "https://www.amazon.jobs/en/jobs/10594818/nw-deployment-build-mgr-ii-global-network-deployment"
     },
-    "10600790": {
-      "first_seen": 1797843840.3181143,
-      "posted": "2026-12-21",
-      "title": "Manager III, Security Engineer, AWS Vulnerability Management - Third Party Software and Software Supply Chain",
-      "job_id": "10600790",
-      "url": "https://www.amazon.jobs/en/jobs/10600790/manager-iii-security-engineer-aws-vulnerability-management-third-party-software-and-software-supply-chain"
-    },
     "10599134": {
       "first_seen": 1797843840.3181152,
       "posted": "2026-12-21",
@@ -69702,13 +69674,6 @@
       "title": "Data Center Manager Night Shift",
       "job_id": "10556122",
       "url": "https://www.amazon.jobs/en/jobs/10556122/data-center-manager-night-shift"
-    },
-    "10556103": {
-      "first_seen": 1797843840.3182802,
-      "posted": "2026-12-21",
-      "title": "Data Center Manager Night Shift",
-      "job_id": "10556103",
-      "url": "https://www.amazon.jobs/en/jobs/10556103/data-center-manager-night-shift"
     },
     "10559164": {
       "first_seen": 1797843840.318281,
@@ -74070,6 +74035,27 @@
       "title": "Infrastructure Delivery Cluster Manager, AWS Infra Delivery",
       "job_id": "10596562",
       "url": "https://www.amazon.jobs/en/jobs/10596562/infrastructure-delivery-cluster-manager-aws-infra-delivery"
+    },
+    "10633724": {
+      "first_seen": 1797987735.3498917,
+      "posted": "2026-12-23",
+      "title": "Senior RF and Systems Integration Test Engineering, Amazon Leo",
+      "job_id": "10633724",
+      "url": "https://www.amazon.jobs/en/jobs/10633724/senior-rf-and-systems-integration-test-engineering-amazon-leo"
+    },
+    "10622794": {
+      "first_seen": 1797987735.3498948,
+      "posted": "2026-12-23",
+      "title": "Sr. BIE, Global Transportation Services",
+      "job_id": "10622794",
+      "url": "https://www.amazon.jobs/en/jobs/10622794/sr-bie-global-transportation-services"
+    },
+    "10636235": {
+      "first_seen": 1797987738.4007347,
+      "posted": "2026-12-23",
+      "title": "Software Development Engineer, Amazon MSK",
+      "job_id": "10636235",
+      "url": "https://www.amazon.jobs/en/jobs/10636235/software-development-engineer-amazon-msk"
     }
   }
 }
