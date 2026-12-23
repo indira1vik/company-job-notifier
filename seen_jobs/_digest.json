@@ -1,5 +1,71 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10636599",
+        "key": "10636599",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Software Development Engineer II, Amazon Security Data Engineering, BOAT",
+        "url": "https://www.amazon.jobs/en/jobs/10636599/software-development-engineer-ii-amazon-security-data-engineering-boat",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007707",
+        "key": "R1007707",
+        "location": "2 Locations",
+        "posted": "2026-12-23",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Cloud Engineer 4 (Managing Individual Contributor) - Core Technologies - AWS, Python, Gen AI Tooling",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Cloud-Engineer-4--Managing-Individual-Contributor----Core-Technologies---AWS--Python--Gen-AI-Tooling_R1007707-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071853",
+        "key": "1970393557140417",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-23",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-23",
+        "team": "Software Engineering",
+        "title": "Software Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557140417",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "T-Mobile",
+      "job": {
+        "job_id": "REQ384363",
+        "key": "REQ384363",
+        "location": "Frisco, TX; +1 more",
+        "posted": "2026-12-23",
+        "salary": "$92K\u2013$192K",
+        "source_posted": "",
+        "title": "Software Engineer, Cloud Security",
+        "url": "https://careers.t-mobile.com/software-engineer-cloud-security/job/6541F8C9D4F72933BAA85F47AF5072A1",
+        "work_type": "",
+        "years": "2\u20134 yrs"
+      },
+      "slug": "tmobile"
+    }
+  ],
   "last_sent": "2026-12-23T09"
 }
