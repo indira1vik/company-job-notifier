@@ -119,6 +119,103 @@
         "years": "2+ yrs"
       },
       "slug": "citi"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702797-3337",
+        "key": "200702797-3337",
+        "location": "Seattle",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "team": "Software and Services",
+        "title": "Software Engineer, Commerce Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200702797-3337/software-engineer-commerce-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "2\u20133 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10636899",
+        "key": "10636899",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Software Development Engineer, AWS Central SDE Team",
+        "url": "https://www.amazon.jobs/en/jobs/10636899/software-development-engineer-aws-central-sde-team",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "2035703",
+        "key": "2035703",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Applied Scientist III - AMZ5700722",
+        "url": "https://www.amazon.jobs/en/jobs/2035703/applied-scientist-iii-amz5700722",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210819622",
+        "key": "210819622",
+        "location": "Tampa, FL, United States",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "Software Engineer III - Java/AWS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819622",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8975456002",
+        "key": "8975456002",
+        "location": "New York City, New York; +1 more",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "AI FDE (Forward Deployed Engineer), Master\u2019s/PhD New Grad (2027)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "databricks"
+    },
+    {
+      "company": "Deloitte",
+      "job": {
+        "job_id": "379326",
+        "key": "379326",
+        "location": "Multiple Locations",
+        "posted": "2026-12-23",
+        "salary": "$134K\u2013$265K",
+        "source_posted": "",
+        "title": "Forward Deployed Engineer, Microsoft AI & Data",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Forward-Deployed-Engineer-Microsoft-AI-Data/379326",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "deloitte"
     }
   ],
   "last_sent": "2026-12-23T09"
