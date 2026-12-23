@@ -265,6 +265,103 @@
         "years": "1+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637005",
+        "key": "10637005",
+        "location": "Tempe, Arizona",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Data Engineer II - AMZ10573429",
+        "url": "https://www.amazon.jobs/en/jobs/10637005/data-engineer-ii-amz10573429",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623833",
+        "key": "10623833",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer - Amazon LEO, LEO Pop Control Plane",
+        "url": "https://www.amazon.jobs/en/jobs/10623833/software-development-engineer-amazon-leo-leo-pop-control-plane",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "150971",
+        "key": "150971",
+        "location": "San Francisco, US",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data & Analytics",
+        "title": "Agentic AI Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=150971",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355374",
+        "key": "355374",
+        "location": "Kansas City, MO, United States",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355374",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355380",
+        "key": "355380",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355380",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Deloitte",
+      "job": {
+        "job_id": "379341",
+        "key": "379341",
+        "location": "Houston, Texas",
+        "posted": "2026-12-23",
+        "salary": "$77K\u2013$128K",
+        "source_posted": "",
+        "title": "Software Engineer II",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Software-Engineer-II/379341",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "deloitte"
     }
   ],
   "last_sent": "2026-12-23T09"
