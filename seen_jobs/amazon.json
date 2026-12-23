@@ -19520,13 +19520,6 @@
       "job_id": "10629385",
       "url": "https://www.amazon.jobs/en/jobs/10629385/data-center-technician-night-role"
     },
-    "10629397": {
-      "first_seen": 1797843840.3124528,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician Night Role",
-      "job_id": "10629397",
-      "url": "https://www.amazon.jobs/en/jobs/10629397/data-center-technician-night-role"
-    },
     "10631951": {
       "first_seen": 1797843840.3124533,
       "posted": "2026-12-21",
@@ -55241,13 +55234,6 @@
       "job_id": "10503846",
       "url": "https://www.amazon.jobs/en/jobs/10503846/construction-safety-manager-dcpd-health-and-safety"
     },
-    "10514534": {
-      "first_seen": 1797843840.3165383,
-      "posted": "2026-12-21",
-      "title": "DC Infra Eng II \u2013 AMZ004807",
-      "job_id": "10514534",
-      "url": "https://www.amazon.jobs/en/jobs/10514534/dc-infra-eng-ii-amz004807"
-    },
     "10504508": {
       "first_seen": 1797843840.316539,
       "posted": "2026-12-21",
@@ -58034,13 +58020,6 @@
       "job_id": "10568355",
       "url": "https://www.amazon.jobs/en/jobs/10568355/technical-program-manager-iii-whs-data"
     },
-    "10479356": {
-      "first_seen": 1797843840.3168669,
-      "posted": "2026-12-21",
-      "title": "Mgr III DC InfraEng \u2013AMZ001593",
-      "job_id": "10479356",
-      "url": "https://www.amazon.jobs/en/jobs/10479356/mgr-iii-dc-infraeng-amz001593"
-    },
     "10486631": {
       "first_seen": 1797843840.3168676,
       "posted": "2026-12-21",
@@ -59034,13 +59013,6 @@
       "title": "Sr. ASIC Design Engineer, Blink/Ring ASIC Team",
       "job_id": "10487378",
       "url": "https://www.amazon.jobs/en/jobs/10487378/sr-asic-design-engineer-blink-ring-asic-team"
-    },
-    "10470170": {
-      "first_seen": 1797843840.316986,
-      "posted": "2026-12-21",
-      "title": "Technical CSM III\u2013 AMZ004588",
-      "job_id": "10470170",
-      "url": "https://www.amazon.jobs/en/jobs/10470170/technical-csm-iii-amz004588"
     },
     "10470717": {
       "first_seen": 1797843840.316987,
@@ -66042,13 +66014,6 @@
       "job_id": "10633105",
       "url": "https://www.amazon.jobs/en/jobs/10633105/senior-manager-principal-professional-services-sap-sap-aws-proserve"
     },
-    "10632307": {
-      "first_seen": 1797843840.317815,
-      "posted": "2026-12-21",
-      "title": "Quality Lead Technician",
-      "job_id": "10632307",
-      "url": "https://www.amazon.jobs/en/jobs/10632307/quality-lead-technician"
-    },
     "10629531": {
       "first_seen": 1797843840.3178158,
       "posted": "2026-12-21",
@@ -68981,13 +68946,6 @@
       "title": "Manager, Finance Management, NACF",
       "job_id": "10586805",
       "url": "https://www.amazon.jobs/en/jobs/10586805/manager-finance-management-nacf"
-    },
-    "10581451": {
-      "first_seen": 1797843840.3181984,
-      "posted": "2026-12-21",
-      "title": "Data Center Manager - Night, DCO",
-      "job_id": "10581451",
-      "url": "https://www.amazon.jobs/en/jobs/10581451/data-center-manager-night-dco"
     },
     "10581896": {
       "first_seen": 1797843840.3181992,
@@ -74084,6 +74042,13 @@
       "title": "Sr Manager Pre-Construction, AMER Data Center Delivery, Data Center Planning and Delivery",
       "job_id": "10636288",
       "url": "https://www.amazon.jobs/en/jobs/10636288/sr-manager-pre-construction-amer-data-center-delivery-data-center-planning-and-delivery"
+    },
+    "10636296": {
+      "first_seen": 1797998527.2008328,
+      "posted": "2026-12-23",
+      "title": "SSL Functional Tech III, Amazon Leo, Space Simulation Lab",
+      "job_id": "10636296",
+      "url": "https://www.amazon.jobs/en/jobs/10636296/ssl-functional-tech-iii-amazon-leo-space-simulation-lab"
     }
   }
 }
