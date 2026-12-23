@@ -18757,13 +18757,6 @@
       "job_id": "10632155",
       "url": "https://www.amazon.jobs/en/jobs/10632155/robotics-data-engineer-frontier-ai-robotics-far"
     },
-    "10632154": {
-      "first_seen": 1797843840.3123825,
-      "posted": "2026-12-21",
-      "title": "Robotics Data Engineer, Frontier AI & Robotics (FAR)",
-      "job_id": "10632154",
-      "url": "https://www.amazon.jobs/en/jobs/10632154/robotics-data-engineer-frontier-ai-robotics-far"
-    },
     "10634071": {
       "first_seen": 1797843840.312383,
       "posted": "2026-12-21",
@@ -40043,13 +40036,6 @@
       "title": "System Development Engineer, AWS Data Center Procurement Governance (DCPG)",
       "job_id": "10600808",
       "url": "https://www.amazon.jobs/en/jobs/10600808/system-development-engineer-aws-data-center-procurement-governance-dcpg"
-    },
-    "10591599": {
-      "first_seen": 1797843840.3148017,
-      "posted": "2026-12-21",
-      "title": "Sr. Program Manager, Amazon Relay Marketing, Relay Product and Tech, Relay Marketing",
-      "job_id": "10591599",
-      "url": "https://www.amazon.jobs/en/jobs/10591599/sr-program-manager-amazon-relay-marketing-relay-product-and-tech-relay-marketing"
     },
     "10593498": {
       "first_seen": 1797843840.3148022,
@@ -67295,13 +67281,6 @@
       "job_id": "10608897",
       "url": "https://www.amazon.jobs/en/jobs/10608897/senior-manager-quality-fauna"
     },
-    "10608453": {
-      "first_seen": 1797843840.3180294,
-      "posted": "2026-12-21",
-      "title": "Operations Engineer, NA Capacity Engineering",
-      "job_id": "10608453",
-      "url": "https://www.amazon.jobs/en/jobs/10608453/operations-engineer-na-capacity-engineering"
-    },
     "10619425": {
       "first_seen": 1797843840.3180306,
       "posted": "2026-12-21",
@@ -74399,6 +74378,20 @@
       "title": "Senior Manager, Field Engineering, Deployment Service & Support",
       "job_id": "10636519",
       "url": "https://www.amazon.jobs/en/jobs/10636519/senior-manager-field-engineering-deployment-service-support"
+    },
+    "10627416": {
+      "first_seen": 1798038145.5481136,
+      "posted": "2026-12-23",
+      "title": "Account Manager I, Hub Delivery",
+      "job_id": "10627416",
+      "url": "https://www.amazon.jobs/en/jobs/10627416/account-manager-i-hub-delivery"
+    },
+    "10636538": {
+      "first_seen": 1798038145.548117,
+      "posted": "2026-12-23",
+      "title": "Regional Manager, Workforce Staffing",
+      "job_id": "10636538",
+      "url": "https://www.amazon.jobs/en/jobs/10636538/regional-manager-workforce-staffing"
     }
   }
 }

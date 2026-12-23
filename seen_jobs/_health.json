@@ -1,7 +1,9 @@
 {
   "adobe": {
-    "consecutive_failures": 2,
-    "last_error": "No successful read for over 24 hours. Page 1: Workday refused the request (status 429)"
+    "broken_since": "2026-12-23T15:10:33+00:00",
+    "consecutive_failures": 3,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
+    "status": "broken"
   },
   "amd": {
     "broken_since": "2026-12-20T22:08:01+00:00",
@@ -62,5 +64,13 @@
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
+  },
+  "whitepages": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: APIRequestContext.get: connect ECONNREFUSED 192.40.49.77:443\nCall log:\n  - \u2192 GET https://recruiting.paylocity.com/recruiting/jobs/All/e3c2cebf-3823-40f0-8b38-b57243d71f11/WHITEPAGES-INC\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like"
+  },
+  "workday": {
+    "consecutive_failures": 1,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   }
 }
