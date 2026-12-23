@@ -1,5 +1,11 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Dec 23 12:01 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Workday refused the request (status 429)"
+    }
+  ],
   "jobs": [
     {
       "company": "Amazon",
