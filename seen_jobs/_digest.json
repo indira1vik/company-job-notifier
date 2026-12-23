@@ -1,5 +1,72 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702849-3956",
+        "key": "200702849-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "team": "Software and Services",
+        "title": "Junior 3D Production Artist, Vision Products Software",
+        "url": "https://jobs.apple.com/en-us/details/200702849-3956/junior-3d-production-artist-vision-products-software?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702844-0836",
+        "key": "200702844-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "team": "Software and Services",
+        "title": "Wireless Software Development Engineer, Wireless Technologies & Ecosystems",
+        "url": "https://jobs.apple.com/en-us/details/200702844-0836/wireless-software-development-engineer-wireless-technologies-ecosystems?team=SFTWR",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637066",
+        "key": "10637066",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Front-End Engineer II, AWS Agentic WorkSpaces -  WorkSpaces Admin and Builder CX",
+        "url": "https://www.amazon.jobs/en/jobs/10637066/front-end-engineer-ii-aws-agentic-workspaces-workspaces-admin-and-builder-cx",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637092",
+        "key": "10637092",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Software Development Engineer III, Controllership Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10637092/software-development-engineer-iii-controllership-engineering",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    }
+  ],
   "last_sent": "2026-12-23T15"
 }
