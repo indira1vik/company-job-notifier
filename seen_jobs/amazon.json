@@ -5058,13 +5058,6 @@
       "job_id": "10605024",
       "url": "https://www.amazon.jobs/en/jobs/10605024/software-development-engineer-pv-ads-gem"
     },
-    "10604747": {
-      "first_seen": 0,
-      "posted": "November 16, 2026",
-      "title": "Systems Engineer , Amazon Leo",
-      "job_id": "10604747",
-      "url": "https://www.amazon.jobs/en/jobs/10604747/systems-engineer-amazon-leo"
-    },
     "10612274": {
       "first_seen": 0,
       "posted": "November 23, 2026",
@@ -13430,13 +13423,6 @@
       "job_id": "10521977",
       "url": "https://www.amazon.jobs/en/jobs/10521977/ai-ml-engineer-hiring-intelligence-science-experimentation-hirise"
     },
-    "10526602": {
-      "first_seen": 0,
-      "posted": "September 2, 2026",
-      "title": "Sr. Software Dev Engineer, CloudTrail",
-      "job_id": "10526602",
-      "url": "https://www.amazon.jobs/en/jobs/10526602/sr-software-dev-engineer-cloudtrail"
-    },
     "10516065": {
       "first_seen": 0,
       "posted": "August 26, 2026",
@@ -16803,13 +16789,6 @@
       "title": "MAC Automation & Analytics Engineer, Leo MAC",
       "job_id": "10425021",
       "url": "https://www.amazon.jobs/en/jobs/10425021/mac-automation-analytics-engineer-leo-mac"
-    },
-    "10429017": {
-      "first_seen": 0,
-      "posted": "May 24, 2026",
-      "title": "Senior Incident Manager, Prime Video",
-      "job_id": "10429017",
-      "url": "https://www.amazon.jobs/en/jobs/10429017/senior-incident-manager-prime-video"
     },
     "10434165": {
       "first_seen": 0,
@@ -27716,13 +27695,6 @@
       "title": "Finance Manager, Leo, Direct-to-Device (DTD) Finance",
       "job_id": "10623707",
       "url": "https://www.amazon.jobs/en/jobs/10623707/finance-manager-leo-direct-to-device-dtd-finance"
-    },
-    "10616683": {
-      "first_seen": 1797843840.313419,
-      "posted": "2026-12-21",
-      "title": "Senior Product Manager - Technical, Amazon Customer Service - Social",
-      "job_id": "10616683",
-      "url": "https://www.amazon.jobs/en/jobs/10616683/senior-product-manager-technical-amazon-customer-service-social"
     },
     "10616665": {
       "first_seen": 1797843840.31342,
@@ -42690,13 +42662,6 @@
       "job_id": "10591320",
       "url": "https://www.amazon.jobs/en/jobs/10591320/engineering-operations-technician-night-shift"
     },
-    "10585129": {
-      "first_seen": 1797843840.315063,
-      "posted": "2026-12-21",
-      "title": "Principal Org Effectiveness Specialist, AWS Senior Talent & Transformation",
-      "job_id": "10585129",
-      "url": "https://www.amazon.jobs/en/jobs/10585129/principal-org-effectiveness-specialist-aws-senior-talent-transformation"
-    },
     "10588282": {
       "first_seen": 1797843840.315064,
       "posted": "2026-12-21",
@@ -49599,13 +49564,6 @@
       "job_id": "10556614",
       "url": "https://www.amazon.jobs/en/jobs/10556614/procurement-category-manager-infraops-planning-and-sourcing"
     },
-    "10569646": {
-      "first_seen": 1797843840.315884,
-      "posted": "2026-12-21",
-      "title": "Network Development Engineer II, Datacentre Fabrics - Product Engineering",
-      "job_id": "10569646",
-      "url": "https://www.amazon.jobs/en/jobs/10569646/network-development-engineer-ii-datacentre-fabrics-product-engineering"
-    },
     "10553472": {
       "first_seen": 1797843840.3158848,
       "posted": "2026-12-21",
@@ -50039,13 +49997,6 @@
       "title": "Technical Infrastructure Program Manager - Network Fiber Builds, Global Connectivity Infrastructure Development",
       "job_id": "10566894",
       "url": "https://www.amazon.jobs/en/jobs/10566894/technical-infrastructure-program-manager-network-fiber-builds-global-connectivity-infrastructure-development"
-    },
-    "10554567": {
-      "first_seen": 1797843840.3159382,
-      "posted": "2026-12-21",
-      "title": "Senior Internal Auditor, Operations Risk Internal Audit",
-      "job_id": "10554567",
-      "url": "https://www.amazon.jobs/en/jobs/10554567/senior-internal-auditor-operations-risk-internal-audit"
     },
     "10563871": {
       "first_seen": 1797843840.3159392,
@@ -73896,13 +73847,6 @@
       "job_id": "10636029",
       "url": "https://www.amazon.jobs/en/jobs/10636029/program-manager-security-learning-amazon-compliance-assurance-and-privacy-services-caps"
     },
-    "10630270": {
-      "first_seen": 1797976916.8055468,
-      "posted": "2026-12-22",
-      "title": "Engineering Operation Technician",
-      "job_id": "10630270",
-      "url": "https://www.amazon.jobs/en/jobs/10630270/engineering-operation-technician"
-    },
     "10628988": {
       "first_seen": 1797976916.8055477,
       "posted": "2026-12-22",
@@ -74077,6 +74021,55 @@
       "title": "Systems Development Engineer, AWS Generative AI & ML Servers",
       "job_id": "10635481",
       "url": "https://www.amazon.jobs/en/jobs/10635481/systems-development-engineer-aws-generative-ai-ml-servers"
+    },
+    "10636202": {
+      "first_seen": 1797984141.3074007,
+      "posted": "2026-12-23",
+      "title": "Dev Lab Ops Infrastructure Mgr, Development Lab Operations",
+      "job_id": "10636202",
+      "url": "https://www.amazon.jobs/en/jobs/10636202/dev-lab-ops-infrastructure-mgr-development-lab-operations"
+    },
+    "10636215": {
+      "first_seen": 1797984141.3074038,
+      "posted": "2026-12-23",
+      "title": "Senior Software Development Engineer, SDN Delivery, Amazon LEO",
+      "job_id": "10636215",
+      "url": "https://www.amazon.jobs/en/jobs/10636215/senior-software-development-engineer-sdn-delivery-amazon-leo"
+    },
+    "10628464": {
+      "first_seen": 1797984141.3074048,
+      "posted": "2026-12-23",
+      "title": "Delivery Consultant - Migration, Cloud Platform and Migrations",
+      "job_id": "10628464",
+      "url": "https://www.amazon.jobs/en/jobs/10628464/delivery-consultant-migration-cloud-platform-and-migrations"
+    },
+    "10636204": {
+      "first_seen": 1797984141.3074064,
+      "posted": "2026-12-23",
+      "title": "Audit Support Specialist, Hub Delivery Program",
+      "job_id": "10636204",
+      "url": "https://www.amazon.jobs/en/jobs/10636204/audit-support-specialist-hub-delivery-program"
+    },
+    "10585911": {
+      "first_seen": 1797984141.3074074,
+      "posted": "2026-12-23",
+      "title": "Sr. SAP GTS Solutions  Architect, Amazon Leo - Business Systems",
+      "job_id": "10585911",
+      "url": "https://www.amazon.jobs/en/jobs/10585911/sr-sap-gts-solutions-architect-amazon-leo-business-systems"
+    },
+    "10636214": {
+      "first_seen": 1797984141.3074088,
+      "posted": "2026-12-23",
+      "title": "Process Improvement Manager, Amazon Protective Services, Business Assurance Center",
+      "job_id": "10636214",
+      "url": "https://www.amazon.jobs/en/jobs/10636214/process-improvement-manager-amazon-protective-services-business-assurance-center"
+    },
+    "10596562": {
+      "first_seen": 1797984141.30741,
+      "posted": "2026-12-23",
+      "title": "Infrastructure Delivery Cluster Manager, AWS Infra Delivery",
+      "job_id": "10596562",
+      "url": "https://www.amazon.jobs/en/jobs/10596562/infrastructure-delivery-cluster-manager-aws-infra-delivery"
     }
   }
 }
