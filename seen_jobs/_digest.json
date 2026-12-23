@@ -40,6 +40,24 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "118809486977573574",
+        "key": "118809486977573574",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Android Partnerships",
+        "title": "Financial Analyst, Android Partnerships",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/118809486977573574",
+        "work_type": "Remote",
+        "years": "4+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-22T21"
