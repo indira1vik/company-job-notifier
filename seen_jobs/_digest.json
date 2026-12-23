@@ -216,6 +216,55 @@
         "years": "3+ yrs"
       },
       "slug": "deloitte"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210819587",
+        "key": "210819587",
+        "location": "Tampa, FL, United States",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "Software Engineer III - Java/AWS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819587",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200064847",
+        "key": "1970393557051130",
+        "location": "Redmond, Washington; +3 more",
+        "posted": "2026-12-23",
+        "salary": "$86K\u2013$187K",
+        "source_posted": "2026-12-23",
+        "team": "Business Planning",
+        "title": "Business Planner, Azure Container Services and Developer Innovation",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557051130",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355370",
+        "key": "355370",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "Software Developer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355370",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-23T09"
