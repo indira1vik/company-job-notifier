@@ -76,6 +76,38 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Deloitte",
+      "job": {
+        "job_id": "379292",
+        "key": "379292",
+        "location": "Multiple Locations",
+        "posted": "2026-12-23",
+        "salary": "$134K\u2013$265K",
+        "source_posted": "",
+        "title": "Forward Deployed Engineer, Frontier GenAI",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Forward-Deployed-Engineer-Frontier-GenAI/379292",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "deloitte"
+    },
+    {
+      "company": "Deloitte",
+      "job": {
+        "job_id": "350591",
+        "key": "350591",
+        "location": "Multiple Locations",
+        "posted": "2026-12-23",
+        "salary": "$134K\u2013$265K",
+        "source_posted": "",
+        "title": "Forward Deployed Engineer, Microsoft AI & Data",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Forward-Deployed-Engineer-Microsoft-AI-Data/350591",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "deloitte"
     }
   ],
   "last_sent": "2026-12-22T21"
