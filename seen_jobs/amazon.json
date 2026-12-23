@@ -6353,13 +6353,6 @@
       "job_id": "10595839",
       "url": "https://www.amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us"
     },
-    "10600516": {
-      "first_seen": 0,
-      "posted": "November 9, 2026",
-      "title": "Sr SDE, Healthcare AI",
-      "job_id": "10600516",
-      "url": "https://www.amazon.jobs/en/jobs/10600516/sr-sde-healthcare-ai"
-    },
     "10595834": {
       "first_seen": 0,
       "posted": "November 3, 2026",
@@ -17994,13 +17987,6 @@
       "job_id": "10633673",
       "url": "https://www.amazon.jobs/en/jobs/10633673/performance-marketing-manager-amazon-leo"
     },
-    "10633677": {
-      "first_seen": 1797843840.3122559,
-      "posted": "2026-12-21",
-      "title": "Mechanical Engineer, Electronics Packaging, Avionics Mechanical",
-      "job_id": "10633677",
-      "url": "https://www.amazon.jobs/en/jobs/10633677/mechanical-engineer-electronics-packaging-avionics-mechanical"
-    },
     "10633603": {
       "first_seen": 1797843840.3122566,
       "posted": "2026-12-21",
@@ -24832,13 +24818,6 @@
       "title": "Data Center Engineering Operations Technician, ADC InfraOps DCEO",
       "job_id": "10622086",
       "url": "https://www.amazon.jobs/en/jobs/10622086/data-center-engineering-operations-technician-adc-infraops-dceo"
-    },
-    "10626027": {
-      "first_seen": 1797843840.3130636,
-      "posted": "2026-12-21",
-      "title": "Production Tech II (2nd Shift), Robotics Manufacturing & Technical Operations",
-      "job_id": "10626027",
-      "url": "https://www.amazon.jobs/en/jobs/10626027/production-tech-ii-2nd-shift-robotics-manufacturing-technical-operations"
     },
     "10631014": {
       "first_seen": 1797843840.3130658,
@@ -39378,13 +39357,6 @@
       "title": "Senior Public Sector Partner Solutions Architect, Applied AI Partner Solutions Architecture",
       "job_id": "10593744",
       "url": "https://www.amazon.jobs/en/jobs/10593744/senior-public-sector-partner-solutions-architect-applied-ai-partner-solutions-architecture"
-    },
-    "10630163": {
-      "first_seen": 1797843840.3146555,
-      "posted": "2026-12-21",
-      "title": "Package Engineer, Annapurna Labs - AI Silicon Packaging",
-      "job_id": "10630163",
-      "url": "https://www.amazon.jobs/en/jobs/10630163/package-engineer-annapurna-labs-ai-silicon-packaging"
     },
     "10600713": {
       "first_seen": 1797843840.3146808,
@@ -74084,6 +74056,34 @@
       "title": "Software Development Engineer, AFX RAI",
       "job_id": "10634487",
       "url": "https://www.amazon.jobs/en/jobs/10634487/software-development-engineer-afx-rai"
+    },
+    "10636292": {
+      "first_seen": 1797994900.2627578,
+      "posted": "2026-12-23",
+      "title": "CMMS Engineer, Amazon Dedicated Cloud",
+      "job_id": "10636292",
+      "url": "https://www.amazon.jobs/en/jobs/10636292/cmms-engineer-amazon-dedicated-cloud"
+    },
+    "10636283": {
+      "first_seen": 1797994900.2627606,
+      "posted": "2026-12-23",
+      "title": "Member of Technical Staff - Science, Frontier AI & Robotics (FAR)",
+      "job_id": "10636283",
+      "url": "https://www.amazon.jobs/en/jobs/10636283/member-of-technical-staff-science-frontier-ai-robotics-far"
+    },
+    "10636282": {
+      "first_seen": 1797994900.262762,
+      "posted": "2026-12-23",
+      "title": "Member of Technical Staff - Science, Frontier AI & Robotics (FAR)",
+      "job_id": "10636282",
+      "url": "https://www.amazon.jobs/en/jobs/10636282/member-of-technical-staff-science-frontier-ai-robotics-far"
+    },
+    "10636288": {
+      "first_seen": 1797994900.2627625,
+      "posted": "2026-12-23",
+      "title": "Sr Manager Pre-Construction, AMER Data Center Delivery, Data Center Planning and Delivery",
+      "job_id": "10636288",
+      "url": "https://www.amazon.jobs/en/jobs/10636288/sr-manager-pre-construction-amer-data-center-delivery-data-center-planning-and-delivery"
     }
   }
 }
