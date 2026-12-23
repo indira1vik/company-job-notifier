@@ -4526,13 +4526,6 @@
       "job_id": "10609666",
       "url": "https://www.amazon.jobs/en/jobs/10609666/software-development-engineer-neuron-developer-experiences-team"
     },
-    "10607206": {
-      "first_seen": 0,
-      "posted": "November 17, 2026",
-      "title": "Software Development Engineer, Amazon Customer Service AI powered Content Solutions",
-      "job_id": "10607206",
-      "url": "https://www.amazon.jobs/en/jobs/10607206/software-development-engineer-amazon-customer-service-ai-powered-content-solutions"
-    },
     "10607207": {
       "first_seen": 0,
       "posted": "November 17, 2026",
@@ -25196,13 +25189,6 @@
       "title": "Technical Program Manager III - AMZ27045.2",
       "job_id": "10620935",
       "url": "https://www.amazon.jobs/en/jobs/10620935/technical-program-manager-iii-amz27045-2"
-    },
-    "10622782": {
-      "first_seen": 1797843840.3131168,
-      "posted": "2026-12-21",
-      "title": "Electrical Systems Engineer",
-      "job_id": "10622782",
-      "url": "https://www.amazon.jobs/en/jobs/10622782/electrical-systems-engineer"
     },
     "10621677": {
       "first_seen": 1797843840.3131177,
@@ -74049,6 +74035,20 @@
       "title": "SSL Functional Tech III, Amazon Leo, Space Simulation Lab",
       "job_id": "10636296",
       "url": "https://www.amazon.jobs/en/jobs/10636296/ssl-functional-tech-iii-amazon-leo-space-simulation-lab"
+    },
+    "10588359": {
+      "first_seen": 1798002111.7040527,
+      "posted": "2026-12-23",
+      "title": "Account Representative II, Fulfillment Recruitment & Development",
+      "job_id": "10588359",
+      "url": "https://www.amazon.jobs/en/jobs/10588359/account-representative-ii-fulfillment-recruitment-development"
+    },
+    "10636307": {
+      "first_seen": 1798002121.0648315,
+      "posted": "2026-12-23",
+      "title": "Data Engineer II, Veritas, Security Tools Foundation",
+      "job_id": "10636307",
+      "url": "https://www.amazon.jobs/en/jobs/10636307/data-engineer-ii-veritas-security-tools-foundation"
     }
   }
 }
