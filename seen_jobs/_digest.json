@@ -137,6 +137,22 @@
         "years": "2+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1004243",
+        "key": "R1004243",
+        "location": "Cambridge, MA",
+        "posted": "2026-12-24",
+        "salary": "$197K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (Python, PySpark, AWS)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Cambridge-MA/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004243-1",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-23T21"
