@@ -2888,13 +2888,6 @@
       "job_id": "10620393",
       "url": "https://www.amazon.jobs/en/jobs/10620393/aws-application-security-engineer-appsec-sw"
     },
-    "10622197": {
-      "first_seen": 0,
-      "posted": "December 7, 2026",
-      "title": "Software Development Engineer, Ads Agentic Targeting Experience, Ads Demand Tech Products, Targeting",
-      "job_id": "10622197",
-      "url": "https://www.amazon.jobs/en/jobs/10622197/software-development-engineer-ads-agentic-targeting-experience-ads-demand-tech-products-targeting"
-    },
     "10614445": {
       "first_seen": 0,
       "posted": "November 25, 2026",
@@ -6597,13 +6590,6 @@
       "title": "Senior Software Development Engineer, Agent Registry",
       "job_id": "10619137",
       "url": "https://www.amazon.jobs/en/jobs/10619137/senior-software-development-engineer-agent-registry"
-    },
-    "10599267": {
-      "first_seen": 0,
-      "posted": "November 17, 2026",
-      "title": "Escalation Manager , Payments and Fraud Prevention Escalations",
-      "job_id": "10599267",
-      "url": "https://www.amazon.jobs/en/jobs/10599267/escalation-manager-payments-and-fraud-prevention-escalations"
     },
     "10606126": {
       "first_seen": 0,
@@ -22641,13 +22627,6 @@
       "title": "Engineering Operation Technician",
       "job_id": "10625523",
       "url": "https://www.amazon.jobs/en/jobs/10625523/engineering-operation-technician"
-    },
-    "10625521": {
-      "first_seen": 1797843840.3128936,
-      "posted": "2026-12-21",
-      "title": "Engineering Operation Technician",
-      "job_id": "10625521",
-      "url": "https://www.amazon.jobs/en/jobs/10625521/engineering-operation-technician"
     },
     "10625522": {
       "first_seen": 1797843840.3128946,
@@ -42424,13 +42403,6 @@
       "job_id": "10581698",
       "url": "https://www.amazon.jobs/en/jobs/10581698/procurement-manager-data-centers-data-center-sourcing-procurement"
     },
-    "10581700": {
-      "first_seen": 1797843840.3151877,
-      "posted": "2026-12-21",
-      "title": "Procurement Manager, Data Centers, Data Center Sourcing & Procurement",
-      "job_id": "10581700",
-      "url": "https://www.amazon.jobs/en/jobs/10581700/procurement-manager-data-centers-data-center-sourcing-procurement"
-    },
     "10584611": {
       "first_seen": 1797843840.3151884,
       "posted": "2026-12-21",
@@ -43837,13 +43809,6 @@
       "title": "Sr. Solutions Architect, Energy and Utilities, Solutions Architect",
       "job_id": "10577653",
       "url": "https://www.amazon.jobs/en/jobs/10577653/sr-solutions-architect-energy-and-utilities-solutions-architect"
-    },
-    "10592047": {
-      "first_seen": 1797843840.315346,
-      "posted": "2026-12-21",
-      "title": "Trust and Privacy TPM, Devices & Services Trust, Privacy, and Accessibility",
-      "job_id": "10592047",
-      "url": "https://www.amazon.jobs/en/jobs/10592047/trust-and-privacy-tpm-devices-services-trust-privacy-and-accessibility"
     },
     "10584429": {
       "first_seen": 1797843840.3153467,
@@ -67967,13 +67932,6 @@
       "job_id": "10564079",
       "url": "https://www.amazon.jobs/en/jobs/10564079/data-center-operations-site-manager-adc-infraops-dco-adc-infraops-dco"
     },
-    "10538309": {
-      "first_seen": 1797843840.318307,
-      "posted": "2026-12-21",
-      "title": "Data Center Operations Cluster Manager, DCC Communities",
-      "job_id": "10538309",
-      "url": "https://www.amazon.jobs/en/jobs/10538309/data-center-operations-cluster-manager-dcc-communities"
-    },
     "10538302": {
       "first_seen": 1797843840.3183074,
       "posted": "2026-12-21",
@@ -74008,13 +73966,6 @@
       "job_id": "10637400",
       "url": "https://www.amazon.jobs/en/jobs/10637400/dc-infra-eng-iii-amz10455897"
     },
-    "10637383": {
-      "first_seen": 1798131714.1356926,
-      "posted": "2026-12-24",
-      "title": "Manufacturing Engineer I",
-      "job_id": "10637383",
-      "url": "https://www.amazon.jobs/en/jobs/10637383/manufacturing-engineer-i"
-    },
     "10637377": {
       "first_seen": 1798131714.1356936,
       "posted": "2026-12-24",
@@ -74098,6 +74049,20 @@
       "title": "Engineering Operations Technician",
       "job_id": "10444576",
       "url": "https://www.amazon.jobs/en/jobs/10444576/engineering-operations-technician"
+    },
+    "10637544": {
+      "first_seen": 1798138909.3462987,
+      "posted": "2026-12-24",
+      "title": "Senior Software Development Engineer, FAIM (Full Funnel Agentic Intelligence and Models)",
+      "job_id": "10637544",
+      "url": "https://www.amazon.jobs/en/jobs/10637544/senior-software-development-engineer-faim-full-funnel-agentic-intelligence-and-models"
+    },
+    "10636896": {
+      "first_seen": 1798138912.6966333,
+      "posted": "2026-12-24",
+      "title": "Software Development Engineer II, EC2, EC2 Capacity Blocks",
+      "job_id": "10636896",
+      "url": "https://www.amazon.jobs/en/jobs/10636896/software-development-engineer-ii-ec2-ec2-capacity-blocks"
     }
   }
 }

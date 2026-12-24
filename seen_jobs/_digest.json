@@ -22,6 +22,38 @@
         "years": ""
       },
       "slug": "amex"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10636896",
+        "key": "10636896",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "Software Development Engineer II, EC2, EC2 Capacity Blocks",
+        "url": "https://www.amazon.jobs/en/jobs/10636896/software-development-engineer-ii-ec2-ec2-capacity-blocks",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Deloitte",
+      "job": {
+        "job_id": "379384",
+        "key": "379384",
+        "location": "Multiple Locations",
+        "posted": "2026-12-24",
+        "salary": "$87K\u2013$171K",
+        "source_posted": "",
+        "title": "Software Engineer II - Full Stack",
+        "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Software-Engineer-II-Full-Stack/379384",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "deloitte"
     }
   ],
   "last_sent": "2026-12-24T09"
