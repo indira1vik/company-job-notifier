@@ -6,6 +6,106 @@
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 302"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "CVS Health",
+      "job": {
+        "job_id": "R1133985",
+        "key": "R1133985",
+        "location": "Work at Home, Illinois; +48 more",
+        "posted": "2026-12-24",
+        "salary": "$65K\u2013$173K",
+        "source_posted": "2026-12-23",
+        "team": "Innovation and Technology",
+        "title": "Software Development Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1133985/Software-Development-Engineer",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "job_id": "R1132098",
+        "key": "R1132098",
+        "location": "Work at Home, Connecticut; +4 more",
+        "posted": "2026-12-24",
+        "salary": "$72K\u2013$159K",
+        "source_posted": "2026-12-23",
+        "team": "Innovation and Technology",
+        "title": "Software Development Engineer (SDET)",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1132098/Software-Development-Engineer-SDET",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "job_id": "R1130735",
+        "key": "R1130735",
+        "location": "Work at Home, Connecticut; +4 more",
+        "posted": "2026-12-24",
+        "salary": "$72K\u2013$159K",
+        "source_posted": "2026-12-23",
+        "team": "Innovation and Technology",
+        "title": "Software Development Engineer (Front End & API)",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1130735/Software-Development-Engineer-Front-End-API",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018502",
+        "key": "26018502",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-24",
+        "salary": "$114K\u2013$150K",
+        "source_posted": "2026-12-24",
+        "title": "Software Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018502",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018503",
+        "key": "26018503",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-24",
+        "salary": "$120K\u2013$175K",
+        "source_posted": "2026-12-24",
+        "title": "Software Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018503",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018508",
+        "key": "26018508",
+        "location": "Sunrise, FL, United States",
+        "posted": "2026-12-24",
+        "salary": "$117K\u2013$150K",
+        "source_posted": "2026-12-24",
+        "title": "Software Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018508",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "amex"
+    }
+  ],
   "last_sent": "2026-12-23T21"
 }
