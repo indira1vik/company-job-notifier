@@ -1,5 +1,22 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017842",
+        "key": "26017842",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "2026-12-24",
+        "title": "AI Engineer II",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017842",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amex"
+    }
+  ],
   "last_sent": "2026-12-24T09"
 }
