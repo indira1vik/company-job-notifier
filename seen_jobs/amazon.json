@@ -18463,13 +18463,6 @@
       "job_id": "10631846",
       "url": "https://www.amazon.jobs/en/jobs/10631846/data-center-technician-dcc-communities"
     },
-    "10631844": {
-      "first_seen": 1797843840.312376,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician, DCC Communities",
-      "job_id": "10631844",
-      "url": "https://www.amazon.jobs/en/jobs/10631844/data-center-technician-dcc-communities"
-    },
     "10631707": {
       "first_seen": 1797843840.3123777,
       "posted": "2026-12-21",
@@ -24440,13 +24433,6 @@
       "title": "Senior Security Compliance Specialist, Amazon Leo Security Assurance",
       "job_id": "10622781",
       "url": "https://www.amazon.jobs/en/jobs/10622781/senior-security-compliance-specialist-amazon-leo-security-assurance"
-    },
-    "10626061": {
-      "first_seen": 1797843840.313084,
-      "posted": "2026-12-21",
-      "title": "Commissioning SME - Mechanical, AWS Commissioning, AMER-Central",
-      "job_id": "10626061",
-      "url": "https://www.amazon.jobs/en/jobs/10626061/commissioning-sme-mechanical-aws-commissioning-amer-central"
     },
     "10621475": {
       "first_seen": 1797843840.3130848,
@@ -32623,13 +32609,6 @@
       "title": "Senior Technical Program Manager, Amazon Customer Service",
       "job_id": "10607950",
       "url": "https://www.amazon.jobs/en/jobs/10607950/senior-technical-program-manager-amazon-customer-service"
-    },
-    "10608629": {
-      "first_seen": 1797843840.313974,
-      "posted": "2026-12-21",
-      "title": "Installation Technician",
-      "job_id": "10608629",
-      "url": "https://www.amazon.jobs/en/jobs/10608629/installation-technician"
     },
     "10608098": {
       "first_seen": 1797843840.3139746,
@@ -41661,13 +41640,6 @@
       "job_id": "10605733",
       "url": "https://www.amazon.jobs/en/jobs/10605733/aviation-security-control-center-ascc-specialist-global-aviation-security"
     },
-    "10588049": {
-      "first_seen": 1797843840.315045,
-      "posted": "2026-12-21",
-      "title": "Engineering Operation Technician, Data Center Engineering Operations",
-      "job_id": "10588049",
-      "url": "https://www.amazon.jobs/en/jobs/10588049/engineering-operation-technician-data-center-engineering-operations"
-    },
     "10585323": {
       "first_seen": 1797843840.3150463,
       "posted": "2026-12-21",
@@ -45426,13 +45398,6 @@
       "title": "Finance Manager, Corporate FP&A-Planning & Insights",
       "job_id": "10579122",
       "url": "https://www.amazon.jobs/en/jobs/10579122/finance-manager-corporate-fp-a-planning-insights"
-    },
-    "10573916": {
-      "first_seen": 1797843840.3154953,
-      "posted": "2026-12-21",
-      "title": "Field Support Engineer, Fauna",
-      "job_id": "10573916",
-      "url": "https://www.amazon.jobs/en/jobs/10573916/field-support-engineer-fauna"
     },
     "10571012": {
       "first_seen": 1797843840.3154957,
@@ -74378,6 +74343,13 @@
       "title": "Software Dev Engineer III, SageMaker Training",
       "job_id": "10632593",
       "url": "https://www.amazon.jobs/en/jobs/10632593/software-dev-engineer-iii-sagemaker-training"
+    },
+    "10637137": {
+      "first_seen": 1798077728.130912,
+      "posted": "2026-12-24",
+      "title": "Member of Technical Staff-Science, Frontier AI & Robotics (FAR)",
+      "job_id": "10637137",
+      "url": "https://www.amazon.jobs/en/jobs/10637137/member-of-technical-staff-science-frontier-ai-robotics-far"
     }
   }
 }
