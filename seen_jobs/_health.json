@@ -42,8 +42,14 @@
     "status": "broken"
   },
   "paloalto": {
-    "consecutive_failures": 2,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    "broken_since": "2026-12-24T16:02:04+00:00",
+    "consecutive_failures": 3,
+    "last_error": "No successful read for over 24 hours. Page 1: Workday refused the request (status 429)",
+    "status": "broken"
+  },
+  "paramount": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: APIRequestContext.get: read ECONNRESET\nCall log:\n  - \u2192 GET https://careers.paramount.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari"
   },
   "redhat": {
     "broken_since": "2026-12-22T02:08:24+00:00",
@@ -74,6 +80,10 @@
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
+  },
+  "workday": {
+    "consecutive_failures": 1,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   },
   "yahoo": {
     "broken_since": "2026-12-24T00:08:31+00:00",
