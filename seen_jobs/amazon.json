@@ -5352,13 +5352,6 @@
       "job_id": "10599200",
       "url": "https://www.amazon.jobs/en/jobs/10599200/rf-test-engineer-amazon-leo"
     },
-    "10599437": {
-      "first_seen": 0,
-      "posted": "December 9, 2026",
-      "title": "Associate Delivery Consultant \u2013 AIML, ProServe A2C Delivery",
-      "job_id": "10599437",
-      "url": "https://www.amazon.jobs/en/jobs/10599437/associate-delivery-consultant-aiml-proserve-a2c-delivery"
-    },
     "10600530": {
       "first_seen": 0,
       "posted": "November 9, 2026",
@@ -7556,13 +7549,6 @@
       "title": "Software Dev Engineer II, Amazon Financials Foundation Services (AFFS)",
       "job_id": "10625902",
       "url": "https://www.amazon.jobs/en/jobs/10625902/software-dev-engineer-ii-amazon-financials-foundation-services-affs"
-    },
-    "10588739": {
-      "first_seen": 0,
-      "posted": "October 28, 2026",
-      "title": "Software Development Engineer, STRADA",
-      "job_id": "10588739",
-      "url": "https://www.amazon.jobs/en/jobs/10588739/software-development-engineer-strada"
     },
     "10596233": {
       "first_seen": 0,
@@ -41906,13 +41892,6 @@
       "job_id": "10591867",
       "url": "https://www.amazon.jobs/en/jobs/10591867/dc-construction-manager"
     },
-    "10584831": {
-      "first_seen": 1797843840.3151038,
-      "posted": "2026-12-21",
-      "title": "Sr. Customer Success Specialist, Applied AI, AWS WWSO CDS",
-      "job_id": "10584831",
-      "url": "https://www.amazon.jobs/en/jobs/10584831/sr-customer-success-specialist-applied-ai-aws-wwso-cds"
-    },
     "10591526": {
       "first_seen": 1797843840.3151047,
       "posted": "2026-12-21",
@@ -74189,6 +74168,27 @@
       "title": "Maintenance Planner/Parts Coordinator, Amazon Leo",
       "job_id": "10610893",
       "url": "https://www.amazon.jobs/en/jobs/10610893/maintenance-planner-parts-coordinator-amazon-leo"
+    },
+    "10637337": {
+      "first_seen": 1798124527.6044214,
+      "posted": "2026-12-24",
+      "title": "Senior Software Development Engineer, Network Operations",
+      "job_id": "10637337",
+      "url": "https://www.amazon.jobs/en/jobs/10637337/senior-software-development-engineer-network-operations"
+    },
+    "10637338": {
+      "first_seen": 1798124527.6044247,
+      "posted": "2026-12-24",
+      "title": "Senior Technical Program Manager, Network Operations",
+      "job_id": "10637338",
+      "url": "https://www.amazon.jobs/en/jobs/10637338/senior-technical-program-manager-network-operations"
+    },
+    "10524574": {
+      "first_seen": 1798124527.604426,
+      "posted": "2026-12-24",
+      "title": "Senior Lead, Partnerships, Worldwide Sustainability",
+      "job_id": "10524574",
+      "url": "https://www.amazon.jobs/en/jobs/10524574/senior-lead-partnerships-worldwide-sustainability"
     }
   }
 }
