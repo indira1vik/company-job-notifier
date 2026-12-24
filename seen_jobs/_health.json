@@ -11,6 +11,10 @@
     "last_error": "Timeout on page 1: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://careers.amd.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false&country=United+States\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Ge",
     "status": "broken"
   },
+  "apple": {
+    "consecutive_failures": 1,
+    "last_error": "Only part of the list was read. Error on page 28: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&page=28\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrom"
+  },
   "cisco": {
     "broken_since": "2026-12-22T18:07:05+00:00",
     "consecutive_failures": 3,
@@ -18,8 +22,10 @@
     "status": "broken"
   },
   "cvs_wd": {
-    "consecutive_failures": 2,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    "broken_since": "2026-12-24T04:09:08+00:00",
+    "consecutive_failures": 3,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
+    "status": "broken"
   },
   "intel": {
     "broken_since": "2026-12-22T02:07:47+00:00",
@@ -34,7 +40,7 @@
     "status": "broken"
   },
   "jpmc": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Oracle API request failed with status 302"
   },
   "redhat": {
