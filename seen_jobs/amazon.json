@@ -795,13 +795,6 @@
       "job_id": "10631433",
       "url": "https://www.amazon.jobs/en/jobs/10631433/senior-supplier-quality-engineer-infrastructure-reliability-quality-engineer"
     },
-    "10630175": {
-      "first_seen": 0,
-      "posted": "December 15, 2026",
-      "title": "Senior Applied Scientist, Selling Partner Identification Verification (SPIV) Science",
-      "job_id": "10630175",
-      "url": "https://www.amazon.jobs/en/jobs/10630175/senior-applied-scientist-selling-partner-identification-verification-spiv-science"
-    },
     "10632516": {
       "first_seen": 0,
       "posted": "December 17, 2026",
@@ -1956,13 +1949,6 @@
       "title": "Senior Applied Scientist, Device connectivity",
       "job_id": "10620508",
       "url": "https://www.amazon.jobs/en/jobs/10620508/senior-applied-scientist-device-connectivity"
-    },
-    "10622637": {
-      "first_seen": 0,
-      "posted": "December 7, 2026",
-      "title": "Data Scientist II, Customer Delivery Experience Science",
-      "job_id": "10622637",
-      "url": "https://www.amazon.jobs/en/jobs/10622637/data-scientist-ii-customer-delivery-experience-science"
     },
     "10626282": {
       "first_seen": 0,
@@ -74231,6 +74217,13 @@
       "title": "Sr. Electrical Engineer, Data Center Engineering",
       "job_id": "10411849",
       "url": "https://www.amazon.jobs/en/jobs/10411849/sr-electrical-engineer-data-center-engineering"
+    },
+    "10637261": {
+      "first_seen": 1798110121.755288,
+      "posted": "2026-12-24",
+      "title": "Production Coordinator, Live Sports Production",
+      "job_id": "10637261",
+      "url": "https://www.amazon.jobs/en/jobs/10637261/production-coordinator-live-sports-production"
     }
   }
 }
