@@ -571,13 +571,6 @@
       "job_id": "10633915",
       "url": "https://www.amazon.jobs/en/jobs/10633915/software-development-engineer-amazonapi"
     },
-    "10632744": {
-      "first_seen": 0,
-      "posted": "December 18, 2026",
-      "title": "Senior Software Dev Engineer, Leo Telemetry Platform",
-      "job_id": "10632744",
-      "url": "https://www.amazon.jobs/en/jobs/10632744/senior-software-dev-engineer-leo-telemetry-platform"
-    },
     "10631979": {
       "first_seen": 0,
       "posted": "December 17, 2026",
@@ -5757,13 +5750,6 @@
       "title": "Software Development Engineer, EC2 UltraServer Delivery Team",
       "job_id": "10602900",
       "url": "https://www.amazon.jobs/en/jobs/10602900/software-development-engineer-ec2-ultraserver-delivery-team"
-    },
-    "10597876": {
-      "first_seen": 0,
-      "posted": "November 5, 2026",
-      "title": "SDE-II, Quick Commerce Pricing",
-      "job_id": "10597876",
-      "url": "https://www.amazon.jobs/en/jobs/10597876/sde-ii-quick-commerce-pricing"
     },
     "10631692": {
       "first_seen": 0,
@@ -73993,6 +73979,13 @@
       "title": "Senior Program Manager \u2013 Strategic Initiatives, Quick Commerce - Ops Integration",
       "job_id": "10637590",
       "url": "https://www.amazon.jobs/en/jobs/10637590/senior-program-manager-strategic-initiatives-quick-commerce-ops-integration"
+    },
+    "10630800": {
+      "first_seen": 1798153480.5826695,
+      "posted": "2026-12-24",
+      "title": "Associate Corporate Counsel, Goodreads",
+      "job_id": "10630800",
+      "url": "https://www.amazon.jobs/en/jobs/10630800/associate-corporate-counsel-goodreads"
     }
   }
 }
