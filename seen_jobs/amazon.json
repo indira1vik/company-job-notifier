@@ -2657,13 +2657,6 @@
       "job_id": "10617282",
       "url": "https://www.amazon.jobs/en/jobs/10617282/system-development-engineer-data-center-availability-team"
     },
-    "10618399": {
-      "first_seen": 0,
-      "posted": "December 1, 2026",
-      "title": "Front-End Engineer, Amazon Leo",
-      "job_id": "10618399",
-      "url": "https://www.amazon.jobs/en/jobs/10618399/front-end-engineer-amazon-leo"
-    },
     "10617868": {
       "first_seen": 0,
       "posted": "December 3, 2026",
@@ -13674,13 +13667,6 @@
       "title": "Systems Development Engineer II, AWS WorkSpaces, Agentic Workspaces",
       "job_id": "10501323",
       "url": "https://www.amazon.jobs/en/jobs/10501323/systems-development-engineer-ii-aws-workspaces-agentic-workspaces"
-    },
-    "10501320": {
-      "first_seen": 0,
-      "posted": "August 13, 2026",
-      "title": "Software Development Engineer, Agentic Workspaces",
-      "job_id": "10501320",
-      "url": "https://www.amazon.jobs/en/jobs/10501320/software-development-engineer-agentic-workspaces"
     },
     "10500154": {
       "first_seen": 0,
@@ -68268,13 +68254,6 @@
       "job_id": "10536870",
       "url": "https://www.amazon.jobs/en/jobs/10536870/applied-science-manager-fleet-autonomy-amazon-robotics"
     },
-    "10521916": {
-      "first_seen": 1797843840.3185925,
-      "posted": "2026-12-21",
-      "title": "Data Center Operations Site Manager, ADC InfraOps DCO, ADC InfraOps DCO",
-      "job_id": "10521916",
-      "url": "https://www.amazon.jobs/en/jobs/10521916/data-center-operations-site-manager-adc-infraops-dco-adc-infraops-dco"
-    },
     "10516973": {
       "first_seen": 1797843840.3185935,
       "posted": "2026-12-21",
@@ -70612,13 +70591,6 @@
       "title": "Senior Data Engineer, Amazon Leo ProdOps",
       "job_id": "10624102",
       "url": "https://www.amazon.jobs/en/jobs/10624102/senior-data-engineer-amazon-leo-prodops"
-    },
-    "10481887": {
-      "first_seen": 1797897704.3903182,
-      "posted": "2026-12-22",
-      "title": "Business Intelligence Engineer, Global Transportation Services",
-      "job_id": "10481887",
-      "url": "https://www.amazon.jobs/en/jobs/10481887/business-intelligence-engineer-global-transportation-services"
     },
     "10634677": {
       "first_seen": 1797897707.4185116,
@@ -74049,6 +74021,20 @@
       "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
       "job_id": "10637561",
       "url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us"
+    },
+    "10637587": {
+      "first_seen": 1798146119.8020716,
+      "posted": "2026-12-24",
+      "title": "Senior Software Development Engineer, Software Defined Network Agent",
+      "job_id": "10637587",
+      "url": "https://www.amazon.jobs/en/jobs/10637587/senior-software-development-engineer-software-defined-network-agent"
+    },
+    "10622163": {
+      "first_seen": 1798146119.8020766,
+      "posted": "2026-12-24",
+      "title": "Data Center Operations Site Manager, ADC InfraOps DCO, ADC InfraOps DCO",
+      "job_id": "10622163",
+      "url": "https://www.amazon.jobs/en/jobs/10622163/data-center-operations-site-manager-adc-infraops-dco-adc-infraops-dco"
     }
   }
 }
