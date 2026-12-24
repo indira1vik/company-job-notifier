@@ -1,5 +1,11 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Dec 23 10:06 PM",
+      "company": "JPMorgan Chase",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 302"
+    }
+  ],
   "jobs": [],
   "last_sent": "2026-12-23T21"
 }
