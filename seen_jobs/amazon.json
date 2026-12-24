@@ -15607,13 +15607,6 @@
       "job_id": "10470159",
       "url": "https://www.amazon.jobs/en/jobs/10470159/software-development-engineer-kiro"
     },
-    "10450241": {
-      "first_seen": 0,
-      "posted": "June 16, 2026",
-      "title": "Infrastructure Reliability Engineer, Infrastructure Reliability & Quality",
-      "job_id": "10450241",
-      "url": "https://www.amazon.jobs/en/jobs/10450241/infrastructure-reliability-engineer-infrastructure-reliability-quality"
-    },
     "10449656": {
       "first_seen": 0,
       "posted": "June 15, 2026",
@@ -20030,13 +20023,6 @@
       "title": "Account Manager, MCCF - Multi-Channel and Commerce Fullfilment",
       "job_id": "10632015",
       "url": "https://www.amazon.jobs/en/jobs/10632015/account-manager-mccf-multi-channel-and-commerce-fullfilment"
-    },
-    "10627040": {
-      "first_seen": 1797843840.3125663,
-      "posted": "2026-12-21",
-      "title": "OISL MFG Technician, Amazon Leo",
-      "job_id": "10627040",
-      "url": "https://www.amazon.jobs/en/jobs/10627040/oisl-mfg-technician-amazon-leo"
     },
     "10629074": {
       "first_seen": 1797843840.312567,
@@ -25770,13 +25756,6 @@
       "title": "Sr. Technical Program Manager, Security and Compliance Engineering (Core Security Services)",
       "job_id": "10622157",
       "url": "https://www.amazon.jobs/en/jobs/10622157/sr-technical-program-manager-security-and-compliance-engineering-core-security-services"
-    },
-    "10620675": {
-      "first_seen": 1797843840.313289,
-      "posted": "2026-12-21",
-      "title": "Compliance Specialist, Product Compliance, AWS Global Trade & Product Compliance",
-      "job_id": "10620675",
-      "url": "https://www.amazon.jobs/en/jobs/10620675/compliance-specialist-product-compliance-aws-global-trade-product-compliance"
     },
     "10620102": {
       "first_seen": 1797843840.3132899,
@@ -45755,13 +45734,6 @@
       "title": "Sr. Solutions Architect - Applied AI for Emerging Products, AWS Applied AI Solutions GTM",
       "job_id": "10568724",
       "url": "https://www.amazon.jobs/en/jobs/10568724/sr-solutions-architect-applied-ai-for-emerging-products-aws-applied-ai-solutions-gtm"
-    },
-    "10590730": {
-      "first_seen": 1797843840.315584,
-      "posted": "2026-12-21",
-      "title": "Supply Chain Manager, WWGS - SCOPE (Supply Chain Optimization Planning & Execution)",
-      "job_id": "10590730",
-      "url": "https://www.amazon.jobs/en/jobs/10590730/supply-chain-manager-wwgs-scope-supply-chain-optimization-planning-execution"
     },
     "10592015": {
       "first_seen": 1797843840.3155847,
@@ -66308,13 +66280,6 @@
       "job_id": "10600398",
       "url": "https://www.amazon.jobs/en/jobs/10600398/engineering-manager-eda-silicon-infrastructure-annapurna-ml"
     },
-    "10602737": {
-      "first_seen": 1797843840.3180873,
-      "posted": "2026-12-21",
-      "title": "Sr Sales Manager, Education, PubSec - K12 Education",
-      "job_id": "10602737",
-      "url": "https://www.amazon.jobs/en/jobs/10602737/sr-sales-manager-education-pubsec-k12-education"
-    },
     "10607205": {
       "first_seen": 1797843840.3180883,
       "posted": "2026-12-21",
@@ -74063,6 +74028,27 @@
       "title": "Software Development Engineer II, EC2, EC2 Capacity Blocks",
       "job_id": "10636896",
       "url": "https://www.amazon.jobs/en/jobs/10636896/software-development-engineer-ii-ec2-ec2-capacity-blocks"
+    },
+    "10636534": {
+      "first_seen": 1798142524.8317084,
+      "posted": "2026-12-24",
+      "title": "Recruiter, Amazon University Talent Acquisition",
+      "job_id": "10636534",
+      "url": "https://www.amazon.jobs/en/jobs/10636534/recruiter-amazon-university-talent-acquisition"
+    },
+    "10536928": {
+      "first_seen": 1798142524.8317122,
+      "posted": "2026-12-24",
+      "title": "International Tax Manager, U.S. Outbound Reporting & Compliance",
+      "job_id": "10536928",
+      "url": "https://www.amazon.jobs/en/jobs/10536928/international-tax-manager-u-s-outbound-reporting-compliance"
+    },
+    "10637561": {
+      "first_seen": 1798142527.3026607,
+      "posted": "2026-12-24",
+      "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+      "job_id": "10637561",
+      "url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us"
     }
   }
 }
