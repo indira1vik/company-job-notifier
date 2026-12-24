@@ -1,5 +1,11 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Dec 23 05:08 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    }
+  ],
   "jobs": [
     {
       "company": "Apple",
@@ -66,6 +72,23 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "151012",
+        "key": "151012",
+        "location": "New York, US",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Application Developer-SAP ABAP HANA",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=151012",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-23T15"

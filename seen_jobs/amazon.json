@@ -26835,13 +26835,6 @@
       "job_id": "10633447",
       "url": "https://www.amazon.jobs/en/jobs/10633447/senior-account-executive-live-sports-sales"
     },
-    "10617957": {
-      "first_seen": 1797843840.3133795,
-      "posted": "2026-12-21",
-      "title": "Principal Operations TPM, Amazon Leo Electronic Supply Chain",
-      "job_id": "10617957",
-      "url": "https://www.amazon.jobs/en/jobs/10617957/principal-operations-tpm-amazon-leo-electronic-supply-chain"
-    },
     "10622257": {
       "first_seen": 1797843840.3133802,
       "posted": "2026-12-21",
@@ -57481,13 +57474,6 @@
       "job_id": "10512852",
       "url": "https://www.amazon.jobs/en/jobs/10512852/sr-supply-chain-manager-tech-ops-sourcing-amazon-air"
     },
-    "10474312": {
-      "first_seen": 1797843840.3169172,
-      "posted": "2026-12-21",
-      "title": "Senior UX Designer, Monetization",
-      "job_id": "10474312",
-      "url": "https://www.amazon.jobs/en/jobs/10474312/senior-ux-designer-monetization"
-    },
     "10480489": {
       "first_seen": 1797843840.3169181,
       "posted": "2026-12-21",
@@ -62037,13 +62023,6 @@
       "title": "Sr. Program Manager, Workplace Health & Safety (WHS) Operational Excellence (OpEx)",
       "job_id": "10484170",
       "url": "https://www.amazon.jobs/en/jobs/10484170/sr-program-manager-workplace-health-safety-whs-operational-excellence-opex"
-    },
-    "10403224": {
-      "first_seen": 1797843840.3174741,
-      "posted": "2026-12-21",
-      "title": "Engineering Operation Technician",
-      "job_id": "10403224",
-      "url": "https://www.amazon.jobs/en/jobs/10403224/engineering-operation-technician"
     },
     "10403230": {
       "first_seen": 1797843840.3174746,
@@ -72118,13 +72097,6 @@
       "job_id": "10635440",
       "url": "https://www.amazon.jobs/en/jobs/10635440/data-center-engineering-operations-technician-night-shift"
     },
-    "10634822": {
-      "first_seen": 1797962522.2185328,
-      "posted": "2026-12-22",
-      "title": "Brand Program Specialist, Brand Engagement & Experiences, Brand Engagement & Experiences",
-      "job_id": "10634822",
-      "url": "https://www.amazon.jobs/en/jobs/10634822/brand-program-specialist-brand-engagement-experiences-brand-engagement-experiences"
-    },
     "10629866": {
       "first_seen": 1797962522.2185345,
       "posted": "2026-12-22",
@@ -74372,19 +74344,82 @@
       "job_id": "10623415",
       "url": "https://www.amazon.jobs/en/jobs/10623415/senior-sde-opensearch-aws-opensearch"
     },
-    "10637066": {
-      "first_seen": 1798066925.7773051,
-      "posted": "2026-12-23",
-      "title": "Front-End Engineer II, AWS Agentic WorkSpaces -  WorkSpaces Admin and Builder CX",
-      "job_id": "10637066",
-      "url": "https://www.amazon.jobs/en/jobs/10637066/front-end-engineer-ii-aws-agentic-workspaces-workspaces-admin-and-builder-cx"
-    },
     "10637092": {
       "first_seen": 1798066925.7773082,
       "posted": "2026-12-23",
       "title": "Software Development Engineer III, Controllership Engineering",
       "job_id": "10637092",
       "url": "https://www.amazon.jobs/en/jobs/10637092/software-development-engineer-iii-controllership-engineering"
+    },
+    "10637110": {
+      "first_seen": 1798070511.8258302,
+      "posted": "2026-12-24",
+      "title": "Sr. Network Development Engineer, Satellite Systems Integration and Test, Amazon Leo",
+      "job_id": "10637110",
+      "url": "https://www.amazon.jobs/en/jobs/10637110/sr-network-development-engineer-satellite-systems-integration-and-test-amazon-leo"
+    },
+    "10637111": {
+      "first_seen": 1798070511.8258333,
+      "posted": "2026-12-24",
+      "title": "Global Trade Compliance Manager, Global Trade Controls and Oversight, AWS Compliance & Security Assurance",
+      "job_id": "10637111",
+      "url": "https://www.amazon.jobs/en/jobs/10637111/global-trade-compliance-manager-global-trade-controls-and-oversight-aws-compliance-security-assurance"
+    },
+    "10637116": {
+      "first_seen": 1798070511.8258352,
+      "posted": "2026-12-24",
+      "title": "Principal Account Manager, FSI Capital Markets, FSI Capital Markets",
+      "job_id": "10637116",
+      "url": "https://www.amazon.jobs/en/jobs/10637116/principal-account-manager-fsi-capital-markets-fsi-capital-markets"
+    },
+    "10637100": {
+      "first_seen": 1798070511.8258374,
+      "posted": "2026-12-24",
+      "title": "Investigation Specialist II, Flex I&O",
+      "job_id": "10637100",
+      "url": "https://www.amazon.jobs/en/jobs/10637100/investigation-specialist-ii-flex-i-o"
+    },
+    "10637101": {
+      "first_seen": 1798070511.8258393,
+      "posted": "2026-12-24",
+      "title": "Senior Program Manager, Driver Abuse Strategy & Enforcement, Amazon Flex Service Level Standards (SLS)",
+      "job_id": "10637101",
+      "url": "https://www.amazon.jobs/en/jobs/10637101/senior-program-manager-driver-abuse-strategy-enforcement-amazon-flex-service-level-standards-sls"
+    },
+    "10637102": {
+      "first_seen": 1798070511.825841,
+      "posted": "2026-12-24",
+      "title": "Senior Program Manager, Driver Abuse Strategy & Enforcement, Amazon Flex Service Level Standards (SLS)",
+      "job_id": "10637102",
+      "url": "https://www.amazon.jobs/en/jobs/10637102/senior-program-manager-driver-abuse-strategy-enforcement-amazon-flex-service-level-standards-sls"
+    },
+    "10634973": {
+      "first_seen": 1798070511.8258424,
+      "posted": "2026-12-24",
+      "title": "Technical Infrastructure Program Manager II, New Region Enablement",
+      "job_id": "10634973",
+      "url": "https://www.amazon.jobs/en/jobs/10634973/technical-infrastructure-program-manager-ii-new-region-enablement"
+    },
+    "10486462": {
+      "first_seen": 1798070511.8258445,
+      "posted": "2026-12-24",
+      "title": "Applied Scientist (GenAI/LLM), Sandstone",
+      "job_id": "10486462",
+      "url": "https://www.amazon.jobs/en/jobs/10486462/applied-scientist-genai-llm-sandstone"
+    },
+    "10637117": {
+      "first_seen": 1798070511.8258462,
+      "posted": "2026-12-24",
+      "title": "Senior Sales Leader, US Retail & Consumer Packaged Goods",
+      "job_id": "10637117",
+      "url": "https://www.amazon.jobs/en/jobs/10637117/senior-sales-leader-us-retail-consumer-packaged-goods"
+    },
+    "10637115": {
+      "first_seen": 1798070511.8258507,
+      "posted": "2026-12-24",
+      "title": "Sr. Enterprise Sales Leader, FSI Insurance, AWS",
+      "job_id": "10637115",
+      "url": "https://www.amazon.jobs/en/jobs/10637115/sr-enterprise-sales-leader-fsi-insurance-aws"
     }
   }
 }
