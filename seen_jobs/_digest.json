@@ -1,5 +1,70 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Workday",
+      "job": {
+        "job_id": "JR-0112108",
+        "key": "JR-0112108",
+        "location": "2 Locations",
+        "posted": "2026-12-25",
+        "salary": "$139K\u2013$208K",
+        "source_posted": "Posted 11 Days Ago",
+        "title": "Applied AI Architect- Solution Consulting",
+        "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-IL-Remote/Applied-AI-Architect_JR-0112108",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "workday"
+    },
+    {
+      "company": "Workday",
+      "job": {
+        "job_id": "JR-0108977",
+        "key": "JR-0108977",
+        "location": "USA, CA, Pleasanton",
+        "posted": "2026-12-25",
+        "salary": "",
+        "source_posted": "Posted 21 Days Ago",
+        "title": "Machine Learning Engineer - Payroll",
+        "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Machine-Learning-Engineer---Payroll_JR-0108977",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "workday"
+    },
+    {
+      "company": "Workday",
+      "job": {
+        "job_id": "JR-0112110",
+        "key": "JR-0112110",
+        "location": "3 Locations",
+        "posted": "2026-12-25",
+        "salary": "$139K\u2013$208K",
+        "source_posted": "Posted 22 Days Ago",
+        "title": "Applied AI Partner Architect",
+        "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-MA-Remote/Applied-AI-Partner-Architect_JR-0112110",
+        "work_type": "Onsite",
+        "years": "7+ yrs"
+      },
+      "slug": "workday"
+    },
+    {
+      "company": "Workday",
+      "job": {
+        "job_id": "JR-0112096",
+        "key": "JR-0112096",
+        "location": "2 Locations",
+        "posted": "2026-12-25",
+        "salary": "$139K\u2013$208K",
+        "source_posted": "Posted 22 Days Ago",
+        "title": "Applied AI Architect",
+        "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Remote/Applied-AI-Architect_JR-0112096",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "workday"
+    }
+  ],
   "last_sent": "2026-12-24T21"
 }
