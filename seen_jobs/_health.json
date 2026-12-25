@@ -17,12 +17,6 @@
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
   },
-  "cvs_wd": {
-    "broken_since": "2026-12-24T04:09:08+00:00",
-    "consecutive_failures": 3,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
-    "status": "broken"
-  },
   "intel": {
     "broken_since": "2026-12-22T02:07:47+00:00",
     "consecutive_failures": 3,
@@ -36,8 +30,10 @@
     "status": "broken"
   },
   "nvidia": {
-    "consecutive_failures": 2,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    "broken_since": "2026-12-25T21:06:33+00:00",
+    "consecutive_failures": 3,
+    "last_error": "No successful read for over 24 hours. Page 1: Workday refused the request (status 429)",
+    "status": "broken"
   },
   "paloalto": {
     "broken_since": "2026-12-24T16:02:04+00:00",

@@ -1,5 +1,16 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Dec 25 02:02 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 25 02:06 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Workday refused the request (status 429)"
+    }
+  ],
   "jobs": [],
   "last_sent": "2026-12-25T09"
 }
