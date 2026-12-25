@@ -1,5 +1,16 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Dec 25 05:02 AM",
+      "company": "Invesco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 25 05:06 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    }
+  ],
   "jobs": [
     {
       "company": "Workday",
