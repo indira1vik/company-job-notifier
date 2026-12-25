@@ -59,10 +59,6 @@
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
   },
-  "tmobile": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: T-Mobile search request failed with status 403"
-  },
   "visa": {
     "broken_since": "2026-12-23T03:06:52+00:00",
     "consecutive_failures": 3,
@@ -77,12 +73,6 @@
   },
   "workday": {
     "broken_since": "2026-12-24T18:06:52+00:00",
-    "consecutive_failures": 3,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
-    "status": "broken"
-  },
-  "yahoo": {
-    "broken_since": "2026-12-24T00:08:31+00:00",
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
