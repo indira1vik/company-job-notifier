@@ -42,6 +42,7 @@ a fork of `rohitdanti/FAANG-Job-Notifier`).
      likely changed its job IDs. Everything is saved without alerts and a warning goes in the digest.
 4. **Details.** After each company, every job about to be alerted has its page opened once (`core/details.py`) to read
    the pay range, years of experience and Remote/Hybrid/Onsite. The cap is 40 jobs and 150 s per company.
+   Jobs that need more than `MAX_YEARS_EXPERIENCE` (2) are saved without alerts. Jobs with no readable years are kept.
 5. **Queue.** New jobs are added to `seen_jobs/_digest.json` and marked seen (`core/digest.py`).
    Nothing is sent to Telegram during the day.
 6. **Digest.** The first run to finish at or after each of `DIGEST_HOURS` (9, 15, 18, 21, `ALERT_TIMEZONE`) sends
@@ -61,7 +62,7 @@ a fork of `rohitdanti/FAANG-Job-Notifier`).
 Snowflake · 1
 • Software Engineer                      (title links to the posting)
     📍 Bellevue, WA  🗓 Oct 22
-    💰 $160K–$230K  🧑‍💻 4+ yrs  🏠 Hybrid
+    💰 $160K–$230K  🧑‍💻 2+ yrs  🏠 Hybrid
     🏢 Engineering  🆔 R1004306
 ```
 
@@ -116,6 +117,9 @@ individual contributors. To change what you get, edit the lists at the top of `c
   cloud, DevOps, SRE, systems development engineer, network engineer; "technology" too, but not next to just
   "associate"). This covers junior data roles ("Junior Data Analyst", "Data Engineer I", "Associate, Data
   Scientist"). Early-career titles without tech work ("Junior Territory Sales Executive", "Quality Engineer 1") are not.
+- **Years of experience** (`MAX_YEARS_EXPERIENCE = 2`): a job whose page needs 3 or more years is dropped ("2+" and "2–4" are
+  kept). When several are needed the highest counts; between alternatives ("5+ years, or 3+ with a Master's") the lowest.
+  Years that are only preferred do not count (shown as "5+ yrs preferred"), and a job with no readable years is kept.
 - **Levels:** a title naming one of `EXCLUDED_LEVEL_KEYWORDS` (senior, sr, staff, principal, lead, distinguished,
   fellow, vice president, SMTS/LMTS/PMTS) is dropped, unless it also names an early-career level
   (`TARGET_LEVEL_KEYWORDS`, e.g. "Software Engineer, New Grad / Senior"). "Senior Associate" and "Principal Associate"
@@ -301,7 +305,7 @@ Tunables in code:
 - `scraper.py`: `COMPANY_TIMEOUT_SECONDS = 600`, `MAX_ALERT_AGE_DAYS = 30`, `FLOOD_KNOWN_SHARE = 0.1`, `FLOOD_MIN_JOBS = 50`.
 - `companies/platforms/workday.py`: `MIN_INTERVAL_SECONDS = 3.0`; `core/runner.py`: `KNOWN_PAGES_TO_STOP = 2`; `core/workday_schedule.py`: `MAX_WAIT` = 24 hours.
 - `core/notifier.py`: `MAX_MESSAGE_CHARS = 3800`.
-- `core/details.py`: `TIME_BUDGET_SECONDS = 150`, `MAX_JOBS_PER_RUN = 40`.
+- `core/details.py`: `TIME_BUDGET_SECONDS = 150`, `MAX_JOBS_PER_RUN = 40`, `MAX_TEXT_READS = 7` (waits for slow pages).
 - Each company file sets its pages per run with `default_max_pages`.
 
 ### Workflows

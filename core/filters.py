@@ -9,6 +9,10 @@ Matching ignores case and works on whole words; plurals count too. So
 A change applies to jobs found from then on: jobs the bot has already seen are not sent again.
 """
 
+# MOST YEARS OF EXPERIENCE. A job whose page asks for more than this is not alerted: 2 keeps "2+" and
+# "2-4 years" and skips "3+". Jobs that do not say, or only prefer more, are kept. None turns it off.
+MAX_YEARS_EXPERIENCE = 2
+
 # 1. WANTED TITLES. A job is alerted if its title contains one of these
 # (unless its level or role is dropped by the lists below).
 WANTED_TITLE_KEYWORDS = (

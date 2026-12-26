@@ -256,3 +256,15 @@ def test_job_pages_on_a_blocked_site_are_not_opened(monkeypatch, slug, opened):
     monkeypatch.setattr(scraper, "mark_jobs_seen", lambda *args: None)
     asyncio.run(scraper._queue_new_jobs(None, slug, [job("1")]))
     assert bool(calls) is opened
+
+
+def test_jobs_needing_too_many_years_are_saved_without_alerts(fake_run, monkeypatch):
+    async def read_years(browser, jobs):
+        for item in jobs:
+            item["years"] = {"five": "5+ yrs", "two": "2+ yrs"}.get(item["key"], "")
+
+    fake_run({"google": [job("0")]})
+    monkeypatch.setattr(scraper, "add_job_details", read_years)
+    sent = fake_run({"google": [job("0"), job("five"), job("two"), job("unknown")]})
+    assert sent == {"Google": ["Software Engineer two", "Software Engineer unknown"]}
+    assert "five" in load_seen_jobs("google")  # so its page is not opened again next run

@@ -25,7 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from core import config
 from core.notifier import send_run_summary
 from core.runner import collect_jobs
-from core.details import add_job_details
+from core.details import add_job_details, needs_too_many_years
 from core.state import is_seen_elsewhere, job_key, load_seen_jobs, mark_jobs_seen, passes_title_filters, posted_date
 
 
@@ -81,6 +81,13 @@ async def main() -> None:
                     continue
                 if runtime_config.definition.reads_job_pages:
                     await add_job_details(browser, matches)
+                    too_many = [job for job in matches if needs_too_many_years(job)]
+                    matches = [job for job in matches if job not in too_many]
+                    print(f"[send-recent] Skipped {len(too_many)} job(s) that need too many years of experience")
+                    if args.unseen:
+                        mark_jobs_seen(runtime_config, too_many)
+                    if not matches:
+                        continue
                 on_delivered = (lambda name, sent, rc=runtime_config: mark_jobs_seen(rc, sent)) if args.unseen else None
                 delivered = await send_run_summary([(runtime_config.display_name, matches)], on_delivered)
                 print(f"[send-recent] Delivered {delivered}/{len(matches)}")

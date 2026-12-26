@@ -17,7 +17,7 @@ from playwright.async_api import async_playwright
 from core import config
 from core import workday_schedule
 from companies.platforms.workday import GATE
-from core.details import add_job_details
+from core.details import add_job_details, needs_too_many_years
 from core.digest import queue_issue, queue_jobs, send_digest_if_due
 from core.health import BROKEN, load_health, record_result, save_health
 from core.notifier import verify_bot
@@ -170,11 +170,15 @@ async def _queue_new_jobs(browser, slug: str, jobs: list[dict]) -> None:
             await add_job_details(browser, jobs)
         except Exception as exc:
             print(f"[details] Skipped job details: {exc}")
+    wanted = [job for job in jobs if not needs_too_many_years(job)]
+    for job in jobs:
+        if job not in wanted:
+            print(f"[{slug}] Skipped, needs {job['years']}: {job['title']}")
     # Queue first, then mark seen: a run that dies in between re-finds the job
     # next run, and queue_jobs ignores a job that is already queued.
-    queue_jobs(runtime_config.display_name, slug, jobs)
+    queue_jobs(runtime_config.display_name, slug, wanted)
     mark_jobs_seen(runtime_config, jobs)
-    print(f"[{slug}] Added {len(jobs)} job(s) to the digest queue")
+    print(f"[{slug}] Added {len(wanted)} job(s) to the digest queue")
 
 
 async def _scrape_company(browser, slug: str, read_in_full: bool) -> tuple[bool, str]:
