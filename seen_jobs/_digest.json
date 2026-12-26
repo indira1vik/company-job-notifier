@@ -1,5 +1,11 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Dec 25 05:01 PM",
+      "company": "Apple",
+      "message": "Broken for 3 consecutive runs. Last error: Only part of the list was read. Error on page 27: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&page=27\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36\n    - accept: */*\n    - accept-encoding: gzip,deflate,br\n    - cookie: cs-id=978b7527-ef41-492d-88c1-62f12f2790a6; AWSALBAPP-1=_remove_; AWSALBAPP-2=_remove_; AWSALBAPP-3=_remove_; AWSALBAPP-0=AAAAAAAAAAD0hSYSLuzvdyw1ACA7yTLEQ/k+ViKt4H5F+KWscdFeeCmF0MOaZtq7pex/Yu5PwLG4HogoQmu+k7O7Vi6I7B+29cGTW9o0zxm6s/ZeNMJ9pRNCRXOSFwlpfWw94javM7CWNKM=\n"
+    }
+  ],
   "jobs": [],
   "last_sent": "2026-12-25T15"
 }
