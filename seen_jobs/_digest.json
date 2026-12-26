@@ -6,6 +6,23 @@
       "message": "Recovered \u2705"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Visa",
+      "job": {
+        "job_id": "REF089194W",
+        "key": "REF089194W",
+        "location": "US - Austin, TX",
+        "posted": "2026-12-26",
+        "salary": "$196K\u2013$314K",
+        "source_posted": "Posted 30+ Days Ago",
+        "title": "Chief Software Engineer, Database Architecture",
+        "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Chief-SW-Engineer_REF089194W",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "visa"
+    }
+  ],
   "last_sent": "2026-12-26T09"
 }
