@@ -24616,13 +24616,6 @@
       "job_id": "10625212",
       "url": "https://www.amazon.jobs/en/jobs/10625212/sr-avionics-hardware-test-engineer-amazon-leo"
     },
-    "10623826": {
-      "first_seen": 1797843840.313188,
-      "posted": "2026-12-21",
-      "title": "Business Developer III, Business Strategy",
-      "job_id": "10623826",
-      "url": "https://www.amazon.jobs/en/jobs/10623826/business-developer-iii-business-strategy"
-    },
     "10620421": {
       "first_seen": 1797843840.3131888,
       "posted": "2026-12-21",
@@ -73489,6 +73482,41 @@
       "title": "Brand Program Specialist, Brand Engagement & Experiences, Brand Engagement & Experiences",
       "job_id": "10634822",
       "url": "https://www.amazon.jobs/en/jobs/10634822/brand-program-specialist-brand-engagement-experiences-brand-engagement-experiences"
+    },
+    "10500481": {
+      "first_seen": 1798326109.1987062,
+      "posted": "2026-12-26",
+      "title": "Software Development Engineer II, Amazon WorkSpaces Applications",
+      "job_id": "10500481",
+      "url": "https://www.amazon.jobs/en/jobs/10500481/software-development-engineer-ii-amazon-workspaces-applications"
+    },
+    "10497769": {
+      "first_seen": 1798326109.1987104,
+      "posted": "2026-12-26",
+      "title": "Sr. Software Dev Engineer, Healthcare AI",
+      "job_id": "10497769",
+      "url": "https://www.amazon.jobs/en/jobs/10497769/sr-software-dev-engineer-healthcare-ai"
+    },
+    "10475859": {
+      "first_seen": 1798326109.1987126,
+      "posted": "2026-12-26",
+      "title": "Software Dev Engineer II, AWS Healthcare AI",
+      "job_id": "10475859",
+      "url": "https://www.amazon.jobs/en/jobs/10475859/software-dev-engineer-ii-aws-healthcare-ai"
+    },
+    "10617297": {
+      "first_seen": 1798326122.2780612,
+      "posted": "2026-12-26",
+      "title": "Software Development Engineer II, DC Capacity Delivery Tech",
+      "job_id": "10617297",
+      "url": "https://www.amazon.jobs/en/jobs/10617297/software-development-engineer-ii-dc-capacity-delivery-tech"
+    },
+    "10618485": {
+      "first_seen": 1798326122.278064,
+      "posted": "2026-12-26",
+      "title": "Software Development Engineer III, Amazon Agentic WorkSpaces",
+      "job_id": "10618485",
+      "url": "https://www.amazon.jobs/en/jobs/10618485/software-development-engineer-iii-amazon-agentic-workspaces"
     }
   }
 }
