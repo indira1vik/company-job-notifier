@@ -18,12 +18,14 @@
     "status": "broken"
   },
   "hp": {
-    "consecutive_failures": 2,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    "broken_since": "2026-12-26T15:08:37+00:00",
+    "consecutive_failures": 3,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
+    "status": "broken"
   },
   "ibm": {
-    "consecutive_failures": 1,
-    "last_error": "Only part of the list was read. Error on page 2: APIRequestContext.post: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 POST https://www-api.ibm.com/search/api/v2\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36\n    - "
+    "consecutive_failures": 2,
+    "last_error": "Only part of the list was read. Error on page 6: APIRequestContext.post: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 POST https://www-api.ibm.com/search/api/v2\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36\n    - "
   },
   "intel": {
     "broken_since": "2026-12-22T02:07:47+00:00",
@@ -32,8 +34,10 @@
     "status": "broken"
   },
   "invesco": {
-    "consecutive_failures": 2,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    "broken_since": "2026-12-26T15:08:36+00:00",
+    "consecutive_failures": 3,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
+    "status": "broken"
   },
   "jpmc": {
     "broken_since": "2026-12-24T05:06:54+00:00",
@@ -70,5 +74,9 @@
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
+  },
+  "yahoo": {
+    "consecutive_failures": 1,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   }
 }
