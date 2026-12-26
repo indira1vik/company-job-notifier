@@ -5,6 +5,10 @@
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
   },
+  "affirm": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
   "amd": {
     "broken_since": "2026-12-20T22:08:01+00:00",
     "consecutive_failures": 3,
@@ -12,14 +16,46 @@
     "status": "broken"
   },
   "apple": {
-    "consecutive_failures": 1,
-    "last_error": "Only part of the list was read. Error on page 135: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&page=135\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chr"
+    "consecutive_failures": 2,
+    "last_error": "Only part of the list was read. Error on page 169: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&page=169\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chr"
   },
   "cisco": {
     "broken_since": "2026-12-22T18:07:05+00:00",
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
+  },
+  "cloudflare": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "databricks": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "dropbox": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "fanatics": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "gitlab": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "godaddy": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "grafana": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "hudl": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
   },
   "intel": {
     "broken_since": "2026-12-22T02:07:47+00:00",
@@ -33,6 +69,10 @@
     "last_error": "Error on page 1: Oracle API request failed with status 302",
     "status": "broken"
   },
+  "mozilla": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
   "nvidia": {
     "broken_since": "2026-12-25T21:06:33+00:00",
     "consecutive_failures": 3,
@@ -44,6 +84,14 @@
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Workday refused the request (status 429)",
     "status": "broken"
+  },
+  "pinterest": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "reddit": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
   },
   "samsung": {
     "broken_since": "2026-12-23T07:01:46+00:00",
@@ -57,10 +105,26 @@
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
   },
+  "stripe": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "tailscale": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "twilio": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
   "visa": {
     "broken_since": "2026-12-23T03:06:52+00:00",
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
+  },
+  "zscaler": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
   }
 }
