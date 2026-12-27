@@ -1,38 +1,5 @@
 {
   "issues": [],
-  "jobs": [
-    {
-      "company": "Amazon",
-      "job": {
-        "job_id": "10617297",
-        "key": "10617297",
-        "location": "Seattle, Washington",
-        "posted": "2026-12-26",
-        "salary": "",
-        "source_posted": "November 30, 2026",
-        "title": "Software Development Engineer II, DC Capacity Delivery Tech",
-        "url": "https://www.amazon.jobs/en/jobs/10617297/software-development-engineer-ii-dc-capacity-delivery-tech",
-        "work_type": "",
-        "years": "3+ yrs"
-      },
-      "slug": "amazon"
-    },
-    {
-      "company": "Amazon",
-      "job": {
-        "job_id": "10618485",
-        "key": "10618485",
-        "location": "Seattle, Washington",
-        "posted": "2026-12-26",
-        "salary": "",
-        "source_posted": "December 2, 2026",
-        "title": "Software Development Engineer III, Amazon Agentic WorkSpaces",
-        "url": "https://www.amazon.jobs/en/jobs/10618485/software-development-engineer-iii-amazon-agentic-workspaces",
-        "work_type": "",
-        "years": "5+ yrs"
-      },
-      "slug": "amazon"
-    }
-  ],
-  "last_sent": "2026-12-26T15"
+  "jobs": [],
+  "last_sent": "2026-12-26T18"
 }
