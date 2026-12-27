@@ -1,40 +1,5 @@
 {
   "issues": [],
-  "jobs": [
-    {
-      "company": "Microsoft",
-      "job": {
-        "job_id": "200067055",
-        "key": "1970393557072549",
-        "location": "Redmond, Washington",
-        "posted": "2026-12-27",
-        "salary": "$102K\u2013$219K",
-        "source_posted": "2026-12-27",
-        "team": "Software Engineering",
-        "title": "Software Engineer II - XBOX",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557072549",
-        "work_type": "Onsite",
-        "years": "2+ yrs"
-      },
-      "slug": "microsoft"
-    },
-    {
-      "company": "Microsoft",
-      "job": {
-        "job_id": "200059154",
-        "key": "1970393557021741",
-        "location": "Redmond, Washington",
-        "posted": "2026-12-27",
-        "salary": "$102K\u2013$219K",
-        "source_posted": "2026-12-27",
-        "team": "Software Engineering",
-        "title": "Software Engineer II, Minecraft",
-        "url": "https://apply.careers.microsoft.com/careers/job/1970393557021741",
-        "work_type": "Onsite",
-        "years": "2+ yrs"
-      },
-      "slug": "microsoft"
-    }
-  ],
-  "last_sent": "2026-12-26T18"
+  "jobs": [],
+  "last_sent": "2026-12-26T21"
 }
