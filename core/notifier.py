@@ -119,6 +119,8 @@ def _summary_entry(job: dict) -> str:
     title = _escape_md(job.get("title", "Unknown Position"))
     url = job.get("url", "")
     lines = [f"• [{title}]({_escape_url(url)})" if url else f"• {title}"]
+    if job.get("company"):  # from a list of many companies
+        lines[0] += f" · *{_escape_md(job['company'])}*"
     rows = [
         [("📍", job.get("location", "")), ("🗓", _format_posted(job.get("source_posted", "")))],
         [("💰", job.get("salary", "")), ("🧑‍💻", job.get("years", "")), ("🏠", job.get("work_type", ""))],

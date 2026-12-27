@@ -268,3 +268,11 @@ def test_jobs_needing_too_many_years_are_saved_without_alerts(fake_run, monkeypa
     sent = fake_run({"google": [job("0"), job("five"), job("two"), job("unknown")]})
     assert sent == {"Google": ["Software Engineer two", "Software Engineer unknown"]}
     assert "five" in load_seen_jobs("google")  # so its page is not opened again next run
+
+
+def test_a_job_on_both_the_simplify_list_and_its_own_site_is_sent_once(fake_run):
+    fake_run({"nvidia": [job("JR0")], "simplify": [job("a")]})
+    sent = fake_run({"simplify": [job("a"), job("JR1"), job("b")]})
+    assert sent == {"Simplify new-grad list": ["Software Engineer JR1", "Software Engineer b"]}
+    assert fake_run({"nvidia": [job("JR0"), job("JR1"), job("JR2")]}) == {"NVIDIA": ["Software Engineer JR2"]}
+    assert fake_run({"simplify": [job("a"), job("JR1"), job("b"), job("JR2")]}) == {}

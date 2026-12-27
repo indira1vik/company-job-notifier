@@ -3,13 +3,14 @@
 Got bored checking careers page for major tech companies so I vibe coded a Job Notifier (Scrapes every hour).
 
 
-A fully automated job-board monitor that scrapes career pages across 101 tech and finance companies, deduplicates listings against a persisted state store, and sends Telegram digests (9 AM, 3 PM, 6 PM and 9 PM) with every new opening. Runs on GitHub Actions, triggered every hour.
+A fully automated job-board monitor that scrapes career pages across 101 tech and finance companies and Simplify's new-grad job list, deduplicates listings against a persisted state store, and sends Telegram digests (9 AM, 3 PM, 6 PM and 9 PM) with every new opening. Runs on GitHub Actions, triggered every hour.
 
 > **Operations guide:** current status, every company's configuration, filters, triggers and runbooks are in [docs/OPERATIONS.md](docs/OPERATIONS.md).
 
 ## Features
 
 - **101 companies out of the box** — see the [list with links](#companies)
+- **Simplify's new-grad list** — entry-level jobs from hundreds of other companies, read from [their public GitHub list](https://github.com/SimplifyJobs/New-Grad-Positions); companies the bot already reads are left out, except the ones Workday often blocks
 - **Headless browser scraping** — Playwright + Chromium handles JS-heavy career pages and interactive pagination without brittle DOM hacks
 - **Full-list comparison** — every run reads each company's complete US listing, one company at a time, and compares it with `seen_jobs/<slug>.json`, so a new job is found wherever the site puts it; new jobs are marked seen when queued and leave the digest queue only once delivered, so nothing repeats or is lost
 - **Telegram digests** — new jobs are queued (`seen_jobs/_digest.json`) and sent at each of `DIGEST_HOURS` (9 AM, 3 PM, 6 PM, 9 PM), grouped by company, with the title linked to the posting plus location, post date, pay range, years of experience, remote/hybrid/onsite, team and job ID when the posting lists them (`core/details.py`; long runs are split into numbered parts)
@@ -128,6 +129,8 @@ Click a company to open the job search the bot reads. Your title rules (`core/fi
 | 100 | [Yahoo](https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers?Location_Country=bc33aa3152ec42d4995f4791a106ed09) | US jobs |
 | 101 | [Zscaler](https://job-boards.greenhouse.io/zscaler) | None (the bot keeps US jobs) |
 
+Plus [Simplify's new-grad list](https://github.com/SimplifyJobs/New-Grad-Positions) (`companies/simplify.py`).
+
 To change a search, set the filters on the company's site and update its file in `companies/`.
 Technical details for each company are in [docs/OPERATIONS.md](docs/OPERATIONS.md#companies-101).
 
@@ -208,7 +211,7 @@ python tools/check_bot.py
 | `PAGE_LOAD_TIMEOUT` | No | `30000` | Playwright page load timeout (ms) |
 | `JOB_CARD_TIMEOUT` | No | `8000` | Selector wait timeout (ms) |
 | `MAX_SEEN_JOBS` | No | `7500` | Saved jobs per company; above it, the oldest ones no longer listed are dropped |
-| `COMPANIES` | No | `apple` | Comma-separated slugs (the workflows pass all 101) |
+| `COMPANIES` | No | `apple` | Comma-separated slugs (the workflows pass all 101 and `simplify`) |
 | `ALERT_TIMEZONE` | No | `America/Phoenix` | Time zone for the digest hour |
 | `DIGEST_HOURS` | No | `9,15,18,21` | Hours (0–23, comma-separated) after which a digest is sent |
 | `HEALTH_FAILURE_THRESHOLD` | No | `3` | Consecutive failures before a company is listed as broken in the digest |

@@ -8,6 +8,7 @@ Anything that cannot be read is left out of the message; it never blocks an aler
 import asyncio
 import re
 import time
+from urllib.parse import urlsplit
 
 from core import filters
 
@@ -18,6 +19,8 @@ MAX_JOBS_PER_RUN = 40
 # Some sites show only their menu at first. Shorter text than this is read again, once a second.
 LOADED_TEXT_LENGTH = 3000
 MAX_TEXT_READS = 7
+# These sites do not allow bots. Their jobs can still come from Simplify's list, without details.
+NO_BOTS_SITES = ("tesla.com", "fidelity.com", "walmart.com", "linkedin.com", "carvana.com")
 
 _AMOUNT = r"(\d{2,3}(?:,\d{3})+|\d{2,3}(?:\.\d+)?\s?[kK])(?:\.\d{2})?"
 _SALARY_RE = re.compile(rf"\$\s?{_AMOUNT}\s*(?:USD\s*)?(?:-|–|—|to)\s*(?:USD\s*)?\$?\s?{_AMOUNT}")
@@ -211,7 +214,8 @@ async def add_job_details(browser, jobs: list[dict]) -> None:
                 print("[details] Time budget used up; remaining jobs are sent without details")
                 break
             url = job.get("url")
-            if not url:
+            host = urlsplit(url or "").hostname or ""
+            if not host or any(host == site or host.endswith("." + site) for site in NO_BOTS_SITES):
                 continue
             try:
                 text = await asyncio.wait_for(_page_text(context, url), PAGE_TIMEOUT_MS / 1000 + 15)

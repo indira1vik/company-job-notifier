@@ -100,6 +100,7 @@ from companies.carvana import COMPANY as CARVANA
 from companies.nextiva import COMPANY as NEXTIVA
 from companies.onsemi import COMPANY as ONSEMI
 from companies.smartrent import COMPANY as SMARTRENT
+from companies.simplify import COMPANY as SIMPLIFY
 
 COMPANIES: dict[str, CompanyDefinition] = {
     AMAZON.slug: AMAZON,
@@ -203,6 +204,8 @@ COMPANIES: dict[str, CompanyDefinition] = {
     NEXTIVA.slug: NEXTIVA,
     ONSEMI.slug: ONSEMI,
     SMARTRENT.slug: SMARTRENT,
+    # After the companies themselves, so a job is saved from its own site first.
+    SIMPLIFY.slug: SIMPLIFY,
 }
 
 

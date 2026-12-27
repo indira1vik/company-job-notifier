@@ -169,4 +169,6 @@ def workday_company(
         page_concurrency=1 if limited else 4,
         newest_first=newest_first,
         limited_requests=limited,
+        # Simplify's list fills in for these companies, under the same job IDs.
+        shares_jobs_with=("simplify",) if limited else (),
     )

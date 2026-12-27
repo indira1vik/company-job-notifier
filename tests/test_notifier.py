@@ -21,3 +21,8 @@ def test_large_run_is_split_and_only_delivered_parts_are_marked(monkeypatch):
     assert all(len(text) <= 4096 for text in calls)
     assert "(1/" in calls[0].replace("\\", "")
     assert delivered == len(marked) < len(jobs)
+
+
+def test_a_job_from_a_list_shows_its_company():
+    job = {"title": "Junior AI Engineer", "url": "https://x/1", "company": "OpenBots, Inc."}
+    assert notifier._summary_entry(job) == "• [Junior AI Engineer](https://x/1) · *OpenBots, Inc\\.*"

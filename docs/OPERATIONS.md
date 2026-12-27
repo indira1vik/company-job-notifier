@@ -254,8 +254,15 @@ Every run reads each company's full listing; the page limits in each company fil
 | `nextiva` | Nextiva | Greenhouse API | all | US kept locally (Scottsdale, Phoenix and Dallas recognised by name) |
 | `onsemi` | onsemi | Oracle HCM REST API | all | US, posted in the last 7 days |
 | `smartrent` | SmartRent | Greenhouse API | all | US kept locally |
+| `simplify` | Simplify new-grad list | `listings.json` in the GitHub repo SimplifyJobs/New-Grad-Positions | 1 | Open US jobs of many companies; see below |
 
-**Not possible:** Tesla (403 Access Denied to automation), Fidelity (bot check), Walmart (robots.txt disallows its job search), LinkedIn (terms do not allow bots).
+**Simplify's list** (not counted in the 101). Messages show each job's company after its title.
+- Companies the bot reads itself are left out (matched by name; other spellings are in `OTHER_NAMES`).
+- The Workday companies that often refuse the bot (`RARELY_READ`) are kept, under their own job IDs. They and `simplify`
+  check each other's saved IDs (`shares_jobs_with`), so a job is sent once.
+- Job pages of sites that do not allow bots (`NO_BOTS_SITES` in `core/details.py`, e.g. Tesla) are not opened; those jobs have no pay or years.
+
+**Not possible to read directly** (their new-grad jobs can still come from Simplify's list): Tesla (403 Access Denied to automation), Fidelity (bot check), Walmart (robots.txt disallows its job search), LinkedIn (terms do not allow bots).
 
 **Known behaviour:**
 - Workday's wd1/wd5 data centers have maintenance windows (seen Saturday around 06:00 UTC).
@@ -292,7 +299,7 @@ Turns are saved in `seen_jobs/_workday.json`. wd12 (Capital One, Salesforce) has
 | Variable | Default | Meaning |
 |---|---|---|
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | — | Telegram destination (required) |
-| `COMPANIES` | `apple` locally; all 101 in the workflows | Comma-separated slugs to scrape |
+| `COMPANIES` | `apple` locally; all 101 and `simplify` in the workflows | Comma-separated slugs to scrape |
 | `ALERT_TIMEZONE` | `America/Phoenix` | Time zone for the digest hour and dates |
 | `DIGEST_HOURS` | `9,15,18,21` | Hours (0–23) after which a digest is sent |
 | `MAX_SEEN_JOBS` | `7500` | Saved jobs per company. Above it, the oldest jobs no longer listed are dropped after a complete read; listed jobs are never dropped (JPMorgan alone lists about 4,700) |

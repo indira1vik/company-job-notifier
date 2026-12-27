@@ -114,3 +114,23 @@ def test_a_page_that_loads_slowly_is_waited_for(monkeypatch, texts, expected):
 
     monkeypatch.setattr(details.asyncio, "sleep", no_wait)
     assert asyncio.run(details._page_text(Context(), "https://x")) == expected
+
+
+def test_pages_of_sites_that_refuse_bots_are_not_opened(monkeypatch):
+    opened = []
+
+    async def record(context, url):
+        opened.append(url)
+        return "2+ years of experience"
+
+    class Browser:
+        async def new_context(self, **kwargs):
+            return self
+
+        async def close(self):
+            pass
+
+    monkeypatch.setattr(details, "_page_text", record)
+    urls = ["https://www.tesla.com/careers/1", "https://jobs.fidelity.com/2", "https://notesla.com/3"]
+    asyncio.run(details.add_job_details(Browser(), [{"url": url} for url in urls]))
+    assert opened == ["https://notesla.com/3"]
