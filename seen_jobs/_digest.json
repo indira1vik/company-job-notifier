@@ -1,44 +1,5 @@
 {
-  "issues": [
-    {
-      "at": "Dec 27 06:02 AM",
-      "company": "Cisco",
-      "message": "Recovered \u2705"
-    }
-  ],
-  "jobs": [
-    {
-      "company": "Simplify new-grad list",
-      "job": {
-        "company": "ENGIE",
-        "key": "1b762872-ce53-47b9-a032-b549472eabfa",
-        "location": "Iowa City, IA",
-        "posted": "2026-12-27",
-        "salary": "$59K\u2013$90K",
-        "source_posted": "2026-12-26",
-        "title": "Data Analyst 1",
-        "url": "https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors",
-        "work_type": "Hybrid",
-        "years": ""
-      },
-      "slug": "simplify"
-    },
-    {
-      "company": "Simplify new-grad list",
-      "job": {
-        "company": "Lockheed Martin",
-        "key": "fc11b1ba-e30d-40df-98fc-5e93802147b0",
-        "location": "Sunnyvale, CA",
-        "posted": "2026-12-27",
-        "salary": "$58K\u2013$156K",
-        "source_posted": "2026-12-27",
-        "title": "Software Engineer Early Career - Space",
-        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477505006",
-        "work_type": "Hybrid",
-        "years": ""
-      },
-      "slug": "simplify"
-    }
-  ],
-  "last_sent": "2026-12-26T21"
+  "issues": [],
+  "jobs": [],
+  "last_sent": "2026-12-27T09"
 }
