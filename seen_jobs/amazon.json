@@ -1768,13 +1768,6 @@
       "job_id": "10633494",
       "url": "https://www.amazon.jobs/en/jobs/10633494/software-development-engineer-global-connectivity-infrastructure-development-devlabs"
     },
-    "10627529": {
-      "first_seen": 0,
-      "posted": "December 14, 2026",
-      "title": "Software Development Engineer, Ads AI Core Infra",
-      "job_id": "10627529",
-      "url": "https://www.amazon.jobs/en/jobs/10627529/software-development-engineer-ads-ai-core-infra"
-    },
     "10626365": {
       "first_seen": 0,
       "posted": "December 14, 2026",
@@ -73489,6 +73482,13 @@
       "title": "Software Development Engineer II, EC2 Edge Core-Services",
       "job_id": "10421471",
       "url": "https://www.amazon.jobs/en/jobs/10421471/software-development-engineer-ii-ec2-edge-core-services"
+    },
+    "10637653": {
+      "first_seen": 1798390935.4330113,
+      "posted": "2026-12-27",
+      "title": "Senior Corporate Counsel, AWS Legal",
+      "job_id": "10637653",
+      "url": "https://www.amazon.jobs/en/jobs/10637653/senior-corporate-counsel-aws-legal"
     }
   }
 }
