@@ -23,6 +23,10 @@
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
   },
+  "dell": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Oracle API request failed with status 503"
+  },
   "intel": {
     "broken_since": "2026-12-22T02:07:47+00:00",
     "consecutive_failures": 3,
@@ -40,6 +44,10 @@
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Workday refused the request (status 429)",
     "status": "broken"
+  },
+  "onsemi": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Oracle API request failed with status 503"
   },
   "samsung": {
     "broken_since": "2026-12-23T07:01:46+00:00",
