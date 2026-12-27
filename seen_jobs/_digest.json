@@ -1,21 +1,5 @@
 {
-  "issues": [
-    {
-      "at": "Dec 27 10:06 AM",
-      "company": "JPMorgan Chase",
-      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 302"
-    },
-    {
-      "at": "Dec 27 01:07 PM",
-      "company": "Red Hat",
-      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
-    },
-    {
-      "at": "Dec 27 01:07 PM",
-      "company": "Palo Alto Networks",
-      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
-    }
-  ],
+  "issues": [],
   "jobs": [],
-  "last_sent": "2026-12-27T09"
+  "last_sent": "2026-12-27T15"
 }
