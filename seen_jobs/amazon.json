@@ -5618,13 +5618,6 @@
       "job_id": "10598904",
       "url": "https://www.amazon.jobs/en/jobs/10598904/software-dev-engineer-amazon-leo-customer-terminal-software"
     },
-    "10598902": {
-      "first_seen": 0,
-      "posted": "November 6, 2026",
-      "title": "Sr. Software Dev Engineer, Amazon Leo Customer Terminal Software",
-      "job_id": "10598902",
-      "url": "https://www.amazon.jobs/en/jobs/10598902/sr-software-dev-engineer-amazon-leo-customer-terminal-software"
-    },
     "10630109": {
       "first_seen": 0,
       "posted": "December 15, 2026",
@@ -53785,13 +53778,6 @@
       "job_id": "10569412",
       "url": "https://www.amazon.jobs/en/jobs/10569412/senior-financial-analyst-amazon-delivery-fp-a"
     },
-    "10496994": {
-      "first_seen": 1797843840.3166234,
-      "posted": "2026-12-21",
-      "title": "Sr. Program Manager, Talent Acquisition Learning",
-      "job_id": "10496994",
-      "url": "https://www.amazon.jobs/en/jobs/10496994/sr-program-manager-talent-acquisition-learning"
-    },
     "10496276": {
       "first_seen": 1797843840.3166242,
       "posted": "2026-12-21",
@@ -70235,13 +70221,6 @@
       "job_id": "10635309",
       "url": "https://www.amazon.jobs/en/jobs/10635309/principal-compliance-reliability-and-quality-engineer-bess"
     },
-    "10635341": {
-      "first_seen": 1797955330.3748991,
-      "posted": "2026-12-22",
-      "title": "Software Dev Engineer, Key Management Service",
-      "job_id": "10635341",
-      "url": "https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service"
-    },
     "10632559": {
       "first_seen": 1797955330.3749013,
       "posted": "2026-12-22",
@@ -70815,13 +70794,6 @@
       "title": "Finance Manager, FP&A, Prime Video Finance",
       "job_id": "10636193",
       "url": "https://www.amazon.jobs/en/jobs/10636193/finance-manager-fp-a-prime-video-finance"
-    },
-    "10636192": {
-      "first_seen": 1797980512.4956996,
-      "posted": "2026-12-22",
-      "title": "Finance Manager, CPL Tech, Prime Video Finance",
-      "job_id": "10636192",
-      "url": "https://www.amazon.jobs/en/jobs/10636192/finance-manager-cpl-tech-prime-video-finance"
     },
     "10634060": {
       "first_seen": 1797980512.4957006,
@@ -73426,6 +73398,20 @@
       "title": "Senior Manager, Software Development, Amazon Leo",
       "job_id": "10637720",
       "url": "https://www.amazon.jobs/en/jobs/10637720/senior-manager-software-development-amazon-leo"
+    },
+    "10637757": {
+      "first_seen": 1798452120.975616,
+      "posted": "2026-12-28",
+      "title": "Senior Customer Success Specialist, Amazon Connect",
+      "job_id": "10637757",
+      "url": "https://www.amazon.jobs/en/jobs/10637757/senior-customer-success-specialist-amazon-connect"
+    },
+    "10637761": {
+      "first_seen": 1798452120.97562,
+      "posted": "2026-12-28",
+      "title": "Senior Program Manager, NA Launch and Expansion",
+      "job_id": "10637761",
+      "url": "https://www.amazon.jobs/en/jobs/10637761/senior-program-manager-na-launch-and-expansion"
     }
   }
 }
