@@ -1,5 +1,28 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 27 05:08 PM",
+      "company": "Workday",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Toyota Automated Logistics",
+        "key": "64ac7dd6-2579-4c8b-a5dc-991753a57fca",
+        "location": "Noblesville, IN",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "2026-12-27",
+        "title": "Software Developer",
+        "url": "https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500",
+        "work_type": "",
+        "years": "0\u20132 yrs"
+      },
+      "slug": "simplify"
+    }
+  ],
   "last_sent": "2026-12-27T15"
 }
