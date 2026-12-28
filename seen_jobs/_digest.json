@@ -1,16 +1,5 @@
 {
-  "issues": [
-    {
-      "at": "Dec 28 06:06 AM",
-      "company": "Invesco",
-      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
-    },
-    {
-      "at": "Dec 28 08:06 AM",
-      "company": "Cisco",
-      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
-    }
-  ],
+  "issues": [],
   "jobs": [],
-  "last_sent": "2026-12-27T21"
+  "last_sent": "2026-12-28T09"
 }

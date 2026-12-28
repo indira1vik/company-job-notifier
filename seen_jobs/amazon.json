@@ -19877,13 +19877,6 @@
       "job_id": "10627154",
       "url": "https://www.amazon.jobs/en/jobs/10627154/associate-engagement-manager-intern-aws-professional-services"
     },
-    "10626560": {
-      "first_seen": 1797843840.3125923,
-      "posted": "2026-12-21",
-      "title": "Sr. Solutions Architect, HCLS - Life Sciences",
-      "job_id": "10626560",
-      "url": "https://www.amazon.jobs/en/jobs/10626560/sr-solutions-architect-hcls-life-sciences"
-    },
     "10631585": {
       "first_seen": 1797843840.3125932,
       "posted": "2026-12-21",
@@ -37173,13 +37166,6 @@
       "title": "Category Manager for Security Services, Security Services and Technology",
       "job_id": "10611303",
       "url": "https://www.amazon.jobs/en/jobs/10611303/category-manager-for-security-services-security-services-and-technology"
-    },
-    "10598236": {
-      "first_seen": 1797843840.3145893,
-      "posted": "2026-12-21",
-      "title": "Infrastructure Technical Program Manager, Global Connectivity Infrastructure Development",
-      "job_id": "10598236",
-      "url": "https://www.amazon.jobs/en/jobs/10598236/infrastructure-technical-program-manager-global-connectivity-infrastructure-development"
     },
     "10611114": {
       "first_seen": 1797843840.3145902,
@@ -62983,13 +62969,6 @@
       "job_id": "3157645",
       "url": "https://www.amazon.jobs/en/jobs/3157645/engineering-operations-technician-dcc-communities"
     },
-    "3155610": {
-      "first_seen": 1797843840.317766,
-      "posted": "2026-12-21",
-      "title": "Data Center Engineering Operations Technician, DCC Communities",
-      "job_id": "3155610",
-      "url": "https://www.amazon.jobs/en/jobs/3155610/data-center-engineering-operations-technician-dcc-communities"
-    },
     "3153582": {
       "first_seen": 1797843840.3177667,
       "posted": "2026-12-21",
@@ -72720,13 +72699,6 @@
       "job_id": "10637161",
       "url": "https://www.amazon.jobs/en/jobs/10637161/global-account-manager-healthcare-and-life-sciences"
     },
-    "10637195": {
-      "first_seen": 1798095729.3722763,
-      "posted": "2026-12-24",
-      "title": "Data Center Manager",
-      "job_id": "10637195",
-      "url": "https://www.amazon.jobs/en/jobs/10637195/data-center-manager"
-    },
     "10637205": {
       "first_seen": 1798095729.3722804,
       "posted": "2026-12-24",
@@ -73405,6 +73377,34 @@
       "title": "Engineering Operations Technician, AWS DC Ops",
       "job_id": "10637803",
       "url": "https://www.amazon.jobs/en/jobs/10637803/engineering-operations-technician-aws-dc-ops"
+    },
+    "10637820": {
+      "first_seen": 1798473730.7985365,
+      "posted": "2026-12-28",
+      "title": "Controls Engineer",
+      "job_id": "10637820",
+      "url": "https://www.amazon.jobs/en/jobs/10637820/controls-engineer"
+    },
+    "10637831": {
+      "first_seen": 1798473730.7985387,
+      "posted": "2026-12-28",
+      "title": "Account Manager I, Hub Delivery",
+      "job_id": "10637831",
+      "url": "https://www.amazon.jobs/en/jobs/10637831/account-manager-i-hub-delivery"
+    },
+    "10637298": {
+      "first_seen": 1798473730.79854,
+      "posted": "2026-12-28",
+      "title": "Buying and Supplier Manager II, Robotics Supply Chain - Procurement",
+      "job_id": "10637298",
+      "url": "https://www.amazon.jobs/en/jobs/10637298/buying-and-supplier-manager-ii-robotics-supply-chain-procurement"
+    },
+    "10407315": {
+      "first_seen": 1798473730.7985413,
+      "posted": "2026-12-28",
+      "title": "Corporate Security Incident Response Specialist, Business Assurance Center, Amazon Corporate Security",
+      "job_id": "10407315",
+      "url": "https://www.amazon.jobs/en/jobs/10407315/corporate-security-incident-response-specialist-business-assurance-center-amazon-corporate-security"
     }
   }
 }
