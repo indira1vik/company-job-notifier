@@ -15530,13 +15530,6 @@
       "job_id": "10457219",
       "url": "https://www.amazon.jobs/en/jobs/10457219/sr-applied-scientist-amazon-music-search-science"
     },
-    "10469213": {
-      "first_seen": 0,
-      "posted": "July 8, 2026",
-      "title": "Data engineer, Decision Intelligence Technology",
-      "job_id": "10469213",
-      "url": "https://www.amazon.jobs/en/jobs/10469213/data-engineer-decision-intelligence-technology"
-    },
     "10458828": {
       "first_seen": 0,
       "posted": "June 25, 2026",
@@ -18280,13 +18273,6 @@
       "title": "Data Center Controls Engineer, Controls Team",
       "job_id": "10631411",
       "url": "https://www.amazon.jobs/en/jobs/10631411/data-center-controls-engineer-controls-team"
-    },
-    "10631259": {
-      "first_seen": 1797843840.3124158,
-      "posted": "2026-12-21",
-      "title": "Data Center Security Manager II",
-      "job_id": "10631259",
-      "url": "https://www.amazon.jobs/en/jobs/10631259/data-center-security-manager-ii"
     },
     "10633497": {
       "first_seen": 1797843840.3124166,
@@ -40666,13 +40652,6 @@
       "title": "Senior ProServe Cloud Architect, Strategic Accounts",
       "job_id": "10591090",
       "url": "https://www.amazon.jobs/en/jobs/10591090/senior-proserve-cloud-architect-strategic-accounts"
-    },
-    "10587955": {
-      "first_seen": 1797843840.3150337,
-      "posted": "2026-12-21",
-      "title": "Data Center Security Specialist, AMER East, AWS DC Security-VAR",
-      "job_id": "10587955",
-      "url": "https://www.amazon.jobs/en/jobs/10587955/data-center-security-specialist-amer-east-aws-dc-security-var"
     },
     "10620634": {
       "first_seen": 1797843840.3150344,
@@ -73412,6 +73391,20 @@
       "title": "Data Center Technician, ADC InfraOps DCO Tech",
       "job_id": "10637791",
       "url": "https://www.amazon.jobs/en/jobs/10637791/data-center-technician-adc-infraops-dco-tech"
+    },
+    "10637802": {
+      "first_seen": 1798470134.5314012,
+      "posted": "2026-12-28",
+      "title": "Clearable Engineering Operations Technician, AWS DC Ops",
+      "job_id": "10637802",
+      "url": "https://www.amazon.jobs/en/jobs/10637802/clearable-engineering-operations-technician-aws-dc-ops"
+    },
+    "10637803": {
+      "first_seen": 1798470134.5314062,
+      "posted": "2026-12-28",
+      "title": "Engineering Operations Technician, AWS DC Ops",
+      "job_id": "10637803",
+      "url": "https://www.amazon.jobs/en/jobs/10637803/engineering-operations-technician-aws-dc-ops"
     }
   }
 }
