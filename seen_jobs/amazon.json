@@ -11,13 +11,6 @@
       "job_id": "10633738",
       "url": "https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations"
     },
-    "10633825": {
-      "first_seen": 0,
-      "posted": "December 18, 2026",
-      "title": "Sr. Applied Scientist, Amazon Customer Service",
-      "job_id": "10633825",
-      "url": "https://www.amazon.jobs/en/jobs/10633825/sr-applied-scientist-amazon-customer-service"
-    },
     "10633694": {
       "first_seen": 0,
       "posted": "December 18, 2026",
@@ -2033,13 +2026,6 @@
       "title": "Software Development Engineer II, Last Mile - UTX",
       "job_id": "10628705",
       "url": "https://www.amazon.jobs/en/jobs/10628705/software-development-engineer-ii-last-mile-utx"
-    },
-    "10627022": {
-      "first_seen": 0,
-      "posted": "December 11, 2026",
-      "title": "Data Engineer",
-      "job_id": "10627022",
-      "url": "https://www.amazon.jobs/en/jobs/10627022/data-engineer"
     },
     "10623853": {
       "first_seen": 0,
@@ -18350,13 +18336,6 @@
       "title": "Supply Chain Mgr II - AMZ26312.1",
       "job_id": "10630302",
       "url": "https://www.amazon.jobs/en/jobs/10630302/supply-chain-mgr-ii-amz26312-1"
-    },
-    "10632429": {
-      "first_seen": 1797843840.312432,
-      "posted": "2026-12-21",
-      "title": "Sr Fiber Tech Bus Dev, Ground Infrastructure Services",
-      "job_id": "10632429",
-      "url": "https://www.amazon.jobs/en/jobs/10632429/sr-fiber-tech-bus-dev-ground-infrastructure-services"
     },
     "10632521": {
       "first_seen": 1797843840.312433,
@@ -45679,13 +45658,6 @@
       "job_id": "10563992",
       "url": "https://www.amazon.jobs/en/jobs/10563992/sr-procurement-manager-data-center-modularization-data-center-sourcing-and-procurement"
     },
-    "10564109": {
-      "first_seen": 1797843840.3156898,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician, ADC InfraOps DCO Tech",
-      "job_id": "10564109",
-      "url": "https://www.amazon.jobs/en/jobs/10564109/data-center-technician-adc-infraops-dco-tech"
-    },
     "10579615": {
       "first_seen": 1797843840.3156908,
       "posted": "2026-12-21",
@@ -47065,13 +47037,6 @@
       "job_id": "10554930",
       "url": "https://www.amazon.jobs/en/jobs/10554930/delivery-consultant-connect-and-lex-amazon-connect-center-of-delivery-excellence"
     },
-    "10556825": {
-      "first_seen": 1797843840.3158581,
-      "posted": "2026-12-21",
-      "title": "Analyst, Network Strategy and Performance, Network Strategy and Performance",
-      "job_id": "10556825",
-      "url": "https://www.amazon.jobs/en/jobs/10556825/analyst-network-strategy-and-performance-network-strategy-and-performance"
-    },
     "10570903": {
       "first_seen": 1797843840.3158588,
       "posted": "2026-12-21",
@@ -48345,13 +48310,6 @@
       "title": "Senior Product Manager - Pricing, Amazon Global Logistics",
       "job_id": "10556846",
       "url": "https://www.amazon.jobs/en/jobs/10556846/senior-product-manager-pricing-amazon-global-logistics"
-    },
-    "10600749": {
-      "first_seen": 1797843840.3160203,
-      "posted": "2026-12-21",
-      "title": "Calibration Logistics Associate,  Amazon Leo",
-      "job_id": "10600749",
-      "url": "https://www.amazon.jobs/en/jobs/10600749/calibration-logistics-associate-amazon-leo"
     },
     "10551528": {
       "first_seen": 1797843840.3160212,
@@ -69402,13 +69360,6 @@
       "job_id": "10633301",
       "url": "https://www.amazon.jobs/en/jobs/10633301/data-center-site-hr-partner-aws-hrp"
     },
-    "10624102": {
-      "first_seen": 1797897704.3903162,
-      "posted": "2026-12-22",
-      "title": "Senior Data Engineer, Amazon Leo ProdOps",
-      "job_id": "10624102",
-      "url": "https://www.amazon.jobs/en/jobs/10624102/senior-data-engineer-amazon-leo-prodops"
-    },
     "10634677": {
       "first_seen": 1797897707.4185116,
       "posted": "2026-12-22",
@@ -73273,13 +73224,6 @@
       "job_id": "10622864",
       "url": "https://www.amazon.jobs/en/jobs/10622864/software-development-engineer-ii-amazon-fulfillment-technologies-aft-workforce-optimization-workforce-optimization-aft-experience"
     },
-    "10638061": {
-      "first_seen": 1798484558.1735678,
-      "posted": "2026-12-28",
-      "title": "Business Intel Engineer II - AMZ27163.1",
-      "job_id": "10638061",
-      "url": "https://www.amazon.jobs/en/jobs/10638061/business-intel-engineer-ii-amz27163-1"
-    },
     "10637586": {
       "first_seen": 1798484558.1735718,
       "posted": "2026-12-28",
@@ -73377,6 +73321,48 @@
       "title": "Software Development Engineer II, Prime Air",
       "job_id": "10638100",
       "url": "https://www.amazon.jobs/en/jobs/10638100/software-development-engineer-ii-prime-air"
+    },
+    "10638182": {
+      "first_seen": 1798491726.397108,
+      "posted": "2026-12-28",
+      "title": "Infra Delivery Install Technician, Infrastructure Delivery",
+      "job_id": "10638182",
+      "url": "https://www.amazon.jobs/en/jobs/10638182/infra-delivery-install-technician-infrastructure-delivery"
+    },
+    "10638181": {
+      "first_seen": 1798491726.3971124,
+      "posted": "2026-12-28",
+      "title": "Sr. Cloud Technical Account Manager - Financial Services, ES - SI - Financial Services",
+      "job_id": "10638181",
+      "url": "https://www.amazon.jobs/en/jobs/10638181/sr-cloud-technical-account-manager-financial-services-es-si-financial-services"
+    },
+    "10638168": {
+      "first_seen": 1798491726.3971136,
+      "posted": "2026-12-28",
+      "title": "Reliability Engineer, Product Support Organization, Amazon Prime Air, Prime Air",
+      "job_id": "10638168",
+      "url": "https://www.amazon.jobs/en/jobs/10638168/reliability-engineer-product-support-organization-amazon-prime-air-prime-air"
+    },
+    "10634277": {
+      "first_seen": 1798491726.397115,
+      "posted": "2026-12-28",
+      "title": "Data Center Technician, DCC Communities",
+      "job_id": "10634277",
+      "url": "https://www.amazon.jobs/en/jobs/10634277/data-center-technician-dcc-communities"
+    },
+    "10638180": {
+      "first_seen": 1798491726.397116,
+      "posted": "2026-12-28",
+      "title": "Senior Construction Manager, Quick Commerce, Quick Commerce",
+      "job_id": "10638180",
+      "url": "https://www.amazon.jobs/en/jobs/10638180/senior-construction-manager-quick-commerce-quick-commerce"
+    },
+    "10637629": {
+      "first_seen": 1798491726.397117,
+      "posted": "2026-12-28",
+      "title": "Data Center Operations Site Manager, ADC InfraOps DCO, ADC InfraOps DCO",
+      "job_id": "10637629",
+      "url": "https://www.amazon.jobs/en/jobs/10637629/data-center-operations-site-manager-adc-infraops-dco-adc-infraops-dco"
     }
   }
 }

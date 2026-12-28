@@ -4,6 +4,11 @@
       "at": "Dec 28 12:06 PM",
       "company": "Voya Financial",
       "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 28 02:06 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -182,6 +187,55 @@
         "url": "https://jobs.ashbyhq.com/perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725/application?embed=true",
         "work_type": "",
         "years": ""
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139943",
+        "key": "274924220910",
+        "location": "Chicago, Illinois",
+        "posted": "2026-12-28",
+        "salary": "$106K\u2013$157K",
+        "source_posted": "2026-12-28",
+        "team": "Software Engineering",
+        "title": "Software Engineer",
+        "url": "https://paypal.eightfold.ai/careers/job/274924220910",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Fiery",
+        "key": "fb646042-7362-4176-8adb-17d15c288a2d",
+        "location": "Fremont, CA",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "2026-12-28",
+        "title": "Software Engineer",
+        "url": "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors",
+        "work_type": "",
+        "years": "0\u20131 yrs"
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Fiery",
+        "key": "28e7bf27-d47c-4132-b708-f015ed141d31",
+        "location": "Fremont, CA",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "2026-12-28",
+        "title": "Software Engineer - Color, RIP & Imaging",
+        "url": "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors",
+        "work_type": "Hybrid",
+        "years": "0\u20133 yrs"
       },
       "slug": "simplify"
     }
