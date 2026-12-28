@@ -70,6 +70,120 @@
         "years": "1+ yrs"
       },
       "slug": "verkada"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071054",
+        "key": "1970393557138088",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-28",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-28",
+        "team": "Software Engineering",
+        "title": "Software Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138088",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200072249",
+        "key": "1970393557159027",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-28",
+        "salary": "$85K\u2013$184K",
+        "source_posted": "2026-12-28",
+        "team": "Software Engineering",
+        "title": "Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "MetroStar",
+        "key": "16d15172-a33e-465c-8d23-095d0910da42",
+        "location": "Reston, VA",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Associate Software Engineer",
+        "url": "https://metrostar.com/job-post/?gh_jid=8228702003",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Leonardo DRS",
+        "key": "31d91250-a356-4fc3-ac3e-e09052e0d112",
+        "location": "Germantown, MD",
+        "posted": "2026-12-28",
+        "salary": "$76K\u2013$119K",
+        "source_posted": "2026-12-28",
+        "title": "Software Engineer 1/2 - Radar Software",
+        "url": "https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "MTSI",
+        "key": "9d9abf7d-5b13-4e95-b646-da3dcce296c3",
+        "location": "Annapolis Junction, MD",
+        "posted": "2026-12-28",
+        "salary": "$90K\u2013$125K",
+        "source_posted": "2026-12-28",
+        "title": "Software Engineer",
+        "url": "https://mtsi-va.eightfold.ai/careers/job/1133916401127",
+        "work_type": "Onsite",
+        "years": "4+ yrs preferred"
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Newtson Industries",
+        "key": "57629762-e063-4b1e-8112-76ba97377508",
+        "location": "SF",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Founding Software Engineer",
+        "url": "https://jobs.ashbyhq.com/newtson/831eded6-d4f6-4e18-ae3c-d98cc0ca28d6/application?embed=true",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Perplexity AI",
+        "key": "6239fc69-2809-4147-b669-18f77755d8b9",
+        "location": "Washington, DC; +1 more",
+        "posted": "2026-12-28",
+        "salary": "$220K\u2013$405K",
+        "source_posted": "2026-12-28",
+        "title": "Member of Technical Staff - Software Engineer, AI Policy and Strategic Initiatives",
+        "url": "https://jobs.ashbyhq.com/perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725/application?embed=true",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "simplify"
     }
   ],
   "last_sent": "2026-12-28T09"
