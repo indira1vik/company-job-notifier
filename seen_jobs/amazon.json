@@ -9538,13 +9538,6 @@
       "job_id": "10567572",
       "url": "https://www.amazon.jobs/en/jobs/10567572/sr-applied-scientist-aws-applied-ai-solutions"
     },
-    "10569344": {
-      "first_seen": 0,
-      "posted": "October 5, 2026",
-      "title": "Software Development Engineer, AWS Network Firewall",
-      "job_id": "10569344",
-      "url": "https://www.amazon.jobs/en/jobs/10569344/software-development-engineer-aws-network-firewall"
-    },
     "10568209": {
       "first_seen": 0,
       "posted": "October 2, 2026",
@@ -42536,13 +42529,6 @@
       "job_id": "10581005",
       "url": "https://www.amazon.jobs/en/jobs/10581005/senior-integration-manager-corporate-development-integration"
     },
-    "10577541": {
-      "first_seen": 1797843840.3152907,
-      "posted": "2026-12-21",
-      "title": "Procurement Specialist II - AMZ20880.6",
-      "job_id": "10577541",
-      "url": "https://www.amazon.jobs/en/jobs/10577541/procurement-specialist-ii-amz20880-6"
-    },
     "10579863": {
       "first_seen": 1797843840.3152912,
       "posted": "2026-12-21",
@@ -42570,13 +42556,6 @@
       "title": "Data Engineer II - AMZ10595704",
       "job_id": "10577490",
       "url": "https://www.amazon.jobs/en/jobs/10577490/data-engineer-ii-amz10595704"
-    },
-    "10577480": {
-      "first_seen": 1797843840.3152943,
-      "posted": "2026-12-21",
-      "title": "Program Manager II - AMZ26173.4",
-      "job_id": "10577480",
-      "url": "https://www.amazon.jobs/en/jobs/10577480/program-manager-ii-amz26173-4"
     },
     "10579871": {
       "first_seen": 1797843840.3152947,
@@ -42900,26 +42879,12 @@
       "job_id": "10578091",
       "url": "https://www.amazon.jobs/en/jobs/10578091/sr-tpm-power-generation-sol-global-energy-power-generation-solutions"
     },
-    "10576265": {
-      "first_seen": 1797843840.315333,
-      "posted": "2026-12-21",
-      "title": "Ads Account Manager III - AMZ12956.12",
-      "job_id": "10576265",
-      "url": "https://www.amazon.jobs/en/jobs/10576265/ads-account-manager-iii-amz12956-12"
-    },
     "10584503": {
       "first_seen": 1797843840.3153334,
       "posted": "2026-12-21",
       "title": "Executive Assistant, Prime Video Marketing Operations",
       "job_id": "10584503",
       "url": "https://www.amazon.jobs/en/jobs/10584503/executive-assistant-prime-video-marketing-operations"
-    },
-    "10576252": {
-      "first_seen": 1797843840.3153343,
-      "posted": "2026-12-21",
-      "title": "System Admin/Engr II - AMZ6473.15",
-      "job_id": "10576252",
-      "url": "https://www.amazon.jobs/en/jobs/10576252/system-admin-engr-ii-amz6473-15"
     },
     "10577305": {
       "first_seen": 1797843840.3153348,
@@ -47870,13 +47835,6 @@
       "job_id": "10564000",
       "url": "https://www.amazon.jobs/en/jobs/10564000/clearable-engineering-operations-technician-adc-infraops-dceo"
     },
-    "10555484": {
-      "first_seen": 1797843840.3159704,
-      "posted": "2026-12-21",
-      "title": "Senior Technical Program Manager, WorkSpaces",
-      "job_id": "10555484",
-      "url": "https://www.amazon.jobs/en/jobs/10555484/senior-technical-program-manager-workspaces"
-    },
     "10544562": {
       "first_seen": 1797843840.3159711,
       "posted": "2026-12-21",
@@ -51768,13 +51726,6 @@
       "title": "Senior Mechanical Design Engineer, Data Center Design Engineering",
       "job_id": "10510154",
       "url": "https://www.amazon.jobs/en/jobs/10510154/senior-mechanical-design-engineer-data-center-design-engineering"
-    },
-    "10510161": {
-      "first_seen": 1797843840.3164275,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician, Data Center Operations",
-      "job_id": "10510161",
-      "url": "https://www.amazon.jobs/en/jobs/10510161/data-center-technician-data-center-operations"
     },
     "10510142": {
       "first_seen": 1797843840.3164282,
@@ -73328,6 +73279,55 @@
       "title": "Software Development Engineer II, Amazon Vulnerability Management Service (AVMS)",
       "job_id": "10584670",
       "url": "https://www.amazon.jobs/en/jobs/10584670/software-development-engineer-ii-amazon-vulnerability-management-service-avms"
+    },
+    "10638169": {
+      "first_seen": 1798498939.5021906,
+      "posted": "2026-12-28",
+      "title": "Sr. Integrated Marketing Manager, Branded Content Studio",
+      "job_id": "10638169",
+      "url": "https://www.amazon.jobs/en/jobs/10638169/sr-integrated-marketing-manager-branded-content-studio"
+    },
+    "10638236": {
+      "first_seen": 1798498939.5021944,
+      "posted": "2026-12-28",
+      "title": "Principal Applied Scientist, Amazon Customer Service",
+      "job_id": "10638236",
+      "url": "https://www.amazon.jobs/en/jobs/10638236/principal-applied-scientist-amazon-customer-service"
+    },
+    "10637669": {
+      "first_seen": 1798498939.5021956,
+      "posted": "2026-12-28",
+      "title": "Strategic Planning Mgr Spares, IPS",
+      "job_id": "10637669",
+      "url": "https://www.amazon.jobs/en/jobs/10637669/strategic-planning-mgr-spares-ips"
+    },
+    "10638250": {
+      "first_seen": 1798498939.5021966,
+      "posted": "2026-12-28",
+      "title": "Studio Ops and Strategy Sp III - AMZ10618364",
+      "job_id": "10638250",
+      "url": "https://www.amazon.jobs/en/jobs/10638250/studio-ops-and-strategy-sp-iii-amz10618364"
+    },
+    "10638244": {
+      "first_seen": 1798498939.5021975,
+      "posted": "2026-12-28",
+      "title": "System Dev Engineer, Nitro SSD",
+      "job_id": "10638244",
+      "url": "https://www.amazon.jobs/en/jobs/10638244/system-dev-engineer-nitro-ssd"
+    },
+    "10638234": {
+      "first_seen": 1798498939.5021982,
+      "posted": "2026-12-28",
+      "title": "Infrastructure Technical Program Manager, Global Connectivity Infrastructure Development",
+      "job_id": "10638234",
+      "url": "https://www.amazon.jobs/en/jobs/10638234/infrastructure-technical-program-manager-global-connectivity-infrastructure-development"
+    },
+    "10633775": {
+      "first_seen": 1798498942.058901,
+      "posted": "2026-12-28",
+      "title": "Software Development Engineer, Alexa International",
+      "job_id": "10633775",
+      "url": "https://www.amazon.jobs/en/jobs/10633775/software-development-engineer-alexa-international"
     }
   }
 }

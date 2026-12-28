@@ -1,5 +1,23 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200067396",
+        "key": "1970393557073452",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-28",
+        "salary": "$85K\u2013$184K",
+        "source_posted": "2026-12-28",
+        "team": "Software Engineering",
+        "title": "Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073452",
+        "work_type": "Onsite",
+        "years": "2+ yrs preferred"
+      },
+      "slug": "microsoft"
+    }
+  ],
   "last_sent": "2026-12-28T15"
 }
