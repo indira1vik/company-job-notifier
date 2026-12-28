@@ -1,5 +1,54 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Pekin Insurance",
+        "key": "7d09d6b7-8e44-4532-a634-d53d9d9c7d0d",
+        "location": "Pekin, IL",
+        "posted": "2026-12-28",
+        "salary": "$73K\u2013$98K",
+        "source_posted": "2026-12-14",
+        "title": "Data Engineer 1",
+        "url": "https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a",
+        "work_type": "Hybrid",
+        "years": "0\u20132 yrs preferred"
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Xylem",
+        "key": "ed68ec3b-f9cf-43bc-95aa-15327234cd96",
+        "location": "Clackamas County, OR",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "2026-12-28",
+        "title": "AI and Automation Solutions Analyst - Entry Level",
+        "url": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250",
+        "work_type": "Onsite",
+        "years": "0\u20132 yrs"
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Meow",
+        "key": "f9868592-9d71-4849-8838-060d666eea76",
+        "location": "NYC",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "2026-12-28",
+        "title": "Software Engineer",
+        "url": "https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application?embed=true",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "simplify"
+    }
+  ],
   "last_sent": "2026-12-28T09"
 }
