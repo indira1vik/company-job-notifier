@@ -18687,13 +18687,6 @@
       "job_id": "10630914",
       "url": "https://www.amazon.jobs/en/jobs/10630914/data-center-technician"
     },
-    "10630916": {
-      "first_seen": 1797843840.3124616,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician",
-      "job_id": "10630916",
-      "url": "https://www.amazon.jobs/en/jobs/10630916/data-center-technician"
-    },
     "10630912": {
       "first_seen": 1797843840.3124623,
       "posted": "2026-12-21",
@@ -22369,13 +22362,6 @@
       "job_id": "10625504",
       "url": "https://www.amazon.jobs/en/jobs/10625504/engineering-operation-technician"
     },
-    "10625503": {
-      "first_seen": 1797843840.312911,
-      "posted": "2026-12-21",
-      "title": "Engineering Operation Technician",
-      "job_id": "10625503",
-      "url": "https://www.amazon.jobs/en/jobs/10625503/engineering-operation-technician"
-    },
     "10625502": {
       "first_seen": 1797843840.312912,
       "posted": "2026-12-21",
@@ -25728,13 +25714,6 @@
       "title": "Hardware Development Engineer LEO, Early Career 2027, Early Career - 2027",
       "job_id": "10623850",
       "url": "https://www.amazon.jobs/en/jobs/10623850/hardware-development-engineer-leo-early-career-2027-early-career-2027"
-    },
-    "10622447": {
-      "first_seen": 1797843840.3133302,
-      "posted": "2026-12-21",
-      "title": "Data & Reporting Analyst, Relay Operations Center Tech & Ops integration",
-      "job_id": "10622447",
-      "url": "https://www.amazon.jobs/en/jobs/10622447/data-reporting-analyst-relay-operations-center-tech-ops-integration"
     },
     "10626600": {
       "first_seen": 1797843840.313331,
@@ -45329,13 +45308,6 @@
       "job_id": "10566910",
       "url": "https://www.amazon.jobs/en/jobs/10566910/engineering-operation-technician"
     },
-    "10581602": {
-      "first_seen": 1797843840.315615,
-      "posted": "2026-12-21",
-      "title": "Senior Product Marketing Manager, New Product Success",
-      "job_id": "10581602",
-      "url": "https://www.amazon.jobs/en/jobs/10581602/senior-product-marketing-manager-new-product-success"
-    },
     "10571754": {
       "first_seen": 1797843840.315616,
       "posted": "2026-12-21",
@@ -46511,13 +46483,6 @@
       "title": "ProServe Cloud Architect, FedCiv and Public Sector Partners ProServe",
       "job_id": "10561954",
       "url": "https://www.amazon.jobs/en/jobs/10561954/proserve-cloud-architect-fedciv-and-public-sector-partners-proserve"
-    },
-    "10564019": {
-      "first_seen": 1797843840.315775,
-      "posted": "2026-12-21",
-      "title": "Principal Technical Program Manager",
-      "job_id": "10564019",
-      "url": "https://www.amazon.jobs/en/jobs/10564019/principal-technical-program-manager"
     },
     "10564106": {
       "first_seen": 1797843840.3157756,
@@ -53427,13 +53392,6 @@
       "title": "Commissioning Engineer, AWS Commissioning",
       "job_id": "10501354",
       "url": "https://www.amazon.jobs/en/jobs/10501354/commissioning-engineer-aws-commissioning"
-    },
-    "10508391": {
-      "first_seen": 1797843840.3165956,
-      "posted": "2026-12-21",
-      "title": "Innovation and Design Engineer, Worldwide Design Engineering",
-      "job_id": "10508391",
-      "url": "https://www.amazon.jobs/en/jobs/10508391/innovation-and-design-engineer-worldwide-design-engineering"
     },
     "10499106": {
       "first_seen": 1797843840.3165963,
@@ -73419,6 +73377,62 @@
       "title": "Software Development Engineer, Fleet Telematics and Traceability",
       "job_id": "10637849",
       "url": "https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability"
+    },
+    "10638013": {
+      "first_seen": 1798480933.6903434,
+      "posted": "2026-12-28",
+      "title": "Product Marketing Manager III",
+      "job_id": "10638013",
+      "url": "https://www.amazon.jobs/en/jobs/10638013/product-marketing-manager-iii"
+    },
+    "10637975": {
+      "first_seen": 1798480933.6903481,
+      "posted": "2026-12-28",
+      "title": "Sr Drone Navigation Applied Scientist, Prime Air, Drone Guidance Navigation and Controls",
+      "job_id": "10637975",
+      "url": "https://www.amazon.jobs/en/jobs/10637975/sr-drone-navigation-applied-scientist-prime-air-drone-guidance-navigation-and-controls"
+    },
+    "10637974": {
+      "first_seen": 1798480933.6903503,
+      "posted": "2026-12-28",
+      "title": "Sr. Technical Business Developer - Drone Site Permits, Prime Air Expansion & Launch",
+      "job_id": "10637974",
+      "url": "https://www.amazon.jobs/en/jobs/10637974/sr-technical-business-developer-drone-site-permits-prime-air-expansion-launch"
+    },
+    "10637972": {
+      "first_seen": 1798480933.6903524,
+      "posted": "2026-12-28",
+      "title": "Research Scientist, Battery Cell, Prime Air",
+      "job_id": "10637972",
+      "url": "https://www.amazon.jobs/en/jobs/10637972/research-scientist-battery-cell-prime-air"
+    },
+    "10637997": {
+      "first_seen": 1798480933.6903539,
+      "posted": "2026-12-28",
+      "title": "Security Manager, Amazon Corporate Security",
+      "job_id": "10637997",
+      "url": "https://www.amazon.jobs/en/jobs/10637997/security-manager-amazon-corporate-security"
+    },
+    "10638014": {
+      "first_seen": 1798480933.6903558,
+      "posted": "2026-12-28",
+      "title": "Sr. Technical Program Manager, M&A Security",
+      "job_id": "10638014",
+      "url": "https://www.amazon.jobs/en/jobs/10638014/sr-technical-program-manager-m-a-security"
+    },
+    "10637979": {
+      "first_seen": 1798480933.690357,
+      "posted": "2026-12-28",
+      "title": "Senior Manager, Product Management, Technical, Conversational Ads",
+      "job_id": "10637979",
+      "url": "https://www.amazon.jobs/en/jobs/10637979/senior-manager-product-management-technical-conversational-ads"
+    },
+    "10622864": {
+      "first_seen": 1798480936.877238,
+      "posted": "2026-12-28",
+      "title": "Software Development Engineer II, Amazon Fulfillment Technologies (AFT) - Workforce Optimization, Workforce Optimization, AFT Experience",
+      "job_id": "10622864",
+      "url": "https://www.amazon.jobs/en/jobs/10622864/software-development-engineer-ii-amazon-fulfillment-technologies-aft-workforce-optimization-workforce-optimization-aft-experience"
     }
   }
 }
