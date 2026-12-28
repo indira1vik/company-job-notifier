@@ -1,16 +1,5 @@
 {
-  "issues": [
-    {
-      "at": "Dec 27 08:06 PM",
-      "company": "Yahoo",
-      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
-    },
-    {
-      "at": "Dec 27 08:07 PM",
-      "company": "JPMorgan Chase",
-      "message": "Recovered \u2705"
-    }
-  ],
+  "issues": [],
   "jobs": [],
-  "last_sent": "2026-12-27T18"
+  "last_sent": "2026-12-27T21"
 }
