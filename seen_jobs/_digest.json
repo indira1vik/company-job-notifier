@@ -1,5 +1,11 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Dec 28 12:06 PM",
+      "company": "Voya Financial",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    }
+  ],
   "jobs": [
     {
       "company": "Simplify new-grad list",
@@ -48,6 +54,22 @@
         "years": ""
       },
       "slug": "simplify"
+    },
+    {
+      "company": "Verkada",
+      "job": {
+        "job_id": "5328023007",
+        "key": "5328023007",
+        "location": "San Mateo, CA United States",
+        "posted": "2026-12-28",
+        "salary": "$125K\u2013$160K",
+        "source_posted": "2026-12-28",
+        "title": "Backend Engineer - Intercom",
+        "url": "https://job-boards.greenhouse.io/verkada/jobs/5328023007",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "verkada"
     }
   ],
   "last_sent": "2026-12-28T09"
