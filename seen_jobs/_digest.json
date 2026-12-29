@@ -4,6 +4,11 @@
       "at": "Dec 29 12:08 PM",
       "company": "IBM",
       "message": "Broken for 3 consecutive runs. Last error: Only part of the list was read. Error on page 37: IBM API request failed with status 502"
+    },
+    {
+      "at": "Dec 29 01:07 PM",
+      "company": "IBM",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -55,6 +60,38 @@
         "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983",
         "work_type": "",
         "years": "0\u20133 yrs preferred"
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637344",
+        "key": "10637344",
+        "location": "Spokane, Washington",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "IT Support Associate II",
+        "url": "https://www.amazon.jobs/en/jobs/10637344/it-support-associate-ii",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Parsons",
+        "key": "bf001633-cf95-4fb3-8264-5726499b82e7",
+        "location": "Centreville, VA",
+        "posted": "2026-12-29",
+        "salary": "$64K\u2013$111K",
+        "source_posted": "2026-12-29",
+        "title": "Software Engineer",
+        "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027",
+        "work_type": "",
+        "years": "0\u20132 yrs"
       },
       "slug": "simplify"
     }

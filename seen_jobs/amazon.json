@@ -5177,13 +5177,6 @@
       "job_id": "10602773",
       "url": "https://www.amazon.jobs/en/jobs/10602773/software-development-engineer-checkout-applications-team"
     },
-    "10601704": {
-      "first_seen": 0,
-      "posted": "November 24, 2026",
-      "title": "Sr. Applied Scientist, AWS Applied AI Solutions",
-      "job_id": "10601704",
-      "url": "https://www.amazon.jobs/en/jobs/10601704/sr-applied-scientist-aws-applied-ai-solutions"
-    },
     "10609976": {
       "first_seen": 0,
       "posted": "November 20, 2026",
@@ -17735,13 +17728,6 @@
       "job_id": "10631764",
       "url": "https://www.amazon.jobs/en/jobs/10631764/data-center-technician"
     },
-    "10631762": {
-      "first_seen": 1797843840.3123727,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician",
-      "job_id": "10631762",
-      "url": "https://www.amazon.jobs/en/jobs/10631762/data-center-technician"
-    },
     "10631707": {
       "first_seen": 1797843840.3123777,
       "posted": "2026-12-21",
@@ -20114,13 +20100,6 @@
       "title": "Product Designer, Customer Service Design",
       "job_id": "10632068",
       "url": "https://www.amazon.jobs/en/jobs/10632068/product-designer-customer-service-design"
-    },
-    "10632557": {
-      "first_seen": 1797843840.3126504,
-      "posted": "2026-12-21",
-      "title": "Sr Functional Safety Engineer, AR-FuSa",
-      "job_id": "10632557",
-      "url": "https://www.amazon.jobs/en/jobs/10632557/sr-functional-safety-engineer-ar-fusa"
     },
     "10625163": {
       "first_seen": 1797843840.312651,
@@ -33107,13 +33086,6 @@
       "job_id": "10612842",
       "url": "https://www.amazon.jobs/en/jobs/10612842/equipment-procurement-planning-specialist-worldwide-retail-grocery-delivery-wwrgd-worldwide-retail-grocery-delivery-wwrgd"
     },
-    "10605422": {
-      "first_seen": 1797843840.3141353,
-      "posted": "2026-12-21",
-      "title": "Senior Category Sourcing Manager - Ground Systems Supply Chain, Amazon Leo",
-      "job_id": "10605422",
-      "url": "https://www.amazon.jobs/en/jobs/10605422/senior-category-sourcing-manager-ground-systems-supply-chain-amazon-leo"
-    },
     "10611604": {
       "first_seen": 1797843840.3141358,
       "posted": "2026-12-21",
@@ -40323,13 +40295,6 @@
       "title": "Sr. Financial Analyst, Physical AI",
       "job_id": "10591584",
       "url": "https://www.amazon.jobs/en/jobs/10591584/sr-financial-analyst-physical-ai"
-    },
-    "10589137": {
-      "first_seen": 1797843840.315058,
-      "posted": "2026-12-21",
-      "title": "Sr. Product Marketing Manager, Prime Video Partner Experience",
-      "job_id": "10589137",
-      "url": "https://www.amazon.jobs/en/jobs/10589137/sr-product-marketing-manager-prime-video-partner-experience"
     },
     "10600443": {
       "first_seen": 1797843840.31506,
@@ -72335,13 +72300,6 @@
       "job_id": "10637862",
       "url": "https://www.amazon.jobs/en/jobs/10637862/delivery-consultant-data-professional-services-aws-industries"
     },
-    "10637913": {
-      "first_seen": 1798477321.2979255,
-      "posted": "2026-12-28",
-      "title": "Industrial Engineer, Amazon Robotics Manufacturing",
-      "job_id": "10637913",
-      "url": "https://www.amazon.jobs/en/jobs/10637913/industrial-engineer-amazon-robotics-manufacturing"
-    },
     "10637942": {
       "first_seen": 1798477321.2979262,
       "posted": "2026-12-28",
@@ -73272,6 +73230,55 @@
       "title": "SDE, Amazon Talent Solutions, ITDS Work Intelligence",
       "job_id": "10620090",
       "url": "https://www.amazon.jobs/en/jobs/10620090/sde-amazon-talent-solutions-itds-work-intelligence"
+    },
+    "10638875": {
+      "first_seen": 1798574518.689284,
+      "posted": "2026-12-29",
+      "title": "Sales Operations III - AMZ10563941",
+      "job_id": "10638875",
+      "url": "https://www.amazon.jobs/en/jobs/10638875/sales-operations-iii-amz10563941"
+    },
+    "10638842": {
+      "first_seen": 1798574518.6892872,
+      "posted": "2026-12-29",
+      "title": "ASIC Characterization Engineer, Silicon Operations",
+      "job_id": "10638842",
+      "url": "https://www.amazon.jobs/en/jobs/10638842/asic-characterization-engineer-silicon-operations"
+    },
+    "10633992": {
+      "first_seen": 1798574518.6892893,
+      "posted": "2026-12-29",
+      "title": "Full Lifecycle Recruiter II",
+      "job_id": "10633992",
+      "url": "https://www.amazon.jobs/en/jobs/10633992/full-lifecycle-recruiter-ii"
+    },
+    "10638816": {
+      "first_seen": 1798574518.6892908,
+      "posted": "2026-12-29",
+      "title": "Finance Manager, AMXL FP&A",
+      "job_id": "10638816",
+      "url": "https://www.amazon.jobs/en/jobs/10638816/finance-manager-amxl-fp-a"
+    },
+    "10638839": {
+      "first_seen": 1798574518.6892924,
+      "posted": "2026-12-29",
+      "title": "Senior Hardware Development Engineer, Satellite Gateway: Analog and Power Design",
+      "job_id": "10638839",
+      "url": "https://www.amazon.jobs/en/jobs/10638839/senior-hardware-development-engineer-satellite-gateway-analog-and-power-design"
+    },
+    "10579990": {
+      "first_seen": 1798574518.6892943,
+      "posted": "2026-12-29",
+      "title": "Global Security Operations Center Manager, Protective Services, Business Assurance Center",
+      "job_id": "10579990",
+      "url": "https://www.amazon.jobs/en/jobs/10579990/global-security-operations-center-manager-protective-services-business-assurance-center"
+    },
+    "10637344": {
+      "first_seen": 1798574521.6242747,
+      "posted": "2026-12-29",
+      "title": "IT Support Associate II",
+      "job_id": "10637344",
+      "url": "https://www.amazon.jobs/en/jobs/10637344/it-support-associate-ii"
     }
   }
 }
