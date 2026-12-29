@@ -18,8 +18,8 @@
     "status": "broken"
   },
   "ibm": {
-    "consecutive_failures": 1,
-    "last_error": "Only part of the list was read. Error on page 37: IBM API request failed with status 502"
+    "consecutive_failures": 2,
+    "last_error": "Only part of the list was read. Error on page 2: IBM API request failed with status 502"
   },
   "nvidia": {
     "broken_since": "2026-12-25T21:06:33+00:00",
