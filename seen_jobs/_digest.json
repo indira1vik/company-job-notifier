@@ -1,5 +1,11 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Dec 29 12:08 PM",
+      "company": "IBM",
+      "message": "Broken for 3 consecutive runs. Last error: Only part of the list was read. Error on page 37: IBM API request failed with status 502"
+    }
+  ],
   "jobs": [
     {
       "company": "Meta",
