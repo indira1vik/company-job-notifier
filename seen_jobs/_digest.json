@@ -124,6 +124,23 @@
         "years": ""
       },
       "slug": "simplify"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "144864",
+        "key": "144864",
+        "location": "Multiple Cities",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure & Technology",
+        "title": "AMI Data Engineer \u2013 Utilities",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=144864",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-28T21"
