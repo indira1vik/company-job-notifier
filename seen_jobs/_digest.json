@@ -17,6 +17,38 @@
         "years": "2+ yrs preferred"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "United Airlines",
+        "key": "a65f6baf-17a2-4352-b9da-cc9071534345",
+        "location": "Chicago, IL",
+        "posted": "2026-12-29",
+        "salary": "$61K\u2013$79K",
+        "source_posted": "2026-12-28",
+        "title": "Junior Full Stack Developer",
+        "url": "https://careers.united.com/us/en/job/WHQ00027118",
+        "work_type": "",
+        "years": "0\u20131 yrs"
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "United Airlines",
+        "key": "eba259a3-0909-41e5-8491-e4fede983234",
+        "location": "Chicago, IL",
+        "posted": "2026-12-29",
+        "salary": "$61K\u2013$79K",
+        "source_posted": "2026-12-28",
+        "title": "Junior Full Stack Developer",
+        "url": "https://united.wd108.myworkdayjobs.com/United_Airlines/job/WHQ---Corporate-Support-Center-Willis-Tower/Junior-Full-Stack-Developer_WHQ00027118-1",
+        "work_type": "",
+        "years": "0\u20131 yrs"
+      },
+      "slug": "simplify"
     }
   ],
   "last_sent": "2026-12-28T15"

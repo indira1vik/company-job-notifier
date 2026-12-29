@@ -16874,13 +16874,6 @@
       "job_id": "3193440",
       "url": "https://www.amazon.jobs/en/jobs/3193440/sr-soc-verification-engineer-cloud-scale-machine-learning-acceleration-annapurna-labs"
     },
-    "3200392": {
-      "first_seen": 0,
-      "posted": "March 10, 2026",
-      "title": "Principal Engineer, Amazon | Multiple Locations, USA, Global Specialty Recruiting Team",
-      "job_id": "3200392",
-      "url": "https://www.amazon.jobs/en/jobs/3200392/principal-engineer-amazon-multiple-locations-usa-global-specialty-recruiting-team"
-    },
     "3198491": {
       "first_seen": 0,
       "posted": "March 6, 2026",
@@ -18721,13 +18714,6 @@
       "title": "Enterprise Act Engineer II - AMZ10587271",
       "job_id": "10629487",
       "url": "https://www.amazon.jobs/en/jobs/10629487/enterprise-act-engineer-ii-amz10587271"
-    },
-    "10628977": {
-      "first_seen": 1797843840.3124743,
-      "posted": "2026-12-21",
-      "title": "Senior HW Failure Mode Analysis Eng, Amazon Leo",
-      "job_id": "10628977",
-      "url": "https://www.amazon.jobs/en/jobs/10628977/senior-hw-failure-mode-analysis-eng-amazon-leo"
     },
     "10629482": {
       "first_seen": 1797843840.312475,
@@ -28542,13 +28528,6 @@
       "title": "Commodity Manager, Semiconductor IP, Devices Supply Chain & Logistics",
       "job_id": "10631624",
       "url": "https://www.amazon.jobs/en/jobs/10631624/commodity-manager-semiconductor-ip-devices-supply-chain-logistics"
-    },
-    "10618258": {
-      "first_seen": 1797843840.313693,
-      "posted": "2026-12-21",
-      "title": "Critical Infrastructure Electrical Engineer, Field Engineering",
-      "job_id": "10618258",
-      "url": "https://www.amazon.jobs/en/jobs/10618258/critical-infrastructure-electrical-engineer-field-engineering"
     },
     "10610795": {
       "first_seen": 1797843840.3136938,
@@ -43165,13 +43144,6 @@
       "title": "Program Manager II, ILS D&E",
       "job_id": "10577449",
       "url": "https://www.amazon.jobs/en/jobs/10577449/program-manager-ii-ils-d-e"
-    },
-    "10583481": {
-      "first_seen": 1797843840.3153694,
-      "posted": "2026-12-21",
-      "title": "DC Design Manager for Region (AMER), DCDE - AMER, Design Manager East team",
-      "job_id": "10583481",
-      "url": "https://www.amazon.jobs/en/jobs/10583481/dc-design-manager-for-region-amer-dcde-amer-design-manager-east-team"
     },
     "10587280": {
       "first_seen": 1797843840.3153706,
@@ -73328,6 +73300,48 @@
       "title": "Software Development Engineer, Alexa International",
       "job_id": "10633775",
       "url": "https://www.amazon.jobs/en/jobs/10633775/software-development-engineer-alexa-international"
+    },
+    "10638273": {
+      "first_seen": 1798502542.7572255,
+      "posted": "2026-12-29",
+      "title": "Acct Exec III 100, AdLrgSales - AMZ10564146",
+      "job_id": "10638273",
+      "url": "https://www.amazon.jobs/en/jobs/10638273/acct-exec-iii-100-adlrgsales-amz10564146"
+    },
+    "10638263": {
+      "first_seen": 1798502542.75723,
+      "posted": "2026-12-29",
+      "title": "Enterprise Act Engineer III - AMZ10618400",
+      "job_id": "10638263",
+      "url": "https://www.amazon.jobs/en/jobs/10638263/enterprise-act-engineer-iii-amz10618400"
+    },
+    "10638270": {
+      "first_seen": 1798502542.7572322,
+      "posted": "2026-12-29",
+      "title": "Support Engineer, Amazon Leo Enterprise Customer Support",
+      "job_id": "10638270",
+      "url": "https://www.amazon.jobs/en/jobs/10638270/support-engineer-amazon-leo-enterprise-customer-support"
+    },
+    "10610794": {
+      "first_seen": 1798502542.7572339,
+      "posted": "2026-12-29",
+      "title": "Senior Program Manager, Capital Operations, GOES Team, GOSS Infrastructure PMO, GOES Team, GOSS Infrastructure PMO",
+      "job_id": "10610794",
+      "url": "https://www.amazon.jobs/en/jobs/10610794/senior-program-manager-capital-operations-goes-team-goss-infrastructure-pmo-goes-team-goss-infrastructure-pmo"
+    },
+    "10619093": {
+      "first_seen": 1798502542.7572358,
+      "posted": "2026-12-29",
+      "title": "Business Intelligence Engineer, Compliance Analytics Technology & Science, CPT Legal",
+      "job_id": "10619093",
+      "url": "https://www.amazon.jobs/en/jobs/10619093/business-intelligence-engineer-compliance-analytics-technology-science-cpt-legal"
+    },
+    "10638279": {
+      "first_seen": 1798502542.757237,
+      "posted": "2026-12-29",
+      "title": "Senior Applied Science Manager, Returns and ReCommerce Economics Intelligence",
+      "job_id": "10638279",
+      "url": "https://www.amazon.jobs/en/jobs/10638279/senior-applied-science-manager-returns-and-recommerce-economics-intelligence"
     }
   }
 }
