@@ -90,6 +90,24 @@
         "years": "7\u201310 yrs preferred"
       },
       "slug": "statestreet"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "74757914387980998",
+        "key": "74757914387980998",
+        "location": "Boulder, CO, USA",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "Users and Products Engineering",
+        "title": "Data Engineer, Users and Products Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/74757914387980998",
+        "work_type": "Remote",
+        "years": "1+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-28T21"
