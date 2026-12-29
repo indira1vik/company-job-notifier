@@ -1,5 +1,57 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1840012173969619",
+        "key": "1840012173969619",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Infrastructure / Infrastructure / Engineering",
+        "title": "Software Engineer, Systems ML - Frameworks / Compilers / Kernels",
+        "url": "https://www.metacareers.com/profile/job_details/1840012173969619",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Lowe's",
+      "job": {
+        "job_id": "JR-02729447",
+        "key": "JR-02729447",
+        "location": "Lowe's Charlotte Technology Hub 3505",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "2026-12-29",
+        "team": "Technology",
+        "title": "Software Engineer",
+        "url": "https://talent.lowes.com/us/en/job/JR-02729447/Software-Engineer",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "lowes"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "BNY",
+        "key": "4df9725a-ec43-49ab-8c3c-6f32fb995c9c",
+        "location": "NYC",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "2026-12-29",
+        "title": "Associate Full-Stack Engineer",
+        "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983",
+        "work_type": "",
+        "years": "0\u20133 yrs preferred"
+      },
+      "slug": "simplify"
+    }
+  ],
   "last_sent": "2026-12-29T09"
 }
