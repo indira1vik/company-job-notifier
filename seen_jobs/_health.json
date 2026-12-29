@@ -11,12 +11,6 @@
     "last_error": "Timeout on page 1: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://careers.amd.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false&country=United+States\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Ge",
     "status": "broken"
   },
-  "cisco": {
-    "broken_since": "2026-12-28T15:06:41+00:00",
-    "consecutive_failures": 3,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
-    "status": "broken"
-  },
   "cvs_wd": {
     "broken_since": "2026-12-26T22:08:11+00:00",
     "consecutive_failures": 3,
@@ -25,12 +19,6 @@
   },
   "hp": {
     "broken_since": "2026-12-28T01:08:12+00:00",
-    "consecutive_failures": 3,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
-    "status": "broken"
-  },
-  "intel": {
-    "broken_since": "2026-12-22T02:07:47+00:00",
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
@@ -73,12 +61,6 @@
   },
   "workday": {
     "broken_since": "2026-12-28T00:08:02+00:00",
-    "consecutive_failures": 3,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
-    "status": "broken"
-  },
-  "yahoo": {
-    "broken_since": "2026-12-28T03:06:55+00:00",
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
