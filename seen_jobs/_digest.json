@@ -94,6 +94,40 @@
         "years": "0\u20132 yrs"
       },
       "slug": "simplify"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "192320",
+        "key": "192320",
+        "location": "Richardson, United States",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "Platform Solutions - Richardson - Associate, Data Analytics & Reporting - 10256392",
+        "title": "Platform Solutions - Richardson - Associate, Data Analytics & Reporting - 10256392",
+        "url": "https://higher.gs.com/roles/192320",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "goldman-sachs"
+    },
+    {
+      "company": "Citi",
+      "job": {
+        "job_id": "105218989472",
+        "key": "105218989472",
+        "location": "Irving; more",
+        "posted": "2026-12-29",
+        "salary": "$85K\u2013$118K",
+        "source_posted": "",
+        "title": "Intermediate Agentic AI Engineer (C11)",
+        "url": "https://jobs.citi.com/job/irving/intermediate-agentic-ai-engineer-c11/287/105218989472",
+        "work_type": "Hybrid",
+        "years": "1\u20133 yrs"
+      },
+      "slug": "citi"
     }
   ],
   "last_sent": "2026-12-29T09"

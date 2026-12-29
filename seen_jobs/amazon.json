@@ -6612,13 +6612,6 @@
       "job_id": "10619983",
       "url": "https://www.amazon.jobs/en/jobs/10619983/machine-learning-engineer"
     },
-    "10593916": {
-      "first_seen": 0,
-      "posted": "October 30, 2026",
-      "title": "Data Scientist , Music DISCO",
-      "job_id": "10593916",
-      "url": "https://www.amazon.jobs/en/jobs/10593916/data-scientist-music-disco"
-    },
     "10591673": {
       "first_seen": 0,
       "posted": "October 28, 2026",
@@ -27675,13 +27668,6 @@
       "job_id": "10612162",
       "url": "https://www.amazon.jobs/en/jobs/10612162/senior-delivery-consultant-migrations-cloud-platform-and-migrations-aws-professional-services"
     },
-    "10633394": {
-      "first_seen": 1797843840.3136065,
-      "posted": "2026-12-21",
-      "title": "Sr. AdTech Account Executive, AdTech Sales",
-      "job_id": "10633394",
-      "url": "https://www.amazon.jobs/en/jobs/10633394/sr-adtech-account-executive-adtech-sales"
-    },
     "10613744": {
       "first_seen": 1797843840.3136086,
       "posted": "2026-12-21",
@@ -27891,13 +27877,6 @@
       "title": "FLS Test Engineer, Amazon LEO",
       "job_id": "10612252",
       "url": "https://www.amazon.jobs/en/jobs/10612252/fls-test-engineer-amazon-leo"
-    },
-    "10633393": {
-      "first_seen": 1797843840.3136356,
-      "posted": "2026-12-21",
-      "title": "Sr. AdTech Account Executive, AdTech Sales, Sales, Advertising, & Account Management",
-      "job_id": "10633393",
-      "url": "https://www.amazon.jobs/en/jobs/10633393/sr-adtech-account-executive-adtech-sales-sales-advertising-account-management"
     },
     "10611623": {
       "first_seen": 1797843840.313636,
@@ -46351,13 +46330,6 @@
       "job_id": "10558958",
       "url": "https://www.amazon.jobs/en/jobs/10558958/data-center-technician-dcc-communities"
     },
-    "10579078": {
-      "first_seen": 1797843840.3158307,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician - Night Shift",
-      "job_id": "10579078",
-      "url": "https://www.amazon.jobs/en/jobs/10579078/data-center-technician-night-shift"
-    },
     "10579097": {
       "first_seen": 1797843840.3158317,
       "posted": "2026-12-21",
@@ -47862,13 +47834,6 @@
       "title": "Senior Safety Engineer, Workplace Health & Safety",
       "job_id": "10558658",
       "url": "https://www.amazon.jobs/en/jobs/10558658/senior-safety-engineer-workplace-health-safety"
-    },
-    "10537803": {
-      "first_seen": 1797843840.3160255,
-      "posted": "2026-12-21",
-      "title": "Data Center Engineering Operations Technician",
-      "job_id": "10537803",
-      "url": "https://www.amazon.jobs/en/jobs/10537803/data-center-engineering-operations-technician"
     },
     "10566091": {
       "first_seen": 1797843840.3160267,
@@ -59517,13 +59482,6 @@
       "title": "SOC Top Level Physical Design Engineer, Annapurna Labs",
       "job_id": "10416604",
       "url": "https://www.amazon.jobs/en/jobs/10416604/soc-top-level-physical-design-engineer-annapurna-labs"
-    },
-    "10407161": {
-      "first_seen": 1797843840.3174548,
-      "posted": "2026-12-21",
-      "title": "Senior PMT-ES, Amazon Aurora",
-      "job_id": "10407161",
-      "url": "https://www.amazon.jobs/en/jobs/10407161/senior-pmt-es-amazon-aurora"
     },
     "10407159": {
       "first_seen": 1797843840.3174553,
@@ -72811,13 +72769,6 @@
       "job_id": "10638337",
       "url": "https://www.amazon.jobs/en/jobs/10638337/program-manager-workplace-health-and-safety"
     },
-    "10578317": {
-      "first_seen": 1798524114.739417,
-      "posted": "2026-12-29",
-      "title": "Data Center Technician",
-      "job_id": "10578317",
-      "url": "https://www.amazon.jobs/en/jobs/10578317/data-center-technician"
-    },
     "10638386": {
       "first_seen": 1798538538.016052,
       "posted": "2026-12-29",
@@ -73231,13 +73182,6 @@
       "job_id": "10620090",
       "url": "https://www.amazon.jobs/en/jobs/10620090/sde-amazon-talent-solutions-itds-work-intelligence"
     },
-    "10638875": {
-      "first_seen": 1798574518.689284,
-      "posted": "2026-12-29",
-      "title": "Sales Operations III - AMZ10563941",
-      "job_id": "10638875",
-      "url": "https://www.amazon.jobs/en/jobs/10638875/sales-operations-iii-amz10563941"
-    },
     "10638842": {
       "first_seen": 1798574518.6892872,
       "posted": "2026-12-29",
@@ -73279,6 +73223,62 @@
       "title": "IT Support Associate II",
       "job_id": "10637344",
       "url": "https://www.amazon.jobs/en/jobs/10637344/it-support-associate-ii"
+    },
+    "10638878": {
+      "first_seen": 1798578121.3088105,
+      "posted": "2026-12-29",
+      "title": "SAP Technical Program Manager, Amazon Leo",
+      "job_id": "10638878",
+      "url": "https://www.amazon.jobs/en/jobs/10638878/sap-technical-program-manager-amazon-leo"
+    },
+    "10638886": {
+      "first_seen": 1798578121.3088148,
+      "posted": "2026-12-29",
+      "title": "Economist III - AMZ10618399",
+      "job_id": "10638886",
+      "url": "https://www.amazon.jobs/en/jobs/10638886/economist-iii-amz10618399"
+    },
+    "10638332": {
+      "first_seen": 1798578121.3088171,
+      "posted": "2026-12-29",
+      "title": "Regional Environmental Manager, Environmental Assurance and Protection",
+      "job_id": "10638332",
+      "url": "https://www.amazon.jobs/en/jobs/10638332/regional-environmental-manager-environmental-assurance-and-protection"
+    },
+    "10617300": {
+      "first_seen": 1798578121.3088183,
+      "posted": "2026-12-29",
+      "title": "Business Development, re:Cycle Reverse Logistics",
+      "job_id": "10617300",
+      "url": "https://www.amazon.jobs/en/jobs/10617300/business-development-re-cycle-reverse-logistics"
+    },
+    "10638883": {
+      "first_seen": 1798578121.3088195,
+      "posted": "2026-12-29",
+      "title": "Manager III, Data Science - AMZ10593770",
+      "job_id": "10638883",
+      "url": "https://www.amazon.jobs/en/jobs/10638883/manager-iii-data-science-amz10593770"
+    },
+    "10621547": {
+      "first_seen": 1798578121.3088205,
+      "posted": "2026-12-29",
+      "title": "Manager III, Enterprise Account Engineering, Global Financial Services, Enterprise Support",
+      "job_id": "10621547",
+      "url": "https://www.amazon.jobs/en/jobs/10621547/manager-iii-enterprise-account-engineering-global-financial-services-enterprise-support"
+    },
+    "10638894": {
+      "first_seen": 1798578121.3088217,
+      "posted": "2026-12-29",
+      "title": "Supply Chain Manager, Carrier Compliance, Amazon Inbound Transportation",
+      "job_id": "10638894",
+      "url": "https://www.amazon.jobs/en/jobs/10638894/supply-chain-manager-carrier-compliance-amazon-inbound-transportation"
+    },
+    "10638885": {
+      "first_seen": 1798578124.9489148,
+      "posted": "2026-12-29",
+      "title": "Software Development Engineer II, Controllership Engineering, Stores FinTech",
+      "job_id": "10638885",
+      "url": "https://www.amazon.jobs/en/jobs/10638885/software-development-engineer-ii-controllership-engineering-stores-fintech"
     }
   }
 }
