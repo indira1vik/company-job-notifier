@@ -4183,13 +4183,6 @@
       "job_id": "10607713",
       "url": "https://www.amazon.jobs/en/jobs/10607713/software-development-engineer-devices-software-services"
     },
-    "10608182": {
-      "first_seen": 0,
-      "posted": "November 18, 2026",
-      "title": "Software Development Engineer, Workshop Studio",
-      "job_id": "10608182",
-      "url": "https://www.amazon.jobs/en/jobs/10608182/software-development-engineer-workshop-studio"
-    },
     "10607463": {
       "first_seen": 0,
       "posted": "November 17, 2026",
@@ -69178,13 +69171,6 @@
       "job_id": "10626207",
       "url": "https://www.amazon.jobs/en/jobs/10626207/software-development-manager-aws-specialist-agent-specialist-technology-team"
     },
-    "10634823": {
-      "first_seen": 1797894182.5412705,
-      "posted": "2026-12-21",
-      "title": "Front End Engineer, Amazon Leo - Deployment & Release Engineering",
-      "job_id": "10634823",
-      "url": "https://www.amazon.jobs/en/jobs/10634823/front-end-engineer-amazon-leo-deployment-release-engineering"
-    },
     "10628801": {
       "first_seen": 1797894182.5412745,
       "posted": "2026-12-21",
@@ -73342,6 +73328,27 @@
       "title": "Senior Applied Science Manager, Returns and ReCommerce Economics Intelligence",
       "job_id": "10638279",
       "url": "https://www.amazon.jobs/en/jobs/10638279/senior-applied-science-manager-returns-and-recommerce-economics-intelligence"
+    },
+    "10638287": {
+      "first_seen": 1798506120.8100593,
+      "posted": "2026-12-29",
+      "title": "Non-Destructive Testing Technician",
+      "job_id": "10638287",
+      "url": "https://www.amazon.jobs/en/jobs/10638287/non-destructive-testing-technician"
+    },
+    "10638280": {
+      "first_seen": 1798506120.8100631,
+      "posted": "2026-12-29",
+      "title": "Tax Analyst III - AMZ10590874",
+      "job_id": "10638280",
+      "url": "https://www.amazon.jobs/en/jobs/10638280/tax-analyst-iii-amz10590874"
+    },
+    "10638292": {
+      "first_seen": 1798506120.8100648,
+      "posted": "2026-12-29",
+      "title": "Tech Academy Training Specialist, NA RME Technician Academy",
+      "job_id": "10638292",
+      "url": "https://www.amazon.jobs/en/jobs/10638292/tech-academy-training-specialist-na-rme-technician-academy"
     }
   }
 }
