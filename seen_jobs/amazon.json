@@ -23503,13 +23503,6 @@
       "job_id": "10623032",
       "url": "https://www.amazon.jobs/en/jobs/10623032/imaging-and-color-ai-studios-ams-partnerships"
     },
-    "10622086": {
-      "first_seen": 1797843840.3130624,
-      "posted": "2026-12-21",
-      "title": "Data Center Engineering Operations Technician, ADC InfraOps DCEO",
-      "job_id": "10622086",
-      "url": "https://www.amazon.jobs/en/jobs/10622086/data-center-engineering-operations-technician-adc-infraops-dceo"
-    },
     "10631014": {
       "first_seen": 1797843840.3130658,
       "posted": "2026-12-21",
@@ -35094,13 +35087,6 @@
       "title": "Engineering Operation Technician",
       "job_id": "10599420",
       "url": "https://www.amazon.jobs/en/jobs/10599420/engineering-operation-technician"
-    },
-    "10599417": {
-      "first_seen": 1797843840.314336,
-      "posted": "2026-12-21",
-      "title": "Engineering Operation Technician",
-      "job_id": "10599417",
-      "url": "https://www.amazon.jobs/en/jobs/10599417/engineering-operation-technician"
     },
     "10599416": {
       "first_seen": 1797843840.3143363,
@@ -73314,6 +73300,13 @@
       "title": "Design Engineer, North America AMZL Design Engineering",
       "job_id": "3197716",
       "url": "https://www.amazon.jobs/en/jobs/3197716/design-engineer-north-america-amzl-design-engineering"
+    },
+    "10637797": {
+      "first_seen": 1798549314.984833,
+      "posted": "2026-12-29",
+      "title": "Hardware Dev Engr II-AMZ006455",
+      "job_id": "10637797",
+      "url": "https://www.amazon.jobs/en/jobs/10637797/hardware-dev-engr-ii-amz006455"
     }
   }
 }
