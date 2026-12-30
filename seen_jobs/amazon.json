@@ -11071,13 +11071,6 @@
       "job_id": "10620706",
       "url": "https://www.amazon.jobs/en/jobs/10620706/systems-development-engineer-central-tier-one-support-ctos"
     },
-    "10560707": {
-      "first_seen": 0,
-      "posted": "September 25, 2026",
-      "title": "Software Development Engineer, Amazon Quick",
-      "job_id": "10560707",
-      "url": "https://www.amazon.jobs/en/jobs/10560707/software-development-engineer-amazon-quick"
-    },
     "10547042": {
       "first_seen": 0,
       "posted": "September 16, 2026",
@@ -12470,13 +12463,6 @@
       "title": "Software Dev Engineer II,  Network Load Balancer (NLB)",
       "job_id": "10516175",
       "url": "https://www.amazon.jobs/en/jobs/10516175/software-dev-engineer-ii-network-load-balancer-nlb"
-    },
-    "10513851": {
-      "first_seen": 0,
-      "posted": "August 25, 2026",
-      "title": "Sr Technical Program Manager, Geospatial",
-      "job_id": "10513851",
-      "url": "https://www.amazon.jobs/en/jobs/10513851/sr-technical-program-manager-geospatial"
     },
     "10533654": {
       "first_seen": 0,
@@ -14305,13 +14291,6 @@
       "job_id": "10539244",
       "url": "https://www.amazon.jobs/en/jobs/10539244/system-development-engineer-secure-endpoint-connectivity-cs-security"
     },
-    "10474474": {
-      "first_seen": 0,
-      "posted": "July 14, 2026",
-      "title": "Software Development Engineer II, EC2 Infrastructure Foundational Services",
-      "job_id": "10474474",
-      "url": "https://www.amazon.jobs/en/jobs/10474474/software-development-engineer-ii-ec2-infrastructure-foundational-services"
-    },
     "10498973": {
       "first_seen": 0,
       "posted": "August 11, 2026",
@@ -14514,13 +14493,6 @@
       "title": "Software Dev Engineer, EC2 Nitro, EC2 Nitro",
       "job_id": "10583510",
       "url": "https://www.amazon.jobs/en/jobs/10583510/software-dev-engineer-ec2-nitro-ec2-nitro"
-    },
-    "10467950": {
-      "first_seen": 0,
-      "posted": "July 7, 2026",
-      "title": "Senior Applied Scientist, Delivery Foundation Model",
-      "job_id": "10467950",
-      "url": "https://www.amazon.jobs/en/jobs/10467950/senior-applied-scientist-delivery-foundation-model"
     },
     "10534989": {
       "first_seen": 0,
@@ -43362,13 +43334,6 @@
       "job_id": "10573915",
       "url": "https://www.amazon.jobs/en/jobs/10573915/construction-safety-manager-csm-dcpd-health-and-safety"
     },
-    "10571336": {
-      "first_seen": 1797843840.3154924,
-      "posted": "2026-12-21",
-      "title": "Engineering Operation Technician, Data Center Engineering Operations (DCEO) - VAR",
-      "job_id": "10571336",
-      "url": "https://www.amazon.jobs/en/jobs/10571336/engineering-operation-technician-data-center-engineering-operations-dceo-var"
-    },
     "10585813": {
       "first_seen": 1797843840.3154933,
       "posted": "2026-12-21",
@@ -48227,13 +48192,6 @@
       "job_id": "10558398",
       "url": "https://www.amazon.jobs/en/jobs/10558398/sr-construction-manager-tom-yard-infrastructure-management"
     },
-    "10553467": {
-      "first_seen": 1797843840.316113,
-      "posted": "2026-12-21",
-      "title": "Electrical BIM Designer, DC Design Engineering",
-      "job_id": "10553467",
-      "url": "https://www.amazon.jobs/en/jobs/10553467/electrical-bim-designer-dc-design-engineering"
-    },
     "10536492": {
       "first_seen": 1797843840.3161137,
       "posted": "2026-12-21",
@@ -48941,13 +48899,6 @@
       "job_id": "10551887",
       "url": "https://www.amazon.jobs/en/jobs/10551887/systems-development-engineer-frontier-amazon-dedicated-cloud-adc"
     },
-    "10551911": {
-      "first_seen": 1797843840.3161995,
-      "posted": "2026-12-21",
-      "title": "Systems Development Engineer, Frontier Amazon Dedicated Cloud (ADC)",
-      "job_id": "10551911",
-      "url": "https://www.amazon.jobs/en/jobs/10551911/systems-development-engineer-frontier-amazon-dedicated-cloud-adc"
-    },
     "10551900": {
       "first_seen": 1797843840.3162,
       "posted": "2026-12-21",
@@ -49654,13 +49605,6 @@
       "title": "Installation Technician",
       "job_id": "10517992",
       "url": "https://www.amazon.jobs/en/jobs/10517992/installation-technician"
-    },
-    "10517997": {
-      "first_seen": 1797843840.316281,
-      "posted": "2026-12-21",
-      "title": "Installation Technician",
-      "job_id": "10517997",
-      "url": "https://www.amazon.jobs/en/jobs/10517997/installation-technician"
     },
     "10519857": {
       "first_seen": 1797843840.3162818,
@@ -70284,13 +70228,6 @@
       "job_id": "10636899",
       "url": "https://www.amazon.jobs/en/jobs/10636899/software-development-engineer-aws-central-sde-team"
     },
-    "2035703": {
-      "first_seen": 1798052522.0186515,
-      "posted": "2026-12-23",
-      "title": "Applied Scientist III - AMZ5700722",
-      "job_id": "2035703",
-      "url": "https://www.amazon.jobs/en/jobs/2035703/applied-scientist-iii-amz5700722"
-    },
     "10636920": {
       "first_seen": 1798056135.3627663,
       "posted": "2026-12-23",
@@ -73097,6 +73034,69 @@
       "title": "Lead Software Engineer, ML Network Stack - Annapurna Labs",
       "job_id": "10488925",
       "url": "https://www.amazon.jobs/en/jobs/10488925/lead-software-engineer-ml-network-stack-annapurna-labs"
+    },
+    "10639347": {
+      "first_seen": 1798653735.8601694,
+      "posted": "2026-12-30",
+      "title": "Software Dev Engineer II - AMZ10618425",
+      "job_id": "10639347",
+      "url": "https://www.amazon.jobs/en/jobs/10639347/software-dev-engineer-ii-amz10618425"
+    },
+    "10639337": {
+      "first_seen": 1798653735.8601732,
+      "posted": "2026-12-30",
+      "title": "Software Dev Engineer III - AMZ10455896",
+      "job_id": "10639337",
+      "url": "https://www.amazon.jobs/en/jobs/10639337/software-dev-engineer-iii-amz10455896"
+    },
+    "10639329": {
+      "first_seen": 1798653735.860175,
+      "posted": "2026-12-30",
+      "title": "Support Engineer II-Ext - AMZ10593769",
+      "job_id": "10639329",
+      "url": "https://www.amazon.jobs/en/jobs/10639329/support-engineer-ii-ext-amz10593769"
+    },
+    "10639310": {
+      "first_seen": 1798653735.8601763,
+      "posted": "2026-12-30",
+      "title": "Data Center Technician, ADC InfraOps DCO Tech",
+      "job_id": "10639310",
+      "url": "https://www.amazon.jobs/en/jobs/10639310/data-center-technician-adc-infraops-dco-tech"
+    },
+    "10579976": {
+      "first_seen": 1798653735.8601868,
+      "posted": "2026-12-30",
+      "title": "Water Tech Program Manager, AWS Infrastructure Services",
+      "job_id": "10579976",
+      "url": "https://www.amazon.jobs/en/jobs/10579976/water-tech-program-manager-aws-infrastructure-services"
+    },
+    "10461001": {
+      "first_seen": 1798653735.8601885,
+      "posted": "2026-12-30",
+      "title": "Senior Tech Ops Engineer, Manufacturing Operations",
+      "job_id": "10461001",
+      "url": "https://www.amazon.jobs/en/jobs/10461001/senior-tech-ops-engineer-manufacturing-operations"
+    },
+    "10639339": {
+      "first_seen": 1798653735.86019,
+      "posted": "2026-12-30",
+      "title": "Sr Manager, Product Mgmt - AMZ10587249",
+      "job_id": "10639339",
+      "url": "https://www.amazon.jobs/en/jobs/10639339/sr-manager-product-mgmt-amz10587249"
+    },
+    "10639303": {
+      "first_seen": 1798653743.352035,
+      "posted": "2026-12-30",
+      "title": "Applied Scientist - Contextual Understanding, Fauna",
+      "job_id": "10639303",
+      "url": "https://www.amazon.jobs/en/jobs/10639303/applied-scientist-contextual-understanding-fauna"
+    },
+    "10593525": {
+      "first_seen": 1798653743.3520377,
+      "posted": "2026-12-30",
+      "title": "Software Development Engineer, Selling Partner Trust",
+      "job_id": "10593525",
+      "url": "https://www.amazon.jobs/en/jobs/10593525/software-development-engineer-selling-partner-trust"
     }
   }
 }
