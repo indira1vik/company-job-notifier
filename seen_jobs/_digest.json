@@ -1,5 +1,28 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 29 11:10 PM",
+      "company": "Invesco",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Robinhood",
+      "job": {
+        "job_id": "8486080",
+        "key": "8486080",
+        "location": "Bellevue, WA; +2 more",
+        "posted": "2026-12-30",
+        "salary": "$130K\u2013$195K",
+        "source_posted": "2026-12-30",
+        "title": "Backend Software Engineer, Credit Cards & Banking",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "robinhood"
+    }
+  ],
   "last_sent": "2026-12-29T21"
 }
