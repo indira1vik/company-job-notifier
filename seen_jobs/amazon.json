@@ -9006,13 +9006,6 @@
       "job_id": "10591825",
       "url": "https://www.amazon.jobs/en/jobs/10591825/security-engineer-ii-stores-security"
     },
-    "10571281": {
-      "first_seen": 0,
-      "posted": "October 6, 2026",
-      "title": "Principal Audio Scientist, Fauna",
-      "job_id": "10571281",
-      "url": "https://www.amazon.jobs/en/jobs/10571281/principal-audio-scientist-fauna"
-    },
     "10577588": {
       "first_seen": 0,
       "posted": "October 13, 2026",
@@ -24973,13 +24966,6 @@
       "job_id": "10628386",
       "url": "https://www.amazon.jobs/en/jobs/10628386/finance-manager-amxl-fp-a-amxl-fp-a"
     },
-    "10620101": {
-      "first_seen": 1797843840.3132865,
-      "posted": "2026-12-21",
-      "title": "Principal Finance Manager, EC2 Pricing",
-      "job_id": "10620101",
-      "url": "https://www.amazon.jobs/en/jobs/10620101/principal-finance-manager-ec2-pricing"
-    },
     "10628646": {
       "first_seen": 1797843840.3132875,
       "posted": "2026-12-21",
@@ -40470,13 +40456,6 @@
       "title": "Sr. Creative Manager, Brand Creative",
       "job_id": "10596222",
       "url": "https://www.amazon.jobs/en/jobs/10596222/sr-creative-manager-brand-creative"
-    },
-    "10590391": {
-      "first_seen": 1797843840.3151062,
-      "posted": "2026-12-21",
-      "title": "Senior Product Manager, Technical - External Services, AWS Life Sciences",
-      "job_id": "10590391",
-      "url": "https://www.amazon.jobs/en/jobs/10590391/senior-product-manager-technical-external-services-aws-life-sciences"
     },
     "10585625": {
       "first_seen": 1797843840.3151069,
@@ -72734,13 +72713,6 @@
       "job_id": "10628114",
       "url": "https://www.amazon.jobs/en/jobs/10628114/hw-commodity-specialist-ii-amz26632-2"
     },
-    "10628115": {
-      "first_seen": 1798560143.7193918,
-      "posted": "2026-12-29",
-      "title": "Business Intel Engineer II - AMZ21944.3",
-      "job_id": "10628115",
-      "url": "https://www.amazon.jobs/en/jobs/10628115/business-intel-engineer-ii-amz21944-3"
-    },
     "10604965": {
       "first_seen": 1798560143.7193935,
       "posted": "2026-12-29",
@@ -73139,6 +73111,34 @@
       "title": "Product Manager-Technical, AWS AppConfig",
       "job_id": "10593699",
       "url": "https://www.amazon.jobs/en/jobs/10593699/product-manager-technical-aws-appconfig"
+    },
+    "10639007": {
+      "first_seen": 1798592540.1977835,
+      "posted": "2026-12-30",
+      "title": "Technical Program Manager, Field Services",
+      "job_id": "10639007",
+      "url": "https://www.amazon.jobs/en/jobs/10639007/technical-program-manager-field-services"
+    },
+    "10624102": {
+      "first_seen": 1798592540.197789,
+      "posted": "2026-12-30",
+      "title": "Senior Data Engineer, Amazon Leo ProdOps",
+      "job_id": "10624102",
+      "url": "https://www.amazon.jobs/en/jobs/10624102/senior-data-engineer-amazon-leo-prodops"
+    },
+    "10638981": {
+      "first_seen": 1798592540.1977909,
+      "posted": "2026-12-30",
+      "title": "Security Engineer II, AppSec Stores, Stores Security",
+      "job_id": "10638981",
+      "url": "https://www.amazon.jobs/en/jobs/10638981/security-engineer-ii-appsec-stores-stores-security"
+    },
+    "10639005": {
+      "first_seen": 1798592540.1977928,
+      "posted": "2026-12-30",
+      "title": "Security Engineer II, Stores AppSec, SDO AppSec - VAR",
+      "job_id": "10639005",
+      "url": "https://www.amazon.jobs/en/jobs/10639005/security-engineer-ii-stores-appsec-sdo-appsec-var"
     }
   }
 }
