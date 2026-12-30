@@ -24966,13 +24966,6 @@
       "job_id": "10628970",
       "url": "https://www.amazon.jobs/en/jobs/10628970/hr-partner-stores-g-a"
     },
-    "10619486": {
-      "first_seen": 1797843840.3132985,
-      "posted": "2026-12-21",
-      "title": "Tech Infra Program Manager, Data Center Lifecycle Management",
-      "job_id": "10619486",
-      "url": "https://www.amazon.jobs/en/jobs/10619486/tech-infra-program-manager-data-center-lifecycle-management"
-    },
     "10621437": {
       "first_seen": 1797843840.3132992,
       "posted": "2026-12-21",
@@ -41625,13 +41618,6 @@
       "title": "Senior Salesforce Developer, Global Operations Learning & Development (GOLD)",
       "job_id": "10604625",
       "url": "https://www.amazon.jobs/en/jobs/10604625/senior-salesforce-developer-global-operations-learning-development-gold"
-    },
-    "10581596": {
-      "first_seen": 1797843840.315264,
-      "posted": "2026-12-21",
-      "title": "Sr. Technical Program Manager, Engine AI Transformation",
-      "job_id": "10581596",
-      "url": "https://www.amazon.jobs/en/jobs/10581596/sr-technical-program-manager-engine-ai-transformation"
     },
     "10579137": {
       "first_seen": 1797843840.3152645,
@@ -64250,13 +64236,6 @@
       "job_id": "10593877",
       "url": "https://www.amazon.jobs/en/jobs/10593877/data-center-manager"
     },
-    "10591374": {
-      "first_seen": 1797843840.3181279,
-      "posted": "2026-12-21",
-      "title": "Sr Enterprise Sales Leader, Betting and Gaming, AWS for Games",
-      "job_id": "10591374",
-      "url": "https://www.amazon.jobs/en/jobs/10591374/sr-enterprise-sales-leader-betting-and-gaming-aws-for-games"
-    },
     "10601799": {
       "first_seen": 1797843840.318131,
       "posted": "2026-12-21",
@@ -71250,13 +71229,6 @@
       "job_id": "10637377",
       "url": "https://www.amazon.jobs/en/jobs/10637377/dc-infra-eng-ii-amz10587315"
     },
-    "10637392": {
-      "first_seen": 1798131714.1356943,
-      "posted": "2026-12-24",
-      "title": "Senior Data Engineer, Leo Telemetry Platform",
-      "job_id": "10637392",
-      "url": "https://www.amazon.jobs/en/jobs/10637392/senior-data-engineer-leo-telemetry-platform"
-    },
     "10634366": {
       "first_seen": 1798131714.1356957,
       "posted": "2026-12-24",
@@ -73055,6 +73027,69 @@
       "title": "Software Development Engineer, Amazon Legal Technologies",
       "job_id": "10639211",
       "url": "https://www.amazon.jobs/en/jobs/10639211/software-development-engineer-amazon-legal-technologies"
+    },
+    "10639210": {
+      "first_seen": 1798646521.4407406,
+      "posted": "2026-12-30",
+      "title": "Technical Product Launch Manager, Amazon Robotics",
+      "job_id": "10639210",
+      "url": "https://www.amazon.jobs/en/jobs/10639210/technical-product-launch-manager-amazon-robotics"
+    },
+    "10638831": {
+      "first_seen": 1798646521.440746,
+      "posted": "2026-12-30",
+      "title": "Corporate Strategic Procurement Specialist II - AMZ27343.4",
+      "job_id": "10638831",
+      "url": "https://www.amazon.jobs/en/jobs/10638831/corporate-strategic-procurement-specialist-ii-amz27343-4"
+    },
+    "10638187": {
+      "first_seen": 1798646521.4407477,
+      "posted": "2026-12-30",
+      "title": "Solutions Architect III - AMZ27601.1",
+      "job_id": "10638187",
+      "url": "https://www.amazon.jobs/en/jobs/10638187/solutions-architect-iii-amz27601-1"
+    },
+    "10638149": {
+      "first_seen": 1798646521.4407494,
+      "posted": "2026-12-30",
+      "title": "Financial Analyst III - AMZ27577.1",
+      "job_id": "10638149",
+      "url": "https://www.amazon.jobs/en/jobs/10638149/financial-analyst-iii-amz27577-1"
+    },
+    "10638150": {
+      "first_seen": 1798646521.4407504,
+      "posted": "2026-12-30",
+      "title": "UX Designer III - AMZ24275.1",
+      "job_id": "10638150",
+      "url": "https://www.amazon.jobs/en/jobs/10638150/ux-designer-iii-amz24275-1"
+    },
+    "10638063": {
+      "first_seen": 1798646521.4407516,
+      "posted": "2026-12-30",
+      "title": "Business Intel Engineer III - AMZ26523.1",
+      "job_id": "10638063",
+      "url": "https://www.amazon.jobs/en/jobs/10638063/business-intel-engineer-iii-amz26523-1"
+    },
+    "10638061": {
+      "first_seen": 1798646521.4407523,
+      "posted": "2026-12-30",
+      "title": "Business Intel Engineer II - AMZ27163.1",
+      "job_id": "10638061",
+      "url": "https://www.amazon.jobs/en/jobs/10638061/business-intel-engineer-ii-amz27163-1"
+    },
+    "10638065": {
+      "first_seen": 1798646521.4407532,
+      "posted": "2026-12-30",
+      "title": "UX Designer II - AMZ28575.1",
+      "job_id": "10638065",
+      "url": "https://www.amazon.jobs/en/jobs/10638065/ux-designer-ii-amz28575-1"
+    },
+    "10638060": {
+      "first_seen": 1798646521.440754,
+      "posted": "2026-12-30",
+      "title": "Product Manager III - Tech - AMZ25353.1",
+      "job_id": "10638060",
+      "url": "https://www.amazon.jobs/en/jobs/10638060/product-manager-iii-tech-amz25353-1"
     }
   }
 }
