@@ -4211,13 +4211,6 @@
       "job_id": "10606680",
       "url": "https://www.amazon.jobs/en/jobs/10606680/software-development-engineer-neuron-developer-experiences-team"
     },
-    "10606506": {
-      "first_seen": 0,
-      "posted": "November 16, 2026",
-      "title": "Sr. Software Dev Engineer, Amazon Leo Customer Terminal Software",
-      "job_id": "10606506",
-      "url": "https://www.amazon.jobs/en/jobs/10606506/sr-software-dev-engineer-amazon-leo-customer-terminal-software"
-    },
     "10606504": {
       "first_seen": 0,
       "posted": "November 16, 2026",
@@ -7990,13 +7983,6 @@
       "title": "Business Intelligence Engineer, Key",
       "job_id": "10583029",
       "url": "https://www.amazon.jobs/en/jobs/10583029/business-intelligence-engineer-key"
-    },
-    "10579918": {
-      "first_seen": 0,
-      "posted": "October 15, 2026",
-      "title": "Delivery Consultant - Data , Professional Services, AWS Industries",
-      "job_id": "10579918",
-      "url": "https://www.amazon.jobs/en/jobs/10579918/delivery-consultant-data-professional-services-aws-industries"
     },
     "10585125": {
       "first_seen": 0,
@@ -15032,20 +15018,6 @@
       "title": "Technical Account Manager, National Security, National Security - ES US-ADC",
       "job_id": "10450156",
       "url": "https://www.amazon.jobs/en/jobs/10450156/technical-account-manager-national-security-national-security-es-us-adc"
-    },
-    "10449376": {
-      "first_seen": 0,
-      "posted": "June 15, 2026",
-      "title": "Sr. Software Development Engineer, AWS Forward Deployed Engineering",
-      "job_id": "10449376",
-      "url": "https://www.amazon.jobs/en/jobs/10449376/sr-software-development-engineer-aws-forward-deployed-engineering"
-    },
-    "10460379": {
-      "first_seen": 0,
-      "posted": "June 26, 2026",
-      "title": "Sr Software Development Engineer, AWS Forward Deployed Engineering",
-      "job_id": "10460379",
-      "url": "https://www.amazon.jobs/en/jobs/10460379/sr-software-development-engineer-aws-forward-deployed-engineering"
     },
     "10569596": {
       "first_seen": 0,
@@ -49921,13 +49893,6 @@
       "job_id": "10517443",
       "url": "https://www.amazon.jobs/en/jobs/10517443/pr-proserve-account-executive-isv-gaming-namer-isv-gaming"
     },
-    "10521896": {
-      "first_seen": 1797843840.316334,
-      "posted": "2026-12-21",
-      "title": "DCEO Chief Engineer, ADC DCEO",
-      "job_id": "10521896",
-      "url": "https://www.amazon.jobs/en/jobs/10521896/dceo-chief-engineer-adc-dceo"
-    },
     "10522419": {
       "first_seen": 1797843840.316335,
       "posted": "2026-12-21",
@@ -52440,13 +52405,6 @@
       "title": "Engineering Operation Technician",
       "job_id": "10496947",
       "url": "https://www.amazon.jobs/en/jobs/10496947/engineering-operation-technician"
-    },
-    "10496897": {
-      "first_seen": 1797843840.316632,
-      "posted": "2026-12-21",
-      "title": "Engineering Operation Technician",
-      "job_id": "10496897",
-      "url": "https://www.amazon.jobs/en/jobs/10496897/engineering-operation-technician"
     },
     "10500724": {
       "first_seen": 1797843840.3166325,
@@ -61471,13 +61429,6 @@
       "job_id": "3150404",
       "url": "https://www.amazon.jobs/en/jobs/3150404/engineering-operations-technician"
     },
-    "3150373": {
-      "first_seen": 1797843840.3177793,
-      "posted": "2026-12-21",
-      "title": "Engineering Operations Technician, DCC Communities",
-      "job_id": "3150373",
-      "url": "https://www.amazon.jobs/en/jobs/3150373/engineering-operations-technician-dcc-communities"
-    },
     "3150495": {
       "first_seen": 1797843840.3177814,
       "posted": "2026-12-21",
@@ -70137,13 +70088,6 @@
       "job_id": "10626953",
       "url": "https://www.amazon.jobs/en/jobs/10626953/gtm-programs-revenue-acceleration-lead"
     },
-    "10597804": {
-      "first_seen": 1798056135.362779,
-      "posted": "2026-12-23",
-      "title": "Operations Technician I, Data Center Engineering Operations",
-      "job_id": "10597804",
-      "url": "https://www.amazon.jobs/en/jobs/10597804/operations-technician-i-data-center-engineering-operations"
-    },
     "10636977": {
       "first_seen": 1798056135.3627803,
       "posted": "2026-12-23",
@@ -73195,6 +73139,34 @@
       "title": "Software Development Manager, Ads Campaign Management",
       "job_id": "10629318",
       "url": "https://www.amazon.jobs/en/jobs/10629318/software-development-manager-ads-campaign-management"
+    },
+    "10639586": {
+      "first_seen": 1798668115.6947207,
+      "posted": "2026-12-30",
+      "title": "Equipment Operations Engineer, Amazon Leo \u2013 Hardware Supply Chain, Machine Shop",
+      "job_id": "10639586",
+      "url": "https://www.amazon.jobs/en/jobs/10639586/equipment-operations-engineer-amazon-leo-hardware-supply-chain-machine-shop"
+    },
+    "10637081": {
+      "first_seen": 1798668115.694725,
+      "posted": "2026-12-30",
+      "title": "Sr Technical Program Manager, Content & Multimodal IR Runtime Services",
+      "job_id": "10637081",
+      "url": "https://www.amazon.jobs/en/jobs/10637081/sr-technical-program-manager-content-multimodal-ir-runtime-services"
+    },
+    "10595548": {
+      "first_seen": 1798668115.6947274,
+      "posted": "2026-12-30",
+      "title": "NW Deployment Build Lead I, Infra-GND",
+      "job_id": "10595548",
+      "url": "https://www.amazon.jobs/en/jobs/10595548/nw-deployment-build-lead-i-infra-gnd"
+    },
+    "10581411": {
+      "first_seen": 1798668115.6947289,
+      "posted": "2026-12-30",
+      "title": "System Architecture Lead, Direct-to-Device, Amazon Leo",
+      "job_id": "10581411",
+      "url": "https://www.amazon.jobs/en/jobs/10581411/system-architecture-lead-direct-to-device-amazon-leo"
     }
   }
 }
