@@ -9,6 +9,21 @@
       "at": "Dec 30 01:08 AM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 30 02:07 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 30 02:07 AM",
+      "company": "Voya Financial",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 30 02:09 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
     }
   ],
   "jobs": [
