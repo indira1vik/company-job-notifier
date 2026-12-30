@@ -24,6 +24,16 @@
       "at": "Dec 30 02:09 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 30 03:06 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 03:07 AM",
+      "company": "Voya Financial",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
