@@ -1,5 +1,56 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "129114",
+        "key": "129114",
+        "location": "Monroe, US",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data & Analytics",
+        "title": "Associate Data Engineer - AI & Analytics - 2027",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=129114",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Barclays",
+      "job": {
+        "job_id": "105224511776",
+        "key": "105224511776",
+        "location": "Whippany, United States",
+        "posted": "2026-12-30",
+        "salary": "$120K\u2013$175K",
+        "source_posted": "28 Dec",
+        "team": "",
+        "title": "Cross Framework Software Engineer",
+        "url": "https://search.jobs.barclays/job/whippany/cross-framework-software-engineer/13015/105224511776",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "barclays"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Ventura Foods",
+        "key": "de42d279-b3e2-46ae-a6a7-dd89840f4eba",
+        "location": "Irvine, CA",
+        "posted": "2026-12-30",
+        "salary": "$87K\u2013$112K",
+        "source_posted": "2026-12-29",
+        "title": "Associate AI Engineer",
+        "url": "https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors",
+        "work_type": "Onsite",
+        "years": "0\u20132 yrs"
+      },
+      "slug": "simplify"
+    }
+  ],
   "last_sent": "2026-12-29T15"
 }
