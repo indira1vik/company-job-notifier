@@ -1,5 +1,22 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Citi",
+      "job": {
+        "job_id": "102161063232",
+        "key": "102161063232",
+        "location": "Tampa, Florida",
+        "posted": "2026-12-30",
+        "salary": "$77K\u2013$107K",
+        "source_posted": "",
+        "title": "Applications Development Intermediate Programmer Analyst - UI Developer",
+        "url": "https://jobs.citi.com/job/tampa/applications-development-intermediate-programmer-analyst-ui-developer/287/102161063232",
+        "work_type": "Hybrid",
+        "years": "2\u20135 yrs"
+      },
+      "slug": "citi"
+    }
+  ],
   "last_sent": "2026-12-30T15"
 }

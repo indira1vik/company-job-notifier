@@ -49172,13 +49172,6 @@
       "job_id": "10558488",
       "url": "https://www.amazon.jobs/en/jobs/10558488/principal-executive-recruiter"
     },
-    "10591838": {
-      "first_seen": 1797843840.3162463,
-      "posted": "2026-12-21",
-      "title": "Program Manager I, Amazon Global Logistics (AGL) Cross Border Exports",
-      "job_id": "10591838",
-      "url": "https://www.amazon.jobs/en/jobs/10591838/program-manager-i-amazon-global-logistics-agl-cross-border-exports"
-    },
     "10537925": {
       "first_seen": 1797843840.316247,
       "posted": "2026-12-21",
@@ -61408,27 +61401,6 @@
       "job_id": "3150406",
       "url": "https://www.amazon.jobs/en/jobs/3150406/engineering-operations-technician"
     },
-    "3150395": {
-      "first_seen": 1797843840.317777,
-      "posted": "2026-12-21",
-      "title": "Engineering Operations Technician",
-      "job_id": "3150395",
-      "url": "https://www.amazon.jobs/en/jobs/3150395/engineering-operations-technician"
-    },
-    "3150397": {
-      "first_seen": 1797843840.3177774,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician, DCC Communities",
-      "job_id": "3150397",
-      "url": "https://www.amazon.jobs/en/jobs/3150397/data-center-technician-dcc-communities"
-    },
-    "3150404": {
-      "first_seen": 1797843840.3177783,
-      "posted": "2026-12-21",
-      "title": "Engineering Operations Technician",
-      "job_id": "3150404",
-      "url": "https://www.amazon.jobs/en/jobs/3150404/engineering-operations-technician"
-    },
     "3150495": {
       "first_seen": 1797843840.3177814,
       "posted": "2026-12-21",
@@ -61456,13 +61428,6 @@
       "title": "Escalation Engineer (EM), Event Engineering & Management Team (E2M)",
       "job_id": "10402560",
       "url": "https://www.amazon.jobs/en/jobs/10402560/escalation-engineer-em-event-engineering-management-team-e2m"
-    },
-    "3150389": {
-      "first_seen": 1797843840.3177857,
-      "posted": "2026-12-21",
-      "title": "Network Install Technician, DCC Communities",
-      "job_id": "3150389",
-      "url": "https://www.amazon.jobs/en/jobs/3150389/network-install-technician-dcc-communities"
     },
     "10371270": {
       "first_seen": 1797843840.317787,
@@ -72587,13 +72552,6 @@
       "job_id": "10512631",
       "url": "https://www.amazon.jobs/en/jobs/10512631/finance-manager-inbound-operations-north-american-customer-fulfillment"
     },
-    "10419296": {
-      "first_seen": 1798624942.6658473,
-      "posted": "2026-12-30",
-      "title": "Senior Product Manager - Technical, Seller Fees Science & Tech",
-      "job_id": "10419296",
-      "url": "https://www.amazon.jobs/en/jobs/10419296/senior-product-manager-technical-seller-fees-science-tech"
-    },
     "10569447": {
       "first_seen": 1798624942.6658483,
       "posted": "2026-12-30",
@@ -73167,6 +73125,48 @@
       "title": "System Architecture Lead, Direct-to-Device, Amazon Leo",
       "job_id": "10581411",
       "url": "https://www.amazon.jobs/en/jobs/10581411/system-architecture-lead-direct-to-device-amazon-leo"
+    },
+    "10639609": {
+      "first_seen": 1798671707.519186,
+      "posted": "2026-12-30",
+      "title": "DCEO Chief Engineer, ADC DCEO",
+      "job_id": "10639609",
+      "url": "https://www.amazon.jobs/en/jobs/10639609/dceo-chief-engineer-adc-dceo"
+    },
+    "10595373": {
+      "first_seen": 1798671707.5191894,
+      "posted": "2026-12-30",
+      "title": "Data Center Technician",
+      "job_id": "10595373",
+      "url": "https://www.amazon.jobs/en/jobs/10595373/data-center-technician"
+    },
+    "10637718": {
+      "first_seen": 1798671707.5191905,
+      "posted": "2026-12-30",
+      "title": "Software Development Manager, Reliability and Integration Intelligence, Amazon Leo Direct to Device Software",
+      "job_id": "10637718",
+      "url": "https://www.amazon.jobs/en/jobs/10637718/software-development-manager-reliability-and-integration-intelligence-amazon-leo-direct-to-device-software"
+    },
+    "10639341": {
+      "first_seen": 1798671715.1104934,
+      "posted": "2026-12-30",
+      "title": "Software Development Engineer II, AFX",
+      "job_id": "10639341",
+      "url": "https://www.amazon.jobs/en/jobs/10639341/software-development-engineer-ii-afx"
+    },
+    "10639340": {
+      "first_seen": 1798671715.1104963,
+      "posted": "2026-12-30",
+      "title": "Software Development Engineer II, AFX",
+      "job_id": "10639340",
+      "url": "https://www.amazon.jobs/en/jobs/10639340/software-development-engineer-ii-afx"
+    },
+    "10639342": {
+      "first_seen": 1798671715.1104968,
+      "posted": "2026-12-30",
+      "title": "Software Development Engineer II, AFX",
+      "job_id": "10639342",
+      "url": "https://www.amazon.jobs/en/jobs/10639342/software-development-engineer-ii-afx"
     }
   }
 }
