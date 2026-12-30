@@ -13906,13 +13906,6 @@
       "job_id": "10558771",
       "url": "https://www.amazon.jobs/en/jobs/10558771/sr-sde-ec2-nitro-networking-ec2-nitro-networking"
     },
-    "10487652": {
-      "first_seen": 0,
-      "posted": "July 29, 2026",
-      "title": "Delivery Consultant - Security",
-      "job_id": "10487652",
-      "url": "https://www.amazon.jobs/en/jobs/10487652/delivery-consultant-security"
-    },
     "10500415": {
       "first_seen": 0,
       "posted": "August 13, 2026",
@@ -45994,13 +45987,6 @@
       "job_id": "10561397",
       "url": "https://www.amazon.jobs/en/jobs/10561397/data-center-tech-night-shift"
     },
-    "10558958": {
-      "first_seen": 1797843840.31583,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician, DCC Communities",
-      "job_id": "10558958",
-      "url": "https://www.amazon.jobs/en/jobs/10558958/data-center-technician-dcc-communities"
-    },
     "10579097": {
       "first_seen": 1797843840.3158317,
       "posted": "2026-12-21",
@@ -46882,13 +46868,6 @@
       "title": "Finance Manager, Amazon Shipping",
       "job_id": "10559496",
       "url": "https://www.amazon.jobs/en/jobs/10559496/finance-manager-amazon-shipping"
-    },
-    "10543882": {
-      "first_seen": 1797843840.3159475,
-      "posted": "2026-12-21",
-      "title": "Engineer Operations Technician , DCEO Operations Team",
-      "job_id": "10543882",
-      "url": "https://www.amazon.jobs/en/jobs/10543882/engineer-operations-technician-dceo-operations-team"
     },
     "10565604": {
       "first_seen": 1797843840.3159482,
@@ -60015,13 +59994,6 @@
       "job_id": "10417771",
       "url": "https://www.amazon.jobs/en/jobs/10417771/senior-hardware-development-engineer-aws-mainstream-compute"
     },
-    "10385715": {
-      "first_seen": 1797843840.317568,
-      "posted": "2026-12-21",
-      "title": "Sr. Category Performance Manager, Hardlines, Strategic Account Services-Hardlines",
-      "job_id": "10385715",
-      "url": "https://www.amazon.jobs/en/jobs/10385715/sr-category-performance-manager-hardlines-strategic-account-services-hardlines"
-    },
     "10382445": {
       "first_seen": 1797843840.3175685,
       "posted": "2026-12-21",
@@ -71530,13 +71502,6 @@
       "job_id": "10618485",
       "url": "https://www.amazon.jobs/en/jobs/10618485/software-development-engineer-iii-amazon-agentic-workspaces"
     },
-    "10632148": {
-      "first_seen": 1798329727.8743916,
-      "posted": "2026-12-27",
-      "title": "Data Center Technician",
-      "job_id": "10632148",
-      "url": "https://www.amazon.jobs/en/jobs/10632148/data-center-technician"
-    },
     "10591099": {
       "first_seen": 1798351310.4473486,
       "posted": "2026-12-27",
@@ -73090,6 +73055,48 @@
       "title": "Product Manager III - Tech - AMZ25353.1",
       "job_id": "10638060",
       "url": "https://www.amazon.jobs/en/jobs/10638060/product-manager-iii-tech-amz25353-1"
+    },
+    "10638942": {
+      "first_seen": 1798650146.0904045,
+      "posted": "2026-12-30",
+      "title": "Supplier Quality Engineer, (Infrastructure Reliability & Quality Engineer)",
+      "job_id": "10638942",
+      "url": "https://www.amazon.jobs/en/jobs/10638942/supplier-quality-engineer-infrastructure-reliability-quality-engineer"
+    },
+    "10639270": {
+      "first_seen": 1798650146.0904102,
+      "posted": "2026-12-30",
+      "title": "Real Estate Development Manager - Colo, Data Center Supply Solutions",
+      "job_id": "10639270",
+      "url": "https://www.amazon.jobs/en/jobs/10639270/real-estate-development-manager-colo-data-center-supply-solutions"
+    },
+    "10639295": {
+      "first_seen": 1798650146.0904117,
+      "posted": "2026-12-30",
+      "title": "UPS Battery Maintenance Technician",
+      "job_id": "10639295",
+      "url": "https://www.amazon.jobs/en/jobs/10639295/ups-battery-maintenance-technician"
+    },
+    "10628474": {
+      "first_seen": 1798650146.0904133,
+      "posted": "2026-12-30",
+      "title": "Executive Assistant, Amazon NA Supply Chain",
+      "job_id": "10628474",
+      "url": "https://www.amazon.jobs/en/jobs/10628474/executive-assistant-amazon-na-supply-chain"
+    },
+    "10573984": {
+      "first_seen": 1798650146.0904145,
+      "posted": "2026-12-30",
+      "title": "Systems Development Engineer Intern, (US) 2027",
+      "job_id": "10573984",
+      "url": "https://www.amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027"
+    },
+    "10488925": {
+      "first_seen": 1798650146.090416,
+      "posted": "2026-12-30",
+      "title": "Lead Software Engineer, ML Network Stack - Annapurna Labs",
+      "job_id": "10488925",
+      "url": "https://www.amazon.jobs/en/jobs/10488925/lead-software-engineer-ml-network-stack-annapurna-labs"
     }
   }
 }
