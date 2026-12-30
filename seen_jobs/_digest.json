@@ -6,6 +6,23 @@
       "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "2035703",
+        "key": "2035703",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Applied Scientist III - AMZ5700722",
+        "url": "https://www.amazon.jobs/en/jobs/2035703/applied-scientist-iii-amz5700722",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    }
+  ],
   "last_sent": "2026-12-30T09"
 }

@@ -4267,13 +4267,6 @@
       "job_id": "10605142",
       "url": "https://www.amazon.jobs/en/jobs/10605142/software-development-engineer-aws"
     },
-    "10607522": {
-      "first_seen": 0,
-      "posted": "November 17, 2026",
-      "title": "SDE-II, Air Safety  & Gateway Optimization",
-      "job_id": "10607522",
-      "url": "https://www.amazon.jobs/en/jobs/10607522/sde-ii-air-safety-gateway-optimization"
-    },
     "10607191": {
       "first_seen": 0,
       "posted": "December 11, 2026",
@@ -4721,13 +4714,6 @@
       "title": "Principal Software Engineer, AWS Distributed SQL",
       "job_id": "10602681",
       "url": "https://www.amazon.jobs/en/jobs/10602681/principal-software-engineer-aws-distributed-sql"
-    },
-    "10620922": {
-      "first_seen": 0,
-      "posted": "December 4, 2026",
-      "title": "Applied Scientist, Alexa For Shopping",
-      "job_id": "10620922",
-      "url": "https://www.amazon.jobs/en/jobs/10620922/applied-scientist-alexa-for-shopping"
     },
     "10613594": {
       "first_seen": 0,
@@ -42256,13 +42242,6 @@
       "job_id": "10577653",
       "url": "https://www.amazon.jobs/en/jobs/10577653/sr-solutions-architect-energy-and-utilities-solutions-architect"
     },
-    "10584429": {
-      "first_seen": 1797843840.3153467,
-      "posted": "2026-12-21",
-      "title": "Strategic Sourcing Manager , Global Corporate Procurement",
-      "job_id": "10584429",
-      "url": "https://www.amazon.jobs/en/jobs/10584429/strategic-sourcing-manager-global-corporate-procurement"
-    },
     "10590121": {
       "first_seen": 1797843840.3153472,
       "posted": "2026-12-21",
@@ -42759,13 +42738,6 @@
       "title": "Executive Assistant II , AWS Proactive Security",
       "job_id": "10620058",
       "url": "https://www.amazon.jobs/en/jobs/10620058/executive-assistant-ii-aws-proactive-security"
-    },
-    "10603657": {
-      "first_seen": 1797843840.3154159,
-      "posted": "2026-12-21",
-      "title": "Senior Business Development Manager , Amazon Shipping",
-      "job_id": "10603657",
-      "url": "https://www.amazon.jobs/en/jobs/10603657/senior-business-development-manager-amazon-shipping"
     },
     "10579927": {
       "first_seen": 1797843840.315417,
@@ -51517,13 +51489,6 @@
       "job_id": "10510217",
       "url": "https://www.amazon.jobs/en/jobs/10510217/dc-infra-eng-ii-amz9971271"
     },
-    "10510429": {
-      "first_seen": 1797843840.3165135,
-      "posted": "2026-12-21",
-      "title": "Sr Design Change Manager, Design Center Engineering",
-      "job_id": "10510429",
-      "url": "https://www.amazon.jobs/en/jobs/10510429/sr-design-change-manager-design-center-engineering"
-    },
     "10521951": {
       "first_seen": 1797843840.3165154,
       "posted": "2026-12-21",
@@ -58425,13 +58390,6 @@
       "title": "Operations Engineer, GES NA Ops Engineering",
       "job_id": "10419189",
       "url": "https://www.amazon.jobs/en/jobs/10419189/operations-engineer-ges-na-ops-engineering"
-    },
-    "10422490": {
-      "first_seen": 1797843840.3173897,
-      "posted": "2026-12-21",
-      "title": "Sr. Industrial Engineer, Robotics Manufacturing & Operational Excellence",
-      "job_id": "10422490",
-      "url": "https://www.amazon.jobs/en/jobs/10422490/sr-industrial-engineer-robotics-manufacturing-operational-excellence"
     },
     "10416267": {
       "first_seen": 1797843840.3173907,
@@ -69108,13 +69066,6 @@
       "job_id": "10634061",
       "url": "https://www.amazon.jobs/en/jobs/10634061/software-development-engineer-server-platform-software-trainium-systems"
     },
-    "10635481": {
-      "first_seen": 1797980523.8958013,
-      "posted": "2026-12-22",
-      "title": "Systems Development Engineer, AWS Generative AI & ML Servers",
-      "job_id": "10635481",
-      "url": "https://www.amazon.jobs/en/jobs/10635481/systems-development-engineer-aws-generative-ai-ml-servers"
-    },
     "10636202": {
       "first_seen": 1797984141.3074007,
       "posted": "2026-12-23",
@@ -72993,13 +72944,6 @@
       "job_id": "10638060",
       "url": "https://www.amazon.jobs/en/jobs/10638060/product-manager-iii-tech-amz25353-1"
     },
-    "10638942": {
-      "first_seen": 1798650146.0904045,
-      "posted": "2026-12-30",
-      "title": "Supplier Quality Engineer, (Infrastructure Reliability & Quality Engineer)",
-      "job_id": "10638942",
-      "url": "https://www.amazon.jobs/en/jobs/10638942/supplier-quality-engineer-infrastructure-reliability-quality-engineer"
-    },
     "10639270": {
       "first_seen": 1798650146.0904102,
       "posted": "2026-12-30",
@@ -73097,6 +73041,160 @@
       "title": "Software Development Engineer, Selling Partner Trust",
       "job_id": "10593525",
       "url": "https://www.amazon.jobs/en/jobs/10593525/software-development-engineer-selling-partner-trust"
+    },
+    "10639515": {
+      "first_seen": 1798657322.9327197,
+      "posted": "2026-12-30",
+      "title": "Technical Program Manager III - AMZ10618391",
+      "job_id": "10639515",
+      "url": "https://www.amazon.jobs/en/jobs/10639515/technical-program-manager-iii-amz10618391"
+    },
+    "10639508": {
+      "first_seen": 1798657322.9327245,
+      "posted": "2026-12-30",
+      "title": "Solutions Architect III - AMZ10618406",
+      "job_id": "10639508",
+      "url": "https://www.amazon.jobs/en/jobs/10639508/solutions-architect-iii-amz10618406"
+    },
+    "10639355": {
+      "first_seen": 1798657322.932726,
+      "posted": "2026-12-30",
+      "title": "Software Dev Engineer II - AMZ10593797",
+      "job_id": "10639355",
+      "url": "https://www.amazon.jobs/en/jobs/10639355/software-dev-engineer-ii-amz10593797"
+    },
+    "10639354": {
+      "first_seen": 1798657322.9327269,
+      "posted": "2026-12-30",
+      "title": "System Development Engineer II - AMZ10618379",
+      "job_id": "10639354",
+      "url": "https://www.amazon.jobs/en/jobs/10639354/system-development-engineer-ii-amz10618379"
+    },
+    "10639362": {
+      "first_seen": 1798657322.9327278,
+      "posted": "2026-12-30",
+      "title": "Business Intel Engineer II - AMZ10667134",
+      "job_id": "10639362",
+      "url": "https://www.amazon.jobs/en/jobs/10639362/business-intel-engineer-ii-amz10667134"
+    },
+    "10639351": {
+      "first_seen": 1798657322.9327288,
+      "posted": "2026-12-30",
+      "title": "Business Intel Engineer III - AMZ10618388",
+      "job_id": "10639351",
+      "url": "https://www.amazon.jobs/en/jobs/10639351/business-intel-engineer-iii-amz10618388"
+    },
+    "10639349": {
+      "first_seen": 1798657322.9327295,
+      "posted": "2026-12-30",
+      "title": "Support Engineer II-Ext - AMZ10618377",
+      "job_id": "10639349",
+      "url": "https://www.amazon.jobs/en/jobs/10639349/support-engineer-ii-ext-amz10618377"
+    },
+    "10637108": {
+      "first_seen": 1798657322.932731,
+      "posted": "2026-12-30",
+      "title": "Senior Electrical Test Engineer, Hardware Verification & Validation",
+      "job_id": "10637108",
+      "url": "https://www.amazon.jobs/en/jobs/10637108/senior-electrical-test-engineer-hardware-verification-validation"
+    },
+    "10632738": {
+      "first_seen": 1798657322.9327323,
+      "posted": "2026-12-30",
+      "title": "Senior Mechatronics Test Engineer, Actuators, Hardware Verification & Validation",
+      "job_id": "10632738",
+      "url": "https://www.amazon.jobs/en/jobs/10632738/senior-mechatronics-test-engineer-actuators-hardware-verification-validation"
+    },
+    "10610726": {
+      "first_seen": 1798657322.9327343,
+      "posted": "2026-12-30",
+      "title": "Strategic Sourcing Specialist, Global Corporate Procurement",
+      "job_id": "10610726",
+      "url": "https://www.amazon.jobs/en/jobs/10610726/strategic-sourcing-specialist-global-corporate-procurement"
+    },
+    "10599301": {
+      "first_seen": 1798657322.9327357,
+      "posted": "2026-12-30",
+      "title": "Communications Manager, Amazon Fashion",
+      "job_id": "10599301",
+      "url": "https://www.amazon.jobs/en/jobs/10599301/communications-manager-amazon-fashion"
+    },
+    "10560707": {
+      "first_seen": 1798657322.9327376,
+      "posted": "2026-12-30",
+      "title": "Software Development Engineer, Amazon Quick",
+      "job_id": "10560707",
+      "url": "https://www.amazon.jobs/en/jobs/10560707/software-development-engineer-amazon-quick"
+    },
+    "10553467": {
+      "first_seen": 1798657322.9327388,
+      "posted": "2026-12-30",
+      "title": "Electrical BIM Designer, DC Design Engineering",
+      "job_id": "10553467",
+      "url": "https://www.amazon.jobs/en/jobs/10553467/electrical-bim-designer-dc-design-engineering"
+    },
+    "10551911": {
+      "first_seen": 1798657322.9327404,
+      "posted": "2026-12-30",
+      "title": "Systems Development Engineer, Frontier Amazon Dedicated Cloud (ADC)",
+      "job_id": "10551911",
+      "url": "https://www.amazon.jobs/en/jobs/10551911/systems-development-engineer-frontier-amazon-dedicated-cloud-adc"
+    },
+    "10517997": {
+      "first_seen": 1798657322.9327414,
+      "posted": "2026-12-30",
+      "title": "Installation Technician",
+      "job_id": "10517997",
+      "url": "https://www.amazon.jobs/en/jobs/10517997/installation-technician"
+    },
+    "10639350": {
+      "first_seen": 1798657322.9327426,
+      "posted": "2026-12-30",
+      "title": "Sr. Quality Engineer Manager",
+      "job_id": "10639350",
+      "url": "https://www.amazon.jobs/en/jobs/10639350/sr-quality-engineer-manager"
+    },
+    "10639494": {
+      "first_seen": 1798657322.932744,
+      "posted": "2026-12-30",
+      "title": "Sr. Software Development Manager, Amazon Leo",
+      "job_id": "10639494",
+      "url": "https://www.amazon.jobs/en/jobs/10639494/sr-software-development-manager-amazon-leo"
+    },
+    "10628885": {
+      "first_seen": 1798657322.9327452,
+      "posted": "2026-12-30",
+      "title": "Rack Decom Manager I, Data Center Operations, Rack Decommissioning and Migration",
+      "job_id": "10628885",
+      "url": "https://www.amazon.jobs/en/jobs/10628885/rack-decom-manager-i-data-center-operations-rack-decommissioning-and-migration"
+    },
+    "10628879": {
+      "first_seen": 1798657322.9327462,
+      "posted": "2026-12-30",
+      "title": "Rack Migration Manager I, Data Center Operations, Rack Decommissioning and Migration",
+      "job_id": "10628879",
+      "url": "https://www.amazon.jobs/en/jobs/10628879/rack-migration-manager-i-data-center-operations-rack-decommissioning-and-migration"
+    },
+    "10639512": {
+      "first_seen": 1798657331.0825446,
+      "posted": "2026-12-30",
+      "title": "Software Development Engineer, Agent Platforms & Services",
+      "job_id": "10639512",
+      "url": "https://www.amazon.jobs/en/jobs/10639512/software-development-engineer-agent-platforms-services"
+    },
+    "10639348": {
+      "first_seen": 1798657331.0825474,
+      "posted": "2026-12-30",
+      "title": "Data Engineer II, LEO GIS Geospatial Team",
+      "job_id": "10639348",
+      "url": "https://www.amazon.jobs/en/jobs/10639348/data-engineer-ii-leo-gis-geospatial-team"
+    },
+    "2035703": {
+      "first_seen": 1798657331.0825486,
+      "posted": "2026-12-30",
+      "title": "Applied Scientist III - AMZ5700722",
+      "job_id": "2035703",
+      "url": "https://www.amazon.jobs/en/jobs/2035703/applied-scientist-iii-amz5700722"
     }
   }
 }
