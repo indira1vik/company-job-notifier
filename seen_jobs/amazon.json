@@ -2447,13 +2447,6 @@
       "job_id": "10618439",
       "url": "https://www.amazon.jobs/en/jobs/10618439/software-development-engineer-ads-data-manager"
     },
-    "10624587": {
-      "first_seen": 0,
-      "posted": "December 9, 2026",
-      "title": "Business Intelligence Engineer, Customer Experience Improvement",
-      "job_id": "10624587",
-      "url": "https://www.amazon.jobs/en/jobs/10624587/business-intelligence-engineer-customer-experience-improvement"
-    },
     "10624579": {
       "first_seen": 0,
       "posted": "December 9, 2026",
@@ -18421,13 +18414,6 @@
       "job_id": "10629830",
       "url": "https://www.amazon.jobs/en/jobs/10629830/financial-analyst-na-amzl-central-finance"
     },
-    "10630164": {
-      "first_seen": 1797843840.3124776,
-      "posted": "2026-12-21",
-      "title": "OISL Assembly Technician, OISL",
-      "job_id": "10630164",
-      "url": "https://www.amazon.jobs/en/jobs/10630164/oisl-assembly-technician-oisl"
-    },
     "10628872": {
       "first_seen": 1797843840.312478,
       "posted": "2026-12-21",
@@ -22347,13 +22333,6 @@
       "title": "Solutions Architect II - AMZ10563977",
       "job_id": "10623425",
       "url": "https://www.amazon.jobs/en/jobs/10623425/solutions-architect-ii-amz10563977"
-    },
-    "10632877": {
-      "first_seen": 1797843840.3129692,
-      "posted": "2026-12-21",
-      "title": "Senior Human Rights Due Diligence Advisor, Human Rights & Social Impact",
-      "job_id": "10632877",
-      "url": "https://www.amazon.jobs/en/jobs/10632877/senior-human-rights-due-diligence-advisor-human-rights-social-impact"
     },
     "10623424": {
       "first_seen": 1797843840.3129697,
@@ -36480,13 +36459,6 @@
       "title": "Network Support Specialist - Bilingual Spanish, eero CS",
       "job_id": "10594991",
       "url": "https://www.amazon.jobs/en/jobs/10594991/network-support-specialist-bilingual-spanish-eero-cs"
-    },
-    "10597272": {
-      "first_seen": 1797843840.3146007,
-      "posted": "2026-12-21",
-      "title": "Tech Infra Program Manager, Data Center Delivery",
-      "job_id": "10597272",
-      "url": "https://www.amazon.jobs/en/jobs/10597272/tech-infra-program-manager-data-center-delivery"
     },
     "10597671": {
       "first_seen": 1797843840.3146014,
@@ -73181,6 +73153,48 @@
       "title": "Manager III, Solutions Architect, GovTech Enterprise ISV",
       "job_id": "10633786",
       "url": "https://www.amazon.jobs/en/jobs/10633786/manager-iii-solutions-architect-govtech-enterprise-isv"
+    },
+    "10639577": {
+      "first_seen": 1798664553.7202334,
+      "posted": "2026-12-30",
+      "title": "Dev Lab Ops Infrastructure Mgr, Development Lab Operations",
+      "job_id": "10639577",
+      "url": "https://www.amazon.jobs/en/jobs/10639577/dev-lab-ops-infrastructure-mgr-development-lab-operations"
+    },
+    "10639552": {
+      "first_seen": 1798664553.720238,
+      "posted": "2026-12-30",
+      "title": "Technical Infrastructure Program Manager - Government Fiber Deployment, Government Fiber Deployment, Global Connectivity Infrastructure Development",
+      "job_id": "10639552",
+      "url": "https://www.amazon.jobs/en/jobs/10639552/technical-infrastructure-program-manager-government-fiber-deployment-government-fiber-deployment-global-connectivity-infrastructure-development"
+    },
+    "10639550": {
+      "first_seen": 1798664553.7202394,
+      "posted": "2026-12-30",
+      "title": "Senior Vendor Manager, Wireless",
+      "job_id": "10639550",
+      "url": "https://www.amazon.jobs/en/jobs/10639550/senior-vendor-manager-wireless"
+    },
+    "10595517": {
+      "first_seen": 1798664553.72024,
+      "posted": "2026-12-30",
+      "title": "Software Development Engineer I",
+      "job_id": "10595517",
+      "url": "https://www.amazon.jobs/en/jobs/10595517/software-development-engineer-i"
+    },
+    "10639245": {
+      "first_seen": 1798664553.7202413,
+      "posted": "2026-12-30",
+      "title": "Data Center Facility Operations Manager",
+      "job_id": "10639245",
+      "url": "https://www.amazon.jobs/en/jobs/10639245/data-center-facility-operations-manager"
+    },
+    "10629318": {
+      "first_seen": 1798664553.720243,
+      "posted": "2026-12-30",
+      "title": "Software Development Manager, Ads Campaign Management",
+      "job_id": "10629318",
+      "url": "https://www.amazon.jobs/en/jobs/10629318/software-development-manager-ads-campaign-management"
     }
   }
 }
