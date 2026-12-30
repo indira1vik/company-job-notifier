@@ -22,6 +22,38 @@
         "years": "1+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "The Jackson Laboratory",
+        "key": "16e494cd-c3f9-4295-afc1-d865bbfac7e0",
+        "location": "Bar Harbor, ME; +1 more",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "2026-12-30",
+        "title": "Associate Scientific Software Engineer",
+        "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495",
+        "work_type": "",
+        "years": "0\u20133 yrs"
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Q2",
+        "key": "fe34787e-74ec-469e-b5e5-06409210c67f",
+        "location": "Austin, TX; +1 more",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "2026-12-30",
+        "title": "Software Engineer",
+        "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "simplify"
     }
   ],
   "last_sent": "2026-12-30T09"
