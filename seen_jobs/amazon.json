@@ -12030,13 +12030,6 @@
       "job_id": "10539146",
       "url": "https://www.amazon.jobs/en/jobs/10539146/senior-applied-scientist-kumo"
     },
-    "10557612": {
-      "first_seen": 0,
-      "posted": "September 23, 2026",
-      "title": "Data Center Controls Engineer",
-      "job_id": "10557612",
-      "url": "https://www.amazon.jobs/en/jobs/10557612/data-center-controls-engineer"
-    },
     "10548800": {
       "first_seen": 0,
       "posted": "September 16, 2026",
@@ -70130,13 +70123,6 @@
       "job_id": "10636961",
       "url": "https://www.amazon.jobs/en/jobs/10636961/corporate-counsel-aws-sales-marketing-global-services"
     },
-    "10636746": {
-      "first_seen": 1798059728.660925,
-      "posted": "2026-12-23",
-      "title": "Manager III, Enterprise Account Engineering, Global Financial Services, Enterprise Support",
-      "job_id": "10636746",
-      "url": "https://www.amazon.jobs/en/jobs/10636746/manager-iii-enterprise-account-engineering-global-financial-services-enterprise-support"
-    },
     "10637005": {
       "first_seen": 1798059734.5252256,
       "posted": "2026-12-23",
@@ -73223,6 +73209,20 @@
       "title": "Senior Design Innovation Engineer, WWEI Design Innovation",
       "job_id": "10639827",
       "url": "https://www.amazon.jobs/en/jobs/10639827/senior-design-innovation-engineer-wwei-design-innovation"
+    },
+    "10639901": {
+      "first_seen": 1798693334.1497753,
+      "posted": "2026-12-31",
+      "title": "Data Center Controls Technician, AWS Controls Engineering",
+      "job_id": "10639901",
+      "url": "https://www.amazon.jobs/en/jobs/10639901/data-center-controls-technician-aws-controls-engineering"
+    },
+    "10501776": {
+      "first_seen": 1798693334.1497796,
+      "posted": "2026-12-31",
+      "title": "Software Development Engineer II - Amazon MSK, Managed Streaming Kafka (MSK)",
+      "job_id": "10501776",
+      "url": "https://www.amazon.jobs/en/jobs/10501776/software-development-engineer-ii-amazon-msk-managed-streaming-kafka-msk"
     }
   }
 }
