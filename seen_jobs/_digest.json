@@ -1,5 +1,56 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Google",
+      "job": {
+        "description": "Site Reliability Engineering (SRE) is what you get when you treat operations as if it\u2019s a software problem. Our mission is to progress, protect, and provide for the software and systems behind all of Google\u2019s public services - Search, Ads, Gmail, Android, YouTube, and AppEngine,",
+        "job_id": "110562505524159174",
+        "key": "110562505524159174",
+        "location": "Raleigh, NC, USA; +1 more",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "",
+        "team": "Site Reliability Engineering",
+        "title": "Software Engineer III, Site Reliability Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/110562505524159174",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Manulife Financial",
+        "key": "95b54e99-9c11-4927-b65f-6b45e61e43c2",
+        "location": "Boston, MA",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "2026-12-31",
+        "title": "Associate Data Scientist",
+        "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Red Hawk Technologies",
+        "key": "90cc9561-ef65-4a4c-84a5-43a7c77327c5",
+        "location": "Cincinnati, OH",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "2026-12-31",
+        "title": "Entry Level AI Engineer",
+        "url": "https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "simplify"
+    }
+  ],
   "last_sent": "2026-12-31T09"
 }
