@@ -1,22 +1,5 @@
 {
   "issues": [],
-  "jobs": [
-    {
-      "company": "Simplify new-grad list",
-      "job": {
-        "company": "Agiliti",
-        "key": "855f20c1-b1ff-4b71-8f79-a0094f844f58",
-        "location": "Eden Prairie, MN",
-        "posted": "2026-12-31",
-        "salary": "$71K\u2013$114K",
-        "source_posted": "2026-12-30",
-        "title": "Associate Software Engineer",
-        "url": "https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226",
-        "work_type": "Onsite",
-        "years": "0\u20132 yrs"
-      },
-      "slug": "simplify"
-    }
-  ],
-  "last_sent": "2026-12-30T18"
+  "jobs": [],
+  "last_sent": "2026-12-30T21"
 }
