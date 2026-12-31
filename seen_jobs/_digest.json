@@ -4,6 +4,21 @@
       "at": "Dec 31 04:01 AM",
       "company": "Apple",
       "message": "Broken for 3 consecutive runs. Last error: Only part of the list was read. Error on page 2: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&page=2\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36\n    - accept: */*\n    - accept-encoding: gzip,deflate,br\n    - cookie: cs-id=4b453a6d-28bd-4c2a-a393-ac875552bff1; AWSALBAPP-0=AAAAAAAAAAAV82BXQAXMgIP+1q3POxj4+QF3/5DNa/CEaiYuueM5V+9bm7i+wa1xTW4QxI6gMKLb+9/807X2weUo/KX4cXLKoZKrH0CzlT58wOAdYr0t6JkilkOD/r3nBJoINjxPCymUnpQ=; AWSALBAPP-1=_remove_; AWSALBAPP-2=_remove_; AWSALBAPP-3=_remove_\n"
+    },
+    {
+      "at": "Dec 31 05:01 AM",
+      "company": "Apple",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 05:06 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    },
+    {
+      "at": "Dec 31 05:06 AM",
+      "company": "Voya Financial",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
     }
   ],
   "jobs": [
