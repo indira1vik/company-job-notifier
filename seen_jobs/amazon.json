@@ -64264,13 +64264,6 @@
       "job_id": "10570967",
       "url": "https://www.amazon.jobs/en/jobs/10570967/sr-manager-genai-solutions-architecture-strategic-accounts"
     },
-    "10564432": {
-      "first_seen": 1797843840.3182638,
-      "posted": "2026-12-21",
-      "title": "Manager, Software Development, Helianthus",
-      "job_id": "10564432",
-      "url": "https://www.amazon.jobs/en/jobs/10564432/manager-software-development-helianthus"
-    },
     "10566703": {
       "first_seen": 1797843840.3182642,
       "posted": "2026-12-21",
@@ -72943,6 +72936,41 @@
       "title": "Embedded Software Engineer, Amazon Leo Government, ALG Software",
       "job_id": "10621038",
       "url": "https://www.amazon.jobs/en/jobs/10621038/embedded-software-engineer-amazon-leo-government-alg-software"
+    },
+    "10640427": {
+      "first_seen": 1798758314.9256744,
+      "posted": "2026-12-31",
+      "title": "Executive Assistant, Amazon Leo - Direct to Device",
+      "job_id": "10640427",
+      "url": "https://www.amazon.jobs/en/jobs/10640427/executive-assistant-amazon-leo-direct-to-device"
+    },
+    "10628345": {
+      "first_seen": 1798758314.9256783,
+      "posted": "2026-12-31",
+      "title": "Sr. Software Dev Engineer, Amazon Leo Networking Software",
+      "job_id": "10628345",
+      "url": "https://www.amazon.jobs/en/jobs/10628345/sr-software-dev-engineer-amazon-leo-networking-software"
+    },
+    "3198792": {
+      "first_seen": 1798758314.9256802,
+      "posted": "2026-12-31",
+      "title": "Engineering Operations Technician, DCC Communities",
+      "job_id": "3198792",
+      "url": "https://www.amazon.jobs/en/jobs/3198792/engineering-operations-technician-dcc-communities"
+    },
+    "3168068": {
+      "first_seen": 1798758314.9256814,
+      "posted": "2026-12-31",
+      "title": "Network Install Technician, Infrastructure Delivery",
+      "job_id": "3168068",
+      "url": "https://www.amazon.jobs/en/jobs/3168068/network-install-technician-infrastructure-delivery"
+    },
+    "10629038": {
+      "first_seen": 1798758314.9256828,
+      "posted": "2026-12-31",
+      "title": "Software Development Manager, Software Defined Network Control Plane",
+      "job_id": "10629038",
+      "url": "https://www.amazon.jobs/en/jobs/10629038/software-development-manager-software-defined-network-control-plane"
     }
   }
 }
