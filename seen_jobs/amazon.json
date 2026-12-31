@@ -4568,13 +4568,6 @@
       "job_id": "10604137",
       "url": "https://www.amazon.jobs/en/jobs/10604137/software-dev-engineer-amazon-ai-at-work"
     },
-    "10610681": {
-      "first_seen": 0,
-      "posted": "November 20, 2026",
-      "title": "Research Scientist, Autonomous Materials Discovery Lab, Materials Innovation, WW Sustainability",
-      "job_id": "10610681",
-      "url": "https://www.amazon.jobs/en/jobs/10610681/research-scientist-autonomous-materials-discovery-lab-materials-innovation-ww-sustainability"
-    },
     "10605042": {
       "first_seen": 0,
       "posted": "November 13, 2026",
@@ -10237,13 +10230,6 @@
       "title": "AI Security Engineer, AWS Security - AISec",
       "job_id": "10568297",
       "url": "https://www.amazon.jobs/en/jobs/10568297/ai-security-engineer-aws-security-aisec"
-    },
-    "10556642": {
-      "first_seen": 0,
-      "posted": "September 22, 2026",
-      "title": "Applied Scientist II\u2014 Robotics & Physical AI, Autonomous Lab, WW Sustainability",
-      "job_id": "10556642",
-      "url": "https://www.amazon.jobs/en/jobs/10556642/applied-scientist-ii-robotics-physical-ai-autonomous-lab-ww-sustainability"
     },
     "10571355": {
       "first_seen": 0,
@@ -61373,34 +61359,6 @@
       "job_id": "3150470",
       "url": "https://www.amazon.jobs/en/jobs/3150470/engineering-operations-technician-dcc-communities"
     },
-    "3150415": {
-      "first_seen": 1797843840.317774,
-      "posted": "2026-12-21",
-      "title": "Engineering Operations Technician, DCC Communities",
-      "job_id": "3150415",
-      "url": "https://www.amazon.jobs/en/jobs/3150415/engineering-operations-technician-dcc-communities"
-    },
-    "3150405": {
-      "first_seen": 1797843840.3177745,
-      "posted": "2026-12-21",
-      "title": "Engineering Operations Technician",
-      "job_id": "3150405",
-      "url": "https://www.amazon.jobs/en/jobs/3150405/engineering-operations-technician"
-    },
-    "3150411": {
-      "first_seen": 1797843840.3177752,
-      "posted": "2026-12-21",
-      "title": "Data Center Technician , DCC Communities",
-      "job_id": "3150411",
-      "url": "https://www.amazon.jobs/en/jobs/3150411/data-center-technician-dcc-communities"
-    },
-    "3150406": {
-      "first_seen": 1797843840.3177762,
-      "posted": "2026-12-21",
-      "title": "Engineering Operations Technician",
-      "job_id": "3150406",
-      "url": "https://www.amazon.jobs/en/jobs/3150406/engineering-operations-technician"
-    },
     "3150495": {
       "first_seen": 1797843840.3177814,
       "posted": "2026-12-21",
@@ -73167,6 +73125,20 @@
       "title": "Software Development Engineer II, AFX",
       "job_id": "10639342",
       "url": "https://www.amazon.jobs/en/jobs/10639342/software-development-engineer-ii-afx"
+    },
+    "10639693": {
+      "first_seen": 1798675324.3837621,
+      "posted": "2026-12-31",
+      "title": "Sr. Technical Program Manager, WW Sustainability",
+      "job_id": "10639693",
+      "url": "https://www.amazon.jobs/en/jobs/10639693/sr-technical-program-manager-ww-sustainability"
+    },
+    "10639648": {
+      "first_seen": 1798675327.9300516,
+      "posted": "2026-12-31",
+      "title": "Applied Scientist, AWS Neuron Science - Core Algorithm",
+      "job_id": "10639648",
+      "url": "https://www.amazon.jobs/en/jobs/10639648/applied-scientist-aws-neuron-science-core-algorithm"
     }
   }
 }
