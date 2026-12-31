@@ -2937,13 +2937,6 @@
       "job_id": "10624575",
       "url": "https://www.amazon.jobs/en/jobs/10624575/sr-security-engineer-stores-security-healthcare-security"
     },
-    "10624586": {
-      "first_seen": 0,
-      "posted": "December 9, 2026",
-      "title": "Software Development Engineer (L5), Veritas",
-      "job_id": "10624586",
-      "url": "https://www.amazon.jobs/en/jobs/10624586/software-development-engineer-l5-veritas"
-    },
     "10613206": {
       "first_seen": 0,
       "posted": "November 24, 2026",
@@ -11896,13 +11889,6 @@
       "title": "SDE II, Amazon Privacy Engineering",
       "job_id": "10555689",
       "url": "https://www.amazon.jobs/en/jobs/10555689/sde-ii-amazon-privacy-engineering"
-    },
-    "10557089": {
-      "first_seen": 0,
-      "posted": "September 22, 2026",
-      "title": "Software Development Engineer, Transit Gateway",
-      "job_id": "10557089",
-      "url": "https://www.amazon.jobs/en/jobs/10557089/software-development-engineer-transit-gateway"
     },
     "10523768": {
       "first_seen": 0,
@@ -73139,6 +73125,27 @@
       "title": "Applied Scientist, AWS Neuron Science - Core Algorithm",
       "job_id": "10639648",
       "url": "https://www.amazon.jobs/en/jobs/10639648/applied-scientist-aws-neuron-science-core-algorithm"
+    },
+    "10639700": {
+      "first_seen": 1798678927.934635,
+      "posted": "2026-12-31",
+      "title": "Risk Manager, Selling Partner Services",
+      "job_id": "10639700",
+      "url": "https://www.amazon.jobs/en/jobs/10639700/risk-manager-selling-partner-services"
+    },
+    "10639720": {
+      "first_seen": 1798678939.3311343,
+      "posted": "2026-12-31",
+      "title": "Applied Scientist II\u2014 Robotics & Autonomous Lab, WW Sustainability",
+      "job_id": "10639720",
+      "url": "https://www.amazon.jobs/en/jobs/10639720/applied-scientist-ii-robotics-autonomous-lab-ww-sustainability"
+    },
+    "10638243": {
+      "first_seen": 1798678939.331138,
+      "posted": "2026-12-31",
+      "title": "Data Engineer, AWS Product BI",
+      "job_id": "10638243",
+      "url": "https://www.amazon.jobs/en/jobs/10638243/data-engineer-aws-product-bi"
     }
   }
 }
