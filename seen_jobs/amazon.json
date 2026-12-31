@@ -9020,13 +9020,6 @@
       "job_id": "10570576",
       "url": "https://www.amazon.jobs/en/jobs/10570576/sr-software-development-engineer-piezo"
     },
-    "10574795": {
-      "first_seen": 0,
-      "posted": "October 9, 2026",
-      "title": "Software Development Engineer, AWS Transform Migrations",
-      "job_id": "10574795",
-      "url": "https://www.amazon.jobs/en/jobs/10574795/software-development-engineer-aws-transform-migrations"
-    },
     "10584887": {
       "first_seen": 0,
       "posted": "October 21, 2026",
@@ -27296,13 +27289,6 @@
       "title": "Regional Environmental Engineer, AWS Environmental Team",
       "job_id": "10621964",
       "url": "https://www.amazon.jobs/en/jobs/10621964/regional-environmental-engineer-aws-environmental-team"
-    },
-    "10612241": {
-      "first_seen": 1797843840.3136127,
-      "posted": "2026-12-21",
-      "title": "Sr. Sales Operations Lead \u2014 Mid-Market & Customer Growth, Amazon Shipping",
-      "job_id": "10612241",
-      "url": "https://www.amazon.jobs/en/jobs/10612241/sr-sales-operations-lead-mid-market-customer-growth-amazon-shipping"
     },
     "10612154": {
       "first_seen": 1797843840.3136177,
@@ -70767,13 +70753,6 @@
       "job_id": "10635292",
       "url": "https://www.amazon.jobs/en/jobs/10635292/data-center-technician-night-role"
     },
-    "10602421": {
-      "first_seen": 1798221724.505232,
-      "posted": "2026-12-25",
-      "title": "Senior Construction Manager, SCFM",
-      "job_id": "10602421",
-      "url": "https://www.amazon.jobs/en/jobs/10602421/senior-construction-manager-scfm"
-    },
     "10617024": {
       "first_seen": 1798279304.8839571,
       "posted": "2026-12-26",
@@ -71683,13 +71662,6 @@
       "title": "Network Install Technician, Infrastructure Delivery",
       "job_id": "3168068",
       "url": "https://www.amazon.jobs/en/jobs/3168068/network-install-technician-infrastructure-delivery"
-    },
-    "3155610": {
-      "first_seen": 1798556523.0317893,
-      "posted": "2026-12-29",
-      "title": "Data Center Engineering Operations Technician, DCC Communities",
-      "job_id": "3155610",
-      "url": "https://www.amazon.jobs/en/jobs/3155610/data-center-engineering-operations-technician-dcc-communities"
     },
     "10638438": {
       "first_seen": 1798556523.03179,
@@ -73034,6 +73006,27 @@
       "title": "Data Center Facility Operations Manager",
       "job_id": "10639246",
       "url": "https://www.amazon.jobs/en/jobs/10639246/data-center-facility-operations-manager"
+    },
+    "10639297": {
+      "first_seen": 1798732914.8841774,
+      "posted": "2026-12-31",
+      "title": "System Admin \u2013 UKG Forecasting, Worldwide Grocery Stores (WWGS) \u2013 Workforce Management Team",
+      "job_id": "10639297",
+      "url": "https://www.amazon.jobs/en/jobs/10639297/system-admin-ukg-forecasting-worldwide-grocery-stores-wwgs-workforce-management-team"
+    },
+    "10638167": {
+      "first_seen": 1798732914.884182,
+      "posted": "2026-12-31",
+      "title": "Sr. Sales Operations Lead \u2014 Mid-Market & Customer Growth, Amazon Shipping",
+      "job_id": "10638167",
+      "url": "https://www.amazon.jobs/en/jobs/10638167/sr-sales-operations-lead-mid-market-customer-growth-amazon-shipping"
+    },
+    "10640194": {
+      "first_seen": 1798732914.8841846,
+      "posted": "2026-12-31",
+      "title": "Principal Technical Program Manager, Amazon Leo Bus Software and Flight",
+      "job_id": "10640194",
+      "url": "https://www.amazon.jobs/en/jobs/10640194/principal-technical-program-manager-amazon-leo-bus-software-and-flight"
     }
   }
 }
