@@ -12,8 +12,8 @@
     "status": "broken"
   },
   "apple": {
-    "consecutive_failures": 1,
-    "last_error": "Only part of the list was read. Error on page 8: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&page=8\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/"
+    "consecutive_failures": 2,
+    "last_error": "Only part of the list was read. Error on page 164: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&page=164\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chr"
   },
   "cisco": {
     "broken_since": "2026-12-30T08:08:39+00:00",
@@ -57,6 +57,10 @@
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
   },
+  "redhat": {
+    "consecutive_failures": 1,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+  },
   "samsung": {
     "broken_since": "2026-12-23T07:01:46+00:00",
     "consecutive_failures": 3,
@@ -74,6 +78,10 @@
     "consecutive_failures": 3,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
     "status": "broken"
+  },
+  "voya": {
+    "consecutive_failures": 1,
+    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   },
   "workday": {
     "broken_since": "2026-12-28T00:08:02+00:00",
