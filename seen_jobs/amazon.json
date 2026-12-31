@@ -47464,13 +47464,6 @@
       "job_id": "10536782",
       "url": "https://www.amazon.jobs/en/jobs/10536782/construction-manager-data-center-construction"
     },
-    "10536817": {
-      "first_seen": 1797843840.3160508,
-      "posted": "2026-12-21",
-      "title": "Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
-      "job_id": "10536817",
-      "url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027"
-    },
     "10536778": {
       "first_seen": 1797843840.3160515,
       "posted": "2026-12-21",
@@ -47953,13 +47946,6 @@
       "title": "Sr. PMT, AWS EC2",
       "job_id": "10542520",
       "url": "https://www.amazon.jobs/en/jobs/10542520/sr-pmt-aws-ec2"
-    },
-    "10533714": {
-      "first_seen": 1797843840.316104,
-      "posted": "2026-12-21",
-      "title": "Sr. Supply Chain Manager, Amazon Funded Buy Sell",
-      "job_id": "10533714",
-      "url": "https://www.amazon.jobs/en/jobs/10533714/sr-supply-chain-manager-amazon-funded-buy-sell"
     },
     "10535275": {
       "first_seen": 1797843840.3161047,
@@ -48640,13 +48626,6 @@
       "job_id": "10551895",
       "url": "https://www.amazon.jobs/en/jobs/10551895/software-development-engineer-frontier-adc-team"
     },
-    "10526528": {
-      "first_seen": 1797843840.3161888,
-      "posted": "2026-12-21",
-      "title": "Principal Finance Manager, Strategic Advisory, Amazon Pharmacy, Amazon Pharmacy",
-      "job_id": "10526528",
-      "url": "https://www.amazon.jobs/en/jobs/10526528/principal-finance-manager-strategic-advisory-amazon-pharmacy-amazon-pharmacy"
-    },
     "10526527": {
       "first_seen": 1797843840.3161895,
       "posted": "2026-12-21",
@@ -49094,13 +49073,6 @@
       "title": "Cloud Support Engineer (Media), Unified Operations Media",
       "job_id": "10597254",
       "url": "https://www.amazon.jobs/en/jobs/10597254/cloud-support-engineer-media-unified-operations-media"
-    },
-    "10522663": {
-      "first_seen": 1797843840.3162405,
-      "posted": "2026-12-21",
-      "title": "Sr Technical Program Manager (ADBL177)",
-      "job_id": "10522663",
-      "url": "https://www.amazon.jobs/en/jobs/10522663/sr-technical-program-manager-adbl177"
     },
     "10522989": {
       "first_seen": 1797843840.3162415,
@@ -53945,13 +53917,6 @@
       "title": "Engineering Operation Technician",
       "job_id": "10482498",
       "url": "https://www.amazon.jobs/en/jobs/10482498/engineering-operation-technician"
-    },
-    "10482487": {
-      "first_seen": 1797843840.3168352,
-      "posted": "2026-12-21",
-      "title": "Engineering Operation Technician",
-      "job_id": "10482487",
-      "url": "https://www.amazon.jobs/en/jobs/10482487/engineering-operation-technician"
     },
     "10496440": {
       "first_seen": 1797843840.3168366,
@@ -73146,6 +73111,20 @@
       "title": "Data Engineer, AWS Product BI",
       "job_id": "10638243",
       "url": "https://www.amazon.jobs/en/jobs/10638243/data-engineer-aws-product-bi"
+    },
+    "10639773": {
+      "first_seen": 1798682514.7966638,
+      "posted": "2026-12-31",
+      "title": "Audit Manager, Internal Audit, World Wide Amazon Stores",
+      "job_id": "10639773",
+      "url": "https://www.amazon.jobs/en/jobs/10639773/audit-manager-internal-audit-world-wide-amazon-stores"
+    },
+    "10639774": {
+      "first_seen": 1798682514.7966678,
+      "posted": "2026-12-31",
+      "title": "Senior Production Planner, Amazon Manufacturing Services",
+      "job_id": "10639774",
+      "url": "https://www.amazon.jobs/en/jobs/10639774/senior-production-planner-amazon-manufacturing-services"
     }
   }
 }
