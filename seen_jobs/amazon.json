@@ -816,13 +816,6 @@
       "job_id": "10630913",
       "url": "https://www.amazon.jobs/en/jobs/10630913/software-development-engineer-leo-autopilot"
     },
-    "10630911": {
-      "first_seen": 0,
-      "posted": "December 16, 2026",
-      "title": "Sr. Software Development Engineer, Leo Autopilot",
-      "job_id": "10630911",
-      "url": "https://www.amazon.jobs/en/jobs/10630911/sr-software-development-engineer-leo-autopilot"
-    },
     "10631452": {
       "first_seen": 0,
       "posted": "December 17, 2026",
@@ -65258,13 +65251,6 @@
       "job_id": "10536870",
       "url": "https://www.amazon.jobs/en/jobs/10536870/applied-science-manager-fleet-autonomy-amazon-robotics"
     },
-    "10516973": {
-      "first_seen": 1797843840.3185935,
-      "posted": "2026-12-21",
-      "title": "Prime Air Ops Manager, Prime Air",
-      "job_id": "10516973",
-      "url": "https://www.amazon.jobs/en/jobs/10516973/prime-air-ops-manager-prime-air"
-    },
     "10524921": {
       "first_seen": 1797843840.3185942,
       "posted": "2026-12-21",
@@ -66594,13 +66580,6 @@
       "title": "Cost Estimator, Worldwide Grocery Stores - Growth & Development",
       "job_id": "10606705",
       "url": "https://www.amazon.jobs/en/jobs/10606705/cost-estimator-worldwide-grocery-stores-growth-development"
-    },
-    "10597417": {
-      "first_seen": 1797861723.4175446,
-      "posted": "2026-12-21",
-      "title": "Forward Deployed Engineer (FDE), AWS Forward Deployed Engineering, US Government",
-      "job_id": "10597417",
-      "url": "https://www.amazon.jobs/en/jobs/10597417/forward-deployed-engineer-fde-aws-forward-deployed-engineering-us-government"
     },
     "10634254": {
       "first_seen": 1797865318.626084,
@@ -73069,6 +73048,13 @@
       "title": "Engineering Operation Technician",
       "job_id": "10582648",
       "url": "https://www.amazon.jobs/en/jobs/10582648/engineering-operation-technician"
+    },
+    "10640167": {
+      "first_seen": 1798725722.6919675,
+      "posted": "2026-12-31",
+      "title": "Data Center Project Manager I, Critical Projects Implementation",
+      "job_id": "10640167",
+      "url": "https://www.amazon.jobs/en/jobs/10640167/data-center-project-manager-i-critical-projects-implementation"
     }
   }
 }
