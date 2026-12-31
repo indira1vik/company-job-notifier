@@ -99,6 +99,22 @@
         "years": ""
       },
       "slug": "qualcomm"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Northwestern Mutual",
+        "key": "0f4e0eaf-020c-465c-b7e3-118e39a53384",
+        "location": "Milwaukee, WI",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "2026-12-31",
+        "title": "Data Engineer 1",
+        "url": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "simplify"
     }
   ],
   "last_sent": "2026-12-31T09"

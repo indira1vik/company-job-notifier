@@ -17266,13 +17266,6 @@
       "job_id": "10631878",
       "url": "https://www.amazon.jobs/en/jobs/10631878/installation-technician"
     },
-    "10631877": {
-      "first_seen": 1797843840.3123589,
-      "posted": "2026-12-21",
-      "title": "Installation Technician",
-      "job_id": "10631877",
-      "url": "https://www.amazon.jobs/en/jobs/10631877/installation-technician"
-    },
     "10631876": {
       "first_seen": 1797843840.3123596,
       "posted": "2026-12-21",
@@ -35157,13 +35150,6 @@
       "title": "Engineering Operation Technician",
       "job_id": "10597582",
       "url": "https://www.amazon.jobs/en/jobs/10597582/engineering-operation-technician"
-    },
-    "10597581": {
-      "first_seen": 1797843840.314495,
-      "posted": "2026-12-21",
-      "title": "Engineering Operation Technician",
-      "job_id": "10597581",
-      "url": "https://www.amazon.jobs/en/jobs/10597581/engineering-operation-technician"
     },
     "10597572": {
       "first_seen": 1797843840.3144963,
@@ -71348,55 +71334,6 @@
       "job_id": "10637797",
       "url": "https://www.amazon.jobs/en/jobs/10637797/hardware-dev-engr-ii-amz006455"
     },
-    "10638460": {
-      "first_seen": 1798556523.0317779,
-      "posted": "2026-12-29",
-      "title": "Data Center Technician",
-      "job_id": "10638460",
-      "url": "https://www.amazon.jobs/en/jobs/10638460/data-center-technician"
-    },
-    "10638459": {
-      "first_seen": 1798556523.0317807,
-      "posted": "2026-12-29",
-      "title": "Data Center Technician",
-      "job_id": "10638459",
-      "url": "https://www.amazon.jobs/en/jobs/10638459/data-center-technician"
-    },
-    "10637611": {
-      "first_seen": 1798556523.0317817,
-      "posted": "2026-12-29",
-      "title": "Data Center Operations Technician",
-      "job_id": "10637611",
-      "url": "https://www.amazon.jobs/en/jobs/10637611/data-center-operations-technician"
-    },
-    "10637610": {
-      "first_seen": 1798556523.0317826,
-      "posted": "2026-12-29",
-      "title": "Data Center Operations Technician",
-      "job_id": "10637610",
-      "url": "https://www.amazon.jobs/en/jobs/10637610/data-center-operations-technician"
-    },
-    "10637609": {
-      "first_seen": 1798556523.0317836,
-      "posted": "2026-12-29",
-      "title": "Data Center Operations Technician",
-      "job_id": "10637609",
-      "url": "https://www.amazon.jobs/en/jobs/10637609/data-center-operations-technician"
-    },
-    "10637608": {
-      "first_seen": 1798556523.0317845,
-      "posted": "2026-12-29",
-      "title": "Data Center Operations Technician",
-      "job_id": "10637608",
-      "url": "https://www.amazon.jobs/en/jobs/10637608/data-center-operations-technician"
-    },
-    "10637607": {
-      "first_seen": 1798556523.0317855,
-      "posted": "2026-12-29",
-      "title": "Data Center Operations Technician",
-      "job_id": "10637607",
-      "url": "https://www.amazon.jobs/en/jobs/10637607/data-center-operations-technician"
-    },
     "10496869": {
       "first_seen": 1798556523.0317872,
       "posted": "2026-12-29",
@@ -72964,6 +72901,111 @@
       "title": "Front-End Engineer II - AMZ10608668",
       "job_id": "10639357",
       "url": "https://www.amazon.jobs/en/jobs/10639357/front-end-engineer-ii-amz10608668"
+    },
+    "10640257": {
+      "first_seen": 1798747328.3666604,
+      "posted": "2026-12-31",
+      "title": "Software Dev Engineer II - AMZ10593785",
+      "job_id": "10640257",
+      "url": "https://www.amazon.jobs/en/jobs/10640257/software-dev-engineer-ii-amz10593785"
+    },
+    "10640393": {
+      "first_seen": 1798747328.3666642,
+      "posted": "2026-12-31",
+      "title": "Sr. Software Development Engineer, Leo Autopilot",
+      "job_id": "10640393",
+      "url": "https://www.amazon.jobs/en/jobs/10640393/sr-software-development-engineer-leo-autopilot"
+    },
+    "10640258": {
+      "first_seen": 1798747328.3666654,
+      "posted": "2026-12-31",
+      "title": "Industrial Designer III - AMZ10590867",
+      "job_id": "10640258",
+      "url": "https://www.amazon.jobs/en/jobs/10640258/industrial-designer-iii-amz10590867"
+    },
+    "10640394": {
+      "first_seen": 1798747328.3666666,
+      "posted": "2026-12-31",
+      "title": "Cloud Hardware Development Engineer intern, Summer 2027",
+      "job_id": "10640394",
+      "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027"
+    },
+    "10636410": {
+      "first_seen": 1798747328.3666677,
+      "posted": "2026-12-31",
+      "title": "Installation Technician",
+      "job_id": "10636410",
+      "url": "https://www.amazon.jobs/en/jobs/10636410/installation-technician"
+    },
+    "10640407": {
+      "first_seen": 1798747328.3666694,
+      "posted": "2026-12-31",
+      "title": "GPO Category Manager - Opex Global Services, Opex Global Services",
+      "job_id": "10640407",
+      "url": "https://www.amazon.jobs/en/jobs/10640407/gpo-category-manager-opex-global-services-opex-global-services"
+    },
+    "10623719": {
+      "first_seen": 1798747328.3666708,
+      "posted": "2026-12-31",
+      "title": "System Development Engineer, Software, Controls and Science",
+      "job_id": "10623719",
+      "url": "https://www.amazon.jobs/en/jobs/10623719/system-development-engineer-software-controls-and-science"
+    },
+    "10624866": {
+      "first_seen": 1798747328.366672,
+      "posted": "2026-12-31",
+      "title": "Project Engineer, NA Field Engineering",
+      "job_id": "10624866",
+      "url": "https://www.amazon.jobs/en/jobs/10624866/project-engineer-na-field-engineering"
+    },
+    "10618937": {
+      "first_seen": 1798747328.3666735,
+      "posted": "2026-12-31",
+      "title": "Senior Program Manager, Emergency Services, Leo Global Customer Operations, Leo Global Customer Operations",
+      "job_id": "10618937",
+      "url": "https://www.amazon.jobs/en/jobs/10618937/senior-program-manager-emergency-services-leo-global-customer-operations-leo-global-customer-operations"
+    },
+    "10612985": {
+      "first_seen": 1798747328.366675,
+      "posted": "2026-12-31",
+      "title": "Senior Data Center Construction Procurement Manager, Data Center Sourcing & Procurement",
+      "job_id": "10612985",
+      "url": "https://www.amazon.jobs/en/jobs/10612985/senior-data-center-construction-procurement-manager-data-center-sourcing-procurement"
+    },
+    "10619634": {
+      "first_seen": 1798747328.3666801,
+      "posted": "2026-12-31",
+      "title": "Electrical Maintenance Technician, Electrical Maintenance Technician, AWS Infrastructure Services",
+      "job_id": "10619634",
+      "url": "https://www.amazon.jobs/en/jobs/10619634/electrical-maintenance-technician-electrical-maintenance-technician-aws-infrastructure-services"
+    },
+    "10634388": {
+      "first_seen": 1798747328.3666813,
+      "posted": "2026-12-31",
+      "title": "Global Lab Safety Manager, Amazon Robotics (AR) Environment, Health, and Safety (EHS)",
+      "job_id": "10634388",
+      "url": "https://www.amazon.jobs/en/jobs/10634388/global-lab-safety-manager-amazon-robotics-ar-environment-health-and-safety-ehs"
+    },
+    "10612894": {
+      "first_seen": 1798747328.3666823,
+      "posted": "2026-12-31",
+      "title": "Cloud Hardware Development Manager, AWS Gen AI & ML Servers",
+      "job_id": "10612894",
+      "url": "https://www.amazon.jobs/en/jobs/10612894/cloud-hardware-development-manager-aws-gen-ai-ml-servers"
+    },
+    "10565786": {
+      "first_seen": 1798747328.366684,
+      "posted": "2026-12-31",
+      "title": "Software Development Manager, Core Search",
+      "job_id": "10565786",
+      "url": "https://www.amazon.jobs/en/jobs/10565786/software-development-manager-core-search"
+    },
+    "10621038": {
+      "first_seen": 1798747331.487222,
+      "posted": "2026-12-31",
+      "title": "Embedded Software Engineer, Amazon Leo Government, ALG Software",
+      "job_id": "10621038",
+      "url": "https://www.amazon.jobs/en/jobs/10621038/embedded-software-engineer-amazon-leo-government-alg-software"
     }
   }
 }
