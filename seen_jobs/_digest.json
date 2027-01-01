@@ -1,5 +1,23 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "CapitalG (portfolio)",
+      "job": {
+        "job_id": "e9e9444a808c1001b217edc6b0f90000",
+        "key": "clio:e9e9444a808c1001b217edc6b0f90000",
+        "location": "New York; +1 more",
+        "posted": "2027-01-01",
+        "salary": "",
+        "source_posted": "2026-12-31",
+        "team": "Clio",
+        "title": "Software Developer",
+        "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/New-York/Software-Developer_REQ-4732",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "capitalg"
+    }
+  ],
   "last_sent": "2026-12-31T21"
 }
