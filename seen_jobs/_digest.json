@@ -1,55 +1,5 @@
 {
   "issues": [],
-  "jobs": [
-    {
-      "company": "CapitalG (portfolio)",
-      "job": {
-        "job_id": "e9e9444a808c1001b217edc6b0f90000",
-        "key": "clio:e9e9444a808c1001b217edc6b0f90000",
-        "location": "New York; +1 more",
-        "posted": "2027-01-01",
-        "salary": "",
-        "source_posted": "2026-12-31",
-        "team": "Clio",
-        "title": "Software Developer",
-        "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/New-York/Software-Developer_REQ-4732",
-        "work_type": "",
-        "years": ""
-      },
-      "slug": "capitalg"
-    },
-    {
-      "company": "Simplify new-grad list",
-      "job": {
-        "company": "NetJets",
-        "key": "5d07a338-7e90-4e44-b20a-fc12e318d0d4",
-        "location": "Columbus, OH",
-        "posted": "2027-01-01",
-        "salary": "$70K\u2013$94K",
-        "source_posted": "2026-12-14",
-        "title": "Software Engineer New Grad",
-        "url": "https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors",
-        "work_type": "",
-        "years": "0\u20132 yrs"
-      },
-      "slug": "simplify"
-    },
-    {
-      "company": "Simplify new-grad list",
-      "job": {
-        "company": "Apogee Research",
-        "key": "00ee020a-e7d9-4a4e-a777-b7389b18dcde",
-        "location": "Arlington County, Arlington, VA",
-        "posted": "2027-01-01",
-        "salary": "$83K\u2013$265K",
-        "source_posted": "2027-01-01",
-        "title": "Embedded Software Engineer",
-        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&jobId=9201233103824_1&requisitionId=9201233103824_1",
-        "work_type": "",
-        "years": ""
-      },
-      "slug": "simplify"
-    }
-  ],
-  "last_sent": "2026-12-31T21"
+  "jobs": [],
+  "last_sent": "2027-01-01T09"
 }
