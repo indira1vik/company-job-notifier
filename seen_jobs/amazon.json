@@ -6241,13 +6241,6 @@
       "job_id": "10598403",
       "url": "https://www.amazon.jobs/en/jobs/10598403/salesforce-developer-administrator-ads-services"
     },
-    "10594846": {
-      "first_seen": 0,
-      "posted": "November 2, 2026",
-      "title": "Software Development Engineer, Infrastructure Security",
-      "job_id": "10594846",
-      "url": "https://www.amazon.jobs/en/jobs/10594846/software-development-engineer-infrastructure-security"
-    },
     "10591742": {
       "first_seen": 0,
       "posted": "October 30, 2026",
@@ -18105,13 +18098,6 @@
       "title": "Data Center Technician, DCC Communities",
       "job_id": "10630898",
       "url": "https://www.amazon.jobs/en/jobs/10630898/data-center-technician-dcc-communities"
-    },
-    "10630387": {
-      "first_seen": 1797843840.3124676,
-      "posted": "2026-12-21",
-      "title": "Risk Manager II",
-      "job_id": "10630387",
-      "url": "https://www.amazon.jobs/en/jobs/10630387/risk-manager-ii"
     },
     "10633489": {
       "first_seen": 1797843840.312469,
@@ -66931,13 +66917,6 @@
       "job_id": "10387110",
       "url": "https://www.amazon.jobs/en/jobs/10387110/data-center-technician-dcc-communities"
     },
-    "10626207": {
-      "first_seen": 1797894174.460615,
-      "posted": "2026-12-21",
-      "title": "Software Development Manager, AWS Specialist Agent, Specialist Technology Team",
-      "job_id": "10626207",
-      "url": "https://www.amazon.jobs/en/jobs/10626207/software-development-manager-aws-specialist-agent-specialist-technology-team"
-    },
     "10628801": {
       "first_seen": 1797894182.5412745,
       "posted": "2026-12-21",
@@ -72643,13 +72622,6 @@
       "job_id": "10640259",
       "url": "https://www.amazon.jobs/en/jobs/10640259/manager-iii-plan-dev-amz10563851"
     },
-    "10640266": {
-      "first_seen": 1798743734.6432393,
-      "posted": "2026-12-31",
-      "title": "Software Development Engineer II - Amazon MSK, Managed Streaming Kafka (MSK)",
-      "job_id": "10640266",
-      "url": "https://www.amazon.jobs/en/jobs/10640266/software-development-engineer-ii-amazon-msk-managed-streaming-kafka-msk"
-    },
     "10640249": {
       "first_seen": 1798743734.6432428,
       "posted": "2026-12-31",
@@ -73216,6 +73188,13 @@
       "title": "Principal, Strategy & Partnerships",
       "job_id": "10640529",
       "url": "https://www.amazon.jobs/en/jobs/10640529/principal-strategy-partnerships"
+    },
+    "10635424": {
+      "first_seen": 1798833759.9251788,
+      "posted": "2027-01-01",
+      "title": "Software Development Engineer, Textract Engineering",
+      "job_id": "10635424",
+      "url": "https://www.amazon.jobs/en/jobs/10635424/software-development-engineer-textract-engineering"
     }
   }
 }
