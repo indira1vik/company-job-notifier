@@ -1,5 +1,11 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Jan 01 11:06 AM",
+      "company": "Voya Financial",
+      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
+    }
+  ],
   "jobs": [],
   "last_sent": "2027-01-01T09"
 }
