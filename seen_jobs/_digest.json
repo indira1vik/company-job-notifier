@@ -1,5 +1,38 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "HMSA",
+        "key": "d01c76b4-234e-46df-b428-6158d345c91d",
+        "location": "Honolulu, HI",
+        "posted": "2027-01-01",
+        "salary": "$59K\u2013$116K",
+        "source_posted": "2026-12-31",
+        "title": "Associate AI Engineer",
+        "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "simplify"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Fortinet",
+        "key": "63aeb6b8-ac78-405d-bcee-883c0951cf71",
+        "location": "Sunnyvale, CA",
+        "posted": "2027-01-01",
+        "salary": "$102K\u2013$124K",
+        "source_posted": "2026-12-31",
+        "title": "Early Careers: Applied AI Engineer",
+        "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "simplify"
+    }
+  ],
   "last_sent": "2026-12-31T15"
 }
