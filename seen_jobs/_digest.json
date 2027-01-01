@@ -1,21 +1,5 @@
 {
-  "issues": [
-    {
-      "at": "Jan 01 11:06 AM",
-      "company": "Voya Financial",
-      "message": "Broken for 3 consecutive runs. Last error: No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
-    },
-    {
-      "at": "Jan 01 12:02 PM",
-      "company": "Workiva",
-      "message": "Recovered \u2705"
-    },
-    {
-      "at": "Jan 01 02:02 PM",
-      "company": "Palo Alto Networks",
-      "message": "Recovered \u2705"
-    }
-  ],
+  "issues": [],
   "jobs": [],
-  "last_sent": "2027-01-01T09"
+  "last_sent": "2027-01-01T15"
 }
