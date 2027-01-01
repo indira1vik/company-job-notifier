@@ -17,6 +17,22 @@
         "years": ""
       },
       "slug": "capitalg"
+    },
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "NetJets",
+        "key": "5d07a338-7e90-4e44-b20a-fc12e318d0d4",
+        "location": "Columbus, OH",
+        "posted": "2027-01-01",
+        "salary": "$70K\u2013$94K",
+        "source_posted": "2026-12-14",
+        "title": "Software Engineer New Grad",
+        "url": "https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors",
+        "work_type": "",
+        "years": "0\u20132 yrs"
+      },
+      "slug": "simplify"
     }
   ],
   "last_sent": "2026-12-31T21"
