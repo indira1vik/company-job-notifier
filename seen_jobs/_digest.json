@@ -1,5 +1,16 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Jan 02 02:02 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Jan 02 02:06 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    }
+  ],
   "jobs": [],
   "last_sent": "2027-01-01T21"
 }
