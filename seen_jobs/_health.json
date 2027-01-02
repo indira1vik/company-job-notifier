@@ -29,6 +29,10 @@
     "last_error": "No successful read for over 24 hours. Page 1: Workday refused the request (status 429)",
     "status": "broken"
   },
+  "paloalto": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Expecting value: line 1 column 1 (char 0)"
+  },
   "redhat": {
     "broken_since": "2026-12-31T12:06:44+00:00",
     "consecutive_failures": 3,
