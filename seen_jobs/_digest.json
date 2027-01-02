@@ -1,22 +1,5 @@
 {
   "issues": [],
-  "jobs": [
-    {
-      "company": "Simplify new-grad list",
-      "job": {
-        "company": "JANSON",
-        "key": "f3b03198-02a1-45ad-a969-18a559c1d6d5",
-        "location": "Fort Cavazos, TX",
-        "posted": "2027-01-02",
-        "salary": "",
-        "source_posted": "2027-01-01",
-        "title": "Junior Data Analyst/Developer",
-        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768",
-        "work_type": "Onsite",
-        "years": "0\u20132 yrs"
-      },
-      "slug": "simplify"
-    }
-  ],
-  "last_sent": "2027-01-01T15"
+  "jobs": [],
+  "last_sent": "2027-01-01T18"
 }
