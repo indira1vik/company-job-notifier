@@ -9,8 +9,30 @@
       "at": "Jan 01 07:06 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Jan 01 08:01 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Simplify new-grad list",
+      "job": {
+        "company": "Flexi Software",
+        "key": "9fcdcfa8-456c-406a-b2fb-c681aebf6bfd",
+        "location": "Atlanta, GA",
+        "posted": "2027-01-02",
+        "salary": "",
+        "source_posted": "2027-01-02",
+        "title": "Junior Full-Stack Software Engineer",
+        "url": "https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer",
+        "work_type": "Hybrid",
+        "years": "0\u20133 yrs"
+      },
+      "slug": "simplify"
+    }
+  ],
   "last_sent": "2027-01-01T18"
 }

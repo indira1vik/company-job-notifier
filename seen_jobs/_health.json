@@ -11,12 +11,6 @@
     "last_error": "Timeout on page 1: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://careers.amd.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false&country=United+States\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Ge",
     "status": "broken"
   },
-  "cisco": {
-    "broken_since": "2026-12-30T08:08:39+00:00",
-    "consecutive_failures": 3,
-    "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run",
-    "status": "broken"
-  },
   "cvs_wd": {
     "broken_since": "2026-12-26T22:08:11+00:00",
     "consecutive_failures": 3,
@@ -72,7 +66,7 @@
     "status": "broken"
   },
   "yahoo": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "No successful read for over 24 hours. Page 1: Skipped: Workday already refused requests in this run"
   }
 }
